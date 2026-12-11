@@ -1,0 +1,896 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 13,
+      "tytul": "Rzecki szuka polityki w miłości",
+      "streszczenie": "Rzecki w pamiętniku oburza się na nagły wyjazd Wokulskiego do Paryża w czasach politycznego wrzenia i doszukuje się w nim wielkiej polityki, bo nie chce wierzyć, że chodzi tylko o pannę Łęcką. Smutny po dwóch tygodniach rozłąki, wspomina wieczór, gdy lokaj Stacha wezwał go na górę.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "rozżalony, podejrzliwy i stęskniony",
+          "cytat": "a mnie tak nurtuje smutek, że nieraz, dalibóg, miejsca znaleźć nie mogę.",
+          "wyjasnienie": "Rzecki jako narrator pamiętnika komentuje wyjazd przyjaciela i snuje polityczne domysły."
+        },
+        {
+          "nazwa": "lokaj Wokulskiego",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "zuchwały i leniwy",
+          "cytat": "Pan prosi! — wrzasnął i uciekł.",
+          "wyjasnienie": "Lokaj przynosi wezwanie od Wokulskiego i budzi niechęć Rzeckiego swoją bezczelnością."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest narratorem i jedynym w pełni obecnym bohaterem, przez którego oczy widzimy wyjazd Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.7,
+          "cytat": "Tu już słyszę, panie, w Bośni krew się leje potokami i (byle żniwa skończyć) wojna buchnie przed zimą jak amen w pacierzu",
+          "wyjasnienie": "Rzecki widzi świat przez pryzmat polityki i oczekuje wielkich wydarzeń."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.5,
+          "cytat": "Panna Łęcka piękna, bo piękna, ale przecież jest tylko kobietą i dla niej Stach nie popełniałby tylu szaleństw",
+          "wyjasnienie": "Rzecki nie dopuszcza myśli, że szaleństwa Wokulskiego wynikają z miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 14,
+      "do_akapitu": 44,
+      "tytul": "Zraniony Stach odmawia zwierzeń",
+      "streszczenie": "Rzecki zastaje Wokulskiego pakującego się do Paryża, wyraźnie odmienionego po obiedzie u Łęckich. Stach zbywa pytania przyjaciela, wydaje dyspozycje co do kamienicy Łęckich i odmawia zwierzeń, po czym obaj w milczeniu jadą na dworzec.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Rzecki wchodzi na górę do mieszkania Wokulskiego.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "zgnębiony, skryty i znużony",
+          "cytat": "alboż ty nie wiesz, że nieraz jedno słowo zmienia projekta, nawet ludzi",
+          "wyjasnienie": "Wokulski ucieka z Warszawy po bolesnym zawodzie i ukrywa przed przyjacielem jego przyczynę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "zatroskany i bezradny",
+          "cytat": "Zgryzota jest jak trucizna: dobrze ją wypluć",
+          "wyjasnienie": "Rzecki próbuje skłonić Stacha do zwierzeń, ale zostaje odtrącony."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Odmieniony Wokulski jest zagadką sceny, a jego zachowanie zdradza głęboki zawód.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Nigdy bym nie sądził, ażeby człowiek niby to zdrów, a w każdym razie nie raniony, mógł zmienić się tak w przeciągu kilku godzin.",
+          "wyjasnienie": "Nagła przemiana Wokulskiego jest skutkiem rozczarowania panną Izabelą."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.6,
+          "cytat": "ponieważ ja nie chcę z ciebie wydobywać żadnych zeznań, więc i przed tobą nie mam potrzeby ich robić.",
+          "wyjasnienie": "Nieufność Wokulskiego wystawia na próbę jego przyjaźń z Rzeckim."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 45,
+      "do_akapitu": 57,
+      "tytul": "Ucieczka bez zamiaru powrotu",
+      "streszczenie": "Na dworcu Kolei Wiedeńskiej doktor Szuman zdradza, że tym samym pociągiem jedzie Starski, były konkurent. Wokulski udaje obojętność, żegna się z przyjaciółmi i na pytanie o powrót odpowiada, że chciałby nie wracać nigdy.",
+      "miejsce": "dworzec Kolei Wiedeńskiej",
+      "powod_podzialu": "Rzecki i Wokulski przyjeżdżają powozem na dworzec Kolei Wiedeńskiej.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "zrozpaczony i zamknięty",
+          "cytat": "Co to za człowiek? — rzekł do doktora.",
+          "wyjasnienie": "Wokulski wyjeżdża z Warszawy, zdradzając niepokój na wieść o Starskim."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "przenikliwy i sarkastyczny",
+          "cytat": "O, ja wszystko wiem. Nawet to, że tym samym pociągiem jedzie pan Starski.",
+          "wyjasnienie": "Doktor pokazuje, że zna przyczynę wyjazdu, i drażni Wokulskiego wzmianką o rywalu."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.7,
+          "emocje": "smutny i wzruszony",
+          "cytat": "Pociąg ruszył. Doktór zamyślony patrzył na oddalające się latarnie, a ja",
+          "wyjasnienie": "Rzecki odprowadza przyjaciela i ledwie powstrzymuje łzy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wyjazd Wokulskiego jest osią sceny, a jego słowa o powrocie pokazują głębię rozpaczy.",
+      "motywy": [
+        {
+          "nazwa": "samotność i odrzucenie",
+          "waznosc": 0.7,
+          "cytat": "odpowiedział Stach i siadł do pustego przedziału pierwszej klasy.",
+          "wyjasnienie": "Wokulski odjeżdża sam, chcąc uciec od miejsca swojego upokorzenia."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.4,
+          "cytat": "Podróżni tłoczyli się do wagonów; Stach uścisnął nas za ręce.",
+          "wyjasnienie": "Przyjaciele odprowadzają Wokulskiego, choć nie potrafią mu pomóc."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 58,
+      "do_akapitu": 88,
+      "tytul": "Szuman diagnozuje chorą miłość",
+      "streszczenie": "Rzecki, podejrzewając polityczny cel wyjazdu, próbuje wybadać Szumana, a ten wyśmiewa go i wygłasza gniewną tyradę przeciw cywilizacji, która z miłości zrobiła chorobę i handel, wspominając własną tragiczną miłość do chrześcijanki. Według doktora Wokulski zgubił się, bo latami gromadził uczucia, które obudziły się jak tygrys; wywody przerywa burza.",
+      "miejsce": "Aleje Jerozolimskie",
+      "powod_podzialu": "Po odjeździe pociągu Rzecki namawia doktora na przechadzkę po Alejach Jerozolimskich.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "rozgoryczony, gniewny i cyniczny",
+          "cytat": "Wasza niby to miłość rycersko-kościelno-romantyczna jest naprawdę obrzydliwym handlem opartym na oszustwie",
+          "wyjasnienie": "Doktor wykłada naturalistyczną teorię miłości i tłumaczy nią stan Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "ostrożny, urażony i zmartwiony",
+          "cytat": "Nie zaprzeczysz jednak, że Stach mógł zostać czymś lepszym aniżeli nieszczęśliwym wielbicielem panny Łęckiej.",
+          "wyjasnienie": "Rzecki broni wizerunku Wokulskiego jako działacza społecznego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman wygłasza kluczową dla powieści diagnozę miłości Wokulskiego i krytykę cywilizacji.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.9,
+          "cytat": "Ale on, jak skąpiec, gromadził kapitały sercowe, no i widzimy skutek tej oszczędności.",
+          "wyjasnienie": "Długo tłumione uczucie Wokulskiego wybuchło z niszczącą siłą."
+        },
+        {
+          "nazwa": "przesądy społeczne",
+          "waznosc": 0.7,
+          "cytat": "Jestem Żyd, więc nie wolno mi kochać chrześcijanki",
+          "wyjasnienie": "Bariery religijne i stanowe niszczą naturalne uczucia ludzi."
+        },
+        {
+          "nazwa": "kobieta i wychowanie",
+          "waznosc": 0.5,
+          "cytat": "Nasza miękkość w życiu, nasza niepraktyczność, lenistwo, fagasostwo i te straszne pęta głupoty, które od wieków gniotą ludzkość, są rezultatem pedagogiki stworzonej przez kobiety.",
+          "wyjasnienie": "Szuman obwinia wychowanie kobiet za słabości całego społeczeństwa."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 89,
+      "do_akapitu": 115,
+      "tytul": "Kiper przywołuje młodość Stacha",
+      "streszczenie": "Podczas nocnej burzy Rzecki modli się za uciekającego Stacha, a później dochodzi do wniosku, że Wokulski nie jest politykiem, lecz człowiekiem skrzywdzonym przez społeczeństwo. Odwiedza go stary kiper Machalski, który całe dnie spędza w warszawskich piwnicach, a rozmowy o dawnych czasach budzą wspomnienia młodości Stacha.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Rzecki wraca do swojego pokoju i kładzie się spać podczas burzy.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "zamyślony, wzruszony i serdeczny",
+          "cytat": "Panie Boże, opiekuj się tymi, którzy w podobną noc uciekają aż za granicę przed nieszczęściem.",
+          "wyjasnienie": "Rzecki rozmyśla o przyjacielu i przyjmuje dawnego towarzysza, co otwiera wspomnienia."
+        },
+        {
+          "nazwa": "Jan Machalski",
+          "waznosc": 0.6,
+          "nastroj": 0.6,
+          "emocje": "jowialny i zdziwaczały",
+          "cytat": "Powiesiłbym się — mówił — żeby mi przyszło tydzień włóczyć się po dworze.",
+          "wyjasnienie": "Stary kiper ożywia pamięć Rzeckiego o czasach, gdy poznał młodego Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jako narrator łączy teraźniejszość z przeszłością i przygotowuje opowieść o młodości Stacha.",
+      "motywy": [
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.6,
+          "cytat": "Czasem zdaje mi się, że jest to człowiek skrzywdzony przez społeczeństwo.",
+          "wyjasnienie": "Rzecki zaczyna dostrzegać w losie Wokulskiego krzywdę wyrządzoną przez otoczenie."
+        },
+        {
+          "nazwa": "przemijanie i wspomnienia",
+          "waznosc": 0.6,
+          "cytat": "I tym sposobem stanęła mi przed oczyma historia jego młodości, jakbym ją widział wczoraj.",
+          "wyjasnienie": "Spotkanie z dawnym przyjacielem przywraca Rzeckiemu dawne czasy."
+        },
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.4,
+          "cytat": "Jeżeli więc słabość do kobiet nie kompromituje Bonapartych, dlaczego miałaby uwłaczać Wokulskiemu?",
+          "wyjasnienie": "Rzecki usprawiedliwia miłość przyjaciela przykładem swoich idoli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 116,
+      "do_akapitu": 137,
+      "tytul": "Zdolny subiekt w piwnicy Hopfera",
+      "streszczenie": "Rzecki wspomina, jak w 1857 roku w piwnicy Hopfera po raz pierwszy zobaczył młodego Wokulskiego i jego ojca, który zamiast na książki żądał pieniędzy na proces o dobra po dziadku. Machalski opowiada o mechanicznych zdolnościach chłopaka, jego nauce po nocach, planach studiów i obojętności wobec zakochanej Kasi Hopferówny.",
+      "miejsce": "piwnica u Hopfera",
+      "powod_podzialu": "Rzecki przenosi się we wspomnieniu do roku 1857, do piwnicy u Hopfera.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "zawstydzony i ponury",
+          "cytat": "Chodźmy stąd, ojcze — mruknął chłopak, spode łba patrząc na mnie.",
+          "wyjasnienie": "Młody Wokulski, subiekt garnący się do nauki, wstydzi się ojca przy obcym."
+        },
+        {
+          "nazwa": "Jan Machalski",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "życzliwy i rzeczowy",
+          "cytat": "Stary ma pomieszane klepki, ale chłopak zdatny. Nazywa się Stanisław Wokulski.",
+          "wyjasnienie": "Kiper przedstawia Rzeckiemu dzieje i zdolności młodego Wokulskiego."
+        },
+        {
+          "nazwa": "ojciec Wokulskiego",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "uparty i zdziwaczały",
+          "cytat": "Książki nie wydobędą cię z upodlenia, w jakim teraz jesteś, tylko proces.",
+          "wyjasnienie": "Ojciec żyje złudzeniem odzyskania majątku i hamuje ambicje syna."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "ciekawy i życzliwy",
+          "cytat": "Zaraz wówczas pomyślałem, że chłopak z tak otwartą głową, który kupuje książki i nie dba o dziewczęta, mógłby być dobrym politykiem",
+          "wyjasnienie": "Rzecki zawiera znajomość ze Stachem, widząc w nim przyszłego polityka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena wprowadza młodego Wokulskiego i pokazuje źródła jego ambicji.",
+      "motywy": [
+        {
+          "nazwa": "nauka i awans społeczny",
+          "waznosc": 0.8,
+          "cytat": "Wokulski zhardział, gościom odmrukuje, w dzień wygląda, jakby drzemał, a za to uczy się po nocach i kupuje książki.",
+          "wyjasnienie": "Nauka jest dla Wokulskiego drogą wyrwania się z poniżającej pozycji subiekta."
+        },
+        {
+          "nazwa": "szlachectwo i pochodzenie",
+          "waznosc": 0.6,
+          "cytat": "wtedy przypomną sobie, że Wokulscy stara szlachta, i nawet znajdzie się familia",
+          "wyjasnienie": "Ojciec wierzy, że godność przywróci rodzinie tylko odzyskany majątek szlachecki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 138,
+      "do_akapitu": 160,
+      "tytul": "Pan Leon rozpala młode serca",
+      "streszczenie": "Rzecki wspomina krąg młodzieży, która pomagała Stachowi w nauce, i porywającego idealistę pana Leona, wzywającego do wiary i poświęcenia. Sceptyczny Wokulski stawia trzeźwe pytania, lecz na jednym z zebrań Leon klęka przed nim i w imieniu ludzkości prosi o przebaczenie krzywd, co wzrusza wszystkich obecnych.",
+      "miejsce": "pokój na zebraniach młodzieży",
+      "powod_podzialu": "Wspomnienie przenosi się na spotkania Stacha ze studencką młodzieżą, w których prym wiódł pan Leon.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Leon",
+          "waznosc": 1.0,
+          "nastroj": 0.7,
+          "emocje": "egzaltowany i porywający",
+          "cytat": "i wierz, bo silna wiara może zatrzymać słońce w biegu, a nie dopiero polepszyć stosunki ludzkie.",
+          "wyjasnienie": "Pan Leon jest duchowym przywódcą młodzieży i kształtuje idealizm Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "sceptyczny i zgorzkniały",
+          "cytat": "Czy mam oddawać życie za tych gości, którzy mi wymyślają jak psu, czy za tych chłopców i subiektów, którzy drwią ze mnie?",
+          "wyjasnienie": "Wokulski przyjmuje idee Leona ostrożnie, pamiętając o upokorzeniach w sklepie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "wzruszony i rozmarzony",
+          "cytat": "Pamiętam, że pewnego wieczora na licznym zebraniu ludzi młodszych i starszych spłakaliśmy się wszyscy",
+          "wyjasnienie": "Rzecki uczestniczy w zebraniach i wspomina je jako niemal senne marzenie."
+        },
+        {
+          "nazwa": "zebrana młodzież",
+          "waznosc": 0.2,
+          "nastroj": 0.7,
+          "emocje": "rozczulona i entuzjastyczna",
+          "cytat": "Zebrani rozczulili się jeszcze bardziej, podnieśli w górę Stacha i Leona i przysięgli, że za takich ludzi, jak oni, każdy oddałby życie.",
+          "wyjasnienie": "Słuchacze dają się porwać retoryce Leona."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Leon swoją wiarą i gestem pokory nadaje kierunek zebraniom i wpływa na Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "idealizm i poświęcenie",
+          "waznosc": 0.8,
+          "cytat": "O ileż więc świat by się udoskonalił, gdyby na nim ciągle były jednostki gotowe do ofiary z życia!",
+          "wyjasnienie": "Leon głosi romantyczny ideał ofiary dla dobra ludzkości."
+        },
+        {
+          "nazwa": "romantyzm i pozytywizm",
+          "waznosc": 0.5,
+          "cytat": "Albo u wariatów — mruknął Wokulski.",
+          "wyjasnienie": "Trzeźwość Wokulskiego zderza się z egzaltacją Leona."
+        },
+        {
+          "nazwa": "równość społeczna",
+          "waznosc": 0.5,
+          "cytat": "Szlachta i mieszczanie, chłopi i Żydzi, wszyscy będą braćmi",
+          "wyjasnienie": "Młodzież marzy o świecie bez podziałów stanowych."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 161,
+      "do_akapitu": 170,
+      "tytul": "Wydobywanie się z piwnicy jako los",
+      "streszczenie": "Na początku 1861 roku Stach porzuca posadę u Hopfera, by studiować jako wolny słuchacz. Przy pożegnaniu stołownicy drwią z niego, gdy z trudem wydostaje się z piwnicy bez schodów, a Rzecki widzi w tym symbol całego jego życia.",
+      "miejsce": "jadalnia u Hopfera",
+      "powod_podzialu": "Wspomnienie przenosi się do pożegnania Stacha z zakładem Hopfera w 1861 roku.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "upokorzony, dumny i zawzięty",
+          "cytat": "Nie rozgniewał się, ale też nie podał ręki żadnemu koledze, tylko zabrał swój tłomoczek i szedł ku drzwiom.",
+          "wyjasnienie": "Wokulski zrywa z subiekcką przeszłością, znosząc szyderstwa z godnością."
+        },
+        {
+          "nazwa": "stołownicy Hopfera",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "szyderczy i złośliwi",
+          "cytat": "A tobie zachciewa się od razu skoczyć ze sklepu do uniwersytetu!",
+          "wyjasnienie": "Goście Hopfera wyśmiewają ambicje subiekta, który chce zostać uczonym."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "przejęty i współczujący",
+          "cytat": "Dziwne było jego pożegnanie ze sklepem; pamiętam to, bo sam po niego przyszedłem.",
+          "wyjasnienie": "Rzecki jest świadkiem upokorzenia i nadaje mu znaczenie symbolu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wydobywanie się Wokulskiego z piwnicy jest centralnym obrazem sceny i metaforą jego losu.",
+      "motywy": [
+        {
+          "nazwa": "nauka i awans społeczny",
+          "waznosc": 0.8,
+          "cytat": "mnie już wówczas przyszło na myśl, że to wydobywanie się z piwnicy jest symbolem jego życia",
+          "wyjasnienie": "Droga Wokulskiego w górę jest nieustanną walką o wyrwanie się z niskiej pozycji."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.7,
+          "cytat": "gdyby na każdym kroku nie usuwano mu schodów, a on nie musiał tracić czasu i sił na samo wydzieranie się do nowych stanowisk.",
+          "wyjasnienie": "Społeczeństwo utrudnia awans zdolnym ludziom z niższych warstw."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 171,
+      "do_akapitu": 175,
+      "tytul": "Nauka i balony zamiast procesu",
+      "streszczenie": "Zamieszkawszy u Rzeckiego, Stach uczy się dniem i nocą, utrzymuje się z korepetycji i znosi żale ojca, który wciąż domaga się pieniędzy na proces. Wolny czas poświęca na niebezpieczne próby z balonami, którymi chce wydobyć się ze swej marnej pozycji.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Akcja przenosi się do pokoju Rzeckiego, w którym zamieszkał Stach.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "pracowity i uparty",
+          "cytat": "Lecz co jego to obchodziło, skoro bodaj za pomocą balonu chciał „wydobyć się” ze swej marnej pozycji.",
+          "wyjasnienie": "Wokulski poświęca się nauce i wynalazkom jako drodze wyjścia z biedy."
+        },
+        {
+          "nazwa": "ojciec Wokulskiego",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "uparty i żałosny",
+          "cytat": "Tracisz pieniądze na naukę, a mnie brakuje na proces.",
+          "wyjasnienie": "Ojciec nadal wyciąga od syna pieniądze na beznadziejny proces."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "zirytowany i troskliwy",
+          "cytat": "Przeniósłszy się do mnie pracował po całych dniach i nocach, aż mnie nieraz złość brała.",
+          "wyjasnienie": "Rzecki obserwuje morderczą pracę przyjaciela."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest bohaterem opisu, który pokazuje jego determinację w zdobywaniu wiedzy.",
+      "motywy": [
+        {
+          "nazwa": "nauka i awans społeczny",
+          "waznosc": 0.8,
+          "cytat": "Czas wolny od nauki poświęcał Stach na próby z balonami.",
+          "wyjasnienie": "Pasja naukowa i wynalazcza zapowiada późniejsze marzenia Wokulskiego."
+        },
+        {
+          "nazwa": "szlachectwo i pochodzenie",
+          "waznosc": 0.5,
+          "cytat": "Żebyś skończył dwa uniwersytety, nie wyjdziesz z dzisiejszego upodlenia, dopóki nie odzyskamy naszych dóbr po dziadku.",
+          "wyjasnienie": "Ojciec przeciwstawia wiedzy przesąd, że tylko majątek ziemski daje godność."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 176,
+      "do_akapitu": 183,
+      "tytul": "Niema miłość Kasi Hopfer",
+      "streszczenie": "Kasia Hopfer zaczyna kilka razy w tygodniu przychodzić do sklepu po drobiazgi i wypytywać Rzeckiego o pana Stanisława. Rzecki widzi, jak dziewczyna marnieje z tęsknoty, podczas gdy Wokulski za ścianą, niczego się nie domyślając, siedzi nad książkami.",
+      "miejsce": "sklep Mincla",
+      "powod_podzialu": "Akcja przenosi się do sklepu, do którego zaczyna przychodzić Kasia Hopfer.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Kasia Hopfer",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "zakochana, nieśmiała i tęskna",
+          "cytat": "Pan Stanisław chyba nie może się skarżyć, ażeby z naszej strony doznał najmniejszej przykrości",
+          "wyjasnienie": "Kasia pod pozorem zakupów szuka kontaktu z ukochanym Wokulskim."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "współczujący i zakłopotany",
+          "cytat": "przekonywałem się, że jest coraz bledsza, a jej oczy stają się coraz smutniejsze i głębsze.",
+          "wyjasnienie": "Rzecki dostrzega cierpienie dziewczyny i zaczyna jej współczuć."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Kasia jest bohaterką sceny, a jej nieodwzajemnione uczucie stanowi jej treść.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "I tak mówiąc o panu Stanisławie kupowała jedwab zamiast włóczki albo igły zamiast nożyczek.",
+          "wyjasnienie": "Roztargnienie Kasi zdradza jej uczucie do obojętnego Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 184,
+      "do_akapitu": 192,
+      "tytul": "Stach czeka na kobietę równą sobie",
+      "streszczenie": "Przy wieczornej herbacie Rzecki namawia Stacha, by odwiedzał Hopfera, bo Kasia jest w nim zakochana. Wokulski odmawia, mówiąc, że przywiązać mogłaby go tylko kobieta podobna do niego, a Rzecki gorzko dopowiada, że taką spotkał szesnaście lat później.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Rzecki i Wokulski piją wieczorem herbatę w pokoju Rzeckiego.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "stanowczy i niechętny",
+          "cytat": "Mnie przywiązać mogłaby taka tylko kobieta jak ja sam. A takiej jeszczem nie spotkał.",
+          "wyjasnienie": "Wokulski odrzuca uczucie Kasi i określa swój ideał kobiety."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "życzliwy i swatający",
+          "cytat": "Nie bądźże ty głupi i zajdź kiedy do Hopfera. Stary ma duże pieniądze.",
+          "wyjasnienie": "Rzecki z praktycznych i życzliwych pobudek namawia przyjaciela do zbliżenia z Kasią."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Słowa Wokulskiego o kobiecie równej sobie zapowiadają jego późniejszą miłość do panny Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Dziewczyna dobra z kośćmi, nieraz ukradkiem przyszywała mi oberwany guzik do paltota albo podrzucała mi kwiatek na okno, ale ona nie dla mnie, ja nie dla niej.",
+          "wyjasnienie": "Wokulski docenia dobroć Kasi, ale nie potrafi jej pokochać."
+        },
+        {
+          "nazwa": "przeczucie nieszczęścia",
+          "waznosc": 0.6,
+          "cytat": "Spotkał taką w szesnaście lat później i dalibóg, że nie ma się czym cieszyć!",
+          "wyjasnienie": "Komentarz Rzeckiego wiąże młodzieńcze słowa Stacha z jego obecnym nieszczęściem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 193,
+      "do_akapitu": 208,
+      "tytul": "Swatanie przeradza się w zazdrość",
+      "streszczenie": "Po wizycie Hopfera pani Małgorzata Minclowa postanawia wyswatać Wokulskiego, zaprasza go wieczorami na herbatę i namawia do miłości, choć Jan Mincel odcina się od stręczycielstwa. Z czasem sama coraz bardziej przywiązuje się do Stacha, wpada w histerię i robi awantury mężowi i Rzeckiemu.",
+      "miejsce": "mieszkanie Minclów",
+      "powod_podzialu": "Akcja przenosi się do Minclów, gdzie pani Małgorzata postanawia wyswatać Wokulskiego.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Małgorzata Mincel",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "kokieteryjna, natrętna i histeryczna",
+          "cytat": "Czy podobna, panie Wokulski, ażeby pan nigdy nie kochał się?",
+          "wyjasnienie": "Minclowa pod pozorem swatania sama zaczyna zabiegać o Wokulskiego."
+        },
+        {
+          "nazwa": "Jan Mincel",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "poczciwy i zniecierpliwiony",
+          "cytat": "Jestem uczciwy kupiec i nie myślę zajmować się stręczycielstwem.",
+          "wyjasnienie": "Mincel odcina się od swatów żony i ucieka z domu na piwo."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "znudzony i milczący",
+          "cytat": "Wokulski przekładał nogę na nogę, ale wciąż milczał.",
+          "wyjasnienie": "Wokulski biernie znosi zabiegi gospodyni, myśląc o swoich balonach."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "zakłopotany i zmęczony",
+          "cytat": "Albo podziękuję Minclowi za obowiązek, albo wypowiem lokal Stachowi.",
+          "wyjasnienie": "Rzecki staje się ofiarą awantur pani Małgorzaty."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pani Małgorzata napędza wydarzenia sceny, a jej zabiegi przygotowują późniejsze małżeństwo z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo i swatanie",
+          "waznosc": 0.7,
+          "cytat": "Swataj sobie, swataj, nawet Hopfera, nie tylko Wokulskiego; ale pamiętaj, że ja za to płacić nie będę.",
+          "wyjasnienie": "Swatanie staje się zasłoną dla własnych uczuć Minclowej."
+        },
+        {
+          "nazwa": "kokieteria i gra pozorów",
+          "waznosc": 0.5,
+          "cytat": "Już za trzecią wizytą pani Małgorzata przyjęła nas w szlafroczku",
+          "wyjasnienie": "Zachowanie gospodyni zdradza, że chodzi jej o coś więcej niż swaty."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 209,
+      "do_akapitu": 218,
+      "tytul": "Wokulski jako jedyny gotów do czynu",
+      "streszczenie": "Na wieczorze w piwnicy Machalskiego zbiera się młodzież z panem Leonem, który wzywa obecnych do sprawdzenia gotowości na ofiarę. Gdy wszyscy milkną i chowają się za beczki, zgłasza się tylko Wokulski, a odurzony winem Rzecki traci przytomność.",
+      "miejsce": "piwnica Machalskiego",
+      "powod_podzialu": "Machalski zaprasza Rzeckiego i Wokulskiego na wieczór do swojej piwnicy.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "zdecydowany i odważny",
+          "cytat": "Spojrzałem. Przy dogorywającej świeczce stał Wokulski.",
+          "wyjasnienie": "Wokulski jako jedyny podejmuje wyzwanie do czynu, co zmieni całe jego życie."
+        },
+        {
+          "nazwa": "Leon",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "egzaltowany i rozczarowany",
+          "cytat": "pan Leon zaczął tłumaczyć, że należałoby nareszcie wypróbować owej gotowości do czynu",
+          "wyjasnienie": "Leon żąda od słuchaczy dowodu gotowości do poświęcenia."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "odurzony i oszołomiony",
+          "cytat": "Wino Machalskiego było tak mocne, że w tej chwili straciłem przytomność.",
+          "wyjasnienie": "Rzecki relacjonuje wydarzenia jak przez mgłę, zasłaniając się upojeniem."
+        },
+        {
+          "nazwa": "Jan Machalski",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "gościnny i serdeczny",
+          "cytat": "gościnny Machalski już na schodach przyjął nas ogromnymi kielichami wina",
+          "wyjasnienie": "Machalski jest gospodarzem tajnego zebrania w swojej piwnicy."
+        },
+        {
+          "nazwa": "zebrana młodzież",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "przestraszona i milcząca",
+          "cytat": "na to wszyscy umilkli jak jeden mąż, a wielu pochowało się za beczki.",
+          "wyjasnienie": "Młodzież, tak gorliwa w słowach, cofa się przed czynem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Zgłoszenie się Wokulskiego jest punktem zwrotnym, który prowadzi go do udziału w powstaniu i zesłania.",
+      "motywy": [
+        {
+          "nazwa": "idealizm i poświęcenie",
+          "waznosc": 0.9,
+          "cytat": "Ja — odpowiedział jakiś prawie obcy mi głos.",
+          "wyjasnienie": "Wokulski jako jedyny zamienia słowa o poświęceniu w gotowość do czynu."
+        },
+        {
+          "nazwa": "spisek i konspiracja",
+          "waznosc": 0.7,
+          "cytat": "Nigdy chyba nie zapomnę gromady tych, po największej części młodych twarzy, które ukazywały się na tle czarnych ścian piwnicy",
+          "wyjasnienie": "Tajne zebranie w piwnicy zapowiada konspirację przed powstaniem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 219,
+      "do_akapitu": 247,
+      "tytul": "Z konspiracji przez Syberię donikąd",
+      "streszczenie": "Po nocy w piwnicy Stach porzuca naukę, znika na całe dni, w pokoju nocują nieznajomi, aż w końcu przepada i odzywa się po dwóch latach listem z Irkucka. Jesienią 1870 roku wraca jako uczony, lecz w Warszawie nie znajduje pracy ani u kupców, ani u uczonych i czuje się oszukany.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Po uczcie w piwnicy akcja wraca do mieszkania Rzeckiego, gdzie Stach pojawia się odmieniony.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "twardy, zmęczony i rozgoryczony",
+          "cytat": "No, jużci do Hopfera nie wrócę — odparł uderzając pięścią w stół.",
+          "wyjasnienie": "Wokulski przechodzi przez konspirację i zesłanie, by wrócić jako uczony bez miejsca w społeczeństwie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "zdumiony, radosny i troskliwy",
+          "cytat": "No — mówię — niech mnie diabli wezmą, jeżeliś ty nie Wokulski",
+          "wyjasnienie": "Rzecki wita powracającego przyjaciela i wspiera go w biedzie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Losy Wokulskiego od konspiracji po powrót z Syberii stanowią treść tej części wspomnień.",
+      "motywy": [
+        {
+          "nazwa": "spisek i konspiracja",
+          "waznosc": 0.6,
+          "cytat": "Czasami zamiast niego przychodziło kilku nieznanych mi panów, którzy nocowali na kanapce, na łóżku Stacha, nawet na moim własnym",
+          "wyjasnienie": "Rzecki opisuje okres konspiracji aluzyjnie, przez dziwnych gości w mieszkaniu."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.8,
+          "cytat": "Kupcy nie dali mu roboty, gdyż był uczonym, a uczeni nie dali mu także, ponieważ był eks-subiektem.",
+          "wyjasnienie": "Wokulski zostaje wykluczony przez obie warstwy, do których mógłby należeć."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 248,
+      "do_akapitu": 265,
+      "tytul": "Wdowa zarzuca sieci na Stacha",
+      "streszczenie": "Po śmierci Jana Mincla wdowa wzywa Rzeckiego na rozmowę, opłakuje męża, a zaraz potem wypytuje o biedującego Wokulskiego i proponuje mu mieszkanie i obiady. Gdy Rzecki uprzedza, że Stach tego nie przyjmie, wybucha płaczem i gniewem.",
+      "miejsce": "mieszkanie Małgorzaty Mincel",
+      "powod_podzialu": "Owdowiała pani Małgorzata wzywa Rzeckiego na konferencję do siebie.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Małgorzata Mincel",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "rozżalona, wyrachowana i zapalczywa",
+          "cytat": "Ażebyś dał mu mieszkanie u siebie, a ja będę wam przysyłać na dół po dwa obiady, dwa śniadania",
+          "wyjasnienie": "Wdowa pod pozorem dobroczynności próbuje przyciągnąć do siebie Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "sceptyczny i nietaktowny",
+          "cytat": "nie myślę jednak nazywać aniołem osoby, która nawet po śmierci ważyła ze dwieście funtów",
+          "wyjasnienie": "Rzecki z trzeźwą szczerością przyjmuje żale wdowy i jej plany."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pani Małgorzata inicjuje zbliżenie, które doprowadzi do jej małżeństwa z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo i swatanie",
+          "waznosc": 0.7,
+          "cytat": "iluż nieszczęść w małżeństwie jest źródłem to okropne piwo",
+          "wyjasnienie": "Wdowa ujawnia, że jej małżeństwo było nieszczęśliwe, i szuka nowego."
+        },
+        {
+          "nazwa": "pozory i rzeczywistość",
+          "waznosc": 0.5,
+          "cytat": "Prawda, że nieboszczyk, dokładnie mówiąc, nigdy nie był aniołem, osobliwie w ostatnich czasach",
+          "wyjasnienie": "Żałoba wdowy okazuje się w dużej mierze konwencją."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 266,
+      "do_akapitu": 294,
+      "tytul": "Lew przerabia się na wołu",
+      "streszczenie": "Wokulski żeni się ze starszą od siebie wdową Minclową, co znajomi uznają za sprzedanie się, lecz on zamyka im usta ciężką pracą i potraja obroty sklepu. Zazdrosna i czuła żona tak go osacza, że z czasem stalowy człowiek gnuśnieje wśród wieczorków i wista.",
+      "miejsce": "sklep i mieszkanie Minclów",
+      "powod_podzialu": "Stach oznajmia Rzeckiemu, że żeni się z panią Małgorzatą, i akcja przenosi się do jego małżeńskiego życia przy sklepie.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "cyniczny, pracowity i przygaszony",
+          "cytat": "Wiem — powiedział — że jestem świnia.",
+          "wyjasnienie": "Wokulski żeni się dla zabezpieczenia bytu, a potem powoli traci energię u boku żony."
+        },
+        {
+          "nazwa": "Małgorzata Mincel",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "zaborcza, czuła i zazdrosna",
+          "cytat": "Stasiulku! znowu się zamyślasz, to bardzo źle",
+          "wyjasnienie": "Żona otacza Wokulskiego duszącą czułością i kontrolą."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "zawiedziony i zatroskany",
+          "cytat": "mnie zaś było przykro, że Stach tak od ręki zerwał ze swoją bohaterską przeszłością i niedostatkiem.",
+          "wyjasnienie": "Rzecki z żalem obserwuje, jak przyjaciel porzuca dawne ideały."
+        },
+        {
+          "nazwa": "znajomi",
+          "waznosc": 0.2,
+          "nastroj": -0.3,
+          "emocje": "szyderczy i surowi",
+          "cytat": "Sprzedał się starej babie — mówili znajomi — ten niby to Brutus!",
+          "wyjasnienie": "Otoczenie potępia małżeństwo Wokulskiego jako wyrachowane."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje upadek Wokulskiego, który z idealisty staje się zamożnym, uśpionym mieszczaninem.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.8,
+          "cytat": "W ten sposób powoli i stopniowo lew przerabiał się na wołu.",
+          "wyjasnienie": "Wygodne małżeństwo tłumi w Wokulskim dawną siłę i ambicje."
+        },
+        {
+          "nazwa": "praca i kupiectwo",
+          "waznosc": 0.5,
+          "cytat": "Mogę powiedzieć, że za jego rządów potroiły się nasze obroty.",
+          "wyjasnienie": "Wokulski odpłaca się za majątek żony rzetelną pracą kupiecką."
+        },
+        {
+          "nazwa": "kobieta i władza nad mężczyzną",
+          "waznosc": 0.5,
+          "cytat": "To są ujeżdżacze i pogromcy męskiego rodu!",
+          "wyjasnienie": "Rzecki widzi w kobiecie siłę, która ujarzmia nawet najsilniejszych mężczyzn."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 295,
+      "do_akapitu": 307,
+      "tytul": "Teatr budzi uśpionego lwa",
+      "streszczenie": "Pani Małgorzata umiera od zakażenia po użyciu odmładzającego likworu, zapisując majątek mężowi, a Wokulski zamyka się z książkami i dziadzieje. Wysłany przez Rzeckiego do teatru nagle się odradza, wkrótce jedzie po majątek do Bułgarii, a Rzecki, wracając do teraźniejszości, zaczyna przyznawać, że Stach jest zakochany, choć wciąż liczy na politykę.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Po śmierci żony Wokulski zamyka się w mieszkaniu z książkami, a akcja skupia się na jego odrętwieniu.",
+      "konflikt": 0.2,
+      "waznosc": 0.7,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "osowiały, potem odrodzony",
+          "cytat": "w starcu ocknął się mój Stach Wokulski. Wyprostował się, oko nabrało blasku, głos siły",
+          "wyjasnienie": "Wokulski po latach odrętwienia budzi się do życia po wizycie w teatrze."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.3,
+          "emocje": "troskliwy, potem niepewny",
+          "cytat": "Roześmiałem się z tej gawędy, bo przecież kto się kocha, nie wyjeżdża na wojnę.",
+          "wyjasnienie": "Rzecki nieświadomie posyła przyjaciela do teatru, gdzie zaczyna się jego miłość, i długo nie przyjmuje jej do wiadomości."
+        },
+        {
+          "nazwa": "Małgorzata Mincel",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "próżna i nieszczęsna",
+          "cytat": "Tymczasem w piątym roku pożycia pani Małgorzata nagle poczęła się malować",
+          "wyjasnienie": "Pani Małgorzata ginie z powodu próżności, zostawiając mężowi majątek."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Przemiana Wokulskiego po wizycie w teatrze otwiera drogę do akcji całej powieści.",
+      "motywy": [
+        {
+          "nazwa": "przemiana i odrodzenie",
+          "waznosc": 0.8,
+          "cytat": "Od tej pory chodził na wszelkie przedstawienia, koncerty i odczyty.",
+          "wyjasnienie": "Wokulski wraca do życia, co Rzecki dopiero teraz wiąże z miłością."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "jedna stara plotkarka (pani Meliton) powiedziała mi, że Stach jest zakochany",
+          "wyjasnienie": "Wyjazd do Bułgarii i majątek okazują się środkami w służbie miłości."
+        },
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.4,
+          "cytat": "O, to śmiałbym się z doktora Szumana, który tak żartuje z polityki!",
+          "wyjasnienie": "Rzecki do końca trzyma się nadziei, że za czynami Stacha stoi polityka."
+        }
+      ]
+    }
+  ]
+}

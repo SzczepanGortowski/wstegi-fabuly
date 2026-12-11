@@ -1,0 +1,1956 @@
+{
+ "sceny": [
+  {
+   "od_akapitu": 1,
+   "do_akapitu": 7,
+   "tytul": "Nowy sklep i spór o interesy",
+   "streszczenie": "Ignacy wspomina, że Wokulski otworzył wielki nowy sklep z powozem i lokajem, mimo niepewnych czasów wojennych. Przyjaciele spierają się, czy to rozsądne, a Wokulski twierdzi, że teraz jest pora na interesy.",
+   "miejsce": "nowy sklep Wokulskiego",
+   "powod_podzialu": "początek rozdziału",
+   "konflikt": 0.3,
+   "waznosc": 0.6,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.2,
+     "emocje": "zaniepokojony i sceptyczny",
+     "cytat": "wszyscy kupcy śmieją się, że tak dużo wydajemy w niepewnych czasach",
+     "wyjasnienie": "Narrator pamiętnikarz, który z niepokojem patrzy na rozmach Wokulskiego."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.9,
+     "nastroj": 0.5,
+     "emocje": "pewny siebie i zdecydowany",
+     "cytat": "Cały ten hałas uspokoi się za parę miesięcy, a my tymczasem zdystansujemy wszystkich współzawodników",
+     "wyjasnienie": "Właściciel sklepu, który ryzykuje wszystko na szybki wzrost w czasie zamieszania."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski podejmuje decyzje o rozwoju sklepu, więc od jego planów zależy dalszy bieg wydarzeń.",
+   "motywy": [
+    {
+     "nazwa": "pieniądz i ryzyko",
+     "waznosc": 0.7,
+     "cytat": "Dziś właśnie jest pora do robienia interesów",
+     "wyjasnienie": "Wokulski ocenia wojnę jako okazję do zarobku, a nie zagrożenie."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 8,
+   "do_akapitu": 11,
+   "tytul": "Wuj Raczek i wahanie przed wyjazdem",
+   "streszczenie": "Ignacy wspomina lata 1846 i 1847, gdy polityka Europy wzbudzała niepokój, a on sam wahał się, czy wyjechać w świat. Radzi się wuja Raczka, który odpowiada dwuznacznie.",
+   "miejsce": "mieszkanie wuja Raczka",
+   "powod_podzialu": "zmienia się czas akcji na wspomnienia z lat 1846 i 1847 w domu wuja Raczka",
+   "konflikt": 0.3,
+   "waznosc": 0.5,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "niespokojny i rozdarty",
+     "cytat": "Nieraz i ja myślałem: czy już nie pora wytknąć głowę na szerszy świat",
+     "wyjasnienie": "Młody subiekt, który marzy o wyjeździe, ale nie wie, czy odważy się go podjąć."
+    },
+    {
+     "nazwa": "Raczek",
+     "waznosc": 0.4,
+     "nastroj": 0.1,
+     "emocje": "żartobliwy i niezdecydowany",
+     "cytat": "Mówiłem, że Bonapart wypłynie i piwa im nawarzy",
+     "wyjasnienie": "Wuj, który dzieli się polityczną opinią i dwuznaczną radą."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy, jako narrator, wiąże dawne wahanie z późniejszą decyzją o wyjeździe.",
+   "motywy": [
+    {
+     "nazwa": "polityka i wojna",
+     "waznosc": 0.5,
+     "cytat": "Nikt nie wiedział, co będzie?",
+     "wyjasnienie": "Niepewność polityczna Europy napędza decyzje bohaterów."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 12,
+   "do_akapitu": 14,
+   "tytul": "Sen o ojcu i nakaz wyjazdu",
+   "streszczenie": "W lutym 1848 roku Ignacy śni o zmarłym ojcu, który przypomina mu swoje nauki. Po tym śnie sklep przestaje mu odpowiadać i ponownie idzie po radę do wuja.",
+   "miejsce": "izdebka narratora",
+   "powod_podzialu": "zmienia się miejsce: sen dzieje się w izdebce narratora",
+   "konflikt": 0.2,
+   "waznosc": 0.5,
+   "nastroj": -0.3,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.3,
+     "emocje": "przestraszony i zamyślony",
+     "cytat": "Sen mara — Bóg wiara, myślałem przez kilka dni",
+     "wyjasnienie": "Śniący bohater, który traktuje sen jako ostrzeżenie i zmienia swoje nastawienie do sklepu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Jedyna postać sceny, a sen zmienia jej decyzję o wyjeździe.",
+   "motywy": [
+    {
+     "nazwa": "głos ojca i powinność",
+     "waznosc": 0.6,
+     "cytat": "Pamiętaj, wisusie, czegom cię uczył",
+     "wyjasnienie": "Zmarły ojciec przypomina synowi o obowiązku wobec dawnych nauk i wyborów."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 15,
+   "do_akapitu": 23,
+   "tytul": "Pieniądze na drogę od wuja",
+   "streszczenie": "Ignacy wraca do wuja Raczka, który leży w łóżku i radzi mu wyjechać. Wuj wyjmuje z kufra kieskę z piętnastoma półimperiałami i żegna go ze łzami.",
+   "miejsce": "mieszkanie wuja Raczka",
+   "powod_podzialu": "wraca do wuja Raczka po poradę i zmienia się czas na chwilę pożegnania",
+   "konflikt": 0.3,
+   "waznosc": 0.6,
+   "nastroj": -0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.2,
+     "emocje": "wzruszony i zdecydowany",
+     "cytat": "Wydobyłem kieskę grubą i ciężką",
+     "wyjasnienie": "Bohater przyjmuje pomoc materialną i wyrusza w drogę."
+    },
+    {
+     "nazwa": "Raczek",
+     "waznosc": 0.6,
+     "nastroj": 0.0,
+     "emocje": "smutny i troskliwy",
+     "cytat": "Ale ja, gdyby nie podłe moje nogi, dawno bym już był za granicą",
+     "wyjasnienie": "Wuj daje bratankowi pieniądze, których sam nie może wykorzystać."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wuj, dając pieniądze, otwiera drogę do wyjazdu, który decyduje o dalszych losach Ignacego.",
+   "motywy": [
+    {
+     "nazwa": "pieniądz i pomoc rodzinna",
+     "waznosc": 0.6,
+     "cytat": "Weź te pieniądze — mówił — na drogę",
+     "wyjasnienie": "Pieniądze od wuja są pierwszym kapitałem wyprawy."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 24,
+   "do_akapitu": 28,
+   "tytul": "Pożegnanie z Janem Minclem",
+   "streszczenie": "Ignacy wraca do sklepu i żegna się z Janem Minclem, który jest przygnębiony i nie powtarza swojego zwykłego wykrzyknika. Gdy Ignacy wychodzi, Jan wybucha szlochem.",
+   "miejsce": "sklep Mincla na Podwalu",
+   "powod_podzialu": "zmienia się miejsce: Ignacy wraca do sklepu i izby Mincla",
+   "konflikt": 0.4,
+   "waznosc": 0.5,
+   "nastroj": -0.4,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.2,
+     "emocje": "smutny i niepewny",
+     "cytat": "ubrany w półkożuszek i grube buty, uściskawszy go wziąłem za klamkę, ażeby opuścić izbę, w której tyle lat przemieszkaliśmy razem",
+     "wyjasnienie": "Odchodzący subiekt, który żegna się z dawnym towarzyszem pracy."
+    },
+    {
+     "nazwa": "Jan Mincel",
+     "waznosc": 0.6,
+     "nastroj": -0.4,
+     "emocje": "zrozpaczony i przygnębiony",
+     "cytat": "A potem rzucił się na moje łóżko szlochając jak dzieciak",
+     "wyjasnienie": "Przyjaciel i pracodawca, który nie chce pozwolić Ignacemu odejść."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Jan Mincel ukazuje koszt wyjazdu Ignacego, co nadaje scenie emocjonalny ciężar.",
+   "motywy": [
+    {
+     "nazwa": "pożegnanie i rozstanie",
+     "waznosc": 0.5,
+     "cytat": "a on zawsze zachęcał mnie, ażebym szedł bić Niemców",
+     "wyjasnienie": "Rozstanie przyjaciół pokazuje, że wojna wyznacza nowe drogi życia."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 29,
+   "do_akapitu": 31,
+   "tytul": "Katz czeka w sieni",
+   "streszczenie": "W słabo oświetlonej sieni Ignacy spotyka Augusta Katza, który czeka na niego w marcowym stroju podróżnym. Katz zapowiada wspólną drogę.",
+   "miejsce": "sień domu Mincla",
+   "powod_podzialu": "zmienia się miejsce: z izby do sieni",
+   "konflikt": 0.3,
+   "waznosc": 0.5,
+   "nastroj": -0.1,
+   "postacie": [
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.7,
+     "nastroj": 0.0,
+     "emocje": "zdecydowany i milczący",
+     "cytat": "odziany jak wypadało na marcową podróż",
+     "wyjasnienie": "Towarzysz broni, który przychodzi po Ignacego i wyrusza z nim na wojnę."
+    },
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.1,
+     "emocje": "zaskoczony i ostrożny",
+     "cytat": "Co ty tu robisz, Auguście? — spytałem",
+     "wyjasnienie": "Narrator, który odkrywa, że Katz czeka na niego, by razem wyjechać."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz staje się towarzyszem drogi Ignacego i wiąże go z wojną.",
+   "motywy": [
+    {
+     "nazwa": "przyjaźń i wspólna droga",
+     "waznosc": 0.6,
+     "cytat": "Czekam na ciebie",
+     "wyjasnienie": "Katz łączy los Ignacego z losem wojskowej przygody."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 32,
+   "do_akapitu": 35,
+   "tytul": "Fura w drodze na wojnę",
+   "streszczenie": "Ignacy i Katz idą na plac Grzybowski i wsiadają do żydowskiej fury. Podczas drogi Katz narzeka na twardy wóz i nie pozwala Ignacemu wysiąść.",
+   "miejsce": "fura na drodze na Węgry",
+   "powod_podzialu": "zmienia się miejsce: z sieni na plac Grzybowski i do fury",
+   "konflikt": 0.2,
+   "waznosc": 0.5,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.1,
+     "emocje": "pogodzony i zdecydowany",
+     "cytat": "Ucałowałem Katza, on mnie także",
+     "wyjasnienie": "Bohater rozpoczyna podróż na wojnę jako towarzysz Katza."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": 0.0,
+     "emocje": "stoicki i oszczędny w słowach",
+     "cytat": "Twardo i trzęsie, spać nie można",
+     "wyjasnienie": "Towarzysz, który wiąże Ignacego z wyprawą wojenną."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz podejmuje decyzję o wyjeździe razem z Ignacym, więc to jego obecność napędza dalszą fabułę wspomnień.",
+   "motywy": [
+    {
+     "nazwa": "wojna jako wyprawa",
+     "waznosc": 0.5,
+     "cytat": "Jedziemy razem — rzekł",
+     "wyjasnienie": "Wspólna podróż zamienia dawne życie w drogę na wojnę."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 36,
+   "do_akapitu": 38,
+   "tytul": "Wspomnienie wspólnej kampanii",
+   "streszczenie": "Ignacy wspomina długie marsze, głód i wspólne posiłki z Katzem na Węgrzech. Przywołuje najważniejszy dzień wojny, który uważa za sens całego życia.",
+   "miejsce": "Węgry, wspomnienie kampanii",
+   "powod_podzialu": "retrospekcja: narrator przywołuje wspólną kampanię na Węgrzech",
+   "konflikt": 0.2,
+   "waznosc": 0.6,
+   "nastroj": 0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": 0.3,
+     "emocje": "nostalgiczny i wzruszony",
+     "cytat": "Pamiętasz te długie marsze na spiekocie, kiedy nieraz piliśmy wodę z kałuży",
+     "wyjasnienie": "Narrator wspomina wspólne przeżycia z Katzem jako najcenniejsze w życiu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Narrator sam wspomina kampanię i to jego wspomnienia nadają sensowi wojny osobisty wymiar.",
+   "motywy": [
+    {
+     "nazwa": "przyjaźń na wojnie",
+     "waznosc": 0.8,
+     "cytat": "Ej! Katz, jeżeli w niebie nie ma węgierskiej piechoty i tartych kartofli, niepotrzebnieś się tam pospieszył",
+     "wyjasnienie": "Wspólne przeżycia tworzą trwałą więź, której Ignacy nie potrafi zapomnieć."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 39,
+   "do_akapitu": 42,
+   "tytul": "Zabawa we wsi przed bitwą",
+   "streszczenie": "Brygada świętuje we węgierskiej wsi, gdzie pojawiają się Cyganie i Węgierki. Zabawa kończy się bójką, a potem alarmem o zbliżających się Austriakach.",
+   "miejsce": "wieś węgierska",
+   "powod_podzialu": "zmienia się miejsce: brygada zatrzymuje się w węgierskiej wsi",
+   "konflikt": 0.5,
+   "waznosc": 0.5,
+   "nastroj": 0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": 0.3,
+     "emocje": "rozbawiony, potem napięty",
+     "cytat": "Cyganie doskonale grają, a każda Węgierka istny proch",
+     "wyjasnienie": "Świadek wiejskiej zabawy, która zamienia się w krwawy incydent."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": 0.5,
+     "emocje": "podekscytowany i chciwy walki",
+     "cytat": "Nareszcie!… — powiedziałeś do mnie",
+     "wyjasnienie": "Towarzysz broni, który z niecierpliwością czeka na bitwę."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz wyraża najmocniej oczekiwanie na bitwę, która zbliża się przez wieś i alarm.",
+   "motywy": [
+    {
+     "nazwa": "wojna jako zabawa i przemoc",
+     "waznosc": 0.5,
+     "cytat": "nasi zakłuli i zarąbali trzech chłopów, a chłopi zabili nam drągami huzara",
+     "wyjasnienie": "Radosna biesiada szybko przeradza się w przemoc, co zapowiada los wojny."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 43,
+   "do_akapitu": 56,
+   "tytul": "Gościniec pełen zapowiedzi bitwy",
+   "streszczenie": "Brygada rusza gościńcem, a uciekający cywile wskazują na zbliżający się front. Od strzałów armat Ignacy i Katz szacują liczbę dział i ocenia się wielkość wojska.",
+   "miejsce": "gościniec pod Węgrami",
+   "powod_podzialu": "zmienia się miejsce: z wsi na gościniec, którym brygada rusza w stronę frontu",
+   "konflikt": 0.6,
+   "waznosc": 0.6,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "zaniepokojony i zdumiony",
+     "cytat": "Straszna masa wojsk! — szepnąłem. — Gdzie się to pomieści",
+     "wyjasnienie": "Świadek ogromu wojska, który zaczyna rozumieć powagę sytuacji."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": 0.2,
+     "emocje": "rozmowny i pewny siebie",
+     "cytat": "A że my ciągniemy dwanaście, toż będzie bal",
+     "wyjasnienie": "Doświadczony żołnierz, który komentuje artylerię z ironią."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy i Katz dowiadują się o skali bitwy, co pogłębia napięcie przed starciem.",
+   "motywy": [
+    {
+     "nazwa": "wojna jako machina",
+     "waznosc": 0.5,
+     "cytat": "zrozumiałem, co to znaczy, usłyszawszy całą gamę strzałów, jakby kto zagrał na organach",
+     "wyjasnienie": "Wojna przedstawiona jest jako wielka, dźwiękowa machina, której nie da się ogarnąć."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 57,
+   "do_akapitu": 69,
+   "tytul": "Strach i ciekawość na polu",
+   "streszczenie": "Batalion rozdziela się, a dwa bataliony idą na flankę przez pola. Żołnierze żartują i śpiewają, a Ignacy odczuwa dziwną mieszaninę żalu i ciekawości.",
+   "miejsce": "pole przed bitwą",
+   "powod_podzialu": "zmienia się miejsce: batalion schodzi z gościńca na pole",
+   "konflikt": 0.6,
+   "waznosc": 0.6,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.2,
+     "emocje": "poruszony i niepewny",
+     "cytat": "Uczułem, że mi na chwilę serce bić przestało, nie ze strachu",
+     "wyjasnienie": "Narrator odczuwa lęk i ciekawość przed pierwszym starciem."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.5,
+     "nastroj": 0.0,
+     "emocje": "wspominany ze wzruszeniem",
+     "cytat": "Nie strach, ale tak coś jakby żal i ciekawość",
+     "wyjasnienie": "Towarzysz, z którym narrator dzieli wspomnienie tej chwili."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy wyraża w tej scenie poczucie, które najmocniej łączy go z dawną wojną.",
+   "motywy": [
+    {
+     "nazwa": "strach i odwaga",
+     "waznosc": 0.6,
+     "cytat": "Nie strach, ale tak coś jakby żal i ciekawość",
+     "wyjasnienie": "Żołnierze mieszają lęk z ciekawością i żartami przed bitwą."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 70,
+   "do_akapitu": 92,
+   "tytul": "Widok bitwy z wzgórza",
+   "streszczenie": "Batalion wchodzi na szczyt wzgórza i widzi z góry dwie linie dymu i ogień artylerii. Ignacy zastanawia się, czy bitwa nie jest tylko komedią wojsk.",
+   "miejsce": "szczyt wzgórza nad równiną",
+   "powod_podzialu": "zmienia się miejsce: batalion wchodzi na ostatnią wyniosłość nad równiną",
+   "konflikt": 0.8,
+   "waznosc": 0.8,
+   "nastroj": -0.4,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.3,
+     "emocje": "zaskoczony i zamyślony",
+     "cytat": "Czy bitwy nie są hałaśliwymi komediami, które wojska urządzają dla narodów, nie robiąc sobie zresztą krzywdy",
+     "wyjasnienie": "Narrator obserwuje bitwę z dystansu i zaczyna kwestionować jej sens."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.2,
+     "emocje": "buńczuczny i lekkomyślny",
+     "cytat": "Miałem się też czego bać",
+     "wyjasnienie": "Towarzysz, który z początku lekceważy bitwę."
+    },
+    {
+     "nazwa": "Kratochwil",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "odważny i żartobliwy",
+     "cytat": "wetknął głowę między dwie młode sosenki i szepnął",
+     "wyjasnienie": "Żołnierz, który wskazuje na widok bitwy i reaguje żartem."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy formułuje w tej scenie refleksję o bitwie, która stanowi oś rozdziału.",
+   "motywy": [
+    {
+     "nazwa": "wojna jako komedia",
+     "waznosc": 0.7,
+     "cytat": "Czy bitwy nie są hałaśliwymi komediami, które wojska urządzają dla narodów, nie robiąc sobie zresztą krzywdy",
+     "wyjasnienie": "Narrator widzi wojnę jako widowisko, które kontrastuje z prawdziwym cierpieniem."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 93,
+   "do_akapitu": 99,
+   "tytul": "Ogień na równinie i odwrót",
+   "streszczenie": "Batalion schodzi na równinę pod ogień artylerii i piechoty. Ignacy zostaje ogłuszony, a dym jest tak gęsty, że żołnierze zaczynają uciekać w tył.",
+   "miejsce": "równina pod ogniem",
+   "powod_podzialu": "zmienia się miejsce: batalion schodzi z wzgórza na równinę",
+   "konflikt": 0.9,
+   "waznosc": 0.7,
+   "nastroj": -0.7,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.7,
+     "emocje": "oszołomiony i przerażony",
+     "cytat": "Poczułem zapach prochowego dymu; Katz przemówił coś do mnie, alem go nie słyszał",
+     "wyjasnienie": "Narrator doświadcza bezpośredniej walki i traci słuch od wybuchów."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.5,
+     "emocje": "zaciekły i wzburzony",
+     "cytat": "",
+     "wyjasnienie": "Towarzysz, który w ogniu zachowuje się jak obłąkany."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy przeżywa tu pierwsze prawdziwe zagrożenie, które zmienia jego stosunek do wojny.",
+   "motywy": [
+    {
+     "nazwa": "strach i odwaga",
+     "waznosc": 0.7,
+     "cytat": "Poczułem zapach prochowego dymu",
+     "wyjasnienie": "Walka w dymie łączy lęk, ogłupienie i odruch ucieczki."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 100,
+   "do_akapitu": 117,
+   "tytul": "Odwrót i zebranie szeregów",
+   "streszczenie": "Żołnierze uciekają w dym, ale oficerowie zawracają ich na wzgórze i ustawiają w szeregi. Ignacy zauważa brak czterdziestu ludzi i zaczyna się bać o ich los.",
+   "miejsce": "zbocze wzgórza po odwrocie",
+   "powod_podzialu": "zmienia się sytuacja: oficerowie zawracają uciekających na zbocze wzgórza",
+   "konflikt": 0.8,
+   "waznosc": 0.6,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.5,
+     "emocje": "przestraszony i zdezorientowany",
+     "cytat": "Nie śmiałem pomyśleć, że zginęli",
+     "wyjasnienie": "Świadek ucieczki, który z trwogą liczy straty wśród towarzyszy."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.5,
+     "nastroj": -0.2,
+     "emocje": "rozmowny i nerwowy",
+     "cytat": "Głupiś. Przecież słyszysz, co mówię",
+     "wyjasnienie": "Towarzysz, który uspokaja narratora w chaosie."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy po raz pierwszy zdaje sobie sprawę z ludzkich strat, co zmienia jego widzenie bitwy.",
+   "motywy": [
+    {
+     "nazwa": "strach i odwaga",
+     "waznosc": 0.5,
+     "cytat": "Grzmot armat i łoskot karabinów zlały się w jedno ogromne warczenie",
+     "wyjasnienie": "Hałas wojny zamienia się w ogłupiającą apatię żołnierzy."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 118,
+   "do_akapitu": 130,
+   "tytul": "Kule w zarośniętym polu",
+   "streszczenie": "Batalion schodzi na równinę i przechodzi przez pole zarośnięte krzakami, gdzie świszczą kule. Ignacy strzela bez pamięci i przestaje patrzeć pod nogi, bojąc się zobaczyć rannych.",
+   "miejsce": "pole zarośnięte badylami",
+   "powod_podzialu": "zmienia się miejsce: batalion schodzi na równinę i wchodzi na pole z krzakami",
+   "konflikt": 0.9,
+   "waznosc": 0.6,
+   "nastroj": -0.6,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.6,
+     "emocje": "rozgniewany i zdesperowany",
+     "cytat": "Pomyślałem, że tak wychwalane przez poetów świstanie kul nie jest bynajmniej poetyczne, ale raczej ordynaryjne",
+     "wyjasnienie": "Narrator walczy w bezpośrednim ogniu i tłumi strach gniewem."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.6,
+     "emocje": "wściekły i brutalny",
+     "cytat": "a że nie mógł wydobyć się z ciżby, więc podniósł karabin i walił kolbą w tornistry stojących przed nami kolegów",
+     "wyjasnienie": "Towarzysz, który w tłoku zachowuje się brutalnie i traci panowanie."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy w ogniu przestaje patrzeć na ofiary, co pokazuje, jak wojna zmienia jego zachowanie.",
+   "motywy": [
+    {
+     "nazwa": "przemoc wojenna",
+     "waznosc": 0.7,
+     "cytat": "czułem, że zginę, jeżeli nie zabiję niewidzialnego wroga",
+     "wyjasnienie": "Strach przed śmiercią wywołuje gniew i chęć zabijania."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 131,
+   "do_akapitu": 136,
+   "tytul": "Zdobycie austriackich dział",
+   "streszczenie": "Batalion przejmuje austriackie baterie na wzgórzu. Katz chce zabić woźnicę, a Ignacy powstrzymuje go, co kończy się interwencją oficera.",
+   "miejsce": "austriackie baterie na wzgórzu",
+   "powod_podzialu": "zmienia się miejsce: żołnierze docierają na wzgórza z austriackimi bateriami",
+   "konflikt": 0.8,
+   "waznosc": 0.6,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.4,
+     "emocje": "stanowczy i oburzony",
+     "cytat": "Schwyciłem kanoniera za kołnierz i nagłym ruchem w tył przewróciłem go na ziemię",
+     "wyjasnienie": "Narrator broni austriackiego żołnierza przed zabójstwem."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.6,
+     "emocje": "okrutny i rozjątrzony",
+     "cytat": "Katz przebił bagnetem konia z pierwszej pary",
+     "wyjasnienie": "Towarzysz, który w furii atakuje bezbronnych przeciwników."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy po raz pierwszy broni przeciwnika, co zapowiada jego późniejszy stosunek do ludzkiej krzywdy.",
+   "motywy": [
+    {
+     "nazwa": "przemoc wojenna",
+     "waznosc": 0.6,
+     "cytat": "Co robisz, wariacie",
+     "wyjasnienie": "Zdobycie baterii rodzi przemoc, którą część żołnierzy odrzuca."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 137,
+   "do_akapitu": 141,
+   "tytul": "Plac boju po zwycięstwie",
+   "streszczenie": "Pułk zostaje wycofany po bitwie, a na placu boju leżą zabici. Katz mówi z goryczą, że zabici nie mieli powodu się rodzić.",
+   "miejsce": "plac boju po bitwie",
+   "powod_podzialu": "zmienia się czas i miejsce: po bitwie pułk wraca na plac boju",
+   "konflikt": 0.4,
+   "waznosc": 0.7,
+   "nastroj": -0.6,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.5,
+     "emocje": "przygnębiony i zamyślony",
+     "cytat": "Stopniowo dym opadł. Gdzie oko sięgło, widzieliśmy w rozmaitych miejscach jakby skrawki białego i granatowego papieru",
+     "wyjasnienie": "Świadek skutków bitwy, który widzi ciała jako porzucone szczątki."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.8,
+     "emocje": "przygnębiony i melancholijny",
+     "cytat": "Mieli się też po co rodzić",
+     "wyjasnienie": "Towarzysz, który ogarnięty melancholią widzi bezsens wojny."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz wypowiada tu wprost bezsens wojny, co wyznacza jego dalsze losy.",
+   "motywy": [
+    {
+     "nazwa": "śmierć i bezsens wojny",
+     "waznosc": 0.8,
+     "cytat": "Mieli się też po co rodzić",
+     "wyjasnienie": "Widok zabitych podważa sens zwycięstwa i wojny."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 142,
+   "do_akapitu": 145,
+   "tytul": "Upadek nadziei w Komornie",
+   "streszczenie": "Po wieściach o klęsce sztandarów Katz rzuca szpadę na ziemię i myśli o samobójstwie. Ignacy dodaje mu otuchy, a oni przedostają się do Komorna, gdzie trwa oblężenie.",
+   "miejsce": "twierdza Komorno",
+   "powod_podzialu": "zmienia się miejsce: przekradają się do twierdzy Komorno",
+   "konflikt": 0.7,
+   "waznosc": 0.6,
+   "nastroj": -0.6,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.2,
+     "emocje": "pocieszający i stanowczy",
+     "cytat": "Ja jednak pamiętając, że we Francji już siedzi Napoleon, dodałem mu otuchy",
+     "wyjasnienie": "Narrator pociesza Katza nadzieją na zagraniczną pomoc."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.8,
+     "emocje": "zrozpaczony i zrezygnowany",
+     "cytat": "Dowiedziawszy się o tym Katz rzucił szpadę na ziemię",
+     "wyjasnienie": "Towarzysz, który po klęsce chce popełnić samobójstwo."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz w rozpaczy rozważa samobójstwo, co wyznacza jego tragiczny koniec w opowieści.",
+   "motywy": [
+    {
+     "nazwa": "nadzieja na odsiecz",
+     "waznosc": 0.6,
+     "cytat": "Przez miesiąc wyglądaliśmy odsieczy: z Węgier, z Francji, nawet z nieba",
+     "wyjasnienie": "Żołnierze czekają na pomoc, która nie nadchodzi."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 146,
+   "do_akapitu": 151,
+   "tytul": "Tułaczka przez bezdroża",
+   "streszczenie": "Pięciu żołnierzy ucieka przez bezdroża, przebrani za chłopów, z ukrytymi pistoletami. Mimo trudów zachowują dobry humor, choć Katz jest pochmurny.",
+   "miejsce": "bezdroża w drodze do Turcji",
+   "powod_podzialu": "zmienia się miejsce: oddział opuszcza twierdzę i rusza w stronę Turcji",
+   "konflikt": 0.5,
+   "waznosc": 0.5,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.1,
+     "emocje": "pogodny mimo trudów",
+     "cytat": "Mimo to mieliśmy dobry humor",
+     "wyjasnienie": "Uciekinier, który podtrzymuje humor kolegów."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.6,
+     "nastroj": -0.5,
+     "emocje": "pochmurny i słabnący",
+     "cytat": "tylko Katz był pochmurny",
+     "wyjasnienie": "Towarzysz, który coraz bardziej słabnie fizycznie i psychicznie."
+    },
+    {
+     "nazwa": "Szapary",
+     "waznosc": 0.4,
+     "nastroj": 0.3,
+     "emocje": "wesoły i pewny",
+     "cytat": "Boję się, żeby nie dostał zgniłej gorączki",
+     "wyjasnienie": "Towarzysz, który wierzy w rychłe powołanie na wojnę."
+    },
+    {
+     "nazwa": "Stein",
+     "waznosc": 0.3,
+     "nastroj": 0.2,
+     "emocje": "ufny i optymistyczny",
+     "cytat": "Stein był pewny, że odezwie się za nami Turcja",
+     "wyjasnienie": "Uciekinier, który liczy na poparcie Turcji."
+    },
+    {
+     "nazwa": "Liptak",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "zmęczony i zrezygnowany",
+     "cytat": "Liptak wzdychał do noclegu i gorącej strawy",
+     "wyjasnienie": "Towarzysz, który marzy o odpoczynku."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy najmocniej podtrzymuje wspólnotę uciekinierów, ale to Katz najbardziej odzwierciedla ich los.",
+   "motywy": [
+    {
+     "nazwa": "wygnanie i tułaczka",
+     "waznosc": 0.7,
+     "cytat": "a przed nami wieczne wygnanie — oto byli nasi towarzysze",
+     "wyjasnienie": "Oddział jest zmuszony do wiecznej tułaczki po klęsce."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 152,
+   "do_akapitu": 172,
+   "tytul": "Rozmowy w chacie nad Sawą",
+   "streszczenie": "Uciekinierzy przenocują w chacie nad Sawą, gdzie piją śliwowicę i snują plany powrotu. Katz zarzuca Bogu niesprawiedliwość, a rano okazuje się, że popełnił samobójstwo.",
+   "miejsce": "chata nad Sawą",
+   "powod_podzialu": "zmienia się miejsce: uciekinierzy docierają do chat nad rzeką Sawą",
+   "konflikt": 0.7,
+   "waznosc": 0.9,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.4,
+     "emocje": "śniący i przerażony",
+     "cytat": "Śniło mi się, że jestem małym chłopcem i że jest Boże Narodzenie",
+     "wyjasnienie": "Narrator, który śni o dzieciństwie tuż przed odkryciem śmierci Katza."
+    },
+    {
+     "nazwa": "August Katz",
+     "waznosc": 0.9,
+     "nastroj": -0.9,
+     "emocje": "gorzki i rozpaczający",
+     "cytat": "Nie ma sprawiedliwości dla tych, którzy nie umieli zginąć z bronią w ręku",
+     "wyjasnienie": "Towarzysz, który z goryczą odrzuca wiarę i ginie samobójczo."
+    },
+    {
+     "nazwa": "Szapary",
+     "waznosc": 0.5,
+     "nastroj": 0.2,
+     "emocje": "zachwiany w wierze",
+     "cytat": "Ty, Katz, niedługo w sprawiedliwość boską przestaniesz wierzyć",
+     "wyjasnienie": "Towarzysz, który ostrzega Katza przed zwątpieniem."
+    },
+    {
+     "nazwa": "Stein",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "zatroskany",
+     "cytat": "Będzie z nim kłopot w drodze",
+     "wyjasnienie": "Towarzysz, który dostrzega chorobę Katza."
+    },
+    {
+     "nazwa": "Liptak",
+     "waznosc": 0.3,
+     "nastroj": 0.1,
+     "emocje": "zmęczony i senny",
+     "cytat": "kładźcie się, do diabła, spać, bo inaczej ani Kossuth, ani Turek nas nie rozbudzi",
+     "wyjasnienie": "Towarzysz, który chce tylko odpocząć."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Katz w tej scenie zarzuca Bogu niesprawiedliwość, a jego późniejsza śmierć nadaje jej tragiczny wymiar.",
+   "motywy": [
+    {
+     "nazwa": "wiara i zwątpienie",
+     "waznosc": 0.8,
+     "cytat": "Ty, Katz, niedługo w sprawiedliwość boską przestaniesz wierzyć",
+     "wyjasnienie": "Katz traci wiarę w sprawiedliwość Boga i ludzi po klęsce."
+    },
+    {
+     "nazwa": "nadzieja na odsiecz",
+     "waznosc": 0.5,
+     "cytat": "Przysięgam — wołał Szapary — że najdalej w marcu Kossuth powoła nas do szeregów",
+     "wyjasnienie": "Uciekinierzy wciąż łudzą się powrotem do walki."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 173,
+   "do_akapitu": 175,
+   "tytul": "Fura z żałobą po Katzu",
+   "streszczenie": "Ignacy budzi się na furze nad Sawą i zauważa brak Katza. Płacze po nim i zastanawia się, czy Katz znalazł spokój w niebie.",
+   "miejsce": "fura nad Sawą",
+   "powod_podzialu": "zmienia się sytuacja: Ignacy budzi się na furze i odkrywa brak Katza",
+   "konflikt": 0.5,
+   "waznosc": 0.8,
+   "nastroj": -0.8,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.9,
+     "nastroj": -0.8,
+     "emocje": "zrozpaczony i żałobny",
+     "cytat": "Nie pytałem o niego; płacz ścisnął mnie za gardło i myślałem, że mnie udusi",
+     "wyjasnienie": "Narrator opłakuje Katza, którego śmierć zamyka dawną przyjaźń."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy wyraża w tej scenie żal po Katzu, który był jego najbliższym towarzyszem.",
+   "motywy": [
+    {
+     "nazwa": "żałoba po przyjacielu",
+     "waznosc": 0.8,
+     "cytat": "Ej! bracie Katz, cóżeś ty zrobił najlepszego",
+     "wyjasnienie": "Śmierć Katza zamyka dawną wspólnotę i rodzi pytanie o jego los po śmierci."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 176,
+   "do_akapitu": 178,
+   "tytul": "Tułaczka po Europie",
+   "streszczenie": "Ignacy przez dwa lata wędruje po Europie w biedzie i tęsknocie za krajem. Czuje się najgorzej, gdy śni o domu, a na jawie widzi obce ulice i twarze.",
+   "miejsce": "Europa, tułaczka emigracyjna",
+   "powod_podzialu": "zmienia się miejsce: po przekroczeniu granicy Ignacy wędruje po Europie",
+   "konflikt": 0.4,
+   "waznosc": 0.6,
+   "nastroj": -0.8,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.8,
+     "emocje": "cierpiący i tęskniący",
+     "cytat": "Nieraz jak dziecko wołałem przez sen: ja chcę do kraju",
+     "wyjasnienie": "Emigrant, który mimo nędzy wciąż marzy o powrocie."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy jako emigrant ukazuje cierpienie wygnańca, które wyjaśnia jego późniejszy powrót.",
+   "motywy": [
+    {
+     "nazwa": "tęsknota za krajem",
+     "waznosc": 0.9,
+     "cytat": "a wszędzie nękała mnie bieda i żarła tęsknota za krajem",
+     "wyjasnienie": "Tęsknota za krajem trwa mimo wygód obcych miast."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 179,
+   "do_akapitu": 181,
+   "tytul": "Strach przed wygnaniem w Tomaszowie",
+   "streszczenie": "Ignacy wraca w grudniu 1851 roku do Galicji i staje na komorze w Tomaszowie. Boi się, że i stąd zostanie wypędzony, a potem dostaje wiadomość, że może jechać do Zamościa.",
+   "miejsce": "komora celna w Tomaszowie",
+   "powod_podzialu": "zmienia się miejsce: Ignacy przekracza granicę i zatrzymuje się na komorze w Tomaszowie",
+   "konflikt": 0.5,
+   "waznosc": 0.5,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "lękliwy i niepewny",
+     "cytat": "A nuż mnie i stąd wypędzą",
+     "wyjasnienie": "Powracający emigrant boi się kolejnego wygnania."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy w tej scenie wyraża lęk, który wyznacza jego nastawienie do powrotu.",
+   "motywy": [
+    {
+     "nazwa": "strach przed wygnaniem",
+     "waznosc": 0.5,
+     "cytat": "Nigdy zaś nie zapomnę radości, jakiej doznałem usłyszawszy, że mam jechać do Zamościa",
+     "wyjasnienie": "Ulga z powodu skierowania do Zamościa łagodzi dawny strach."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 182,
+   "do_akapitu": 197,
+   "tytul": "Pieniądze od Mincla i uczciwość",
+   "streszczenie": "W Zamościu Ignacy otrzymuje list od Jana Mincla z dwustoma złotymi i wiadomością o domu. Żydek ofiarowuje się kupić węgierskie pamiątki, ale Ignacy odmawia.",
+   "miejsce": "Zamość",
+   "powod_podzialu": "zmienia się miejsce: Ignacy przenosi się do Zamościa i spotyka żydowskiego posłańca",
+   "konflikt": 0.3,
+   "waznosc": 0.6,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": 0.0,
+     "emocje": "wdzięczny i zdziwiony",
+     "cytat": "Nie mam, bracie, daję ci słowo",
+     "wyjasnienie": "Bohater odrzuca propozycję sprzedaży pamiątek i przyjmuje pomoc przyjaciela."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy jest jedynym uczestnikiem sceny i jego postawa ujawnia jego uczciwość.",
+   "motywy": [
+    {
+     "nazwa": "pieniądz i handel",
+     "waznosc": 0.5,
+     "cytat": "Jak pan dobrodziej ma węgierskie dukaty, to ja kupię",
+     "wyjasnienie": "Handel pamiątkami z wojny pokazuje, jak wojna zamienia się w interes."
+    },
+    {
+     "nazwa": "przyjaźń i pomoc",
+     "waznosc": 0.6,
+     "cytat": "Posyłam ci dwieście złotych na drogę",
+     "wyjasnienie": "List Mincla pokazuje, że przyjaźń wciąż daje pomoc w potrzebie."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 198,
+   "do_akapitu": 203,
+   "tytul": "Droga do kraju w ciasnym wozie",
+   "streszczenie": "Ignacy wyrusza z Zamościa wynajętą furą, do której furman dosiada krewnych i sąsiadów. Podróż jest ciasna i uciążliwa, ale Ignacy cieszy się, że wraca do kraju.",
+   "miejsce": "droga z Zamościa do Warszawy",
+   "powod_podzialu": "zmienia się miejsce: Ignacy wyrusza z Zamościa w drogę do Warszawy",
+   "konflikt": 0.3,
+   "waznosc": 0.4,
+   "nastroj": 0.4,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.4,
+     "emocje": "zmęczony, ale szczęśliwy",
+     "cytat": "Pomimo to nie pomieniałbym mego ciasnego kąta na najwygodniejsze miejsce we francuskich dyliżansach albo angielskich wagonach",
+     "wyjasnienie": "Pasażer, który cieszy się z drogi do domu, nawet w niewygodnych warunkach."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy przeżywa powrót do kraju, co jest kluczowym momentem jego życiorysu.",
+   "motywy": [
+    {
+     "nazwa": "powrót do kraju",
+     "waznosc": 0.6,
+     "cytat": "Byłem już w kraju",
+     "wyjasnienie": "Pierwsze odczucie powrotu do kraju przynosi ulgę po latach tułaczki."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 204,
+   "do_akapitu": 210,
+   "tytul": "Przemyt i zapłata furmanowi",
+   "streszczenie": "Po czterech dniach jazdy Ignacy dociera na Pragę i do Warszawy. Furman przyznaje, że wiezie przemycany tytoń, a Ignacy płaci za całą podróż sam.",
+   "miejsce": "Praga i rogatka",
+   "powod_podzialu": "zmienia się miejsce: fura przejeżdża przez Pragę do Warszawy",
+   "konflikt": 0.4,
+   "waznosc": 0.4,
+   "nastroj": 0.0,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.1,
+     "emocje": "zaniepokojony i zirytowany",
+     "cytat": "Tego jeszcze brakowało, ażeby aresztowali mnie za defraudację",
+     "wyjasnienie": "Pasażer, który obawia się, że zostanie uwikłany w przemyt."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy w tej scenie odrzuca propozycję przemytu, co pokazuje jego uczciwość.",
+   "motywy": [
+    {
+     "nazwa": "przemyt i nieuczciwość",
+     "waznosc": 0.4,
+     "cytat": "Może przynieść wielmożnego pana z parę funty",
+     "wyjasnienie": "Propozycja przemytu pokazuje niepewne reguły codziennego życia."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 211,
+   "do_akapitu": 248,
+   "tytul": "Powrót do sklepu Mincla",
+   "streszczenie": "Ignacy odnajduje sklep Mincla na Krakowskim Przedmieściu i wita się z Janem, Frankiem i babką. Mincel wspomina wojnę, a Franc przychodzi po korek i zaprasza Ignacego wieczorem.",
+   "miejsce": "sklep Mincla na Krakowskim Przedmieściu",
+   "powod_podzialu": "zmienia się miejsce: Ignacy wchodzi do sklepu Mincla na Krakowskim Przedmieściu",
+   "konflikt": 0.5,
+   "waznosc": 0.7,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.2,
+     "emocje": "wzruszony i przejęty",
+     "cytat": "Wszedłem drżąc jak galareta i stanąłem naprzeciw Jasia",
+     "wyjasnienie": "Powracający bohater, którego witają dawni znajomi i rodzina Minclów."
+    },
+    {
+     "nazwa": "Jan Mincel",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "rozgniewany i wzruszony",
+     "cytat": "Aleś też walił Szwabów! Wiem, wiem",
+     "wyjasnienie": "Właściciel sklepu, który witając Ignacego, wyraża jednocześnie wrogość do Niemców."
+    },
+    {
+     "nazwa": "Franc Mincel",
+     "waznosc": 0.5,
+     "nastroj": 0.2,
+     "emocje": "ironiczny i rozbawiony",
+     "cytat": "Nie przyszedłem do pańskiego domu, tylko do sklepu za sprawunkiem",
+     "wyjasnienie": "Brat Jana, który drwi z rodziny i zaprasza Ignacego na wieczór."
+    },
+    {
+     "nazwa": "Grossmutter",
+     "waznosc": 0.3,
+     "nastroj": 0.4,
+     "emocje": "serdeczna i zatroskana",
+     "cytat": "Du lieber Gott! Es ist ja schon zehn Uhr",
+     "wyjasnienie": "Babka Mincla, która troszczy się o Ignacego i przynosi mu kawę."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Jan Mincel jest gospodarzem sklepu i łączy Ignacego z jego dawnym życiem.",
+   "motywy": [
+    {
+     "nazwa": "rodzina Minclów i spory",
+     "waznosc": 0.6,
+     "cytat": "Nie całuj się z tym durniem, który jest zakałą rodu Minclów",
+     "wyjasnienie": "Bracia Minclowie kłócą się nieustannie, a rodzinne spory wypełniają ich życie."
+    },
+    {
+     "nazwa": "polityka i Napoleon III",
+     "waznosc": 0.5,
+     "cytat": "Mówi, że złamał przysięgę rzeczypospolitej, że jest kuglarzem",
+     "wyjasnienie": "Spory polityczne wokół Napoleona III dzielą rodzinę."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 249,
+   "do_akapitu": 259,
+   "tytul": "Spory Minclów przy winie",
+   "streszczenie": "Wieczorem Ignacy odwiedza Franca, gdzie Jan i Franc znowu się kłócą o pochodzenie i wesele. Narrator uznaje, że rodzina Minclów żyje w ciągłych swarach, choć nie z powodu interesów.",
+   "miejsce": "dom Franca Mincla",
+   "powod_podzialu": "zmienia się miejsce: wieczorem Ignacy odwiedza Franca w jego domu",
+   "konflikt": 0.5,
+   "waznosc": 0.4,
+   "nastroj": 0.0,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.5,
+     "nastroj": 0.0,
+     "emocje": "rozbawiony i zdziwiony",
+     "cytat": "Co zaś jest najosobliwszym, że przyczyny swarów nigdy nie wypływały z interesu natury materialnej",
+     "wyjasnienie": "Narrator, który komentuje dziwne spory braci Minclów."
+    },
+    {
+     "nazwa": "Jan Mincel",
+     "waznosc": 0.6,
+     "nastroj": 0.1,
+     "emocje": "pyszałkowaty i pewny siebie",
+     "cytat": "Niemka nie mogłaby mnie urodzić",
+     "wyjasnienie": "Romantyk, który chwali się szlacheckim pochodzeniem i starymi dokumentami."
+    },
+    {
+     "nazwa": "Franc Mincel",
+     "waznosc": 0.4,
+     "nastroj": 0.2,
+     "emocje": "spokojny i zgryźliwy",
+     "cytat": "",
+     "wyjasnienie": "Brat, który przyznaje się do niemieckiego pochodzenia i jest wrogiem bonapartyzmu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Jan Mincel ujawnia tu swoje ambicje i dumę rodową, które napędzają spory.",
+   "motywy": [
+    {
+     "nazwa": "rodzina Minclów i spory",
+     "waznosc": 0.6,
+     "cytat": "Co zaś jest najosobliwszym, że przyczyny swarów nigdy nie wypływały z interesu natury materialnej",
+     "wyjasnienie": "Rodzinne spory mają podłoże charakterów, a nie interesów."
+    },
+    {
+     "nazwa": "tożsamość narodowa",
+     "waznosc": 0.5,
+     "cytat": "Nareszcie Franc Mincel przyznawał się do niemieckiego pochodzenia",
+     "wyjasnienie": "Różne deklaracje narodowe bracia traktują jako źródło sporów."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 260,
+   "do_akapitu": 271,
+   "tytul": "Rozmowy o Wokulskim u babki",
+   "streszczenie": "Wieczorami Ignacy zbiera się z Minclami i Małgosią Pfeifer u babki Grossmutter. Ignacy opowiada o Wokulskim i zastanawia się, po co Stach robi tyle rzeczy, których nie rozumie.",
+   "miejsce": "pokój Grossmutter na górze",
+   "powod_podzialu": "zmienia się miejsce: wieczorne spotkania odbywają się u Grossmutter na górze",
+   "konflikt": 0.3,
+   "waznosc": 0.6,
+   "nastroj": 0.0,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.0,
+     "emocje": "zamyślony i zaniepokojony",
+     "cytat": "Toż samo ja dziś nieomal co godzinę mówię o Stasiu Wokulskim",
+     "wyjasnienie": "Narrator, który obsesyjnie rozważa motywy Wokulskiego."
+    },
+    {
+     "nazwa": "Grossmutter",
+     "waznosc": 0.4,
+     "nastroj": 0.2,
+     "emocje": "spokojna i dociekliwa",
+     "cytat": "Der Kaffee war ja immer gut und zu Mittag hat er sich doch immer vollgegessen",
+     "wyjasnienie": "Babka, która nie rozumie, dlaczego Ignacy zajmuje się Wokulskim."
+    },
+    {
+     "nazwa": "Jan Mincel",
+     "waznosc": 0.5,
+     "nastroj": 0.1,
+     "emocje": "zniecierpliwiony",
+     "cytat": "No, przecie Grossmutter rozumie, że chodził do Węgier na wojnę",
+     "wyjasnienie": "Brat, który tłumaczy babce udział Ignacego w wojnie."
+    },
+    {
+     "nazwa": "Franc Mincel",
+     "waznosc": 0.4,
+     "nastroj": 0.4,
+     "emocje": "rozleniwiony i wesoły",
+     "cytat": "Franc pił piwo z dużego kufla",
+     "wyjasnienie": "Brat, który pije i słucha opowieści Ignacego."
+    },
+    {
+     "nazwa": "Małgosia Pfeifer",
+     "waznosc": 0.4,
+     "nastroj": 0.6,
+     "emocje": "zakochana i czuła",
+     "cytat": "Małgosia z Janem siadywali w okiennej framudze i trzymając się za ręce patrzyli w niebo",
+     "wyjasnienie": "Narzeczona Jana, której uczucie wyróżnia się w wieczornych spotkaniach."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy wypowiada tu najwyraźniej swoje wątpliwości co do Wokulskiego, co napędza wątek sensu jego działań.",
+   "motywy": [
+    {
+     "nazwa": "sens działania Wokulskiego",
+     "waznosc": 0.8,
+     "cytat": "Warum hat er denn das getan",
+     "wyjasnienie": "Ignacy i babka pytają, po co Wokulski podejmuje swoje wielkie plany."
+    },
+    {
+     "nazwa": "miłość i zaloty",
+     "waznosc": 0.4,
+     "cytat": "Małgosia przytulała się do Jana (do mnie nikt się tak nie przytulał)",
+     "wyjasnienie": "Miłość Jana i Małgosi kontrastuje z samotnością narratora."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 272,
+   "do_akapitu": 280,
+   "tytul": "Rozmowa o zamachu Hödla",
+   "streszczenie": "Ignacy wraca do sklepu z wiadomością o zamachu Hödla i pyta Wokulskiego o jego zdanie. Wokulski zbywa sprawę zimno, co zaniepokaja Ignacego, który przypuszcza, że Stach coś ukrywa.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się miejsce i sytuacja: Ignacy wraca do sklepu z wieściami z giełdy",
+   "konflikt": 0.5,
+   "waznosc": 0.6,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "zaniepokojony i urażony",
+     "cytat": "Kochany Stasiu, tyś sprytny, alem i ja nie w ciemię bity: wiem więcej, aniżeli przypuszczasz",
+     "wyjasnienie": "Przyjaciel, który podejrzewa Wokulskiego o ukryte plany."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.8,
+     "nastroj": 0.0,
+     "emocje": "zimny i obojętny",
+     "cytat": "I słusznie — on odpowiada — nie będzie się mnożył ród wariacki",
+     "wyjasnienie": "Właściciel sklepu, który zimno komentuje zamach."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski ujawnia tu chłodny stosunek do przemocy, który zaniepokoił Ignacego.",
+   "motywy": [
+    {
+     "nazwa": "polityka i zamachy",
+     "waznosc": 0.6,
+     "cytat": "Wiesz, Stasiu, jakiś Hödel strzelił do cesarza Wilhelma",
+     "wyjasnienie": "Wiadomość o zamachu pokazuje polityczne napięcia tamtych lat."
+    },
+    {
+     "nazwa": "zaufanie i tajemnica",
+     "waznosc": 0.7,
+     "cytat": "i to mi tylko bolesne, że nie masz do mnie zaufania",
+     "wyjasnienie": "Ignacy czuje, że przyjaciel ukrywa przed nim swoje zamiary."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 281,
+   "do_akapitu": 285,
+   "tytul": "Nowy sklep w pięciu salonach",
+   "streszczenie": "Ignacy opisuje układ nowego sklepu w pięciu salonach i własne uporządkowanie towarów. Wokulski nie interesuje się szczegółami, a narrator podziwia jego plan.",
+   "miejsce": "nowy sklep Wokulskiego",
+   "powod_podzialu": "zmienia się temat: narrator opisuje nowy sklep i jego układ",
+   "konflikt": 0.2,
+   "waznosc": 0.5,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.1,
+     "emocje": "dumny i zatroskany",
+     "cytat": "Tak sobie to uporządkowałem; nie wiem, czy właściwie, ale Bóg mi świadkiem, żem chciał jak najlepiej",
+     "wyjasnienie": "Subiekt, który organizuje nowy sklep według własnego pomysłu."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.7,
+     "nastroj": 0.0,
+     "emocje": "obojętny i roztargniony",
+     "cytat": "A cóż mnie to obchodzi",
+     "wyjasnienie": "Właściciel, który zostawia szczegóły organizacji i zajmuje się innymi sprawami."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski jest twórcą nowego sklepu, choć nie interesuje się jego codziennym prowadzeniem.",
+   "motywy": [
+    {
+     "nazwa": "kupiectwo i organizacja",
+     "waznosc": 0.6,
+     "cytat": "on zrobił go ogniskiem handlu ruskich tkanin i galanterii zagranicznej",
+     "wyjasnienie": "Wokulski tworzy nowy model handlu i zarządzania sklepem."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 286,
+   "do_akapitu": 293,
+   "tytul": "Rozstanie z pokojem Ignacego",
+   "streszczenie": "Ignacy żegna się ze swoim dawnym pokojem, w którym mieszkał przez dwadzieścia pięć lat. Wokulski zapowiada przeprowadzkę na nowe mieszkanie w tym samym domu.",
+   "miejsce": "pokój Ignacego na Podwalu",
+   "powod_podzialu": "zmienia się wątek: Ignacy wspomina swój pokój i dostaje wiadomość o przeprowadzce",
+   "konflikt": 0.3,
+   "waznosc": 0.6,
+   "nastroj": -0.3,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.3,
+     "emocje": "smutny i przywiązany",
+     "cytat": "Żal mi jednak było mego pokoju, w którym dwadzieścia pięć lat przemieszkałem",
+     "wyjasnienie": "Stary subiekt, który nie chce opuszczać swojego pokoju."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.8,
+     "nastroj": 0.2,
+     "emocje": "troskliwy i stanowczy",
+     "cytat": "Cóż, stary, czas by się przeprowadzić na nowe mieszkanie",
+     "wyjasnienie": "Przyjaciel, który organizuje przeprowadzkę Ignacego."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski przejmuje inicjatywę w sprawach Ignacego, co pokazuje jego troskę o przyjaciela.",
+   "motywy": [
+    {
+     "nazwa": "przywiązanie do przeszłości",
+     "waznosc": 0.6,
+     "cytat": "Żal mi jednak było mego pokoju, w którym dwadzieścia pięć lat przemieszkałem",
+     "wyjasnienie": "Ignacy nie potrafi rozstać się z miejscem, które go ukształtowało."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 294,
+   "do_akapitu": 297,
+   "tytul": "Salon w nowym mieszkaniu",
+   "streszczenie": "Wokulski prowadzi Ignacego przez sień do nowego, zajętego już salonu z książkami i meblami. Ignacy jest zaskoczony, a Wokulski pokazuje mu bogate wydania Napoleona i Węgier.",
+   "miejsce": "sień i salon w nowym mieszkaniu",
+   "powod_podzialu": "zmienia się miejsce: Wokulski prowadzi Ignacego przez sień do salonu",
+   "konflikt": 0.2,
+   "waznosc": 0.5,
+   "nastroj": 0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": -0.1,
+     "emocje": "zaskoczony i nieufny",
+     "cytat": "Ależ — mówię — tu lokal zajęty",
+     "wyjasnienie": "Ignacy zdziwiony wcześniejszym zajęciem salonu."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.8,
+     "nastroj": 0.4,
+     "emocje": "zadowolony i tajemniczy",
+     "cytat": "Masz tu — mówi Staś pokazując bogato oprawne książki — trzy historie Napoleona I",
+     "wyjasnienie": "Przyjaciel, który urządza nowe mieszkanie z dbałością o szczegóły."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski przygotował dla Ignacego miejsce, które pokazuje jego pamięć o przyjacielu.",
+   "motywy": [
+    {
+     "nazwa": "troska o przyjaciela",
+     "waznosc": 0.7,
+     "cytat": "Wziął mnie pod rękę i prowadzi przez tylne drzwi sklepu do sieni",
+     "wyjasnienie": "Wokulski prowadzi Ignacego do nowego mieszkania z troską."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 298,
+   "do_akapitu": 303,
+   "tytul": "Pokój odtworzony z pamięci",
+   "streszczenie": "Ignacy widzi swój dawny pokój odtworzony w nowym mieszkaniu, z kratą i czarnym stołem. Wzruszony Ignacy uświadamia sobie, jak wiele Wokulski zrobił, by go pocieszyć.",
+   "miejsce": "pokój Ignacego w nowym mieszkaniu",
+   "powod_podzialu": "zmienia się miejsce: Wokulski otwiera drugie drzwi i pokazuje pokój Ignacego",
+   "konflikt": 0.2,
+   "waznosc": 0.7,
+   "nastroj": 0.3,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": 0.2,
+     "emocje": "wzruszony i wdzięczny",
+     "cytat": "Może to się wyda komuś śmiesznym, ale ja miałem łzy w oczach",
+     "wyjasnienie": "Narrator, który odnajduje w nowym pokoju swoje dawne przedmioty."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.8,
+     "nastroj": 0.3,
+     "emocje": "łagodny i uważny",
+     "cytat": "przenieśli ci każdy ćwieczek, nawet płachtę dla Ira",
+     "wyjasnienie": "Przyjaciel, który sam zadbał o każdy szczegół przeprowadzki."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski ujawnia tu swoją delikatność uczuć, której Ignacy się nie spodziewał.",
+   "motywy": [
+    {
+     "nazwa": "troska o przyjaciela",
+     "waznosc": 0.8,
+     "cytat": "On sam odgadł, że mogę tęsknić za dawną siedzibą",
+     "wyjasnienie": "Wokulski odgaduje tęsknotę Ignacego i działa, zanim ten o cokolwiek poprosi."
+    },
+    {
+     "nazwa": "przywiązanie do przeszłości",
+     "waznosc": 0.5,
+     "cytat": "Okna zakratowane, zielona firanka, mój czarny stół",
+     "wyjasnienie": "Stare przedmioty przypominają Ignacemu jego dawne życie."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 304,
+   "do_akapitu": 318,
+   "tytul": "Swaty i sklepowe plotki",
+   "streszczenie": "W sklepie kolejne kobiety i kupcy próbują swatać Wokulskiego z bogatymi wdowami i pannami na wydaniu. Ignacy obiecuje wspomnieć o tym Wokulskiemu, choć wie, że ten nie chce się żenić.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: w sklepie pojawiają się swatki i kupcy z propozycjami małżeństwa dla Wokulskiego",
+   "konflikt": 0.3,
+   "waznosc": 0.5,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": 0.0,
+     "emocje": "rozbawiony i zakłopotany",
+     "cytat": "Owszem, nie zaniedbam wspomnieć mu o tym",
+     "wyjasnienie": "Subiekt, który przyjmuje swatki i obiecuje przekazać ich prośby."
+    },
+    {
+     "nazwa": "Szperlingowa",
+     "waznosc": 0.4,
+     "nastroj": 0.5,
+     "emocje": "przebiegła i ugrzeczniona",
+     "cytat": "Gdyby zaś pan Wokulski wybrał sobie jaką poważną i majętną kobietę, wzmocniłby się nawet jego kredyt",
+     "wyjasnienie": "Bogata wdowa, która swata Wokulskiego z kalkulacją majątkową."
+    },
+    {
+     "nazwa": "Szmeterling",
+     "waznosc": 0.2,
+     "nastroj": 0.3,
+     "emocje": "ukontentowany i chwalący",
+     "cytat": "Chłop, panie, ognisty, kark jak u byka",
+     "wyjasnienie": "Rymarz, który chwali Wokulskiego i proponuje mu córkę z posagiem."
+    },
+    {
+     "nazwa": "Wroński",
+     "waznosc": 0.2,
+     "nastroj": 0.2,
+     "emocje": "cichy i pobożny",
+     "cytat": "Ma tu Polska nie ginąć, mój Boże, kiedy tacy jak Wokulski nie żenią się",
+     "wyjasnienie": "Radca, który namawia Wokulskiego do małżeństwa w imię narodu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Swatki i kupcy pokazują, że Wokulski jest pożądanym kandydatem, co wpływa na jego pozycję społeczną.",
+   "motywy": [
+    {
+     "nazwa": "małżeństwo i kalkulacja",
+     "waznosc": 0.6,
+     "cytat": "Gdyby zaś pan Wokulski wybrał sobie jaką poważną i majętną kobietę, wzmocniłby się nawet jego kredyt",
+     "wyjasnienie": "Małżeństwo postrzegane jest jako sposób na wzmocnienie kredytu i pozycji."
+    },
+    {
+     "nazwa": "swaty i plotki",
+     "waznosc": 0.4,
+     "cytat": "Takich swatów dziesiątki przewijają się przez nasz sklep",
+     "wyjasnienie": "Sklep staje się miejscem zalotów i plotek o Wokulskim."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 319,
+   "do_akapitu": 343,
+   "tytul": "Plotki kupców w handelku",
+   "streszczenie": "Ignacy zachodzi na śniadanie do handelku, gdzie kupcy oceniają Wokulskiego jako parweniusza. Mówią o jego milionach z dostaw wojennych i ambicjach towarzyskich, a Ignacy milczy, bo zna Stacha od dziecka.",
+   "miejsce": "handelek przy bufecie",
+   "powod_podzialu": "zmienia się miejsce: Ignacy idzie na śniadanie do handelku",
+   "konflikt": 0.5,
+   "waznosc": 0.6,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": -0.5,
+     "emocje": "zawstydzony i przestraszony",
+     "cytat": "Nie wmieszałem się do tej rozmowy, gdyż znając Stacha od dziecka",
+     "wyjasnienie": "Świadek plotek o Wokulskim, który nie reaguje, by nie zaszkodzić przyjacielowi."
+    },
+    {
+     "nazwa": "kupcy przy stole",
+     "waznosc": 0.4,
+     "nastroj": -0.6,
+     "emocje": "oburzeni i pogardliwi",
+     "cytat": "Za młodu wysługiwał się takim jak my, a ku starości chce mu się fagasować wielkim panom",
+     "wyjasnienie": "Grupa kupców, która plotkuje o Wokulskim i jego ambicjach towarzyskich."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Kupcy formułują tu najostrzejszą krytykę Wokulskiego w opowieści Ignacego.",
+   "motywy": [
+    {
+     "nazwa": "plotki i opinia",
+     "waznosc": 0.6,
+     "cytat": "Mówią — dorzucił inny głos — że chce założyć spółkę z samych szlachciców",
+     "wyjasnienie": "Kupcy szerzą plotki, które podważają reputację Wokulskiego."
+    },
+    {
+     "nazwa": "pieniądz i pochodzenie",
+     "waznosc": 0.6,
+     "cytat": "te miliony, zarobione na dostawach w czasie wojny, z daleka pachną kryminałem",
+     "wyjasnienie": "Majątek Wokulskiego budzi podejrzenia o nieuczciwość i pochodzenie."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 344,
+   "do_akapitu": 372,
+   "tytul": "Wizyty i ferment w sklepie",
+   "streszczenie": "W sklepie pojawiają się Colins, pani Meliton i inni goście, których wizyty Ignacy łączy z planami Wokulskiego. Narrator opisuje też napięcia między subiektami i uprzedzenia wobec Żydów.",
+   "miejsce": "nowy sklep Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: narrator opisuje kolejne wizyty i napięcia w sklepie",
+   "konflikt": 0.5,
+   "waznosc": 0.6,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.2,
+     "emocje": "zaniepokojony i ciekawy",
+     "cytat": "Załóż się pan, że pojutrze będziemy mieli ważną polityczną wiadomość",
+     "wyjasnienie": "Narrator, który łączy dziwne wizyty gości z polityką."
+    },
+    {
+     "nazwa": "Lisiecki",
+     "waznosc": 0.4,
+     "nastroj": -0.1,
+     "emocje": "ironiczny i złośliwy",
+     "cytat": "",
+     "wyjasnienie": "Subiekt, który zaczepia Ignacego i szuka w nim źródła plotek."
+    },
+    {
+     "nazwa": "Zięba",
+     "waznosc": 0.2,
+     "nastroj": 0.1,
+     "emocje": "poczciwy i starający się godzić",
+     "cytat": "poczciwy Zięba chcąc ich zbliżyć biega od starych do nowych i ciągle im coś perswaduje",
+     "wyjasnienie": "Subiekt, który próbuje pogodzić zwaśnione grupy pracowników."
+    },
+    {
+     "nazwa": "pani Meliton",
+     "waznosc": 0.3,
+     "nastroj": 0.2,
+     "emocje": "gadatliwa i zuchwała",
+     "cytat": "Drzewo oliwkowe, znam się na tym",
+     "wyjasnienie": "Gadatliwa klientka, która przychodzi do sklepu z dziwnymi poleceniami dla Wokulskiego."
+    },
+    {
+     "nazwa": "Colins",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "tajemniczy i nieporadny",
+     "cytat": "Proszę powiedzieć pan Wokulski, ja będę dziś siódma",
+     "wyjasnienie": "Nauczyciel języka, który odwiedza Wokulskiego w tajemniczych okolicznościach."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wizyty Colinsa i pani Meliton nadają sklepowi wymiar politycznych intryg, co wzmacnia niepokój narratora.",
+   "motywy": [
+    {
+     "nazwa": "polityka i plotki",
+     "waznosc": 0.6,
+     "cytat": "Załóż się pan, że pojutrze będziemy mieli ważną polityczną wiadomość",
+     "wyjasnienie": "Wizyty i wiadomości łączą się z tajnymi kontaktami Wokulskiego."
+    },
+    {
+     "nazwa": "konflikty w sklepie",
+     "waznosc": 0.5,
+     "cytat": "Klejn i Lisiecki, jako dawniejsi, trzymają tylko z sobą, resztę zaś kolegów traktują w sposób nie powiem pogardliwy",
+     "wyjasnienie": "Nowi i starzy subiekci nie tworzą zgranego zespołu."
+    },
+    {
+     "nazwa": "niechęć do Żydów",
+     "waznosc": 0.5,
+     "cytat": "W ogóle, może od roku, uważam, że do starozakonnych rośnie niechęć",
+     "wyjasnienie": "Narrator zauważa narastającą wrogość wobec Żydów."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 373,
+   "do_akapitu": 377,
+   "tytul": "Szlangbaum i jego asymilacja",
+   "streszczenie": "Narrator wspomina Henryka Szlangbauma, który dawniej nazywał się Szlangowskim i zachowywał katolickie obyczaje. Po powrocie z Syberii prosi Wokulskiego o pracę w sklepie.",
+   "miejsce": "cukiernia i wspomnienie Szlangbauma",
+   "powod_podzialu": "retrospekcja: narrator przywołuje dawne zachowanie Szlangbauma w cukierni",
+   "konflikt": 0.4,
+   "waznosc": 0.5,
+   "nastroj": -0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.5,
+     "nastroj": -0.2,
+     "emocje": "ironiczny i współczujący",
+     "cytat": "z pewnością najwierniejszy katolik nie zjadał tyle kiełbasy co on",
+     "wyjasnienie": "Narrator, który opowiada o zmianie nazwiska i wyznania Szlangbauma."
+    },
+    {
+     "nazwa": "Henryk Szlangbaum",
+     "waznosc": 0.4,
+     "nastroj": -0.3,
+     "emocje": "zakłopotany i ostrożny",
+     "cytat": "Lubię tylko kiełbasę, ale bez czosnku. Czosnku znieść nie mogę",
+     "wyjasnienie": "Subiekt, który dawniej ukrywał swoje żydowskie pochodzenie."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Szlangbaum ukazuje, jak presja społeczna zmusza ludzi do zmiany tożsamości.",
+   "motywy": [
+    {
+     "nazwa": "tożsamość i asymilacja",
+     "waznosc": 0.6,
+     "cytat": "Jeszcze w roku zeszłym człowiek ten nazywał się Szlangowskim, obchodził Wielkanoc i Boże Narodzenie",
+     "wyjasnienie": "Szlangbaum zmienia swoje nazwisko i wyznanie, by uniknąć uprzedzeń."
+    },
+    {
+     "nazwa": "niechęć do Żydów",
+     "waznosc": 0.4,
+     "cytat": "Od tej też pory ciągle pracował u chrześcijan",
+     "wyjasnienie": "Szlangbaum pracuje u chrześcijan, co wzmacnia jego walkę o miejsce w społeczeństwie."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 378,
+   "do_akapitu": 406,
+   "tytul": "Spór o przyjęcie Szlangbauma",
+   "streszczenie": "Szlangbaum prosi Wokulskiego o pracę, a ten przyjmuje go mimo oporu Lisieckiego i innych subiektów. Wokulski staje w obronie Szlangbauma, a Ignacy rozważa, czy nie grozi mu tragedia.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: Szlangbaum prosi Wokulskiego o pracę w sklepie",
+   "konflikt": 0.7,
+   "waznosc": 0.7,
+   "nastroj": -0.4,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": -0.4,
+     "emocje": "zmartwiony i bezradny",
+     "cytat": "Źle nazywać się Szlangbaumem, źle Szlangowskim; źle być Żydem, źle mechesem",
+     "wyjasnienie": "Narrator, który widzi, jak uprzedzenia dotykają Szlangbauma."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.9,
+     "nastroj": 0.0,
+     "emocje": "stanowczy i opiekuńczy",
+     "cytat": "Oświadczam ci także, że jeżeli opuścisz kiedy ten sklep, to chyba razem ze mną",
+     "wyjasnienie": "Właściciel, który broni Szlangbauma przed upokorzeniem."
+    },
+    {
+     "nazwa": "Henryk Szlangbaum",
+     "waznosc": 0.6,
+     "nastroj": -0.5,
+     "emocje": "upokorzony i pokorny",
+     "cytat": "utonę na Nalewkach, jeżeli mnie nie przygarniesz",
+     "wyjasnienie": "Subiekt, który prosi o pomoc i jest prześladowany przez innych pracowników."
+    },
+    {
+     "nazwa": "Lisiecki",
+     "waznosc": 0.5,
+     "nastroj": -0.6,
+     "emocje": "złośliwy i wrogi",
+     "cytat": "Jak te kanalie Żydy cisną się na Krakowskie Przedmieście",
+     "wyjasnienie": "Subiekt, który atakuje Szlangbauma z antysemickimi uprzedzeniami."
+    },
+    {
+     "nazwa": "Klejn",
+     "waznosc": 0.3,
+     "nastroj": -0.3,
+     "emocje": "milczący i nieufny",
+     "cytat": "",
+     "wyjasnienie": "Subiekt, który wspiera Lisieckiego w dokuczaniu Szlangbaumowi."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski broni Szlangbauma i w ten sposób ujawnia swój charakter, co wpływa na jego konflikt z pracownikami.",
+   "motywy": [
+    {
+     "nazwa": "niechęć do Żydów",
+     "waznosc": 0.7,
+     "cytat": "Jak te kanalie Żydy cisną się na Krakowskie Przedmieście",
+     "wyjasnienie": "Lisiecki wyraża otwartą wrogość wobec Żydów w sklepie."
+    },
+    {
+     "nazwa": "lojalność wobec przyjaciela",
+     "waznosc": 0.8,
+     "cytat": "Pan Henryk Szlangbaum był moim kolegą wówczas, kiedy działo mi się bardzo źle",
+     "wyjasnienie": "Wokulski przypomina, że Szlangbaum był mu wierny w trudnych czasach."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 407,
+   "do_akapitu": 415,
+   "tytul": "Podejrzenia wobec Mraczewskiego",
+   "streszczenie": "Ignacy podejrzewa, że Mraczewski, zwolniony za wymyślanie socjalistom, wprowadza do sklepu podejrzanych ludzi z Moskwy. Wokulski zbywa jego obawy, co utwierdza narratora w przekonaniu, że Stach zna nihilistów.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: Ignacy zaczyna podejrzewać Mraczewskiego o kontakty z nihilistami",
+   "konflikt": 0.6,
+   "waznosc": 0.6,
+   "nastroj": -0.3,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": -0.3,
+     "emocje": "podejrzliwy i zaniepokojony",
+     "cytat": "Z czego wnoszę, że Stach musi być grubo zaawansowany w stosunkach z nihilistami",
+     "wyjasnienie": "Narrator, który śledzi podejrzanych ludzi w sklepie i wyciąga z tego wnioski."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.6,
+     "nastroj": 0.0,
+     "emocje": "tajemniczy i lekceważący",
+     "cytat": "",
+     "wyjasnienie": "Właściciel, który lekceważy obawy Ignacego o podejrzanych gości."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski lekceważy niepokój Ignacego, co potęguje tajemnicę wokół jego kontaktów.",
+   "motywy": [
+    {
+     "nazwa": "nihilizm i socjalizm",
+     "waznosc": 0.6,
+     "cytat": "Z czego wnoszę, że Stach musi być grubo zaawansowany w stosunkach z nihilistami",
+     "wyjasnienie": "Podejrzenia o związki z ruchami rewolucyjnymi budzą niepokój Ignacego."
+    },
+    {
+     "nazwa": "podejrzliwość",
+     "waznosc": 0.5,
+     "cytat": "Udawałem, że wierzę wszystkiemu, co mówią",
+     "wyjasnienie": "Ignacy udaje naiwność, by zdobyć informacje o podejrzanych gościach."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 416,
+   "do_akapitu": 422,
+   "tytul": "Herbata z Mraczewskim i plany swatania",
+   "streszczenie": "Po herbacie w mieszkaniu narratora Mraczewski okazuje się gorszym socjalistą niż Klejn i głosi wspólność żon. Ignacy zaczyna snuć plany małżeństwa Wokulskiego z wdową z córeczką.",
+   "miejsce": "mieszkanie narratora",
+   "powod_podzialu": "zmienia się miejsce: Ignacy zaprasza Klejna i Mraczewskiego na herbatę do swojego mieszkania",
+   "konflikt": 0.4,
+   "waznosc": 0.5,
+   "nastroj": 0.0,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.0,
+     "emocje": "zdumiony i zamyślony",
+     "cytat": "Ze zdumienia przez cały wieczór nie mogłem ust otworzyć",
+     "wyjasnienie": "Gospodarz, który słucha wywodów Mraczewskiego i snuje plany małżeńskie."
+    },
+    {
+     "nazwa": "Mraczewski",
+     "waznosc": 0.6,
+     "nastroj": 0.4,
+     "emocje": "pewny siebie i rozgadany",
+     "cytat": "Młodzieniec ten dowodził mi przytaczając nazwiska ludzi, podobno bardzo mądrych",
+     "wyjasnienie": "Były pracownik, który głosi socjalistyczne poglądy i wspólność dóbr."
+    },
+    {
+     "nazwa": "Klejn",
+     "waznosc": 0.3,
+     "nastroj": 0.3,
+     "emocje": "cichy i zadowolony",
+     "cytat": "tylko Klejn cieszył się po cichu",
+     "wyjasnienie": "Subiekt, który przyjmuje socjalistyczne poglądy z cichą satysfakcją."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Mraczewski wygłasza najbardziej radykalne poglądy, które pobudzają refleksje Ignacego.",
+   "motywy": [
+    {
+     "nazwa": "socjalizm i wspólność",
+     "waznosc": 0.7,
+     "cytat": "Po co oni jednak koniecznie chcą robić rewolucję, kiedy i bez niej ludzie miewali wspólne żony",
+     "wyjasnienie": "Socjalistyczne hasła o wspólności dóbr budzą u Ignacego ambiwalentne uczucia."
+    },
+    {
+     "nazwa": "małżeństwo i kobiety",
+     "waznosc": 0.5,
+     "cytat": "Nawiasowo powiem, że serdecznie chcę, ażeby się Stach ożenił",
+     "wyjasnienie": "Ignacy widzi małżeństwo Wokulskiego jako sposób na uporządkowanie jego życia."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 423,
+   "do_akapitu": 430,
+   "tytul": "Zaloty Mraczewskiego do wdowy",
+   "streszczenie": "Mraczewski wraca z Moskwy i w sklepie chwali się, że wdowa, którą Ignacy upatrzył dla Wokulskiego, za nim szaleje. Ignacy uważa jego zachowanie za bezwstydne.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: Mraczewski opowiada o swoich zalotach do wdowy w sklepie",
+   "konflikt": 0.6,
+   "waznosc": 0.5,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": -0.5,
+     "emocje": "oburzony i zniesmaczony",
+     "cytat": "Bo ja, gdybym miał szczęście zwrócić na siebie uwagę jakiej damy, nie śmiałbym nawet myśleć o tym",
+     "wyjasnienie": "Narrator oburza się na zachowanie Mraczewskiego wobec wdowy."
+    },
+    {
+     "nazwa": "Mraczewski",
+     "waznosc": 0.7,
+     "nastroj": 0.3,
+     "emocje": "bezwstydny i rozbawiony",
+     "cytat": "Ale na nic pański apetyt, bo ona szaleje za mną",
+     "wyjasnienie": "Młodzieniec, który chwali się zdobyciem wdowy i bezczelnie komentuje jej urodę."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Mraczewski psuje plany Ignacego zalotami do wdowy, co wywołuje gniew narratora.",
+   "motywy": [
+    {
+     "nazwa": "miłość i kobiety",
+     "waznosc": 0.5,
+     "cytat": "Największą cnotą mężczyzny, panie Rzecki, jest dyskrecja",
+     "wyjasnienie": "Rozmowa o kobietach ujawnia postawę Mraczewskiego wobec miłości."
+    },
+    {
+     "nazwa": "wspólność żon i moralność",
+     "waznosc": 0.4,
+     "cytat": "Niechże się więc pierwszy ożeni, to drugi zaraz mu zaprowadzi wspólność",
+     "wyjasnienie": "Ignacy łączy poglądy Mraczewskiego na wspólność z jego zachowaniem wobec kobiet."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 431,
+   "do_akapitu": 447,
+   "tytul": "Poświęcenie magazynu i reporter",
+   "streszczenie": "Wokulski urządza uroczyste poświęcenie magazynu, a reporter zbiera materiały do gazety. Ignacy kontrastuje dawne obyczaje kupieckie z dzisiejszą ostentacją i uważa reportera za obdartusa.",
+   "miejsce": "magazyn Wokulskiego",
+   "powod_podzialu": "zmienia się wątek: Wokulski zapowiada poświęcenie magazynu, a w magazynie pojawia się reporter",
+   "konflikt": 0.4,
+   "waznosc": 0.5,
+   "nastroj": -0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.6,
+     "nastroj": -0.1,
+     "emocje": "ironiczny i zdumiony",
+     "cytat": "Za moich młodych lat kupcy także poświęcali sklepy troszcząc się o to, ażeby ceremonii dopełnił ksiądz sędziwy",
+     "wyjasnienie": "Narrator porównuje dawne zwyczaje z nowoczesnym rozmachem Wokulskiego."
+    },
+    {
+     "nazwa": "Lisiecki",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "ciekawski i dowcipny",
+     "cytat": "",
+     "wyjasnienie": "Subiekt, który informuje Ignacego o reporterze i jego znaczeniu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Ignacy ocenia rozmach Wokulskiego, co wyznacza jego pogląd na nowe obyczaje kupieckie.",
+   "motywy": [
+    {
+     "nazwa": "ceremonia i reklama",
+     "waznosc": 0.6,
+     "cytat": "Najlepszą reklamą dla sklepu byłoby, gdyby się tak kto w nim powiesił",
+     "wyjasnienie": "Reporter zbiera materiały do gazety, a sklep traktuje ceremonię jako reklamę."
+    },
+    {
+     "nazwa": "pozory i obyczaj",
+     "waznosc": 0.5,
+     "cytat": "Obiad bowiem stanowił główną wagę uroczystości",
+     "wyjasnienie": "Dawne obrzędy ustępują miejsca obiadom i ostentacji."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 448,
+   "do_akapitu": 467,
+   "tytul": "Uczta w Hotelu Europejskim",
+   "streszczenie": "W Hotelu Europejskim odbywa się huczna uczta z kupcami, hrabiami i szlachtą. Ignacy słucha przemówień, a potem Mraczewski tłumaczy, że cała ta zabawa jest dla panny Łęckiej.",
+   "miejsce": "Hotel Europejski",
+   "powod_podzialu": "zmienia się miejsce: uroczystość przenosi się do Hotelu Europejskiego",
+   "konflikt": 0.5,
+   "waznosc": 0.8,
+   "nastroj": 0.2,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.7,
+     "nastroj": 0.4,
+     "emocje": "wzruszony i dumny",
+     "cytat": "Pobiegłem do Wokulskiego i ściskając go szepnąłem",
+     "wyjasnienie": "Narrator, który z dumą obserwuje sukces Wokulskiego."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.9,
+     "nastroj": -0.2,
+     "emocje": "obojętny i zamyślony",
+     "cytat": "Zauważyłem, że wiwaty nic go nie obchodzą",
+     "wyjasnienie": "Gospodarz uczty, który nie cieszy się z hołdów i myśli o czymś innym."
+    },
+    {
+     "nazwa": "Mraczewski",
+     "waznosc": 0.5,
+     "nastroj": 0.2,
+     "emocje": "pijany i zadowolony",
+     "cytat": "To tak dla panny Łęckiej",
+     "wyjasnienie": "Młodzieniec, który zdradza, że uczta została wyprawiona dla panny Łęckiej."
+    },
+    {
+     "nazwa": "Szuman",
+     "waznosc": 0.3,
+     "nastroj": 0.0,
+     "emocje": "trzeźwy i przenikliwy",
+     "cytat": "",
+     "wyjasnienie": "Lekarz i przyjaciel Wokulskiego, który odprowadza pijanych gości i zna jego tajemnice."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski wyprawia ucztę, a Mraczewski zdradza, że jej prawdziwym celem jest panna Łęcka.",
+   "motywy": [
+    {
+     "nazwa": "pozory i ostentacja",
+     "waznosc": 0.6,
+     "cytat": "Kosztowała nas ta zabawa przeszło trzy tysiące rubli, ale widok tylu jedzących osób był zaiste okazały",
+     "wyjasnienie": "Wystawna uczta ma pokazać pozycję Wokulskiego wobec arystokracji."
+    },
+    {
+     "nazwa": "miłość do panny Łęckiej",
+     "waznosc": 0.8,
+     "cytat": "To tak dla panny Łęckiej",
+     "wyjasnienie": "Cały wystawny wysiłek Wokulskiego ma jeden cel: zdobycie uczuć panny Łęckiej."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 468,
+   "do_akapitu": 482,
+   "tytul": "Szuman przepowiada tragedię",
+   "streszczenie": "Ignacy zaprasza doktora Szumana na herbatę i pyta go o Wokulskiego. Szuman przewiduje, że Stach albo naginie wszystko do siebie, albo rozbije się o przeszkodę, i zapowiada tragedię.",
+   "miejsce": "mieszkanie narratora",
+   "powod_podzialu": "zmienia się miejsce: Ignacy zabiera Szumana do swojego mieszkania na herbatę",
+   "konflikt": 0.5,
+   "waznosc": 0.8,
+   "nastroj": -0.5,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": -0.5,
+     "emocje": "zaniepokojony i zmartwiony",
+     "cytat": "Widzę, że od roku rzuca się na jakieś po prostu awantury",
+     "wyjasnienie": "Narrator, który boi się o Wokulskiego i szuka u Szumana odpowiedzi."
+    },
+    {
+     "nazwa": "Szuman",
+     "waznosc": 0.7,
+     "nastroj": -0.1,
+     "emocje": "chłodny i rzeczowy",
+     "cytat": "Był to zawsze człowiek czynu, który, co mu przyszło do głowy czy do serca, wykonywał natychmiast",
+     "wyjasnienie": "Lekarz i znawca charakterów, który przewiduje tragiczny koniec Wokulskiego."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Szuman zapowiada tragedię Wokulskiego, co kończy rozdział ponurym akcentem.",
+   "motywy": [
+    {
+     "nazwa": "charakter i przeznaczenie",
+     "waznosc": 0.7,
+     "cytat": "Tacy ludzie jak on albo wszystko naginają do siebie, albo trafiwszy na wielką przeszkodę rozbijają sobie łeb o nią",
+     "wyjasnienie": "Szuman widzi w charakterze Wokulskiego przyczynę jego upadku."
+    },
+    {
+     "nazwa": "tragedia",
+     "waznosc": 0.8,
+     "cytat": "Więc możemy zobaczyć tragedię — zakończył Szuman",
+     "wyjasnienie": "Zapowiedź tragedii zamyka rozdział i zapowiada dalszy bieg powieści."
+    }
+   ]
+  }
+ ]
+}

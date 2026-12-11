@@ -1,0 +1,840 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 9,
+      "tytul": "Ucieczka pogrążona w apatii",
+      "streszczenie": "Wokulski jedzie koleją z Warszawy przez Niemcy do Francji, pogrążony w dziwnym letargu i obojętności na wszystko. Za oknem zmienia się krajobraz i język współpasażerów, a on łudzi się, że stan zobojętnienia minie w Paryżu.",
+      "miejsce": "wagon kolejowy",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "apatyczny, odrętwiały i zrezygnowany",
+          "cytat": "Poruszał się swobodnie, był trzeźwy, myślał jasno i szybko, tylko nic go nie obchodziło; ani kto z nim jedzie, ani którędy jedzie, ani dokąd jedzie.",
+          "wyjasnienie": "Ucieka z Warszawy po zawodzie miłosnym i w podróży przeżywa całkowite zobojętnienie."
+        },
+        {
+          "nazwa": "współpasażerowie",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "hałaśliwi i swobodni",
+          "cytat": "Zmiana pociągów, do wagonu wchodzi dwu Francuzów i jedna Francuzka i robią taki hałas, jakby ich było z dziesięcioro.",
+          "wyjasnienie": "Zmieniający się podróżni wyznaczają etapy drogi i kontrastują swoją żywością z odrętwieniem Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena jest zapisem stanu psychicznego Wokulskiego uciekającego przed własnym cierpieniem.",
+      "motywy": [
+        {
+          "nazwa": "apatia i rozpacz",
+          "waznosc": 0.9,
+          "cytat": "później nieco ożywiła go gwałtowna burza za Grodziskiem; miał nawet pragnienie, ażeby go piorun zabił.",
+          "wyjasnienie": "Obojętność bohatera graniczy z pragnieniem śmierci."
+        },
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.5,
+          "cytat": "Znikły drewniane chaty kryte słomą i coraz częściej zaczęły się pojawiać piętrowe domki kryte dachówką, otoczone ogródkami.",
+          "wyjasnienie": "Krajobraz za oknem pokazuje rosnący dostatek i porządek w miarę oddalania się od kraju."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 10,
+      "do_akapitu": 17,
+      "tytul": "Powitanie przez dawnego przyjaciela",
+      "streszczenie": "Na paryskim dworcu Wokulskiego wita serdecznie Suzin, przyjaciel z Irkucka. Kupiec cieszy się z jego przyjazdu i zapowiada mu zarobek pięćdziesięciu tysięcy rubli.",
+      "miejsce": "dworzec kolejowy w Paryżu",
+      "powod_podzialu": "Pociąg zatrzymuje się na dworcu w Paryżu i akcja przenosi się z wagonu na peron.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.8,
+          "nastroj": 0.7,
+          "emocje": "wylewny, radosny i rubaszny",
+          "cytat": "Takeś zhardział pomiędzy waszą parszywą szlachtą, że o mnie już nie dbasz. Ale dla ciebie samego szkoda pieniędzy",
+          "wyjasnienie": "Rosyjski kupiec wita przyjaciela z entuzjazmem i od razu wciąga go w swoje interesy."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zagubiony i bierny",
+          "cytat": "Wokulskiego napada od razu trzech Francuzów ofiarujących mu usługi. Nagle ktoś chwyta go za ramię.",
+          "wyjasnienie": "Odrętwiały bohater daje się prowadzić przyjacielowi, ledwie reagując na powitanie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Suzin prowadzi scenę i nadaje paryskiemu pobytowi Wokulskiego cel w postaci wspólnych interesów.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń i wdzięczność",
+          "waznosc": 0.6,
+          "cytat": "Twoje szczęście, żeś przyjechał — mówi Suzin całując go jeszcze raz.",
+          "wyjasnienie": "Serdeczność Suzina kontrastuje z chłodem, jakiego Wokulski doznał w Warszawie."
+        },
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.5,
+          "cytat": "Straciłbyś z pięćdziesiąt tysięcy rubli",
+          "wyjasnienie": "Od pierwszych słów przyjaźń splata się z obietnicą wielkiego zarobku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 18,
+      "do_akapitu": 20,
+      "tytul": "Paryż oglądany obojętnym okiem",
+      "streszczenie": "Suzin wiezie Wokulskiego powozem przez paryskie ulice, z zachwytem pokazując mu miasto. Wokulski widzi ogrom ruchu i wspaniałość bulwarów, ale nic go nie wzrusza.",
+      "miejsce": "powóz Suzina na ulicach Paryża",
+      "powod_podzialu": "Bohaterowie opuszczają dworzec i jadą powozem przez miasto.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.6,
+          "nastroj": 0.7,
+          "emocje": "zachwycony i gadatliwy",
+          "cytat": "Patrzaj — mówi Suzin — to ulica Lafayette, a ot bulwar Magenta. Jedziem wciąż Lafayettem aż do hotelu przy Operze.",
+          "wyjasnienie": "Pełni rolę przewodnika, który z dumą pokazuje przyjacielowi Paryż."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "obojętny i nieobecny",
+          "cytat": "Widzi, że jest w samym środku Paryża, lecz nie doznaje ani wzruszenia, ani ciekawości. Nic go nie obchodzi.",
+          "wyjasnienie": "Patrzy na wymarzone miasto, lecz apatia nie pozwala mu go przeżyć."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje przede wszystkim, że nawet spełnienie marzenia o Paryżu nie budzi Wokulskiego z odrętwienia.",
+      "motywy": [
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.6,
+          "cytat": "Ruch jest tak wielki, jak gdyby co najmniej połowa Warszawy biegła na zobaczenie jakiegoś wypadku; ulica jest tak gładka jak posadzka.",
+          "wyjasnienie": "Paryż od pierwszego wejrzenia przerasta Warszawę skalą i porządkiem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 21,
+      "do_akapitu": 42,
+      "tytul": "Tajemniczy kontrakt Suzina",
+      "streszczenie": "W swoim apartamencie w Grand Hotelu Suzin wyjaśnia, że potrzebuje Wokulskiego jako tłumacza i powiernika w sekretnych interesach, być może zakupie statków. Obiecuje mu dziesięć procent od swojego zysku pod warunkiem, że nie będzie pytał, dla kogo i przeciw komu.",
+      "miejsce": "apartament Suzina w Grand Hotelu",
+      "powod_podzialu": "Powóz wjeżdża do Grand Hotelu, a bohaterowie windą przenoszą się do saloniku Suzina.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "rubaszny, wdzięczny i przebiegły",
+          "cytat": "Ja zarobię dziesięć procent, tobie dam dziesięć procent od mego zarobku i sprawa skończona. A na co to, dla kogo i przeciw komu — nie pytaj.",
+          "wyjasnienie": "Proponuje Wokulskiemu udział w tajnych transakcjach, spłacając dług wdzięczności z czasów Irkucka."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.2,
+          "emocje": "nieufny, zmęczony i powściągliwy",
+          "cytat": "Powiedz mi — po raz pierwszy odezwał się Wokulski — za cóż to ja mam dostać pięćdziesiąt tysięcy?",
+          "wyjasnienie": "Dopytuje o źródło zarobku, zachowując uczciwość nawet w stanie zobojętnienia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Suzin określa warunki interesu, który będzie zajmował Wokulskiego przez cały pobyt w Paryżu.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.8,
+          "cytat": "Może być, kupię trochę galanteryj paryskich, a może być, kilkanaście statków kupieckich.",
+          "wyjasnienie": "Wielki, tajemniczy interes ma przynieść Wokulskiemu kolejny majątek."
+        },
+        {
+          "nazwa": "przyjaźń i wdzięczność",
+          "waznosc": 0.6,
+          "cytat": "Żeby nie ty, ja nie byłbym ten Suzin co dziś.",
+          "wyjasnienie": "Suzin spłaca dawny dług wdzięczności za naukę w Irkucku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 43,
+      "do_akapitu": 62,
+      "tytul": "Sobowtór w lustrze",
+      "streszczenie": "W swoim pokoju Wokulski próbuje zasnąć i odpędzić natrętną myśl, przed którą uciekł z Warszawy, ale wydaje mu się, że widmo szuka go po korytarzach. Gdy dostrzega w lustrzanej szafie własne odbicie, przerażony sobowtórem przebiera się i ucieka z pokoju.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Bohaterowie opuszczają numer Suzina i przechodzą do pokoju Wokulskiego.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "przerażony, osaczony i niespokojny",
+          "cytat": "Wokulski czuł, że musi uciec z tego pokoju. Widmo, przed którym wyjechał z Warszawy, było już tu i stało za progiem.",
+          "wyjasnienie": "Samotny w pokoju nie może uciec przed obsesyjnym wspomnieniem i własnym odbiciem."
+        },
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.1,
+          "nastroj": 0.3,
+          "emocje": "troskliwy i dyskretny",
+          "cytat": "Wokulski rzucił się na łóżko, Suzin wyszedł na palcach i zamknął drzwi.",
+          "wyjasnienie": "Odprowadza przyjaciela do pokoju i zostawia go samego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena rozgrywa się w psychice Wokulskiego, który po raz pierwszy staje twarzą w twarz z samym sobą.",
+      "motywy": [
+        {
+          "nazwa": "ucieczka przed wspomnieniem",
+          "waznosc": 0.9,
+          "cytat": "Może nie tyle zasnąć, ile odpędzić od siebie jakąś myśl natrętną, przed którą uciekł z Warszawy.",
+          "wyjasnienie": "Podróż nie uwolniła bohatera od myśli o Izabeli, która ściga go jak widmo."
+        },
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.7,
+          "cytat": "Było to jedno z najsilniejszych wstrząśnień, jakich doznał w życiu, sprawdziwszy własnymi oczyma, że tu, gdzie uważał się za zupełnie samotnego, towarzyszy mu nieodstępny świadek",
+          "wyjasnienie": "Lustrzane odbicie uświadamia Wokulskiemu, że nie ucieknie przed sobą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 63,
+      "do_akapitu": 103,
+      "tytul": "Kropla w paryskim oceanie",
+      "streszczenie": "Wokulski błądzi po bulwarach, oszołomiony ruchem, gmachem Opery i wystawami sklepów, przy których jego warszawski sklep wydaje się nędzny. Dwukrotnie wydaje mu się, że widzi Izabelę, w kawiarni zdejmuje wzrokiem drwiącego eleganta, a w końcu traci orientację i wpada w paniczny strach.",
+      "miejsce": "bulwary Paryża",
+      "powod_podzialu": "Wokulski wybiega z hotelu na ulicę i zaczyna samotną wędrówkę po mieście.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "oszołomiony, onieśmielony i rozbity",
+          "cytat": "Czuje, że on, Wokulski, który tyle hałasu robił w Warszawie, tutaj jest onieśmielony jak dziecko",
+          "wyjasnienie": "Odkrywa Paryż, który przytłacza go i zarazem przynosi ulgę, lecz wszędzie ściga go obraz Izabeli."
+        },
+        {
+          "nazwa": "elegant z monoklem",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "impertynencki, potem speszony",
+          "cytat": "Elegantowi monokl spadł na kamizelkę i opuściła go ochota do półuśmieszków.",
+          "wyjasnienie": "Drwiący paryski frant zostaje zgaszony samym spojrzeniem Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedynym bohaterem tej wędrówki, a scena pokazuje zderzenie jego wnętrza z ogromem Paryża.",
+      "motywy": [
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.8,
+          "cytat": "Najlichszy z nich lepiej wygląda aniżeli jego, który jest najpiękniejszym w Warszawie.",
+          "wyjasnienie": "Bogactwo Paryża ukazuje skromność i prowincjonalność warszawskich osiągnięć bohatera."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Naprzód, ona została w Warszawie, a po wtóre — spotykam już drugą taką",
+          "wyjasnienie": "Złudzenia wzrokowe pokazują, że obraz Izabeli nie opuszcza Wokulskiego nawet w obcym mieście."
+        },
+        {
+          "nazwa": "samotność w tłumie",
+          "waznosc": 0.5,
+          "cytat": "Po jednogodzinnym pobycie na ulicy stał się zwyczajną kroplą paryskiego oceanu.",
+          "wyjasnienie": "Anonimowość wielkiego miasta jest dla bohatera zarazem ulgą i samotnością."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 104,
+      "do_akapitu": 119,
+      "tytul": "Rozmowa z gadatliwym dorożkarzem",
+      "streszczenie": "Zagubiony Wokulski wsiada do dorożki i każe jechać do Grand Hotelu. Wesoły dorożkarz zagaduje go, wypytuje o pochodzenie, wyraża niechęć do Prusaków i sympatię do Polaków.",
+      "miejsce": "dorożka na ulicach Paryża",
+      "powod_podzialu": "Wokulski wsiada do dorożki, która wiezie go z powrotem do hotelu.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "dorożkarz",
+          "waznosc": 0.7,
+          "nastroj": 0.7,
+          "emocje": "jowialny, gadatliwy i życzliwy",
+          "cytat": "Jedno z dwojga, obywatelu: albo dopiero dziś przyjechaliście, albo jesteście po dobrym śniadaniu?",
+          "wyjasnienie": "Ucieleśnia pogodny, swobodny charakter paryskiego ludu i rozładowuje panikę bohatera."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "zmęczony i uspokojony",
+          "cytat": "Dziś przyjechałem — odpowiada Wokulski, uspokojony widokiem jego pełnej, czerwonej twarzy bez zarostu.",
+          "wyjasnienie": "Krótko odpowiada na pytania i odzyskuje spokój dzięki prostej życzliwości dorożkarza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Dorożkarz prowadzi rozmowę i swoim humorem wyprowadza Wokulskiego z panicznego strachu.",
+      "motywy": [
+        {
+          "nazwa": "narodowość i polityka",
+          "waznosc": 0.5,
+          "cytat": "Nie mam wprawdzie pretensji do Prusaków, choć zabrali nam Alzację i spory kawał Lotaryngii, ale zawsze nie lubię mieć Niemca za kołnierzem.",
+          "wyjasnienie": "Rana po wojnie francusko-pruskiej zbliża Francuza do przybysza z Polski."
+        },
+        {
+          "nazwa": "cudzoziemiec w obcym mieście",
+          "waznosc": 0.4,
+          "cytat": "Bardzo podobał mi się ten cudzoziemiec i myślę, że tylko tacy powinni pokazywać się na naszej wystawie.",
+          "wyjasnienie": "Wokulski jest w Paryżu obcym, którego miasto ocenia i przyjmuje z ciekawością."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 120,
+      "do_akapitu": 137,
+      "tytul": "Hotel pełen naciągaczy",
+      "streszczenie": "W pokoju służący Miler wręcza Wokulskiemu bilet Suzina i stos listów, ostrzegając przed tajemniczą baronową. Wśród listów są reklamy, prośby i propozycje, a Wokulski po obfitym śniadaniu każe się prowadzić do sali przyjęć.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Wokulski wraca do hotelu i wbiega na trzecie piętro do swojego numeru.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Miler",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "figlarny, usłużny i interesowny",
+          "cytat": "Naprawdę jednak jestem Alzatczyk i na honor, zamiast brać od pana, jeszcze płaciłbym dziesięć franków dziennie, byleśmy raz skończyli z Prusakami.",
+          "wyjasnienie": "Hotelowy służący wprowadza Wokulskiego w świat interesantów i sam szuka na nim zarobku."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "zdziwiony i ożywiony",
+          "cytat": "Jadł z wilczym apetytem, pił nie gorzej, wreszcie kazał Milerowi zaprowadzić się do owej sali przyjęć.",
+          "wyjasnienie": "Przegląda korespondencję i z rosnącym zdziwieniem odkrywa, jak Paryż poluje na bogatych przybyszów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To Wokulski jest celem wszystkich listów i zabiegów, a scena przygotowuje jego spotkania z interesantami.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.7,
+          "cytat": "Po większej części były to reklamy kupców, fryzjerów, dentystów, prośby o wsparcie, propozycje wyjawienia jakichś tajemnic, jedna odezwa od Armii Zbawienia.",
+          "wyjasnienie": "Bogaty cudzoziemiec staje się od razu celem paryskiego targowiska usług i próśb."
+        },
+        {
+          "nazwa": "intryga i podejrzliwość",
+          "waznosc": 0.4,
+          "cytat": "Nade wszystko niech panowie strzegą się tej baronowej",
+          "wyjasnienie": "Ostrzeżenie przed baronową zapowiada podejrzane próby wyłudzenia pieniędzy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 138,
+      "do_akapitu": 221,
+      "tytul": "Defilada paryskich interesantów",
+      "streszczenie": "W luksusowym salonie przyjęć Wokulski przyjmuje kolejno przewodnika-pułkownika, wynalazcę karabinu Escabeau, wynalazcę systemu do rulety, handlarza orderami i fałszywą baronową, która próbuje sprzedać mu tajemnicę za dwadzieścia tysięcy franków. Na koniec marszałek dworu Jumart wykłada mu cyniczną filozofię świata jako teatru i podziału ludzi według źródeł dochodów.",
+      "miejsce": "salon przyjęć na pierwszym piętrze Grand Hotelu",
+      "powod_podzialu": "Wokulski zjeżdża windą na pierwsze piętro i Jumart wprowadza go do salonu przyjęć.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "zdziwiony, nieufny i znużony",
+          "cytat": "Wiedziałem, że Paryż jest dziwny, ale żeby był aż tak dziwny",
+          "wyjasnienie": "Odprawia kolejnych naciągaczy i z narastającym zdumieniem poznaje paryski świat interesów."
+        },
+        {
+          "nazwa": "Jumart",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "ironiczny, wyrafinowany i chłodny",
+          "cytat": "Świat podobny jest do amatorskiego teatru więc nieprzyzwoicie jest pchać się w nim do ról pierwszych, a odrzucać podrzędne.",
+          "wyjasnienie": "Wykształcony kosmopolita w roli marszałka dworu objaśnia Wokulskiemu reguły świata opartego na pieniądzu."
+        },
+        {
+          "nazwa": "baronowa",
+          "waznosc": 0.6,
+          "nastroj": -0.4,
+          "emocje": "wzburzona, dumna i zdesperowana",
+          "cytat": "Tym lepiej — rzekła — będę śmielszą. Nie jestem baronowa",
+          "wyjasnienie": "Piękna awanturnica próbuje sprzedać Wokulskiemu tajemnicę i odsłania zaplecze paryskiego szpiegostwa."
+        },
+        {
+          "nazwa": "Hannibal Escabeau",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "pewny siebie, potem zmieszany",
+          "cytat": "Karabin Escabeau daje siedemnaście strzałów na minutę; ten zaś, który będę miał honor zaprezentować panu, wyrzuca trzydzieści kul",
+          "wyjasnienie": "Wynalazca broni bierze Wokulskiego za pośrednika w zakupach wojskowych, co zdradza charakter interesów Suzina."
+        },
+        {
+          "nazwa": "pułkownik",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "uprzejmy i natarczywy",
+          "cytat": "Paryż, miasto wspaniałe pod każdym względem: czy chodzi o zabawę, czy o naukę; ale potrzebuje wytrawnego przewodnika.",
+          "wyjasnienie": "Pierwszy interesant oferuje swoje usługi przewodnika po Paryżu."
+        },
+        {
+          "nazwa": "wynalazca systemu do rulety",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "nerwowy i zdesperowany",
+          "cytat": "Niechże mi pan przynajmniej pożyczy sto franków na oficjalne próby",
+          "wyjasnienie": "Maniak hazardu próbuje wyłudzić od Wokulskiego pieniądze na swój system."
+        },
+        {
+          "nazwa": "handlarz tytułów i orderów",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "pewny siebie i urażony",
+          "cytat": "proponował Wokulskiemu: dyplom doktora filozofii, order lub tytuł, i wydawał się bardzo zdziwionym, gdy propozycji nie przyjęto",
+          "wyjasnienie": "Pokazuje, że w Paryżu na sprzedaż są nawet zaszczyty i godności."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest osią sceny, bo to przed nim przesuwają się wszyscy interesanci, a jego reakcje pokazują zderzenie z paryskim światem.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.8,
+          "cytat": "Numer pierwszy mają ci, o których wiem: skąd biorą pieniądze i na co je wydają.",
+          "wyjasnienie": "Jumart mierzy wartość ludzi jawnością ich dochodów i wydatków."
+        },
+        {
+          "nazwa": "pozory i maski społeczne",
+          "waznosc": 0.7,
+          "cytat": "Przedstawienie skończone, kostiumy idą do składu, aktorzy stają się równi sobie.",
+          "wyjasnienie": "Interesanci i sam Jumart grają role, a świat okazuje się teatrem pozorów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 222,
+      "do_akapitu": 223,
+      "tytul": "Izabela w cieniu baronowej",
+      "streszczenie": "W okazałej sali jadalnej Grand Hotelu Wokulski wpatruje się w złocony żyrandol i rozmyśla, czy Izabela, przywykła do zbytku, nie skończy kiedyś jak baronowa. Przeklina sferę, która wychowuje takie kobiety.",
+      "miejsce": "sala jadalna Grand Hotelu",
+      "powod_podzialu": "Wokulski każe zaprowadzić się do sali jadalnej hotelu.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "rozgoryczony i zazdrosny",
+          "cytat": "Przeklęta sfera, która hoduje takie piękne i takie kobiety",
+          "wyjasnienie": "Spotkanie z baronową każe mu spojrzeć na Izabelę jak na przyszłą awanturnicę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, a jego rozmyślania przenoszą paryskie doświadczenie na jego miłość.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Przecie i ta kobieta była młodą, i za nią mógł szaleć taki wariat jak ja, i ona nie pytała, skąd się biorą pieniądze",
+          "wyjasnienie": "Wokulski widzi w baronowej możliwą przyszłość ukochanej i własną śmieszność."
+        },
+        {
+          "nazwa": "arystokracja i jej zepsucie",
+          "waznosc": 0.6,
+          "cytat": "ona, przywykła do wydawania dziesiątków tysięcy rubli rocznie, kto wie, czy nie pójdzie też drogami baronowej?",
+          "wyjasnienie": "Rozrzutność arystokracji jawi się jako prosta droga do moralnego upadku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 224,
+      "do_akapitu": 247,
+      "tytul": "Samotny spacer wśród przepychu",
+      "streszczenie": "Wokulski wędruje od Magdaleny przez plac Zgody i Pola Elizejskie do Łuku Gwiazdy i z powrotem ulicą Rivoli. Na placu Zgody okrada go kieszonkowiec udający przewodnika, a wspaniałość miasta tylko pogłębia jego poczucie nędzy i samotności.",
+      "miejsce": "plac Zgody i Pola Elizejskie",
+      "powod_podzialu": "Wokulski wybiega z hotelu na ulicę i rusza w przeciwną stronę miasta.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "przygnębiony, samotny i zawstydzony",
+          "cytat": "Gdybym między tymi tłumami mógł zgubić samego siebie",
+          "wyjasnienie": "Szuka zapomnienia w wędrówce po mieście, ale wszędzie czuje swoją obcość i ból."
+        },
+        {
+          "nazwa": "kieszonkowiec w ciemnych okularach",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "przymilny i przebiegły",
+          "cytat": "To jest plac Zgody, to obelisk z Luxor (oryginalny, panie!), za nami ogród Tuileryjski, przed nami Pola Elizejskie, a tam, na końcu",
+          "wyjasnienie": "Udając uprzejmego przewodnika, kradnie Wokulskiemu srebrną papierośnicę."
+        },
+        {
+          "nazwa": "wojskowy w pelerynie",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "życzliwy i rozbawiony",
+          "cytat": "Niech pan będzie ostrożny ze znajomościami w Paryżu",
+          "wyjasnienie": "Płoszy złodzieja i ostrzega cudzoziemca przed paryskimi znajomościami."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wędrówka służy pokazaniu wewnętrznego stanu Wokulskiego, dla którego przepych miasta jest tłem cierpienia.",
+      "motywy": [
+        {
+          "nazwa": "samotność w tłumie",
+          "waznosc": 0.8,
+          "cytat": "zdawało mu się, że na tej drodze, kipiącej przepychem i weselem, on sam jest jak zdeptany robak, który wlecze za sobą wnętrzności.",
+          "wyjasnienie": "Radosny tłum Pól Elizejskich wzmaga poczucie upokorzenia bohatera."
+        },
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.6,
+          "cytat": "Z jakim trudem dźwigają się tamtejsze budowle nieduże, nietrwałe i płaskie, gdy tu siła ludzka, jakby dla rozrywki, wznosi olbrzymy",
+          "wyjasnienie": "Paryskie gmachy każą Wokulskiemu myśleć o ubóstwie i bezsile Warszawy."
+        },
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.4,
+          "cytat": "Jumart ma rację — szepnął. — Złodzieje są mniej niepewni od ludzi, którzy nie wiadomo skąd czerpią dochody",
+          "wyjasnienie": "Kradzież potwierdza cyniczną teorię Jumarta o ludziach i ich dochodach."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 248,
+      "do_akapitu": 253,
+      "tytul": "Praca przynosi chwilę spokoju",
+      "streszczenie": "Na sesji z fabrykantami okrętów i inżynierami Wokulski tłumaczy za Suzina i robi notatki, co wreszcie go uspokaja. W nocy studiuje plan Paryża i zasypia, śniąc o grobowcu, w którym nie dręczyłaby go już kropla żalu.",
+      "miejsce": "Grand Hotel",
+      "powod_podzialu": "Wokulski wraca fiakrem do hotelu, gdzie odbywa się wieczorna sesja z fabrykantami.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "skupiony, potem zmęczony i smutny",
+          "cytat": "Wokulski, który musiał wyręczać w rozmowie Suzina i robił dużo notatek, dopiero przy tej pracy uspokoił się zupełnie.",
+          "wyjasnienie": "Odnajduje spokój w pracy, ale w nocy wraca do niego ból."
+        },
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "zadowolony z interesów",
+          "cytat": "",
+          "wyjasnienie": "Prowadzi rozmowy z fabrykantami, a Wokulski mówi w jego imieniu."
+        },
+        {
+          "nazwa": "fabrykanci i inżynierowie",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "rzeczowi i biesiadni",
+          "cytat": "Sesja z fabrykantami okrętów i odnośnymi inżynierami przeciągnęła się do północy, przy udziale bardzo wielu butelek szampana.",
+          "wyjasnienie": "Partnerzy handlowi Suzina negocjują z nim przy szampanie budowę okrętów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa w tej scenie przejście od chwilowego spokoju w pracy do nocnej udręki.",
+      "motywy": [
+        {
+          "nazwa": "praca jako lekarstwo",
+          "waznosc": 0.6,
+          "cytat": "Rześko pobiegł do swojego numeru i zamiast dręczyć się lustrem, wziął do poduszki plan Paryża umieszczony w Przewodniku.",
+          "wyjasnienie": "Zajęcie i nauka chronią bohatera przed rozpamiętywaniem."
+        },
+        {
+          "nazwa": "apatia i rozpacz",
+          "waznosc": 0.7,
+          "cytat": "nie ta kropla żalu, która leży w nim czy obok niego, tak mała, że jej nie dojrzy ludzkie oko, a tak gorzka, że mogłaby cały świat zatruć",
+          "wyjasnienie": "Nawet w półśnie pragnącym ukojenia śmierci tkwi w nim gorycz zawiedzionej miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 254,
+      "do_akapitu": 261,
+      "tytul": "Zwiedzanie dla zagłuszenia wspomnień",
+      "streszczenie": "W kolejnych dniach Wokulski chaotycznie zwiedza Paryż według alfabetu przewodnika: wieże, katakumby, muzea, wystawę i teatry, czasem prowadzony przez Jumarta do miejsc nieznanych turystom. Nic go nie zajmuje, a ciągła wędrówka służy tylko zagłuszeniu pamięci.",
+      "miejsce": "zabytki i dzielnice Paryża",
+      "powod_podzialu": "Narrator przechodzi od pierwszego dnia do opisu wielodniowych wędrówek po całym Paryżu.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "rozbity, gorączkowy i pusty",
+          "cytat": "Przechodził zaś ich dziesiątki dziennie dlatego tylko, ażeby zagłuszyć wspomnienia.",
+          "wyjasnienie": "Bezładnie pochłania Paryż, uciekając przed bezczynnością i myślami o Izabeli."
+        },
+        {
+          "nazwa": "Jumart",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "obeznany i pomocny",
+          "cytat": "Niekiedy w wycieczkach towarzyszył mu Jumart i prowadził go do miejsc, o których nie wspominają przewodniki",
+          "wyjasnienie": "Pokazuje Wokulskiemu prawdziwe, pracowite życie Paryża."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena opisuje stan ducha Wokulskiego, którego chaos wewnętrzny odbija się w chaotycznym zwiedzaniu.",
+      "motywy": [
+        {
+          "nazwa": "ucieczka przed wspomnieniem",
+          "waznosc": 0.8,
+          "cytat": "Wszystkie te widoki tworzyły dokoła niego chaos, któremu odpowiadał chaos panujący we własnej duszy.",
+          "wyjasnienie": "Zwiedzanie nie jest poznawaniem, lecz sposobem na zagłuszenie bólu."
+        },
+        {
+          "nazwa": "apatia i rozpacz",
+          "waznosc": 0.7,
+          "cytat": "trafiał się wypadek, który przypominał mu, że on nie jest złudzeniem, ale rzeczywistym człowiekiem, chorym na raka w duszy.",
+          "wyjasnienie": "Pod powierzchnią ruchu trwa ciężka choroba duszy bohatera."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 262,
+      "do_akapitu": 265,
+      "tytul": "Teatralna kwestia rani zazdrością",
+      "streszczenie": "W teatrze Variétés Wokulski słyszy ze sceny zdanie o kochanku, który wybaczy wszystko poza drugim kochankiem, a sąsiad-Francuz dorzuca drwiący komentarz. Dotknięty do żywego, oblany zimnym potem ucieka z przedstawienia.",
+      "miejsce": "teatr Variétés",
+      "powod_podzialu": "Akcja przenosi się do teatru, do którego Wokulski poszedł, by odurzyć się błazeństwem.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "wstrząśnięty, zazdrosny i duszący się",
+          "cytat": "Wokulski uczuł brak powietrza, zdawało mu się, że ziemia rozstępuje się pod nim i sufit upada na niego.",
+          "wyjasnienie": "Przypadkowe słowa ze sceny trafiają w jego ranę i wywołują atak rozpaczy."
+        },
+        {
+          "nazwa": "Francuz w teatrze",
+          "waznosc": 0.2,
+          "nastroj": 0.6,
+          "emocje": "rozbawiony i cyniczny",
+          "cytat": "Niekiedy trzeba wybaczyć trzech albo czterech!",
+          "wyjasnienie": "Jego lekki, cyniczny żart kontrastuje z tragicznym przeżyciem bohatera."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak silnie Wokulski przeżywa zazdrość o Izabelę nawet w Paryżu.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.9,
+          "cytat": "Kochanek wszystko wybaczy kochance, wyjąwszy drugiego kochanka",
+          "wyjasnienie": "Teatralny frazes przypomina Wokulskiemu o rywalach i flirtach Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 266,
+      "do_akapitu": 273,
+      "tytul": "Koniak przeciw wspomnieniom",
+      "streszczenie": "W narożnej kawiarni Wokulski wypija karafkę koniaku i z oburzeniem wylicza kolejnych adoratorów Izabeli: Starskiego, Ochockiego i Rossiego. Odtąd każde wspomnienie Warszawy topi w koniaku, drzemiąc nad pustą karafką ku uciesze garsonów.",
+      "miejsce": "kawiarnia narożna w Paryżu",
+      "powod_podzialu": "Uciekając z teatru, Wokulski wpada do pierwszej narożnej kawiarni.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "oburzony, upokorzony i zrozpaczony",
+          "cytat": "Przecież chyba zasługuję na to — myślał — ażebym był pierwszym i ostatnim",
+          "wyjasnienie": "Szuka w alkoholu odwagi do myślenia o Izabeli i oburzenia na nią."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedynym bohaterem sceny, która pokazuje jego staczanie się w pijaństwo z powodu zazdrości.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.8,
+          "cytat": "Starski to jest ten drugi kochanek, Ochocki trzeci",
+          "wyjasnienie": "Zazdrość każe mu widzieć w każdym znajomym Izabeli jej kochanka."
+        },
+        {
+          "nazwa": "ucieczka przed wspomnieniem",
+          "waznosc": 0.7,
+          "cytat": "Odtąd, ile razy przypomniała mu się Warszawa albo ile razy spotkał kobietę mającą coś szczególnego w ruchach, w ubiorze czy fizjognomii, wpadał do kawiarni i wypijał karafkę koniaku.",
+          "wyjasnienie": "Alkohol staje się jego sposobem na tłumienie bólu."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Tylko wówczas śmiało przypominał sobie pannę Izabelę i dziwił się, że taki jak on człowiek mógł kochać taką jak ona kobietę.",
+          "wyjasnienie": "Pijany Wokulski próbuje zdystansować się od uczucia, które go niszczy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 274,
+      "do_akapitu": 294,
+      "tytul": "Odkrycie ładu w chaosie",
+      "streszczenie": "Oglądając Paryż z Panteonu i Trocadero oraz studiując plan miasta, Wokulski odkrywa jego oś krystalizacji, podział na dzielnice i prawidłowość losów paryskich rodów. Dochodzi do wniosku, że w społeczeństwie rządzi nieugięte prawo, a takie badania mogą go uleczyć z apatii.",
+      "miejsce": "punkty widokowe Paryża (Panteon i Trocadero)",
+      "powod_podzialu": "Wokulski wraca do wielodniowego zwiedzania i ogląda miasto z wysokości Panteonu i Trocadero.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "dociekliwy, zdumiony i ożywiony",
+          "cytat": "Jestem dziki człowiek — mówił sobie — więc wpadłem w obłęd, ale wydobędzie mnie z niego cywilizacja.",
+          "wyjasnienie": "Jako przyrodnik z ducha odnajduje w planie miasta porządek, który daje mu nadzieję na wyzdrowienie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedynym bohaterem sceny, w której jego naukowy umysł po raz pierwszy wygrywa z apatią.",
+      "motywy": [
+        {
+          "nazwa": "porządek i prawo w społeczeństwie",
+          "waznosc": 0.9,
+          "cytat": "Nie ma więc w społeczeństwie przypadku, ale nieugięte prawo, które jakby na ironię z ludzkiej pychy, tak wyraźnie objawia się w życiu najkapryśniejszego narodu, Francuzów!",
+          "wyjasnienie": "Pozorny chaos miasta okazuje się wyrazem praw podobnych do praw przyrody."
+        },
+        {
+          "nazwa": "nauka jako ocalenie",
+          "waznosc": 0.7,
+          "cytat": "przeczuwał, że jeżeli co mogłoby go uleczyć z apatii, to chyba tego rodzaju badania",
+          "wyjasnienie": "Poznanie naukowe jawi się bohaterowi jako lekarstwo na nieszczęśliwą miłość."
+        },
+        {
+          "nazwa": "ambicja i awans społeczny",
+          "waznosc": 0.4,
+          "cytat": "I tym sposobem ród spracowany i zbogacony około Bastylii, zużyty około Tuileries, dogorywał w pobliżu Notre–Dame.",
+          "wyjasnienie": "Topografia Paryża odzwierciedla cykl awansu i upadku rodów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 295,
+      "do_akapitu": 309,
+      "tytul": "Piosenka o pocałunku drażni",
+      "streszczenie": "Gdy Wokulski pije mazagran przed kawiarnią, uliczny tenor śpiewa przy harfie wiosenną piosenkę o pocałunku, a goście chórem powtarzają ostatnią zwrotkę. Wokulski z goryczą nazywa ich głupcami.",
+      "miejsce": "werenda kawiarni w Paryżu",
+      "powod_podzialu": "Akcja przenosi się przed kawiarnię, gdzie Wokulski siedzi przy mazagranie.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "zgorzkniały i pogardliwy",
+          "cytat": "Głupcy! — mruknął Wokulski. — Nie mają co powtarzać, tylko takie błazeństwa.",
+          "wyjasnienie": "Beztroska paryżan razi go, bo sam nie umie cieszyć się miłością."
+        },
+        {
+          "nazwa": "uliczny tenor",
+          "waznosc": 0.4,
+          "nastroj": 0.7,
+          "emocje": "pogodny i liryczny",
+          "cytat": "Et te ravir un doux baiser!",
+          "wyjasnienie": "Jego piosenka o wiośnie i pocałunku uosabia lekkość paryskiego życia."
+        },
+        {
+          "nazwa": "goście kawiarni",
+          "waznosc": 0.3,
+          "nastroj": 0.7,
+          "emocje": "weseli i beztroscy",
+          "cytat": "I natychmiast kilku gości powtórzyło ostatnią strofę:",
+          "wyjasnienie": "Chóralnie podejmują piosenkę, pokazując radość życia obcą Wokulskiemu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena służy ukazaniu reakcji Wokulskiego, którego gorycz zderza się z wesołością tłumu.",
+      "motywy": [
+        {
+          "nazwa": "radość życia a melancholia",
+          "waznosc": 0.7,
+          "cytat": "Au printemps, la feuille repousse",
+          "wyjasnienie": "Wiosenna piosenka paryżan kontrastuje z jesienią w duszy bohatera."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 310,
+      "do_akapitu": 343,
+      "tytul": "Rachunek zmarnowanego życia",
+      "streszczenie": "Wędrując wśród tłumu paryżan, Wokulski porównuje ich pracowite, szczęśliwe życie ze swoim i uznaje się za człowieka zmarnowanego przez otoczenie, które nie pozwoliło mu się rozwinąć. Rozważa warunki klimatyczne i społeczne kraju i po raz pierwszy postanawia sprzedać sklep i osiąść na stałe w Paryżu.",
+      "miejsce": "ulice Paryża",
+      "powod_podzialu": "Wokulski wstaje od stolika i rusza ulicami Paryża, przesuwając się wśród tłumu.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "samokrytyczny, zniechęcony i zdecydowany",
+          "cytat": "Sprzedam sklep — myślał — wycofam moje kapitały i osiądę w Paryżu. Nie będę zawadzał tym, którzy mnie nie chcą",
+          "wyjasnienie": "Dokonuje rachunku sumienia i dojrzewa do decyzji o porzuceniu kraju."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, w której rodzi się przełomowy zamiar pozostania w Paryżu.",
+      "motywy": [
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.9,
+          "cytat": "Jestem człowiek zmarnowany. Miałem ogromne zdolności i energię, lecz — nie zrobiłem nic dla cywilizacji.",
+          "wyjasnienie": "Wokulski widzi siebie jako ofiarę otoczenia, które marnuje wybitne jednostki."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Sądząc jej czyny, jest to panna na wydaniu, która szuka najlepszej partii; patrząc w jej oczy, jest to anielska dusza, której konwenanse ludzkie spętały skrzydła.",
+          "wyjasnienie": "Bohater wciąż waha się między trzeźwą oceną Izabeli a jej idealizacją."
+        },
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.7,
+          "cytat": "W tej strefie nie dojrzewają ani pewnego gatunku rośliny, ani pewnego gatunku ludzie",
+          "wyjasnienie": "Porównanie Paryża z Warszawą prowadzi do wniosku, że w kraju ludzie wybitni muszą ginąć."
+        }
+      ]
+    }
+  ]
+}

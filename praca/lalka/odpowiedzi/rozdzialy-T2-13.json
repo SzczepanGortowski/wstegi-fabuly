@@ -1,0 +1,196 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T2-13",
+      "streszczenie": "Do zgorzkniałej i despotycznej baronowej Krzeszowskiej wraca mąż, który dla ratowania nazwiska przerywa jej procesy, przeprasza panią Stawską i zmusza salony do rewizyt, a żona po cichu spłaca jego długi. Rzecki dowodzi baronowi, że kwit w sprawie kupna klaczy sfałszował Maruszewicz, lecz zakochany w Izabeli Wokulski darowuje fałszerzowi winę i drze weksle. Rozdział zamyka satyrycznie wątek Krzeszowskich i pokazuje, jak uczucie do Izabeli zmiękcza Wokulskiego, co towarzystwo odczyta jako słabość.",
+      "waznosc": 0.5,
+      "konflikt": 0.55,
+      "relacje": [
+        {
+          "postac_a": "baron Krzeszowski",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Baron ceremonialnie wraca do żony, by bronić nazwiska zszarganego jej procesami, i oboje wymieniają gorzkie wyrzuty o długi i grób córki, a pojednanie z rozsądku kończy się tym, że baronowa przyjmuje jego opiekę i po cichu spłaca jego długi."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Rzecki nieprzejednanie przedstawia baronowi rachunek i dokumenty dowodzące, że kwit sfałszował Maruszewicz, a zaskoczony baron uroczyście przeprasza i obiecuje oczyścić Wokulskiego w towarzystwie."
+        },
+        {
+          "postac_a": "Kacper",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Despotyczna baronowa zamęcza stróża poleceniami i każe mu pilnować, by nie wprowadził się żaden student, a umęczony Kacper słucha jej posłusznie, lecz w swojej komórce wyrzeka i zapowiada odejście ze służby."
+        },
+        {
+          "postac_a": "Leon",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Zuchwały lokaj poprzedza powrót barona i rozgaszcza się w jego imieniu, a po wizycie Rzeckiego przekornie spiera się z panem o honor kupców."
+        },
+        {
+          "postac_a": "Maruszewicz",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Wyrachowany Maruszewicz zręcznie pośredniczy przy powrocie barona do żony, lecz gdy wychodzi na jaw, że to on sfałszował kwit przy kupnie klaczy, baron domaga się u Wokulskiego jego uwięzienia."
+        },
+        {
+          "postac_a": "Kacper",
+          "postac_b": "Leon",
+          "opis": "Bezczelny Leon zjawia się z bagażami i zajmuje mieszkanie po studentach, a posłuszny stróż musi usłużnie przyjąć zuchwałego lokaja, który wprowadza się do domu jak pan."
+        },
+        {
+          "postac_a": "Kacper",
+          "postac_b": "Marianna",
+          "opis": "Stróż i zalękniona służąca dzielą los ofiar domowej tyranii baronowej, a przybycie barona i zalotnego Leona dodatkowo wytrąca oboje z codziennego porządku."
+        },
+        {
+          "postac_a": "Kacper",
+          "postac_b": "Maruszewicz",
+          "opis": "Maruszewicz, organizujący powrót barona, krząta się po domu jako zręczny pośrednik, a Kacper posłusznie wykonuje polecenia związane z przyjazdem pana, nie wchodząc z nim w bliższe stosunki."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-14",
+      "streszczenie": "Zaręczony Wokulski żyje w ekstazie i rozdaje pieniądze, a potem towarzyszy Łęckim w podróży do Krakowa, gdzie w salonce słyszy, jak Izabela flirtuje ze Starskim po angielsku, nazywa go nudnym i przyznaje, że zgubiła blaszkę od Geista. W Skierniewicach z godnością żegna narzeczoną, a samotny na nocnej stacji przeżywa halucynacje i kładzie się na szynach, z których ratuje go dróżnik Wysocki. Rozdział jest punktem kulminacyjnym tomu: przynosi ostateczne obnażenie Izabeli, załamanie i próbę samobójczą bohatera.",
+      "waznosc": 1.0,
+      "konflikt": 0.85,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela, przekonana, że narzeczony nie zna angielskiego, przy nim flirtuje ze Starskim, nazywa go sentymentalnym i nudnym i przyznaje, że zgubiła blaszkę Geista, a zdruzgotany Wokulski żegna ją w Skierniewicach po angielsku, dając jej do zrozumienia, że wszystko słyszał, i postanawia o niej zapomnieć."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Łęcki zabiera córkę w podróż do chorej siostry, a zmęczony i gadatliwy nie dostrzega jej flirtu ze Starskim, zajęty własnymi rachubami."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Łęcki prosi Wokulskiego o towarzystwo w podróży do Krakowa, a gdy ten nagle zostaje w Skierniewicach, przyjmuje to ze zdziwieniem, myśląc przede wszystkim o własnym interesie."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Kazimierz Starski",
+          "opis": "Izabela zaprasza kuzyna do wspólnej podróży i w salonce pozwala mu na flirt i obejmowanie, wspólnie z nim drwiąc z narzeczonego, a po zdemaskowaniu oboje są zmieszani i przestraszeni."
+        },
+        {
+          "postac_a": "Kazimierz Starski",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Starski cynicznie uwodzi Izabelę na oczach Wokulskiego, sądząc, że ten nie rozumie angielskiego, a Wokulski przed odjazdem pociągu ironicznie go poucza, zostawiając go oszołomionego i zmieszanego."
+        },
+        {
+          "postac_a": "Kazimierz Starski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Starski podróżuje w salonce w towarzystwie Łęckiego, który, zmęczony i gadatliwy, nie przeszkadza mu w zalotach do córki."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "dróżnik Wysocki",
+          "opis": "Dróżnik Wysocki, któremu Wokulski kiedyś pomógł, ratuje go w ostatniej chwili spod pociągu, a wypłakany na ziemi Wokulski odnajduje spokój i prosi oddanego wybawcę o milczenie."
+        },
+        {
+          "postac_a": "Maruszewicz",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Obłudny Maruszewicz rozgłasza wieść o łagodności Wokulskiego, użalając się nad sobą, a łaskawość, którą okazał mu zakochany Wokulski, w oczach arystokracji staje się oznaką utraty energii."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-15",
+      "streszczenie": "Schorowany Rzecki snuje bonapartystyczne marzenia, czuje się niepotrzebny w sklepie, w którym Szlangbaum zwalnia ludzi i żąda czołobitności, i obserwuje rosnące nastroje antyżydowskie oraz studencką zemstę na Maruszewiczu w kamienicy Krzeszowskich. Wokulski wraca z podróży złamany, a Szuman domyśla się zerwania z Izabelą i próby samobójczej, podczas gdy Rzecki niepokoi się o Stawską, w której zakochał się Mraczewski, i nie potrafi wyjechać z Warszawy. Rozdział pokazuje, z perspektywy pamiętnika, rozpad dawnego świata sklepu i skutki katastrofy w Skierniewicach.",
+      "waznosc": 0.6,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Klejn",
+          "opis": "Rzecki martwi się Klejnem, który zaniedbuje sklep i obraca się w podejrzanym towarzystwie, broni go przed skargą Maruszewicza, lecz zawzięty i obojętny Klejn lekceważy jego ostrzeżenie."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Szlangbaum jako nowy pryncypał odsuwa Rzeckiego i odsyła do niego skargę Maruszewicza, a zgorszony stary subiekt z rozczarowaniem patrzy, jak nowy pan zwalnia ludzi i żąda czołobitności."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Klejn",
+          "opis": "Klejn pracuje w sklepie przejmowanym przez Szlangbauma, lecz go zaniedbuje i dołącza do zapowiadających antyżydowskie awantury, a chłodny Szlangbaum zbywa skargę na niego, odsyłając ją do Rzeckiego."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Szuman z sarkazmem zapowiada Rzeckiemu antyżydowskie awantury, a po katastrofie Wokulskiego przenikliwie ustala jego nocne zniknięcie w Skierniewicach, wspólnie z przerażonym Rzeckim troszcząc się o przyjaciela."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Maruszewicz",
+          "opis": "Skompromitowany Maruszewicz przychodzi ze skargą na Klejna i grozi, a Rzecki z ironią odpiera jego pretensje, rozbawiony zemstą studentów na intrygancie."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Maruszewicz",
+          "opis": "Klejn skrycie sprowadza do kamienicy studentów, którzy prześladują Maruszewicza grochem i krzykami, a wściekły intrygant oskarża go o to w sklepie, spotykając się z pogardliwą obojętnością."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Lisiecki",
+          "opis": "Dumny Lisiecki mówi Szlangbaumowi prosto w oczy, że brak mu tego, za co ludzie szli za Wokulskim w ogień, a arogancki nowy pryncypał czuje się tym głęboko urażony."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Michał Szuman",
+          "opis": "Szuman z goryczą i sarkazmem komentuje narastającą wrogość do Żydów i zmiany w sklepie Szlangbauma, przewidując awantury, które mogą dotknąć nowego właściciela."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-16",
+      "streszczenie": "Po Skierniewicach Wokulski pogrąża się w letargu, wycofuje się ze spółki, która przechodzi w ręce Szlangbaumów, i zrywa z księciem, a cyniczne teorie Szumana zatruwają w nim wiarę w ludzi. Pani Wąsowska wyrywa go z apatii i uwalnia od obsesji Izabeli, lecz list Izabeli o nowych adoratorach i wizycie Starskiego w ruinach przekonuje go, że pojednanie jest niemożliwe, więc odrzuca je, żegna schorowanego Rzeckiego i nagle wyjeżdża z Warszawy, by zająć się wynalazkiem Geista. Rozdział zamyka warszawską część losów bohatera i otwiera zagadkę jego dalszych dziejów.",
+      "waznosc": 0.9,
+      "konflikt": 0.6,
+      "relacje": [
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wąsowska łaje Wokulskiego, wciąga go w zażarty spór o kobiety i rozwód Dalskiego, który wyzwala go z obsesji Izabeli i budzi w nim pociąg do niej samej, lecz gdy na spacerze i przed wyjazdem próbuje go pojednać z Izabelą, on chłodno wykłada pesymistyczne poglądy na kobiety, a urażona i poruszona Wąsowska żegna go bez nadziei."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Schorowany Rzecki namawia Wokulskiego do ślubu ze Stawską i ostrzega przed bezwolnym życiem, a przy ostatnim pożegnaniu, przeczuwając śmierć, ponawia prośbę, na co Wokulski wybucha przeciw babskim stosunkom i wyznaje swoje rozdarcie między działaniem a pragnieniem śmierci."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Szuman zatruwa Wokulskiego cyniczną teorią kobiety-wilczycy, a potem, zachwycony jego ozdrowieniem, zaleca mu leczenie romansami, prowokując zarazem jego odrodzenie i pogłębiając jego niewiarę w ludzi."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Michał Szuman",
+          "opis": "Szuman z niezależnym szyderstwem komentuje przejęcie przez Szlangbauma kierownictwa spółki, nazywając sojusz arystokracji i Żydów nieślubnym małżeństwem."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "książę",
+          "opis": "Po odejściu Wokulskiego książę z dumą i goryczą występuje ze spółki, a kierownictwo przejmuje triumfujący Szlangbaum, którego ojciec natychmiast obniża gwarantowany procent."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "mecenas, adwokat księcia i Wokulskiego",
+          "opis": "Mecenas rzeczowo ogłasza na sesji odejście Wokulskiego ze spółki, co otwiera Szlangbaumowi drogę do przejęcia jej kierownictwa."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "książę",
+          "opis": "Szuman szydzi z księcia i arystokracji, którzy zawierają nieślubny sojusz z Żydami, a książę z patriotycznym rozgoryczeniem wycofuje się ze spółki."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "mecenas, adwokat księcia i Wokulskiego",
+          "opis": "Na sesji spółki mecenas rzeczowo przeprowadza formalności związane z odejściem Wokulskiego, a niezależny Szuman przygląda się temu z boku z szyderstwem."
+        }
+      ]
+    }
+  ]
+}

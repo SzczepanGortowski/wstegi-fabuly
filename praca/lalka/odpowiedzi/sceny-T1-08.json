@@ -1,0 +1,740 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 17,
+      "tytul": "Pustka po upokorzeniu",
+      "streszczenie": "Wokulski wychodzi ze sklepu z odrazą do własnego przedsięwzięcia, rozważa porzucenie interesów i wyjazd za granicę. Idąc w tłumie świątecznym, czuje w duszy pustkę i gorycz oraz rozmyśla o fatalnym prądzie, który unosi ludzi jak ptaki.",
+      "miejsce": "Krakowskie Przedmieście",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.55,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "apatyczny, zgorzkniały i zazdrosny",
+          "cytat": "Dziwna rzecz, jak mnie to wszystko mało obchodzi",
+          "wyjasnienie": "Wokulski po zranieniu przez Izabelę traci zainteresowanie sklepem i ludźmi, którym daje pracę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, a jej treścią są jego myśli i nastrój.",
+      "motywy": [
+        {
+          "nazwa": "apatia i pustka",
+          "waznosc": 0.75,
+          "cytat": "Czuł w duszy dziwną pustkę, a na samym jej dnie coś, jakby kroplę piekącej goryczy.",
+          "wyjasnienie": "Zawód miłosny odbiera Wokulskiemu siły i pragnienia."
+        },
+        {
+          "nazwa": "przemijanie",
+          "waznosc": 0.5,
+          "cytat": "Błyszczą przez mgnienie oka, aby zgasnąć na całą wieczność, i to nazywa się życiem.",
+          "wyjasnienie": "Widok tłumu prowadzi Wokulskiego do refleksji o znikomości ludzkiego życia."
+        },
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.45,
+          "cytat": "A jednak ten Mraczewski jest infamis! — myślał. — Jak można mówić takie rzeczy w sklepie?",
+          "wyjasnienie": "Przechwałki Mraczewskiego o pannie Izabeli zatruwają myśli Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 18,
+      "do_akapitu": 30,
+      "tytul": "Daremność wszelkich budowli",
+      "streszczenie": "Wokulski skręca w ulicę Karową, by obejrzeć miejsce na bulwary nad Wisłą, i zazdrości zadowolonemu tragarzowi pijącemu z wodotrysku. Patrząc na stare mury i na nadrzeczną dzielnicę podobną do leżącej drabiny, dochodzi do wniosku, że wszelka praca ludzka obraca się w ruinę.",
+      "miejsce": "ulica Karowa",
+      "powod_podzialu": "Wokulski skręca z Krakowskiego Przedmieścia w ulicę Karową, by obejrzeć brzeg Wisły.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.55,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.55,
+          "emocje": "zniechęcony i pełen goryczy",
+          "cytat": "Ja, ledwiem zbliżył się do źródła, widzę, że nie tylko ono znikło, ale nawet wysychają moje pragnienia.",
+          "wyjasnienie": "Wokulski próbuje zająć się planami miejskimi, ale każda myśl prowadzi go do zwątpienia."
+        },
+        {
+          "nazwa": "tragarz przy wodotrysku",
+          "waznosc": 0.2,
+          "nastroj": 0.6,
+          "emocje": "zadowolony i beztroski",
+          "cytat": "pił wodę prosto z wodotrysku; zachlapał się od stóp do głów, ale miał bardzo zadowoloną minę i śmiejące się oczy",
+          "wyjasnienie": "Prosty człowiek, który ma to, czego pragnął, stanowi kontrast dla nieszczęśliwego bogacza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena składa się z rozmyślań Wokulskiego, a tragarz jest tylko impulsem do nich.",
+      "motywy": [
+        {
+          "nazwa": "przemijanie",
+          "waznosc": 0.7,
+          "cytat": "Zostały po nich spękane mury, jak skorupa po ślimaku dawnej epoki.",
+          "wyjasnienie": "Stare ściany przypominają Wokulskiemu, że z ludzkich dzieł zostają tylko ruiny."
+        },
+        {
+          "nazwa": "apatia i pustka",
+          "waznosc": 0.55,
+          "cytat": "Zdawało mu się, że jest jedną z plew, które już odrzucił młyn wielkomiejskiego życia",
+          "wyjasnienie": "Wokulski czuje się wyrzucony poza nurt życia i pozbawiony celu."
+        },
+        {
+          "nazwa": "nędza",
+          "waznosc": 0.4,
+          "cytat": "Nigdzie nie wejdziemy po tej leżącej drabinie — myślał. — To chory kąt, dziki kąt.",
+          "wyjasnienie": "Nadrzeczna dzielnica jawi mu się jako miejsce bez szans na rozwój."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 31,
+      "do_akapitu": 34,
+      "tytul": "Miniatura chorego kraju",
+      "streszczenie": "Wokulski błąka się po nędznych uliczkach nadrzecznej dzielnicy, zagląda do zrujnowanych mieszkań i z gorzkim śmiechem patrzy na bezrobotnych i obdartych ludzi. Uznaje tę okolicę za obraz całego kraju, w którym jednostka z inicjatywą nie może niczego zdziałać.",
+      "miejsce": "uliczki nadrzecznej dzielnicy",
+      "powod_podzialu": "Wokulski schodzi z Karowej i zaczyna tułać się po uliczkach nadrzecznej dzielnicy.",
+      "konflikt": 0.35,
+      "waznosc": 0.45,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "zgorzkniały, cyniczny i przygnębiony",
+          "cytat": "Szedł i cicho śmiał się na widok wyrobników wiecznie czekających na robotę",
+          "wyjasnienie": "Wokulski patrzy na nędzę z gorzkim sarkazmem i uogólnia ją na cały kraj."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena pokazuje nędzę dzielnicy oczami Wokulskiego i jego pesymistyczną ocenę kraju.",
+      "motywy": [
+        {
+          "nazwa": "nędza",
+          "waznosc": 0.85,
+          "cytat": "Oto miniatura kraju — myślał — w którym wszystko dąży do spodlenia i wytępienia rasy.",
+          "wyjasnienie": "Nędza dzielnicy staje się dla Wokulskiego obrazem całego społeczeństwa."
+        },
+        {
+          "nazwa": "jednostka wobec społeczeństwa",
+          "waznosc": 0.65,
+          "cytat": "Tu nie poradzi jednostka z inicjatywą, bo wszystko sprzysięgło się, ażeby ją spętać i zużyć w pustej walce — o nic.",
+          "wyjasnienie": "Wokulski uważa, że społeczeństwo krępuje ludzi energicznych i przedsiębiorczych."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 35,
+      "do_akapitu": 39,
+      "tytul": "Droga pod górę przeciw wszystkim",
+      "streszczenie": "Wokulski przypomina sobie swoje życie: pracę w sklepie z restauracją, szyderstwa podczas nauki, studia i zesłanie na Syberię, gdzie zdobył uznanie uczonych. Po powrocie zmuszono go do handlu, ożenił się z wdową po Minclu, a po jej śmierci wrócił do książek, dopóki nie zobaczył Izabeli.",
+      "miejsce": "sklep z restauracją i Syberia",
+      "powod_podzialu": "Wokulski zaczyna wspominać swoją młodość, więc akcja przenosi się do miejsc jego dawnego życia.",
+      "konflikt": 0.45,
+      "waznosc": 0.65,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "rozgoryczony, wytrwały i ambitny",
+          "cytat": "Kiedy nareszcie dostał się do uniwersytetu — prześladowano go porcjami, które niedawno podawał gościom.",
+          "wyjasnienie": "Wokulski we wspomnieniu przechodzi drogę od chłopca w sklepie do niedoszłego uczonego, ciągle napotykając pogardę otoczenia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Retrospekcja dotyczy wyłącznie losów Wokulskiego i wyjaśnia, kim jest.",
+      "motywy": [
+        {
+          "nazwa": "awans społeczny",
+          "waznosc": 0.7,
+          "cytat": "Kiedy zabijał się nocną pracą będąc subiektem — wszyscy szydzili z niego",
+          "wyjasnienie": "Każdy krok Wokulskiego w górę spotyka się z drwiną otoczenia."
+        },
+        {
+          "nazwa": "nauka i wiedza",
+          "waznosc": 0.6,
+          "cytat": "Wrócił do kraju prawie uczonym, lecz gdy w tym kierunku szukał zajęcia, zakrzyczano go i odesłano do handlu",
+          "wyjasnienie": "Społeczeństwo nie pozwala Wokulskiemu realizować się jako uczony i spycha go do kupiectwa."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 40,
+      "do_akapitu": 54,
+      "tytul": "Narodziny miłości i planu",
+      "streszczenie": "W teatrze Wokulski zobaczył Izabelę zapatrzoną gdzieś przed siebie i poczuł, że na nią całe życie czekał. Odtąd szuka okazji, by ją widywać, i formułuje warunki zbliżenia się do niej: szlachectwo, stosunki i przede wszystkim duży majątek.",
+      "miejsce": "teatr",
+      "powod_podzialu": "Wspomnienie przenosi się do teatru, w którym Wokulski po raz pierwszy zobaczył Izabelę.",
+      "konflikt": 0.3,
+      "waznosc": 0.9,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "oczarowany, tęskniący i zdeterminowany",
+          "cytat": "Zapoznam się z nią i wprost zapytam: czy ty jesteś tym, na co przez całe życie czekałem?…",
+          "wyjasnienie": "Wokulski zakochuje się w Izabeli i podporządkowuje tej miłości wszystkie dalsze plany."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "rozmarzona i nieobecna",
+          "cytat": "Nie patrzyła na scenę, która w tej chwili skupiała uwagę wszystkich, ale gdzieś przed siebie, nie wiadomo gdzie i na co.",
+          "wyjasnienie": "Izabela, nieświadoma uwagi Wokulskiego, staje się obiektem jego uczucia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To w Wokulskim rodzi się uczucie, które staje się motorem całej fabuły.",
+      "motywy": [
+        {
+          "nazwa": "miłość idealna",
+          "waznosc": 0.9,
+          "cytat": "stała się ona jakimś mistycznym punktem, w którym zbiegają się wszystkie jego wspomnienia, pragnienia i nadzieje",
+          "wyjasnienie": "Wokulski idealizuje Izabelę i czyni ją sensem swojego życia."
+        },
+        {
+          "nazwa": "los i przeznaczenie",
+          "waznosc": 0.55,
+          "cytat": "wszystko to były ścieżki i etapy, którymi los prowadził go do zobaczenia panny Izabeli",
+          "wyjasnienie": "Wokulski odczytuje całe swoje życie jako drogę do spotkania z Izabelą."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.7,
+          "cytat": "Nade wszystko zaś mieć dużo pieniędzy.",
+          "wyjasnienie": "Przepaść stanowa sprawia, że do Izabeli można dotrzeć tylko przez majątek i szlachectwo."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 55,
+      "do_akapitu": 58,
+      "tytul": "Pokusa wojennego milionu",
+      "streszczenie": "Przyjaciel z Syberii, bogaty kupiec Suzin, odwiedza Wokulskiego i namawia go do udziału w dostawach dla wojska. Wokulski waha się, bo nie chce opuszczać miasta Izabeli, ale gdy ona wyjeżdża, podejmuje całą gotówkę po żonie i decyduje się jechać.",
+      "miejsce": "mieszkanie Wokulskiego w Warszawie",
+      "powod_podzialu": "Wspomnienie przenosi się do chwili, gdy Suzin odwiedził Wokulskiego w Warszawie.",
+      "konflikt": 0.3,
+      "waznosc": 0.7,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "niezdecydowany, potem zdeterminowany",
+          "cytat": "Żal mu było opuścić miasto, w którym przynajmniej widywał pannę Izabelę.",
+          "wyjasnienie": "Wokulski ryzykuje cały majątek, by zdobyć fortunę potrzebną do zbliżenia się do Izabeli."
+        },
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.6,
+          "nastroj": 0.6,
+          "emocje": "przyjazny, nalegający i pewny siebie",
+          "cytat": "Zbierz pieniędzy, Stanisławie Piotrowiczu, ile się da — mówił — a uczciwe słowo, zrobisz okrągły milionik!…",
+          "wyjasnienie": "Moskiewski kupiec otwiera Wokulskiemu drogę do wielkiego majątku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję, która przyniesie mu majątek i zmieni jego pozycję.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "podniósł całą gotówkę po żonie w ilości rs trzydzieści tysięcy",
+          "wyjasnienie": "Wokulski stawia wszystko na jedną kartę, by zdobyć majątek."
+        },
+        {
+          "nazwa": "wojna i interes",
+          "waznosc": 0.5,
+          "cytat": "gwałtem zachęcał go do przyjęcia udziału w dostawach dla wojska",
+          "wyjasnienie": "Źródłem przyszłej fortuny Wokulskiego ma być wojna."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 59,
+      "do_akapitu": 96,
+      "tytul": "Diagnoza ostatniej miłości",
+      "streszczenie": "Przed wyjazdem Wokulski odwiedza doktora Szumana, który bada pod mikroskopem ludzkie włosy, i wypytuje go o stany umysłu i idealną miłość. Szuman diagnozuje u niego ostatnią, najgorszą miłość, opowiada o własnej próbie samobójczej i żegna przyjaciela słowami pogrzebowymi, gdy ten wyznaje, że jedzie po majątek albo nie wróci.",
+      "miejsce": "mieszkanie doktora Szumana",
+      "powod_podzialu": "Wspomnienie przenosi się do mieszkania doktora Szumana, którego Wokulski odwiedził przed wyjazdem.",
+      "konflikt": 0.35,
+      "waznosc": 0.75,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "zamyślony, niespokojny i zdecydowany",
+          "cytat": "A co znaczy taki stan umysłu, w którym człowiek obojętnieje dla śmierci, ale za to poczyna tęsknić do legend o życiu wiecznym?…",
+          "wyjasnienie": "Wokulski próbuje zrozumieć swoje uczucia i oznajmia przyjacielowi gotowość do ryzykownej wyprawy."
+        },
+        {
+          "nazwa": "Michał Szuman",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "ironiczny, chłodny i życzliwy",
+          "cytat": "Nieprawda. Po pierwszej czeka cię sto innych, ale po setnej pierwszej — już nic.",
+          "wyjasnienie": "Lekarz-dziwak trzeźwo diagnozuje zakochanie Wokulskiego i ostrzega go swoim własnym doświadczeniem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rozmowa dotyczy uczuć i decyzji Wokulskiego, które rozstrzygają o jego wyjeździe.",
+      "motywy": [
+        {
+          "nazwa": "miłość idealna",
+          "waznosc": 0.75,
+          "cytat": "Naturalnie. Jest to jedna z masek, w którą lubi przebierać się instynkt utrwalenia gatunku.",
+          "wyjasnienie": "Szuman sprowadza idealną miłość Wokulskiego do biologii."
+        },
+        {
+          "nazwa": "śmierć i samobójstwo",
+          "waznosc": 0.6,
+          "cytat": "Ten, że samobójcom nie należy przeszkadzać — odpowiedział doktór.",
+          "wyjasnienie": "Historia Szumana zapowiada, dokąd może zaprowadzić nieszczęśliwa miłość."
+        },
+        {
+          "nazwa": "nauka i wiedza",
+          "waznosc": 0.4,
+          "cytat": "przy pomocy mikroskopu mierzył dłuższe i krótsze średnice ich przekrojów",
+          "wyjasnienie": "Naukowa pasja Szumana kontrastuje z romantycznym uczuciem Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 97,
+      "do_akapitu": 133,
+      "tytul": "Dziesięć rubli, które zmieniają życie",
+      "streszczenie": "Wokulski budzi się ze wspomnień na ulicy Radnej i spotyka ubogiego furmana Wysockiego, któremu padł koń, a rodzina głoduje. Daje mu pieniądze na święta i obiecuje konia oraz pracę, a odchodząc myśli, jak łatwo uszczęśliwić biednych.",
+      "miejsce": "ulica Radna",
+      "powod_podzialu": "Wokulski wraca ze wspomnień do teraźniejszości i znajduje się na ulicy Radnej nad Wisłą.",
+      "konflikt": 0.2,
+      "waznosc": 0.65,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "współczujący, hojny i zamyślony",
+          "cytat": "Jutro w południe przyjdziesz do sklepu i dostaniesz kartkę na Pragę.",
+          "wyjasnienie": "Wokulski bezpośrednio pomaga biednemu furmanowi i odkrywa radość z prawdziwej pomocy."
+        },
+        {
+          "nazwa": "Wysocki",
+          "waznosc": 0.75,
+          "nastroj": 0.2,
+          "emocje": "zrezygnowany, potem wzruszony i wdzięczny",
+          "cytat": "Taki już widać czas nastał, że wszyscy muszą zginąć — westchnął ubogi człowiek.",
+          "wyjasnienie": "Zubożały furman uosabia nędzę, której Wokulski może realnie zaradzić."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję o pomocy, która rozpoczyna jego przemianę wewnętrzną.",
+      "motywy": [
+        {
+          "nazwa": "nędza",
+          "waznosc": 0.75,
+          "cytat": "Zaś po świętach nie będzie nawet sposobu i dzieciom wytłomaczyć, na jaką intencję nie jedzą",
+          "wyjasnienie": "Opowieść Wysockiego pokazuje głód i bezradność ubogiej rodziny."
+        },
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.8,
+          "cytat": "Nawet moim skromnym majątkiem mógłbym wydźwignąć parę tysięcy rodzin.",
+          "wyjasnienie": "Wokulski odkrywa, że jego pieniądze mogą odmienić los wielu ludzi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 134,
+      "do_akapitu": 161,
+      "tytul": "Robak i motyl",
+      "streszczenie": "Nad Wisłą Wokulski ogląda cuchnące śmietnisko obok zbiorników wody i jego zdziczałych mieszkańców, planuje bulwary i rozmyśla o chorobach kraju. Siedząc na belkach, porównuje siebie do robaka, a Izabelę do motyla, wyrzuca sobie trwonienie pieniędzy dla kobiety z innego gatunku, ale wyznaje, że nie może się jej wyrzec.",
+      "miejsce": "brzeg Wisły przy śmietnisku",
+      "powod_podzialu": "Wokulski schodzi z ulicy Radnej nad sam brzeg Wisły.",
+      "konflikt": 0.55,
+      "waznosc": 0.8,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "rozdarty, upokorzony i zakochany",
+          "cytat": "Co się tu łudzić: ona i ja to dwa różne gatunki istot, naprawdę jak motyl i robak.",
+          "wyjasnienie": "Wokulski toczy wewnętrzną walkę między obowiązkiem wobec biednych a miłością do Izabeli."
+        },
+        {
+          "nazwa": "mieszkańcy śmietniska",
+          "waznosc": 0.2,
+          "nastroj": -0.5,
+          "emocje": "zdziczali i podejrzliwi",
+          "cytat": "Wszystkie te indywidua zwietrzyły obcego człowieka; nawet śpiący podnieśli głowy i z wyrazem zdziczałych psów przypatrywali się gościowi.",
+          "wyjasnienie": "Pijacy, śmieciarki i chorzy ze śmietniska są żywym obrazem społecznego dna."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem kluczowego monologu wewnętrznego Wokulskiego o jego miłości i miejscu w społeczeństwie.",
+      "motywy": [
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.8,
+          "cytat": "Lecz u nas wyższa warstwa zakrzepła jak woda na mrozie",
+          "wyjasnienie": "Wokulski widzi, że arystokracja zamyka się przed ludźmi z dołu."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.75,
+          "cytat": "jak myśl o tamtej kobiecie chodziła za nim wszędzie i zawsze, na jawie i we śnie",
+          "wyjasnienie": "Myśl o Izabeli towarzyszy Wokulskiemu jak cień i przenika wszystkie jego plany."
+        },
+        {
+          "nazwa": "nędza",
+          "waznosc": 0.6,
+          "cytat": "Zdawało się, że to nie ludzie, ale widma ukrytych tutaj chorób, które odziały się w wykopane w tym miejscu szmaty.",
+          "wyjasnienie": "Śmietnisko nad Wisłą pokazuje skrajne upodlenie ludzi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 162,
+      "do_akapitu": 163,
+      "tytul": "Wizja padłych koni",
+      "streszczenie": "Wracając ulicą Oboźną, Wokulski wspomina Wysockiego i wyobraża sobie szereg furmanów rozpaczających nad padłymi końmi i ich głodne rodziny. Na myśl o koniu ściska mu się serce.",
+      "miejsce": "ulica Oboźna",
+      "powod_podzialu": "Wokulski wraca znad Wisły do miasta i idzie ulicą Oboźną.",
+      "konflikt": 0.15,
+      "waznosc": 0.3,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "poruszony i smutny",
+          "cytat": "zdawało mu się, że widzi cały szereg wozów, przed którymi leżą padłe konie, cały szereg rozpaczających nad nimi furmanów",
+          "wyjasnienie": "Wokulski zaczyna odczuwać cudzą nędzę jako własny ból."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena pokazuje początek jego współczucia.",
+      "motywy": [
+        {
+          "nazwa": "nędza",
+          "waznosc": 0.6,
+          "cytat": "a przy każdym gromadę mizernych dzieci i żonę, która pierze bieliznę takim, co płacić nie mogą",
+          "wyjasnienie": "Los Wysockiego staje się dla Wokulskiego wzorem losu wielu rodzin."
+        },
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.55,
+          "cytat": "szepnął Wokulski i czegoś serce mu się ścisnęło",
+          "wyjasnienie": "W Wokulskim rodzi się bezpośrednie, emocjonalne współczucie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 164,
+      "do_akapitu": 167,
+      "tytul": "Koń ze złamaną nogą",
+      "streszczenie": "Wokulski przypomina sobie, jak w marcu w Alei Jerozolimskiej widział konia ze złamaną nogą przywiązanego do drzewka. Przechodzień wesoło wyjaśnił, co się stało, a cierpiące zwierzę patrzyło na Wokulskiego i gryzło z bólu gałązkę.",
+      "miejsce": "Aleja Jerozolimska",
+      "powod_podzialu": "Wspomnienie przenosi akcję do Alei Jerozolimskiej, gdzie Wokulski w marcu zobaczył konia ze złamaną nogą.",
+      "konflikt": 0.2,
+      "waznosc": 0.35,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.2,
+          "emocje": "obojętny, mimowolnie poruszony",
+          "cytat": "Wokulski mimochodem spojrzał na delikwenta.",
+          "wyjasnienie": "Wokulski wtedy tylko przelotnie spojrzał na cierpiące zwierzę, a dopiero teraz to wspomnienie go dręczy."
+        },
+        {
+          "nazwa": "koń ze złamaną nogą",
+          "waznosc": 0.8,
+          "nastroj": -0.9,
+          "emocje": "cierpiący i bezradny",
+          "cytat": "Stał cicho, patrzył wywróconym okiem na Wokulskiego i gryzł z bólu gałązkę okrytą szronem.",
+          "wyjasnienie": "Cierpiący w milczeniu koń staje się symbolem wszystkich bezbronnych istot wołających o pomoc."
+        },
+        {
+          "nazwa": "przechodzień w fiołkowym szaliku",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "wesoły i obojętny",
+          "cytat": "Koń złamał nogę — odparł wesoło jeden z przechodniów, który miał fiołkowy szalik na szyi",
+          "wyjasnienie": "Obojętny przechodzień pokazuje, jak ludzie przechodzą obok cierpienia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Koń jest centralnym obrazem wspomnienia i symbolem niemego cierpienia, które Wokulski teraz zaczyna dostrzegać.",
+      "motywy": [
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.7,
+          "cytat": "Stał cicho, patrzył wywróconym okiem na Wokulskiego i gryzł z bólu gałązkę okrytą szronem.",
+          "wyjasnienie": "Milczące cierpienie zwierzęcia budzi w Wokulskim spóźnione współczucie."
+        },
+        {
+          "nazwa": "obojętność wobec cierpienia",
+          "waznosc": 0.5,
+          "cytat": "Koń złamał nogę — odparł wesoło jeden z przechodniów, który miał fiołkowy szalik na szyi",
+          "wyjasnienie": "Wesołość przechodnia kontrastuje z bólem zwierzęcia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 168,
+      "do_akapitu": 187,
+      "tytul": "Narodziny współczucia powszechnego",
+      "streszczenie": "Idąc Oboźną pod górę, Wokulski odkrywa w sobie nowy zmysł odczuwania cudzego bólu ludzi, zwierząt, a nawet rzeczy, i rozumie, że dotychczasowa dobroczynność była kupowaniem rozgłosu. Waha się między nowym celem pomagania ubogim a dawnym celem zdobycia Izabeli i postanawia nie wyrzekać się osobistego szczęścia.",
+      "miejsce": "ulica Oboźna",
+      "powod_podzialu": "Akcja wraca ze wspomnienia na ulicę Oboźną, którą Wokulski idzie pod górę.",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "przejęty, rozdarty i uparty",
+          "cytat": "Zrobię, co się da i komu można, lecz osobistego szczęścia nie wyrzeknę się, to darmo",
+          "wyjasnienie": "Wokulski przeżywa przemianę wewnętrzną, ale ostatecznie wybiera dążenie do Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena opisuje przemianę wewnętrzną Wokulskiego i jego wybór między dwoma celami życia.",
+      "motywy": [
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.85,
+          "cytat": "wyrosła osobliwa roślina: współczucie powszechne, ogarniające wszystko — ludzi, zwierzęta, nawet przedmioty, które nazywają martwymi.",
+          "wyjasnienie": "Osobiste cierpienie otwiera Wokulskiego na ból całego świata."
+        },
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.5,
+          "cytat": "Rzucał tysiące rubli do kas urzędowych dobroczyńców, ażeby kupić za to rozgłos nie pytając, co się zrobi z pieniędzmi.",
+          "wyjasnienie": "Wokulski rozumie, że jego dawna filantropia była tylko kupowaniem dobrej opinii."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.65,
+          "cytat": "Na końcu bowiem drugiej widział cel realny i jasno określony — pannę Izabelę.",
+          "wyjasnienie": "Miłość do Izabeli przeważa nad nowo odkrytym powołaniem do pomagania innym."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 188,
+      "do_akapitu": 264,
+      "tytul": "Gniew spada na Mraczewskiego",
+      "streszczenie": "W sklepie Wokulski obojętnie przyjmuje sprawy handlowe i jest świadkiem awantury skłóconych małżonków Krzeszowskich, którym dyskretnie odmawia informacji. Gdy dowiaduje się, że Mraczewski jest ich kuzynem, i słyszy jego arogancką tyradę przeciw socjalistom, tłumiony gniew wybucha i niespodziewanie zwalnia subiekta.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z miasta i wchodzi do swojego sklepu.",
+      "konflikt": 0.75,
+      "waznosc": 0.75,
+      "nastroj": -0.45,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zazdrosny, rozdrażniony i opanowany",
+          "cytat": "Od jutra niech pan postara się o inne miejsce — rzekł krótko Wokulski.",
+          "wyjasnienie": "Wokulski wyładowuje skrywaną zazdrość, zwalniając Mraczewskiego bez podania prawdziwego powodu."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zarozumiały, potem osłupiały",
+          "cytat": "Przecie chyba nic złego nie zrobiłem? Gdzież pójdę, jeżeli pan tak nagle pozbawi mię posady?…",
+          "wyjasnienie": "Lekkomyślny subiekt, kuzyn Krzeszowskich, nieświadomie ściąga na siebie gniew pryncypała."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.55,
+          "nastroj": -0.7,
+          "emocje": "zgorzkniała, gniewna i skąpa",
+          "cytat": "jestem Krzeszowska, a ten pan jest moim mężem. Długi jego obchodzą mnie, ponieważ on zagarnął mój majątek",
+          "wyjasnienie": "Baronowa próbuje wyciągnąć od Wokulskiego informacje o długach męża i obraża się na jego dyskrecję."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "roztargniony, ekscentryczny i podejrzliwy",
+          "cytat": "Tylko, rozumie pan, muszą być w kształcie czapki dżokejskiej i — z biczem…",
+          "wyjasnienie": "Baron-sportsmen kupuje zbytkowne drobiazgi na przekór żonie i wypytuje Wokulskiego o jej słowa."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "rzeczowy i troskliwy",
+          "cytat": "Z Paryża przyszedł transport — rzekł do Wokulskiego. — Myślę, że trzeba odebrać jutro.",
+          "wyjasnienie": "Stary subiekt zdaje pryncypałowi sprawę z interesów i opiekuje się zasłabłą damą."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.25,
+          "nastroj": -0.2,
+          "emocje": "smutny i przekonany",
+          "cytat": "Nie mówiłbyś pan tak — odparł smutnie Klejn — gdybyś przeczytał choć z parę broszurek, nawet niedużych.",
+          "wyjasnienie": "Subiekt-socjalista spiera się z Mraczewskim o porządek świata."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "złośliwy i uprzedzony",
+          "cytat": "Bardzo dobrze robi szef wycofując się z tych parszywych stosunków. Nieraz aż wstyd wydawać reszty, tak pieniądze zalatują cebulą.",
+          "wyjasnienie": "Subiekt komentuje sprawy sklepu z niechęcią do Żydów i drwiną z klientów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje w tej scenie decyzję o zwolnieniu Mraczewskiego, która wynika z jego ukrytej zazdrości.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.75,
+          "cytat": "tym bardziej czuł, że w sercu kipi mu jakiś gniew bezimienny",
+          "wyjasnienie": "Zazdrość o Izabelę zamienia się w gniew, który spada na Mraczewskiego."
+        },
+        {
+          "nazwa": "małżeństwo jako wojna",
+          "waznosc": 0.55,
+          "cytat": "Otóż pan baron i pani baronowa od roku prowadzą ze sobą wojnę.",
+          "wyjasnienie": "Krzeszowscy pokazują rozpad arystokratycznego małżeństwa walczącego o pieniądze."
+        },
+        {
+          "nazwa": "handel i praca kupiecka",
+          "waznosc": 0.4,
+          "cytat": "Trzeba raz zerwać z tym kramarstwem — odezwał się po chwili. — Interes żaden, a wymagania ogromne.",
+          "wyjasnienie": "Wokulski traci serce do swojego handlu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 265,
+      "do_akapitu": 265,
+      "tytul": "Daremne szukanie przyjaciela",
+      "streszczenie": "Przejęci dymisją subiekci milkną, a Rzecki zamyka sklep przed czasem i dwukrotnie biegnie do mieszkania Wokulskiego. Nie zastaje go i wraca do siebie zgnębiony.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Rzecki zamyka sklep i idzie do mieszkania Wokulskiego, by z nim porozmawiać.",
+      "konflikt": 0.25,
+      "waznosc": 0.25,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zaniepokojony i zgnębiony",
+          "cytat": "Przyszedł drugi raz o jedynastej w nocy, lecz w oknach było ciemno, i pan Ignacy wrócił do siebie zgnębiony.",
+          "wyjasnienie": "Rzecki martwi się o przyjaciela i nie rozumie jego gwałtownej decyzji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną działającą postacią sceny i to jego niepokój ona pokazuje.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń i troska",
+          "waznosc": 0.6,
+          "cytat": "Pobiegł zaraz do mieszkania Wokulskiego, lecz go tam nie zastał.",
+          "wyjasnienie": "Stary subiekt szuka Wokulskiego, bo niepokoi się o niego jak o syna."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 266,
+      "do_akapitu": 289,
+      "tytul": "Nieodwołalny wyrok pryncypała",
+      "streszczenie": "W Wielki Czwartek baron, a potem baronowa Krzeszowska przychodzą prosić za Mraczewskim, ale Wokulski chłodno ich zbywa. Rzecki próbuje wstawić się za subiektem, lecz Wokulski odpowiada z gniewem, a wieczorem przedstawia nowego subiekta Ziębę, który szybko zjednuje sobie wszystkich.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja wraca następnego dnia do sklepu Wokulskiego.",
+      "konflikt": 0.55,
+      "waznosc": 0.5,
+      "nastroj": -0.15,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "nieprzejednany, chłodny i gniewny",
+          "cytat": "Piękny? — odparł Wokulski. — Więc niech pójdzie na utrzymanie, jeżeli taki piękny.",
+          "wyjasnienie": "Wokulski odrzuca wszystkie prośby o łaskę dla Mraczewskiego, zdradzając ukrytą zazdrość."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "zakłopotany i urażony",
+          "cytat": "Ja szanuję dyskrecję, jaką okazał pan w sprawie mojej i mojej żony",
+          "wyjasnienie": "Baron przychodzi przeprosić za Mraczewskiego i zostaje szorstko odprawiony."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.35,
+          "nastroj": -0.4,
+          "emocje": "lękliwa i speszona",
+          "cytat": "dziś dowiedziałam się, że pewien młody człowiek, Mraczewski, z mojej winy stracił u pana miejsce",
+          "wyjasnienie": "Baronowa również próbuje wstawić się za Mraczewskim, ale pod spojrzeniem Wokulskiego wycofuje się."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "zatroskany i przestraszony",
+          "cytat": "Stasiu, myślę, że nie można aż tak karać człowieka za to, że ma inne niż my przekonania polityczne",
+          "wyjasnienie": "Rzecki wstawia się za subiektem, bo błędnie przypisuje dymisję różnicy poglądów."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.15,
+          "nastroj": -0.3,
+          "emocje": "smutny i ostrożny",
+          "cytat": "Panowie Klejn i Lisiecki cofnęli się za szafy i po krótkiej naradzie wrócili do sklepu",
+          "wyjasnienie": "Subiekt w milczeniu obserwuje zachowanie pryncypała i naradza się z kolegą."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.15,
+          "nastroj": -0.3,
+          "emocje": "zaniepokojony i porozumiewawczy",
+          "cytat": "Panowie Klejn i Lisiecki — mrugnęli na siebie wymowniej niż dotychczas, lecz poprzestali na jednomyślnym wzruszeniu ramionami.",
+          "wyjasnienie": "Subiekt wymienia z Klejnem wymowne spojrzenia, nie śmiejąc się odezwać."
+        },
+        {
+          "nazwa": "Zięba",
+          "waznosc": 0.35,
+          "nastroj": 0.5,
+          "emocje": "spokojny i taktowny",
+          "cytat": "Nim sklep zamknięto, już zaznajomił się, a nawet zdobył przyjaźń swoich kolegów.",
+          "wyjasnienie": "Nowy subiekt zastępuje Mraczewskiego i umiejętnie zjednuje sobie wszystkich kolegów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski decyduje o losie Mraczewskiego i jego postawa wobec próśb wyznacza przebieg całej sceny.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.65,
+          "cytat": "takim tonem, że panu Ignacemu przeszedł mróz po kościach",
+          "wyjasnienie": "Ukryta zazdrość Wokulskiego objawia się w gwałtownej reakcji na wstawiennictwo Rzeckiego."
+        },
+        {
+          "nazwa": "spory polityczne",
+          "waznosc": 0.4,
+          "cytat": "Pan Rzecki odkrył w nim zagorzałego bonapartystę; pan Lisiecki wyznał, że on sam obok Zięby jest bardzo bladym antysemitą",
+          "wyjasnienie": "Każdy subiekt widzi w nowym koledze zwolennika własnych poglądów, co ośmiesza ich polityczne spory."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 159,
+      "tytul": "Powrót bohatera z fortuną i tajemnicą",
+      "streszczenie": "W słotną niedzielę do pokoju Rzeckiego niespodziewanie wraca z wojny Wokulski, który zarobił na dostawach dla wojska ogromny majątek. Przy winie wybucha żalem na upokorzenia z czasów Minclów, zwierza się z dręczącej go tęsknoty i ostrożnie wypytuje o Łęckich, a Rzecki domyśla się, że pieniądze nie są przywiezione dla niego samego.",
+      "miejsce": "pokój Rzeckiego przy sklepie",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.45,
+      "waznosc": 0.85,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.95,
+          "nastroj": 0.1,
+          "emocje": "rozgorączkowany, dumny i tęskniący",
+          "cytat": "Nie masz pojęcia, co ja wycierpiałem, oddalony od wszystkich, niepewny, czy już kogo zobaczę, tak strasznie samotny.",
+          "wyjasnienie": "Powracający bohater ujawnia swój nowy majątek, gorycz wobec dawnych upokorzeń i skrywaną tęsknotę, której przyczyny nie chce nazwać."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.75,
+          "nastroj": 0.6,
+          "emocje": "wzruszony, zaniepokojony i domyślny",
+          "cytat": "Jestem tak stary, że mi wygodniej nic nie wiedzieć; jestem już nawet tak stary, że pragnę tylko jednej rzeczy — pięknej śmierci.",
+          "wyjasnienie": "Stary przyjaciel przyjmuje Wokulskiego z radością, a zarazem trafnie wyczuwa, że za jego fortuną kryją się osobiste zamiary."
+        },
+        {
+          "nazwa": "Ir",
+          "waznosc": 0.1,
+          "nastroj": 0.6,
+          "emocje": "czujny, potem radosny",
+          "cytat": "jednooki Ir obwąchawszy go poczyna kręcić ogonem, łasić się i z radosnym skomleniem przypadać mu do nóg",
+          "wyjasnienie": "Pies Rzeckiego pierwszy rozpoznaje powracającego gospodarza i wita go z radością."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski wraca jako odmieniony człowiek z wielkim majątkiem, a jego słowa i pytania o Łęckich zapowiadają główny wątek powieści.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.85,
+          "cytat": "Czy już nie pamiętasz, ile razy na dzień przypominano mi dwa pokolenia Minclów albo anielską dobroć mojej żony?",
+          "wyjasnienie": "Majątek zdobyty na wojnie ma zmazać upokorzenia Wokulskiego, którego uważano za utrzymanka żony i Minclów."
+        },
+        {
+          "nazwa": "samotność i tęsknota",
+          "waznosc": 0.7,
+          "cytat": "najgorszą samotnością nie jest ta, która otacza człowieka, ale ta pustka w nim samym",
+          "wyjasnienie": "Wokulski opisuje dręczącą go na obczyźnie tęsknotę, która zdradza wewnętrzną ranę i ukryte uczucie."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.6,
+          "cytat": "Mój kochany stary! — mówił biorąc Ignacego za rękę — mój poczciwy stary przyjacielu!",
+          "wyjasnienie": "Serdeczne powitanie i wspólny toast pokazują głęboką więź Wokulskiego z Rzeckim."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 160,
+      "do_akapitu": 193,
+      "tytul": "Miłość ukryta w księdze dłużników",
+      "streszczenie": "Rzecki prowadzi Wokulskiego do sklepu, lecz ten zamiast towarów chce widzieć księgę dłużników i szuka w niej Łęckich. Dowiedziawszy się, którą portmonetkę oglądała panna Łęcka, kupuje ją dla siebie wraz z parasolem i krawatem, po czym nie chce już oglądać sklepu.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Rzecki i Wokulski wychodzą z pokoju przez sień do sklepu.",
+      "konflikt": 0.2,
+      "waznosc": 0.7,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "skryty, roztargniony i zakochany",
+          "cytat": "Wiesz co, że to jednak jest ładny wyrób.",
+          "wyjasnienie": "Pod pozorem przeglądania ksiąg Wokulski szuka śladów panny Łęckiej i kupuje portmonetkę, którą trzymała w rękach."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "uradowany i zdziwiony",
+          "cytat": "Nie obchodzi cię twój własny sklep, taki piękny sklep?…",
+          "wyjasnienie": "Rzecki z dumą pokazuje sklep i nie rozumie, dlaczego Wokulski interesuje się tylko jedną portmonetką."
+        },
+        {
+          "nazwa": "Paweł",
+          "waznosc": 0.05,
+          "nastroj": 0,
+          "emocje": "obojętny",
+          "cytat": "",
+          "wyjasnienie": "Służący pojawia się w sieni z obiadem, zamykając scenę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Zachowanie Wokulskiego w sklepie zdradza, że jego powrót i majątek mają związek z panną Łęcką.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Z którychże to? — spytał niedbale Wokulski i zamknął księgę.",
+          "wyjasnienie": "Udawana obojętność Wokulskiego wobec zakupów Łęckich maskuje jego uczucie do panny Izabeli."
+        },
+        {
+          "nazwa": "handel i kupiectwo",
+          "waznosc": 0.4,
+          "cytat": "Po strąceniu rabatu — dodał — jako handlujący, zapłacisz siedem rubli.",
+          "wyjasnienie": "Kupiecka rutyna Rzeckiego kontrastuje z obojętnością Wokulskiego wobec własnego sklepu."
+        }
+      ]
+    }
+  ]
+}

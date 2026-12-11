@@ -1,0 +1,984 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 4,
+      "tytul": "Powrót w otępieniu",
+      "streszczenie": "Wokulski wspomina, jak po wstrząsie w Skierniewicach wracał pociągiem do Warszawy niemal nieprzytomny, licząc współpasażerów i zasypiając. Ocknął się dopiero w dorożce w Alejach Jerozolimskich, nie wiedząc, jak się w niej znalazł.",
+      "miejsce": "wagon kolejowy",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "otępiały, nieobecny, obojętny",
+          "cytat": "Potem zaczął rozmyślać: dlaczego trzy osoby i jedna osoba stanowią razem cztery osoby — i zasnął.",
+          "wyjasnienie": "Zraniony bohater w stanie szoku, którego świadomość ledwie rejestruje otoczenie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedynym bohaterem sceny, a jego otępienie otwiera rozdział o duszy w letargu.",
+      "motywy": [
+        {
+          "nazwa": "apatia",
+          "waznosc": 0.8,
+          "cytat": "Kto mu jednak wyniósł walizkę, jakim sposobem on sam znalazł się w dorożce? o tym nie wiedział i nawet nic go to nie obchodziło.",
+          "wyjasnienie": "Zdrada Izabeli wywołuje u Wokulskiego całkowitą obojętność na świat."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 5,
+      "do_akapitu": 329,
+      "tytul": "Letarg i zerwanie z interesami",
+      "streszczenie": "Wokulski zamyka się w mieszkaniu w głębokiej apatii, a gdy po wizycie Szumana budzi się w nim ból, ucieka w lekturę Don Kichota i baśni oraz w wizję posągu „Niezmiennej i czystej”; dowody śmierci Stawskiego leżą na biurku, bo brak mu woli, by cokolwiek z nimi zrobić. Szlangbaum chce przejąć jego kapitał, Rzecki namawia go do ślubu ze Stawską, a Szuman wykłada mu cyniczną teorię kobiety-wilczycy, która zatruwa w nim zarazem miłość i wiarę w ludzi. Wreszcie Wokulski wycofuje się ze spółki i w ostrej rozmowie z księciem wyrzuca arystokracji pogardę dla pracy.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski dociera do swojego mieszkania, w którym zamyka się na kilka tygodni.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "apatyczny, zbolały, zgorzkniały",
+          "cytat": "Czy ty nie widzisz, że ja już jestem tylko ruiną, najgorszą, bo moralną",
+          "wyjasnienie": "Złamany bohater, który powoli wraca do świadomości, ale odrzuca kolejne propozycje i zrywa z dotychczasowym życiem."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "cyniczny, gorączkowy, przenikliwy",
+          "cytat": "Albo mężczyzna jak kogut uwija się między kilkunastoma kurami, albo kobieta, jak wilczyca w lutym, wabi za sobą całą zgraję ogłupiałych wilków czy psów",
+          "wyjasnienie": "Lekarz i przyjaciel, który leczy Wokulskiego brutalnym pesymizmem i namawia go do sojuszu z Żydami."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "schorowany, przywiązany, natarczywy",
+          "cytat": "Uszczęśliwisz kobietę, uratujesz spółkę, a może i sklep ocalisz.",
+          "wyjasnienie": "Stary przyjaciel, który widzi ratunek w małżeństwie Wokulskiego ze Stawską."
+        },
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "zakłopotany i wyrachowany",
+          "cytat": "więc przyszło mi na myśl, czybyś nie zostawił u mnie tych stu dwudziestu tysięcy rubli",
+          "wyjasnienie": "Następca w sklepie, który chce przejąć kapitał i pozycję Wokulskiego."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.6,
+          "nastroj": -0.5,
+          "emocje": "zaskoczony, urażony, wzruszony",
+          "cytat": "Myślałem — mówił wzruszony — że będziesz pan złotym mostem między nami a tymi, którzy",
+          "wyjasnienie": "Arystokrata, który próbuje zatrzymać Wokulskiego w spółce i musi wysłuchać gorzkich zarzutów."
+        },
+        {
+          "nazwa": "adwokat Wokulskiego",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "strapiony",
+          "cytat": "",
+          "wyjasnienie": "Przyjmuje polecenie zawiadomienia wspólników o wycofaniu się Wokulskiego."
+        },
+        {
+          "nazwa": "kupcy",
+          "waznosc": 0.1,
+          "nastroj": -0.3,
+          "emocje": "zawiedzeni i złośliwi",
+          "cytat": "Zabił się chciwością! — mówili kupcy.",
+          "wyjasnienie": "Interesanci, którzy na próżno zaklinają Wokulskiego, by został w spółce."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "zaspany i zakłopotany",
+          "cytat": "Otworzył mu służący zaspany, rozebrany, przerażony jego nagłym powrotem.",
+          "wyjasnienie": "Lokaj, który strzeże samotności pana i odprawia gości."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena śledzi stany duszy Wokulskiego, a każda wizyta jest próbą wyrwania go z letargu.",
+      "motywy": [
+        {
+          "nazwa": "apatia",
+          "waznosc": 0.9,
+          "cytat": "Czuł tylko pustkę w sobie i naokoło siebie i nie był pewny, czy nie powiększyło się jego mieszkanie.",
+          "wyjasnienie": "Paraliż woli i uczuć jest głównym stanem Wokulskiego po zerwaniu z Izabelą."
+        },
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.8,
+          "cytat": "jak on, który zmarnował życie uganiając się za ideałem kobiety — jak on, i zamiast królewny znalazł brudną dziewkę od krów",
+          "wyjasnienie": "W Don Kichocie Wokulski rozpoznaje własną pogoń za wyidealizowaną kobietą."
+        },
+        {
+          "nazwa": "kwestia żydowska",
+          "waznosc": 0.7,
+          "cytat": "I dlatego radzę ci: połącz się z Żydami. Zdublujesz majątek i jak mówi Stary Testament, zobaczysz nieprzyjacioły twoje u podnóżka nóg twoich",
+          "wyjasnienie": "Odejście Wokulskiego otwiera walkę o jego dziedzictwo między kapitałem żydowskim a bezradną arystokracją."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 330,
+      "do_akapitu": 350,
+      "tytul": "Spółka przechodzi w inne ręce",
+      "streszczenie": "Na sesji spółki do handlu z cesarstwem zarząd ogłasza osiemnastoprocentowy zysk, adwokat oznajmia odejście Wokulskiego, a za nim ze spółki występuje książę. Kierownictwo przejmuje Henryk Szlangbaum, którego ojciec od razu obniża gwarantowany procent, a Szuman szydzi z „nieślubnego małżeństwa” arystokracji i Żydów.",
+      "miejsce": "sala obrad spółki",
+      "powod_podzialu": "Akcja przenosi się z mieszkania Wokulskiego na sesję rozstrzygającą o losach spółki.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "książę",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "dumny, rozgoryczony, patriotyczny",
+          "cytat": "To, com robił, robiłem nie dla dywidendy, ale dla nieszczęśliwego kraju — odparł.",
+          "wyjasnienie": "Opuszcza spółkę razem z Wokulskim, przyznając się do porażki swojej sfery."
+        },
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "spocony, zarumieniony, triumfujący",
+          "cytat": "W tym miejscu wszyscy obecni zwrócili głowy ku krzesłu, na którym siedział spotniały i zarumieniony Szlangbaum.",
+          "wyjasnienie": "Zostaje nowym kierownikiem spółki, zajmując miejsce Wokulskiego."
+        },
+        {
+          "nazwa": "Szlangbaum ojciec",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "dumny i przezorny",
+          "cytat": "postawił wniosek, że spółka nie może gwarantować wspólnikom więcej nad dziesięć procent rocznego zysku.",
+          "wyjasnienie": "Psuje podniosły nastrój, przerywając mowę okrzykiem o synu i zmniejszając zyski wspólników."
+        },
+        {
+          "nazwa": "adwokat Wokulskiego",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "rzeczowy",
+          "cytat": "Potem podniósł się adwokat Wokulskiego i oświadczył, że jego klient z powodu choroby wycofuje się nie tylko od zarządu, ale nawet od udziału w spółce.",
+          "wyjasnienie": "Ogłasza oficjalnie odejście Wokulskiego."
+        },
+        {
+          "nazwa": "adwokat spółki",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "patetyczny i teatralny",
+          "cytat": "Znalazł się bowiem zacny obywatel, człowiek fachowy, nawet przyjaciel i wspólnik Wokulskiego, który jest zdecydowany, jak Atlas niebo, podeprzeć zachwianą spółkę.",
+          "wyjasnienie": "Przygotowaną mową wprowadza Szlangbauma na miejsce Wokulskiego."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "szyderczy i niezależny",
+          "cytat": "Jest to jakby nieślubne małżeństwo — mówił. — Ale ponieważ z takich związków rodzą się niekiedy genialne dzieci",
+          "wyjasnienie": "Odmawia miejsca w zarządzie i kpi z sojuszu arystokracji z Żydami."
+        },
+        {
+          "nazwa": "wspólnicy",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "wzruszeni, potem obojętni",
+          "cytat": "Wspólnicy słuchając tego byli wzruszeni i na wniosek księcia podziękowali zarządowi i nieobecnemu Wokulskiemu przez powstanie.",
+          "wyjasnienie": "Zebranie, które dziękuje Wokulskiemu, ale bez oporu przyjmuje jego następcę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wybór Henryka Szlangbauma na kierownika to główne rozstrzygnięcie sesji.",
+      "motywy": [
+        {
+          "nazwa": "kwestia żydowska",
+          "waznosc": 0.8,
+          "cytat": "w szyderczy sposób pozwolił sobie zażartować ze spółki między arystokracją i Żydami.",
+          "wyjasnienie": "Dzieło Wokulskiego przejmuje kapitał żydowski, a arystokracja godzi się na to z braku własnych ludzi."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Okazało się, że obroty przewyższały kilkanaście razy kapitał, który przyniósł nie piętnaście, ale osiemnaście procent zysku.",
+          "wyjasnienie": "Sukces finansowy Wokulskiego nie wystarcza, by zatrzymać go w świecie interesów."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.4,
+          "cytat": "Ponieważ ten efekt nie był oczekiwany, więc sala zatrzęsła się od śmiechu.",
+          "wyjasnienie": "Podniosła sesja zamienia się w farsę, obnażając wyreżyserowany charakter zmiany władzy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 351,
+      "do_akapitu": 413,
+      "tytul": "Żywy świadek własnego pogrzebu",
+      "streszczenie": "Po sesji Wokulskiego nachodzą kolejne fale gości i zasypują listy, a on czuje się jak zmarły patrzący na własny pogrzeb; żegna się z nim zapłakany furman Wysocki. Węgiełek opowiada, jak w ruinach zasławskich Starski, uwodziciel jego żony, przechadzał się z młodą baronową Dalską przy kamieniu z napisem, co budzi w Wokulskim myśl o zemście. Wokulski odrzuca ją jednak, uznając Starskiego tylko za objaw choroby całej sfery.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Po relacji z sesji akcja wraca do mieszkania Wokulskiego, gdzie przyjmuje gości.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "obojętny, zraniony, gorzko przenikliwy",
+          "cytat": "Oni są jak wysypka, która sama przez się nie stanowi choroby, ale jest objawem zakażenia społecznych soków.",
+          "wyjasnienie": "Obserwuje świat jak zza grobu i dochodzi do diagnozy całej sfery zamiast osobistej zemsty."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "zazdrosny, zraniony i wzburzony",
+          "cytat": "Ale żem ją lubił, więc przez to taki mam żal i złość, że się we mnie wszystko pali na popiół",
+          "wyjasnienie": "Dawny podopieczny, którego historia zdrady odbija i potęguje ból Wokulskiego."
+        },
+        {
+          "nazwa": "Wysocki",
+          "waznosc": 0.2,
+          "nastroj": -0.4,
+          "emocje": "wdzięczny i wzruszony",
+          "cytat": "chciał nawet coś powiedzieć, lecz nagle rozpłakał się, ucałował go w obie ręce i wybiegł z pokoju.",
+          "wyjasnienie": "Furman, który jako jedyny żegna dawnego chlebodawcę szczerym wzruszeniem."
+        },
+        {
+          "nazwa": "interesanci",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "zatrwożeni, ciekawscy, interesowni",
+          "cytat": "Ci po największej części namawiali go, ażeby wrócił na porzucone stanowisko, które jeszcze może zająć, gdyż kontrakt ze Szlangbaumem nie podpisany.",
+          "wyjasnienie": "Kolejne fale gości pokazują, jak szybko świat przechodzi nad Wokulskim do porządku."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "pochmurny i opiekuńczy",
+          "cytat": "A widzisz, mówiłem ci, żebyś tam nie właził i dużo nie gadał — odparł pochmurnie lokaj wypychając go do sieni.",
+          "wyjasnienie": "Strzeże spokoju pana i wyprasza Węgiełka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje przemianę Wokulskiego od poczucia śmierci społecznej do chłodnej oceny Starskiego i jego świata.",
+      "motywy": [
+        {
+          "nazwa": "apatia",
+          "waznosc": 0.8,
+          "cytat": "Zdawało mu się, że już jest zmarłym człowiekiem, który patrzy na własny pogrzeb.",
+          "wyjasnienie": "Wokulski czuje, że zerwały się wszystkie nici łączące go z ludźmi."
+        },
+        {
+          "nazwa": "zdrada i niewierność",
+          "waznosc": 0.7,
+          "cytat": "Byłem spokojny, dopókim nie zobaczył jednego gacha; ale teraz na kogo spojrzę, wydaje mi się, że i on mój szwagier",
+          "wyjasnienie": "Historia Węgiełka jest ludowym lustrem dramatu Wokulskiego."
+        },
+        {
+          "nazwa": "zemsta",
+          "waznosc": 0.5,
+          "cytat": "czy wypalić w łeb Starskiemu wymieniwszy mu pierwej listę osób, którym zrujnował szczęście",
+          "wyjasnienie": "Pokusa zemsty na chwilę daje Wokulskiemu cel, ale szybko wydaje mu się dziecinna."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 414,
+      "do_akapitu": 415,
+      "tytul": "Pierwsze kroki między ludźmi",
+      "streszczenie": "Wieczorem Wokulski po raz pierwszy wychodzi na ulicę i przekonuje się, jak bardzo jest osłabiony i jak boi się ludzi. Wraca zmęczony, ale tej nocy śpi dobrze.",
+      "miejsce": "ulica w pobliżu mieszkania Wokulskiego",
+      "powod_podzialu": "Wokulski po raz pierwszy od tygodni wychodzi z mieszkania na ulicę.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "słaby, wylękniony, niepewny",
+          "cytat": "Nade wszystko zaś lękał się spotkania znajomej twarzy.",
+          "wyjasnienie": "Rekonwalescent, który nieśmiało próbuje wrócić do świata."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena mierzy postęp jego zdrowienia.",
+      "motywy": [
+        {
+          "nazwa": "lęk przed ludźmi",
+          "waznosc": 0.6,
+          "cytat": "Kręciło mu się w głowie od turkotu dorożek i ruchu przechodniów, i po prostu bał się zbyt daleko odchodzić od mieszkania.",
+          "wyjasnienie": "Kryzys psychiczny przybiera postać fizycznego lęku przed tłumem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 416,
+      "do_akapitu": 472,
+      "tytul": "Postęp z gruzów szczęścia",
+      "streszczenie": "Ochocki opowiada, że baron Dalski po incydencie w ruinach zasławskich rozwodzi się z żoną, pojedynkował się ze Starskim, broni testamentu prezesowej i myśli o ufundowaniu pracowni technologicznej. Ochocki widzi w tym paradoks pożytecznego łajdaka i narzeka na brak klimatu naukowego w Warszawie, a Wokulski przypomina o cierpieniu jednostek i przyznaje, że nie ma już blaszki Geista.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Po powrocie z ulicy akcja toczy się znów w mieszkaniu Wokulskiego, gdzie zjawia się Ochocki.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "ożywiony, sarkastyczny, zniecierpliwiony",
+          "cytat": "Tu jest miasto karierowiczów, między którymi istotny badacz uchodzi za gbura albo wariata.",
+          "wyjasnienie": "Młody uczony relacjonuje skandal w Zasławku i wyraża tęsknotę za prawdziwą pracą naukową."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "poruszony, ironiczny, zbolały",
+          "cytat": "O tym, że pracownia technologiczna wyrośnie z cierpień, z gruzów ludzkiego szczęścia.",
+          "wyjasnienie": "Słucha historii barona jak własnej i przypomina o cenie, jaką płacą jednostki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ochocki przynosi nowiny, które prowadzą Wokulskiego ku nauce i ku ocenie własnej historii.",
+      "motywy": [
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.8,
+          "cytat": "Kupić postęp społeczny za cierpienia, choćby najokropniejsze, jednostki, to dalibóg! tanie kupno",
+          "wyjasnienie": "Ochocki stawia postęp ponad cierpienie jednostki, z czym Wokulski się nie zgadza."
+        },
+        {
+          "nazwa": "zdrada i niewierność",
+          "waznosc": 0.6,
+          "cytat": "Istny kawał mięsa przy kości, który udawał, że ma duszę, a miał zaledwie żołądek",
+          "wyjasnienie": "Zdrada młodej baronowej powtarza schemat, w którym kobieta salonowa okazuje się złudzeniem."
+        },
+        {
+          "nazwa": "los i przypadek",
+          "waznosc": 0.4,
+          "cytat": "Co to za dziwna plątanina — życie ludzkie! Kto by się spodziewał, że taki cymbał Starski może zrobić tyle dobrego",
+          "wyjasnienie": "Przypadkowe skutki cudzej podłości układają się w ironiczny porządek dobra."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 473,
+      "do_akapitu": 476,
+      "tytul": "Zakupy dla zabicia czasu",
+      "streszczenie": "Pod wpływem rozmowy z Ochockim Wokulski wychodzi na miasto kupić retorty i preparaty chemiczne. W sklepach uświadamia sobie, jak bardzo osłabła jego samodzielność, ale postanawia zająć czas pracą.",
+      "miejsce": "magazyn szkieł i skład apteczny",
+      "powod_podzialu": "Wokulski wybiega z mieszkania na miasto, by kupić sprzęt chemiczny.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "ożywiony, potem zniechęcony",
+          "cytat": "Wszystko jedno — mruknął — jeżeli mi to czas zapełni.",
+          "wyjasnienie": "Szuka w dawnej pasji sposobu na wypełnienie pustki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena pokazuje pierwszy odruch powrotu do działania.",
+      "motywy": [
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.6,
+          "cytat": "Poczuł nie tylko chęć, ale żądzę przypomnienia sobie doświadczeń chemicznych",
+          "wyjasnienie": "Nauka wraca jako możliwy ratunek dla zdruzgotanego bohatera."
+        },
+        {
+          "nazwa": "apatia",
+          "waznosc": 0.4,
+          "cytat": "jak dalece osłabła w nim nie tylko energia, ale wprost ludzka samodzielność",
+          "wyjasnienie": "Nawet nowy zapał podszyty jest świadomością utraconej woli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 477,
+      "do_akapitu": 493,
+      "tytul": "Laboratorium zamiast rozpaczy",
+      "streszczenie": "Wokulski wraca do doświadczeń z wodorem, marzy o odkryciu metalu Geista, by upokorzyć Izabelę swoją sławą, i zgadza się oddać mieszkanie właścicielowi domu. Praca pozwala mu na całe godziny zapomnieć o Izabeli.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z zakupami do mieszkania i rozpoczyna doświadczenia chemiczne.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "pochłonięty, gniewny, odprężony",
+          "cytat": "Ach — szepnął — chciałbym być sławnym i potężnym, ażebym mógł jej dowieść, jak nią gardzę",
+          "wyjasnienie": "W pracy chemicznej szuka zarówno ukojenia, jak i drogi do triumfu nad Izabelą."
+        },
+        {
+          "nazwa": "właściciel domu",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "uprzejmy i zakłopotany",
+          "cytat": "nazajutrz odwiedził go sam właściciel domu zapytując z całą uprzejmością, czy nie zgodziłby się na odstąpienie swojego mieszkania od kwartału?",
+          "wyjasnienie": "Zaniepokojony hałasem gospodarz, którego prośbę Wokulski spełnia bez oporu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przechodzi tu od bezczynności do pracy, która zaczyna go leczyć.",
+      "motywy": [
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.7,
+          "cytat": "Geist twierdzi, że odkrycie zależy od wypróbowania kilku tysięcy kombinacji; jest to więc loteria, a ja mam szczęście",
+          "wyjasnienie": "Wynalazek Geista zaczyna jawić się Wokulskiemu jako nowy cel życia."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "Niekiedy przez kilka godzin z rzędu nie myślał o pannie Izabeli, a wtedy czuł, że jego zmęczony mózg naprawdę wypoczywa.",
+          "wyjasnienie": "Myśl o Izabeli wciąż jest raną, od której praca daje tylko chwilową ulgę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 494,
+      "do_akapitu": 494,
+      "tytul": "Łabędzie otwierają ranę",
+      "streszczenie": "Wokulski jedzie do Łazienek i patrzy na aleję dawnych spacerów z Izabelą, ale widok łabędzi przypomina mu jej odjazd z Zasławka. W panice ucieka z parku do domu.",
+      "miejsce": "Łazienki",
+      "powod_podzialu": "Wokulski wyjeżdża z mieszkania aż do Łazienek.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "wstrząśnięty i spanikowany",
+          "cytat": "Jak szalony uciekł z parku, wpadł do dorożki i z zamkniętymi oczyma zajechał do domu.",
+          "wyjasnienie": "Pozornie zdrowiejący bohater odkrywa, że wspomnienie Izabeli wciąż ma nad nim władzę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a jego reakcja pokazuje kruchość wyzdrowienia.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Zwykły ten widok straszne zrobił wrażenie na Wokulskim: przypomniał mu odjazd panny Izabeli z Zasławka",
+          "wyjasnienie": "Przypadkowy obraz natychmiast przywraca ból zawiedzionej miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 495,
+      "do_akapitu": 519,
+      "tytul": "Sen o przebaczeniu",
+      "streszczenie": "Wokulskiemu śni się Izabela pytająca, czemu ją porzucił, i do rana dręczą go wątpliwości, czy w wagonie nie uległ złudzeniu i zazdrości. Rozważa oddanie majątku na wynalazek Geista, lecz jego wola pozostaje sparaliżowana, a przerażony Rzecki ostrzega go przed takim życiem; w końcu przychodzi list od pani Wąsowskiej.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z Łazienek do domu, gdzie w nocy ma dziwny sen.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "rozdarty, niepewny, bezwolny",
+          "cytat": "Czy posiadam w tym stopniu język angielski, ażebym nie mógł przesłyszeć się co do znaczenia niektórych wyrazów?",
+          "wyjasnienie": "Waha się między wiarą w zdradę Izabeli a nadzieją, że się pomylił, i nie umie podjąć żadnej decyzji."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "przerażony i zatroskany",
+          "cytat": "Źle robisz, Stachu — odzywał się nieraz. — Źle, źle, źle!",
+          "wyjasnienie": "Przyjaciel, który z rosnącym przerażeniem patrzy na upadek Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem wewnętrznej walki Wokulskiego, która przygotowuje go na wstrząs z udziałem Wąsowskiej.",
+      "motywy": [
+        {
+          "nazwa": "apatia",
+          "waznosc": 0.8,
+          "cytat": "Wola jego była zupełnie sparaliżowana; ocucić ją mogło tylko silne wstrząśnienie.",
+          "wyjasnienie": "Choroba woli blokuje każdy zamiar, nawet najbardziej obiecujący."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Co ja zrobiłem, nieszczęśliwy, jeżelim się omylił tylko pod wpływem nieusprawiedliwionej zazdrości!",
+          "wyjasnienie": "Wokulski wciąż kocha Izabelę i szuka dla niej usprawiedliwień."
+        },
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.5,
+          "cytat": "Tam był i cel kolosalny, i sposób zapełnienia czasu, a w perspektywie sława i potęga, jakiej nie widziano na świecie",
+          "wyjasnienie": "Warsztat Geista rysuje się jako jedyne zadanie godne jego majątku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 520,
+      "do_akapitu": 710,
+      "tytul": "Wąsowska zrywa czar Izabeli",
+      "streszczenie": "Pani Wąsowska łaje Wokulskiego za skandal, a potem wciąga go w zażarty spór o rozwód barona Dalskiego, wierność kobiet i ich równouprawnienie, w którym Wokulski wyznaje, że sam kiedyś sprzedał się w małżeństwie. W pojedynku charakterów chwyta ją za ręce, a gdy ona mówi, że Izabela gotowa mu przebaczyć, nagle czuje się wolny od dawnej obsesji i przyznaje, że bliższa jest mu sama Wąsowska; ta żegna go zaproszeniem na wieś.",
+      "miejsce": "salon pani Wąsowskiej",
+      "powod_podzialu": "Na wezwanie listu Wokulski przyjeżdża do mieszkania pani Wąsowskiej.",
+      "konflikt": 0.8,
+      "waznosc": 0.8,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "nieśmiały, cyniczny, nagle wyzwolony",
+          "cytat": "Niech mi pani wierzy, że jest to cud, którego najzupełniej nie rozumiem, ale który porównać można tylko z przebudzeniem z letargu człowieka, który już leżał w trumnie.",
+          "wyjasnienie": "W ostrym sporze wypowiada głośno prawdę o Izabeli i dzięki temu przeżywa przełom."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "wzburzona, kokieteryjna, zaintrygowana",
+          "cytat": "W każdym razie muszę wyznać, żeś mi pan trochę zaimponował.",
+          "wyjasnienie": "Piękna wdowa, która chce pogodzić Wokulskiego z Izabelą, a sama ulega jego oryginalności."
+        }
+      ],
+      "najwazniejsza_dlaczego": "W tej scenie Wokulski przeżywa kluczowe dla rozdziału przebudzenie z obsesji na punkcie Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.9,
+          "cytat": "Panna Izabela to kobieta innego gatunku aniżeli ja i tylko jakieś obłąkanie mogło mnie przykuć do niej.",
+          "wyjasnienie": "Wokulski nazywa swoją miłość obłąkaniem i po raz pierwszy się od niej uwalnia."
+        },
+        {
+          "nazwa": "równouprawnienie kobiet",
+          "waznosc": 0.6,
+          "cytat": "umiałabym otrząsnąć się z tych naleciałości, a choćby tylko uznać, że prędzej lub później kobiety muszą być równouprawnione.",
+          "wyjasnienie": "Spór o baronową Dalską staje się debatą o podwójnej moralności płci."
+        },
+        {
+          "nazwa": "małżeństwo jako handel",
+          "waznosc": 0.6,
+          "cytat": "Handel ludźmi jest rzeczą okropną, a jeszcze okropniejszą handel samym sobą.",
+          "wyjasnienie": "Wokulski ocenia małżeństwa z rozsądku jako transakcje, w których liczy się dobra wiara."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 711,
+      "do_akapitu": 728,
+      "tytul": "Zmysły budzą się na ulicy",
+      "streszczenie": "Wokulski wychodzi od Wąsowskiej jak pijany i z radością odkrywa, że cieszą go tłumy, światło i widok kobiet, a najbardziej pociąga go sama Wąsowska. Przed domem zaczepia go Szuman, zachwycony jego zdrowym wyglądem.",
+      "miejsce": "ulica Warszawy",
+      "powod_podzialu": "Wokulski opuszcza mieszkanie Wąsowskiej i idzie ulicą do domu.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.7,
+          "emocje": "rześki, podniecony, zdziwiony sobą",
+          "cytat": "Zdawało mu się, że z otchłani, w której panuje noc i obłęd, wydobył się na jasny dzień.",
+          "wyjasnienie": "Przeżywa powrót do życia, który objawia się nagłym pożądaniem."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "zaciekawiona",
+          "cytat": "Spojrzał za siebie i zobaczył w oknie panią Wąsowską, która wyglądała spoza firanki.",
+          "wyjasnienie": "Odprowadza Wokulskiego wzrokiem, zdradzając zainteresowanie nim."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "rozradowany i zaczepny",
+          "cytat": "Wiesz co, że dawno już nie miałeś tak byczej miny",
+          "wyjasnienie": "Lekarz, który z satysfakcją stwierdza zmianę u pacjenta."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena oddaje wrażenia Wokulskiego po przełomie, który właśnie przeżył.",
+      "motywy": [
+        {
+          "nazwa": "powrót do życia",
+          "waznosc": 0.8,
+          "cytat": "Już nie drażnił go ruch uliczny, a cieszyły tłumy.",
+          "wyjasnienie": "Świat, który niedawno go odpychał, nagle wydaje się piękny."
+        },
+        {
+          "nazwa": "zmysłowość i pożądanie",
+          "waznosc": 0.6,
+          "cytat": "Największą jednak przyjemność robił mu widok młodych kobiet, ich giętkich ruchów, uśmiechających się ust i wabiących spojrzeń.",
+          "wyjasnienie": "Miejsce idealnej miłości zajmuje zwykły zmysłowy pociąg."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 729,
+      "do_akapitu": 793,
+      "tytul": "Recepta Szumana i pytanie Ochockiego",
+      "streszczenie": "Szuman zaleca Wokulskiemu leczenie romansami i zmienianie kochanek co kwartał, a po jego wyjściu Ochocki pyta, czym rentier odwdzięcza się robotnikom, którzy pracują na jego dochody. Wokulski obiecuje spłacić hipotekę Ochockiego, by ten mógł wyjechać za granicę, a nazajutrz budzi się rześki i sprawdza odzyskaną wolę, wstając i idąc do Łazienek.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski i Szuman wchodzą z ulicy do mieszkania.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "cyniczny, rozbawiony, prowokujący",
+          "cytat": "Człowiek z twoim majątkiem może być kompletnie szczęśliwy, do rozsądnego bowiem szczęścia potrzeba: co dzień jadać inne potrawy i brać czystą bieliznę, a co kwartał zmieniać miejsce pobytu i kochanki.",
+          "wyjasnienie": "Proponuje Wokulskiemu hedonistyczną receptę na życie bez ideałów."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.7,
+          "nastroj": -0.1,
+          "emocje": "rozstrojony, idealistyczny, niecierpliwy",
+          "cytat": "Dla mnie trzeba jakiejś dziwnej kobiety, która by razem ze mną pracowała w laboratorium",
+          "wyjasnienie": "Stawia Wokulskiemu niewygodne pytanie o odpowiedzialność bogactwa i dostaje od niego szansę wyjazdu."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "zaniepokojony, pochmurny, odradzający się",
+          "cytat": "Tysiące żyją z procentów i nie troszczą się podobnymi pytaniami.",
+          "wyjasnienie": "Waha się między hedonizmem Szumana a społecznym sumieniem Ochockiego i rano odkrywa w sobie odzyskaną wolę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest adresatem obu przeciwstawnych rad i to jego przemiana zamyka scenę.",
+      "motywy": [
+        {
+          "nazwa": "zmysłowość i pożądanie",
+          "waznosc": 0.6,
+          "cytat": "Wielkie damy są daleko smaczniejsze od pokojówek.",
+          "wyjasnienie": "Szuman sprowadza miłość do zaspokajania apetytu."
+        },
+        {
+          "nazwa": "praca i obowiązek społeczny",
+          "waznosc": 0.7,
+          "cytat": "Czym się wywdzięczasz nam za nasze trudy, nędzę i krótsze życie, którego część tobie oddajemy?",
+          "wyjasnienie": "Ochocki przypomina, że majątek Wokulskiego to cudza praca, która zobowiązuje."
+        },
+        {
+          "nazwa": "powrót do życia",
+          "waznosc": 0.6,
+          "cytat": "Obudził się o szóstej rano, a pierwszym wrażeniem było uczucie swobody i rześkości.",
+          "wyjasnienie": "Po raz pierwszy od tygodni Wokulski budzi się bez cierpienia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 794,
+      "do_akapitu": 801,
+      "tytul": "Objawienie Sławy",
+      "streszczenie": "W Łazienkach Wokulski spokojnie myśli o Izabeli, choć ze złością zaciera własne ślady na alei, którą kiedyś z nią szedł. W Ogrodzie Botanicznym ma wizję bogini, w której rozpoznaje Sławę wymagającą pracy i niebezpieczeństw.",
+      "miejsce": "Łazienki i Ogród Botaniczny",
+      "powod_podzialu": "Wokulski wychodzi z mieszkania na poranny spacer do Łazienek.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "spokojny, gniewny, wzniosły",
+          "cytat": "O co ja się irytowałem? — mówił do siebie. — Gdyby nie ona, nie zdobyłbym majątku",
+          "wyjasnienie": "Z dystansem ocenia swoją przeszłość i odnajduje nowe powołanie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a jego wizja wyznacza kierunek dalszej fabuły.",
+      "motywy": [
+        {
+          "nazwa": "sława i powołanie",
+          "waznosc": 0.9,
+          "cytat": "Teraz zrozumiał, że tą czystą i wieczną pięknością jest Sława i że na jej szczytach nie ma innej uciechy nad pracę i niebezpieczeństwa.",
+          "wyjasnienie": "Miejsce idealnej kobiety zajmuje idea sławy zdobywanej pracą naukową."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "Ale gdy wracał tą samą drogą, opanował go gniew i z dziką radością złośliwego dzieciaka poprzednie ślady własnych stóp zacierał nogą.",
+          "wyjasnienie": "Pod spokojem wciąż kryje się gniew na kobietę, która go zraniła."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 802,
+      "do_akapitu": 804,
+      "tytul": "Postanowienie wyjazdu",
+      "streszczenie": "Wokulski wraca do domu smutniejszy, ale spokojny, czując, że jego przyszłość łączy się z młodzieńczymi wynalazkami. Postanawia wyjechać i wysyła długą depeszę do Suzina.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z parku do domu.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "spokojny i zamyślony",
+          "cytat": "Muszę gdzieś wyjechać — rzekł do siebie — muszę odpocząć, a później",
+          "wyjasnienie": "Pierwszy raz od tygodni podejmuje konkretną decyzję."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią i to jego decyzja zapowiada wyjazd.",
+      "motywy": [
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.7,
+          "cytat": "Zdawało mu się, że podczas tej przechadzki nawiązał się jakiś węzeł między jego przyszłością a ową odległą epoką, kiedy jeszcze jako subiekt i student budował machiny o wiecznym ruchu",
+          "wyjasnienie": "Wokulski wraca do marzeń wynalazcy, które przerwała kariera kupiecka."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 805,
+      "do_akapitu": 836,
+      "tytul": "Cynizm zamiast zalotów",
+      "streszczenie": "Pani Wąsowska zabiera Wokulskiego powozem do Łazienek, by zachęcić go do powrotu między ludzi, ale on chłodno wykłada jej pesymistyczne poglądy na kobiety i miłość kupowaną za pieniądze. Urażona Wąsowska odjeżdża sama, zostawiając mu list Izabeli, który ma pomóc w pojednaniu.",
+      "miejsce": "aleje Łazienek",
+      "powod_podzialu": "Wokulski wychodzi z domu do powozu pani Wąsowskiej, który wiezie go do Łazienek.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "pochmurny, cyniczny, gniewny",
+          "cytat": "tylko mam przyjaciela pesymistę, który mi wytłomaczył, że nierównie korzystniej jest kupić miłość za cztery tysiące rubli rocznie, a wierność za pięć tysięcy aniżeli za to, co nazywamy uczuciem.",
+          "wyjasnienie": "Przyjmuje cynizm Szumana jako zbroję przeciw kobietom i odpycha Wąsowską."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "zalotna, zdumiona, urażona",
+          "cytat": "Dziękuję panu za prelekcję — rzekła po chwili. — Zrobiła na mnie tak silne wrażenie, że nawet nie proszę pana, ażebyś mnie odwiózł do domu",
+          "wyjasnienie": "Próbuje zbliżyć się do Wokulskiego i pogodzić go z Izabelą, ale odchodzi urażona."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski swoimi poglądami przesądza o przebiegu rozmowy i rozczarowaniu Wąsowskiej.",
+      "motywy": [
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.8,
+          "cytat": "a ponieważ kobiety widywałem tylko przez okulary poetów, którzy im przesadnie pochlebiają, więc myślałem, że kobieta jest ową rzeczą wielką i nieznaną.",
+          "wyjasnienie": "Wokulski rozlicza się z poetyckiego wyobrażenia kobiety, które go zgubiło."
+        },
+        {
+          "nazwa": "zmysłowość i pożądanie",
+          "waznosc": 0.5,
+          "cytat": "przecież jej nie oświadczę, że mam na nią apetyt",
+          "wyjasnienie": "Pociąg do Wąsowskiej jest dla Wokulskiego zmysłowy i pozbawiony uczucia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 837,
+      "do_akapitu": 858,
+      "tytul": "List, który odnawia ranę",
+      "streszczenie": "W domu Wokulski czyta list Izabeli do Kazi o spadku, nudnym inżynierze, któremu pozwala całować rączkę, wizytach w ruinach zasławskich i oświadczynach marszałka. Zmięty list budzi w nim jednocześnie pogardę i miłość, po czym Wokulski wymienia depesze z Moskwą i Paryżem i postanawia zbadać wynalazek Geista.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z Łazienek do domu i tam otwiera list.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "rozgorączkowany, rozdarty, zdeterminowany",
+          "cytat": "Chodził tam i na powrót z zaciśniętymi pięściami i uśmiechał się do własnych marzeń.",
+          "wyjasnienie": "List Izabeli rozbudza jego ranę, a zarazem przyspiesza decyzję o wyjeździe do Geista."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią obecną, a jego reakcja na list decyduje o dalszych krokach.",
+      "motywy": [
+        {
+          "nazwa": "flirt i kokieteria",
+          "waznosc": 0.7,
+          "cytat": "Czasami płakać mi się chce z nudów, ale że bez towarzystwa umarłabym, więc udaję, że słucham, i niekiedy pozwalam mu ucałować moją rączkę",
+          "wyjasnienie": "List odsłania, że Izabela nawet w smutku potrzebuje adoratorów."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Już wiem, ile mi zapisała ciotka Hortensja: oto sześćdziesiąt tysięcy rubli",
+          "wyjasnienie": "Los Izabeli wciąż zależy od spadków i korzystnych oświadczyn."
+        },
+        {
+          "nazwa": "nauka i postęp",
+          "waznosc": 0.6,
+          "cytat": "Czy może istnieć metal lżejszy od powietrza, to inna kwestia, ale że coś w tym jest — nie ma wątpliwości",
+          "wyjasnienie": "Wynalazek Geista staje się dla Wokulskiego drogą ucieczki z błota."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 859,
+      "do_akapitu": 901,
+      "tytul": "Odmowa pojednania z Izabelą",
+      "streszczenie": "Przed wyjazdem pani Wąsowska pod pretekstem pytania o franki próbuje nakłonić Wokulskiego do pojednania z Izabelą. Wokulski oskarża Izabelę o duchową prostytucję i oświadcza, że nie będzie błaznem w jej orszaku, a poruszona Wąsowska żegna go bez nadziei.",
+      "miejsce": "gabinet pani Wąsowskiej",
+      "powod_podzialu": "Na prośbę listownego wezwania Wokulski przychodzi do mieszkania pani Wąsowskiej.",
+      "konflikt": 0.8,
+      "waznosc": 0.7,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zraniony, chłodny, nieprzejednany",
+          "cytat": "Ale na zrozumienie tej duchowej prostytucji, którą prowadzi się bez potrzeby, na zimno, przy zachowaniu pozorów cnoty, na to już brakuje mi zmysłu.",
+          "wyjasnienie": "Ostatecznie odrzuca możliwość powrotu do Izabeli, broniąc swojej godności."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "obrażona, zalotna, wzruszona",
+          "cytat": "Mężczyzna w każdej chwili powinien być stanowczy, a przynajmniej wiedzieć, czego chce.",
+          "wyjasnienie": "Pośredniczka Izabeli, która przy okazji wystawia Wokulskiego na próbę jako mężczyznę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski wypowiada tu ostateczny wyrok na relację z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Jej jeszcze było potrzeba mieć w swoim orszaku błazna, który ją naprawdę kochał, który dla niej wszystko był gotów poświęcić",
+          "wyjasnienie": "Wokulski rozumie, że jego miłość służyła Izabeli jedynie za parawan."
+        },
+        {
+          "nazwa": "zraniona godność",
+          "waznosc": 0.7,
+          "cytat": "Skrzywdzona ludzka godność to nie imaginacja.",
+          "wyjasnienie": "Odmowa wynika z poczucia upokorzenia, którego nie da się zatrzeć."
+        },
+        {
+          "nazwa": "flirt i kokieteria",
+          "waznosc": 0.5,
+          "cytat": "Nie mogę odgrywać roli eunucha przy moim ideale i upatrywać w każdym mężczyźnie szczęśliwego rywala czy niepożądanego kuzyna",
+          "wyjasnienie": "Salonowy flirt jawi się Wokulskiemu jako system, w którym zawsze przegrywa."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 902,
+      "do_akapitu": 921,
+      "tytul": "Pożegnanie ze starym przyjacielem",
+      "streszczenie": "Wokulski odwiedza schorowanego Rzeckiego, który przeczuwa śmierć i po raz ostatni namawia go do ślubu ze Stawską. Wokulski wybucha przeciw „babskim stosunkom”, zapowiada wyjazd do Moskwy i przyznaje, że miota się między chęcią zrobienia czegoś dla świata a pragnieniem, by ziemia go pochłonęła.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Od pani Wąsowskiej Wokulski jedzie do mieszkania Rzeckiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "rozchwiany, rozdrażniony, zrezygnowany",
+          "cytat": "Ale chwilami ogarnia mnie taka desperacja, że chciałbym, ażeby mnie ziemia pochłonęła i wszystko, czegom tylko dotknął",
+          "wyjasnienie": "Żegna się z przyjacielem, odsłaniając zarówno wielkie plany, jak i myśli o samozagładzie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.6,
+          "emocje": "schorowany, smutny, przywiązany",
+          "cytat": "Widzisz, Stachu, ja już miarkuję, że mi czas iść do Katza i do moich piechurów",
+          "wyjasnienie": "Gasnący przyjaciel, który do końca troszczy się o szczęście Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski ujawnia tu swoje zamiary przed wyjazdem, a scena zapowiada jego dalsze losy.",
+      "motywy": [
+        {
+          "nazwa": "starość i samotność",
+          "waznosc": 0.7,
+          "cytat": "Stary subiekt był bardzo mizerny i ledwie podniósł się z fotelu.",
+          "wyjasnienie": "Rzecki gaśnie wraz ze światem sklepu i przyjaźni, który się rozpada."
+        },
+        {
+          "nazwa": "swatanie Wokulskiego",
+          "waznosc": 0.5,
+          "cytat": "Czy nie byłoby praktycznie, gdybyś się ożenił ze Stawską?",
+          "wyjasnienie": "Ostatnia próba Rzeckiego, by dać przyjacielowi spokojne szczęście, zostaje odrzucona."
+        },
+        {
+          "nazwa": "myśli samobójcze",
+          "waznosc": 0.7,
+          "cytat": "Toteż nie dziwiłbym się ani temu, gdybym kiedy narobił hałasu, ani temu, gdybym skończył wszelkie rachunki ze światem",
+          "wyjasnienie": "Wokulski zapowiada możliwość zarówno wielkiego czynu, jak i samozagłady."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 922,
+      "do_akapitu": 923,
+      "tytul": "Zniknięcie Wokulskiego",
+      "streszczenie": "Po kilku dniach po Warszawie rozchodzi się wieść, że Wokulski nagle wyjechał, może na zawsze. Jego ruchomości, od sprzętów po konie i powóz, tanio kupuje hurtem Szlangbaum.",
+      "miejsce": "Warszawa",
+      "powod_podzialu": "Narracja opuszcza mieszkanie Rzeckiego i podaje, co działo się w mieście po wyjeździe Wokulskiego.",
+      "konflikt": 0.1,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "przedsiębiorczy i wyrachowany",
+          "cytat": "nabył hurtem Szlangbaum za dosyć niską cenę.",
+          "wyjasnienie": "Następca Wokulskiego przejmuje resztki jego warszawskiego życia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szlangbaum jest jedyną działającą postacią i jego zakup symbolicznie zamyka warszawski rozdział życia Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "ucieczka i zniknięcie",
+          "waznosc": 0.8,
+          "cytat": "W kilka dni rozeszła się wieść, że Wokulski gdzieś wyjechał nagle i może na zawsze.",
+          "wyjasnienie": "Wokulski znika z Warszawy, zostawiając po sobie tylko plotkę."
+        },
+        {
+          "nazwa": "kwestia żydowska",
+          "waznosc": 0.5,
+          "cytat": "Wszystkie jego ruchomości, począwszy od sprzętów, skończywszy na powozie i koniach, nabył hurtem Szlangbaum za dosyć niską cenę.",
+          "wyjasnienie": "Dziedzictwo Wokulskiego przechodzi w ręce Szlangbauma, jak przewidywał Szuman."
+        }
+      ]
+    }
+  ]
+}

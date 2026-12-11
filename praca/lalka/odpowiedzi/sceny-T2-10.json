@@ -1,0 +1,914 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 14,
+      "tytul": "Proroctwa starego subiekta",
+      "streszczenie": "Rzecki wyznaje, że proces pani Stawskiej przywrócił mu wiarę w sprawiedliwość, i zapisuje trzy proroctwa: małżeństwo Wokulskiego ze Stawską oraz tron dla Napoleona IV. Wspomina też pierwsze wizyty Wokulskiego u Stawskiej po procesie.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "pełen nadziei, naiwny i pewny siebie",
+          "cytat": "Jasno widzę, jak rzeczy pójdą, i głowę dam sobie uciąć, że tak będzie",
+          "wyjasnienie": "Narrator pamiętnika snuje proroctwa, które zdradzają jego idealizm i polityczną naiwność."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedynym głosem sceny i wyznacza plan, który będzie realizował w całym rozdziale.",
+      "motywy": [
+        {
+          "nazwa": "sprawiedliwość i Opatrzność",
+          "waznosc": 0.7,
+          "cytat": "do wiary, że dobrym ludziom prędzej czy później stanie się sprawiedliwość",
+          "wyjasnienie": "Rzecki przechodzi od zwątpienia do wiary w moralny porządek świata."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.7,
+          "cytat": "Po drugie — Wokulski wyrzeknie się swojej panny Łęckiej, a ożeni się z panią Stawską i będzie z nią szczęśliwy.",
+          "wyjasnienie": "Rzecki postanawia uratować przyjaciela, kojarząc go z panią Stawską."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.5,
+          "cytat": "Po trzecie — mały Lulu jeszcze w tym roku zostanie cesarzem Francuzów pod imieniem Napoleona IV, zbije Niemców na bryndzę i zrobi sprawiedliwość na całym świecie",
+          "wyjasnienie": "Ojcowska wiara w Bonapartych nadal kształtuje wizję świata Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 15,
+      "do_akapitu": 24,
+      "tytul": "Zapowiedź zmiany właściciela",
+      "streszczenie": "Szlangbaum z zadartą głową zapewnia Rzeckiego o przyjaźni, cokolwiek nastąpi, a Rzecki podejrzewa go o nieuczciwe zamiary. Zauważa też, że Zięba nagle płaszczy się przed Szlangbaumem.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Narracja przechodzi od rozważań do zdarzenia w sklepie, gdzie Rzecki rozmawia ze Szlangbaumem.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "dumny, zadowolony i tajemniczy",
+          "cytat": "Spodziewam się, panie Rzecki, że cokolwiek nastąpi, będziemy dobrymi przyjaciółmi",
+          "wyjasnienie": "Szlangbaum zachowuje się jak przyszły właściciel sklepu."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.2,
+          "emocje": "podejrzliwy, czujny i zdziwiony",
+          "cytat": "Możesz być pewny, panie Szlangbaum, mojej życzliwości, cokolwiek bądź nastąpi, byleś nie popełnił nadużycia, panie Szlangbaum",
+          "wyjasnienie": "Rzecki nie rozumie zmiany w zachowaniu kolegi i nieufnie go obserwuje."
+        },
+        {
+          "nazwa": "pan Zięba",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "przymilny i wyniosły",
+          "cytat": "Spostrzegłem, co mnie również zastanowiło, że pan Zięba jest uniżenie grzeczny dla Szlangbauma, a na mnie patrzy trochę z góry",
+          "wyjasnienie": "Subiekt wyczuwa zmianę układu sił w sklepie i dostosowuje się do niej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szlangbaum swoim zachowaniem zdradza, że sklep wkrótce przejdzie w jego ręce.",
+      "motywy": [
+        {
+          "nazwa": "sprzedaż sklepu",
+          "waznosc": 0.7,
+          "cytat": "jakby miał zamiar albo nasz sklep kupić (co wydaje mi się nieprawdopodobnym), albo kasę okraść",
+          "wyjasnienie": "Rzecki nieświadomie trafia w sedno zbliżającej się sprzedaży."
+        },
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.5,
+          "cytat": "Czego, lubo jest uczciwy starozakonny, nie uważałbym za rzecz niemożliwą.",
+          "wyjasnienie": "Nawet życzliwy Rzecki nosi w sobie stereotyp podejrzliwości wobec Żydów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 25,
+      "do_akapitu": 42,
+      "tytul": "Plotka podsyca antyżydowskie nastroje",
+      "streszczenie": "W restauracyjce radca Węgrowicz i Szprot oznajmiają Rzeckiemu, że całe miasto mówi o sprzedaży sklepu Żydom. Rozmowa przeradza się w antysemickie pogróżki, które Rzecki próbuje studzić.",
+      "miejsce": "restauracyjka",
+      "powod_podzialu": "Wieczorem Rzecki idzie na piwo do restauracyjki.",
+      "konflikt": 0.6,
+      "waznosc": 0.4,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.6,
+          "emocje": "wstrząśnięty, wściekły i rozsądny",
+          "cytat": "Ale tymczasem, na miłosierdzie boskie, nie rozpuszczajcie plotek o Wokulskim i nie drażnijcie ludzi przeciw Żydom, bo już i bez tego panuje rozgoryczenie",
+          "wyjasnienie": "Rzecki broni dobrego imienia Wokulskiego i hamuje nienawiść rozmówców."
+        },
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "podchmielony, kpiący i wrogi",
+          "cytat": "Z tymi Żydami to może być kiedyś głupia awantura. Tak nas duszą, tak nas ze wszystkich miejsc wysadzają, tak nas wykupują, że trudno poradzić z nimi.",
+          "wyjasnienie": "Radca przekazuje plotkę i wyraża rosnącą niechęć do Żydów."
+        },
+        {
+          "nazwa": "pan Szprot",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "agresywny i zaczepny",
+          "cytat": "Odmówiłem, gdyż nie jestem od dawania satysfakcji panu ani nikomu. Z tym wszystkim powtarzam, że sklep wasz kupują Żydzi",
+          "wyjasnienie": "Szprot, dawny przeciwnik Rzeckiego, potwierdza plotkę i podsyca wrogość."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki dowiaduje się o grożącej utracie sklepu i musi bronić Wokulskiego przed plotką.",
+      "motywy": [
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.8,
+          "cytat": "Tak wszystko ci Żydzi zagarniają, że w końcu trzeba im będzie siłą odbierać, dla utrzymania równowagi.",
+          "wyjasnienie": "Rozmowa pokazuje narastające nastroje antysemickie w mieszczańskiej Warszawie."
+        },
+        {
+          "nazwa": "plotka i opinia otoczenia",
+          "waznosc": 0.6,
+          "cytat": "Całe miasto gada — odparł radca — a zresztą niech obecny tu pan Szprot pana objaśni.",
+          "wyjasnienie": "Decyzje Wokulskiego stają się przedmiotem miejskich plotek."
+        },
+        {
+          "nazwa": "sprzedaż sklepu",
+          "waznosc": 0.6,
+          "cytat": "Czego nie rozumiesz — on mówi — tego, że sklep sprzedany?",
+          "wyjasnienie": "Rzecki dowiaduje się od obcych o losie sklepu, któremu poświęcił życie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 43,
+      "do_akapitu": 45,
+      "tytul": "Koszmar starego sługi",
+      "streszczenie": "Rzecki wraca do domu z bólem głowy, śni mu się, że po sprzedaży sklepu chodzi z katarynką po podwórzach. Rano postanawia rozmówić się z Wokulskim i w razie potrzeby szukać nowej posady.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki wraca z restauracyjki do domu.",
+      "konflikt": 0.3,
+      "waznosc": 0.2,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "przerażony, zgorzkniały i bezradny",
+          "cytat": "Gdyby człowiek był psem, to by mu przynajmniej w łeb strzelili",
+          "wyjasnienie": "Rzecki boi się, że na starość zostanie bez miejsca i środków do życia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, która pokazuje jego lęk przed utratą sklepu.",
+      "motywy": [
+        {
+          "nazwa": "starość i samotność",
+          "waznosc": 0.7,
+          "cytat": "że ja, aby nie umrzeć z głodu, chodziłem po podwórzach z katarynką",
+          "wyjasnienie": "Sen ujawnia lęk starego subiekta przed nędzą i bezużytecznością."
+        },
+        {
+          "nazwa": "sprzedaż sklepu",
+          "waznosc": 0.6,
+          "cytat": "ażeby stanowczo rozmówić się ze Stachem i jeżeli istotnie sklep sprzedaje, wystarać się o miejsce",
+          "wyjasnienie": "Groźba sprzedaży zmusza Rzeckiego do myślenia o własnej przyszłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 46,
+      "do_akapitu": 59,
+      "tytul": "Sekretny zapis Wokulskiego",
+      "streszczenie": "Pod domem Wokulskiego Rzecki spotyka doktora Szumana, który odradza mu wizytę u rozdrażnionego przyjaciela. W drodze rozmawiają o Żydach, a Szuman zdradza, że Wokulski zapisał Rzeckiemu dwadzieścia tysięcy rubli.",
+      "miejsce": "brama domu Wokulskiego",
+      "powod_podzialu": "Rzecki idzie do Wokulskiego i w bramie jego domu spotyka Szumana.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "doktor Szuman",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "ironiczny, przenikliwy i życzliwy",
+          "cytat": "Otóż pana to nic nie obchodzi, co się stanie ze sklepem i spółką, gdyż Wokulski zapisał panu dwadzieścia tysięcy rubli",
+          "wyjasnienie": "Szuman zdradza sekret zapisu i zabiera Rzeckiego do siebie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "zgorzkniały, zdumiony i zaniepokojony",
+          "cytat": "Nie; ale co innego nie być antysemitą, a co innego służyć Żydom.",
+          "wyjasnienie": "Rzecki wyznaje obawy o sklep i dowiaduje się o trosce Wokulskiego o niego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman wnosi do sceny nowe informacje, które zmieniają obraz sytuacji Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.6,
+          "cytat": "Bo ja, choć jestem Żyd, także nie wdzieję liberii tych parchów.",
+          "wyjasnienie": "Szuman, sam Żyd, gorzko wyraża dystans wobec żydowskich kupców."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.6,
+          "cytat": "Nie chodź pan tam. Jest rozdrażniony i lepiej zostawić go w spokoju.",
+          "wyjasnienie": "Przyjaciele Wokulskiego troszczą się o niego, a on zabezpiecza Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 60,
+      "do_akapitu": 97,
+      "tytul": "Diagnoza zgubnej miłości",
+      "streszczenie": "Przy herbacie Szuman przedstawia Izabelę jako piękną, lecz pozbawioną duszy kokietkę, która igra z Wokulskim, a jego jako romantyka zapatrzonego w złudzenie. Rzecki wyjawia swój plan ożenienia Wokulskiego ze Stawską, a sceptyczny doktor uznaje, że kuracja może być spóźniona.",
+      "miejsce": "mieszkanie Szumana",
+      "powod_podzialu": "Rzecki i Szuman wchodzą do mieszkania doktora.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "doktor Szuman",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "rozdrażniony, sarkastyczny i zatroskany",
+          "cytat": "Jak setki i tysiące innych! Piękna, rozpieszczona, ale bez duszy.",
+          "wyjasnienie": "Szuman bezlitośnie analizuje Izabelę i romantyczną naturę Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "oburzony, potem pełen otuchy",
+          "cytat": "To kobieta, która ma i rozum, i serce, i za miłość zapłaci miłością, a jemu takiej trzeba.",
+          "wyjasnienie": "Rzecki przedstawia panią Stawską jako lekarstwo na nieszczęśliwą miłość przyjaciela."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman wypowiada najostrzejszą w rozdziale diagnozę związku Wokulskiego z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Nie widzi, cymbał, że ona zupełnie takimi samymi słodyczami obdzielała dziesięciu, nawet w znakomicie większych dozach.",
+          "wyjasnienie": "Wokulski żyje okruchami względów kobiety, która nim gra."
+        },
+        {
+          "nazwa": "romantyzm i złudzenia",
+          "waznosc": 0.7,
+          "cytat": "On się już nie tylko kocha, ale uwielbia ją, modli się, padałby przed nią na twarz",
+          "wyjasnienie": "Szuman widzi w miłości Wokulskiego skutek romantycznej lektury i idealizacji."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.6,
+          "cytat": "Na żal po kobiecie jedynym lekarstwem może być tylko druga kobieta.",
+          "wyjasnienie": "Doktor sceptycznie przyzwala na plan Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 98,
+      "do_akapitu": 120,
+      "tytul": "Upokarzające czekanie na zaproszenie",
+      "streszczenie": "Szuman zdradza Rzeckiemu, że Wokulski choruje z powodu braku zaproszenia na bal u księcia, a arystokracja chce go wytresować jak psa. Wieczorem Wokulski szuka w biurku listu od księcia i prosi Rzeckiego o herbatę.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Nazajutrz w południe Szuman przychodzi do sklepu.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "doktor Szuman",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "zirytowany, ironiczny i zawstydzony",
+          "cytat": "Nie bój się pan, oni go nie wypuszczą od siebie, na to są za mądrzy; ale go chcą wytresować, ażeby pięknie służył, dobrze aportował",
+          "wyjasnienie": "Szuman obnaża mechanizm, którym arystokracja uzależnia Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "zgnębiony, wychudły i zawstydzony",
+          "cytat": "Czy nie było tu listu od księcia",
+          "wyjasnienie": "Wokulski zdradza się z upokarzającym oczekiwaniem na zaproszenie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.5,
+          "emocje": "zawstydzony i zbolały",
+          "cytat": "Wolałbym rwać ząb aniżeli usłyszeć to pytanie.",
+          "wyjasnienie": "Rzecki z bólem przekonuje się, że Szuman miał rację."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman i Wokulski dzielą ciężar sceny, ale to pytanie Wokulskiego potwierdza diagnozę doktora.",
+      "motywy": [
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.8,
+          "cytat": "I czy pan wiesz, że książę do tej chwili nie zaprosił Wokulskiego, choć z innymi zrobił to już od dwu tygodni!",
+          "wyjasnienie": "Arystokracja daje odczuć kupcowi, że jest w jej świecie tylko tolerowany."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Niezaproszenie kosztowałoby piętnaście procent rocznie od kapitału, który książę ma w spółce.",
+          "wyjasnienie": "Miejsce Wokulskiego w towarzystwie wyznacza jedynie jego kapitał."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 121,
+      "do_akapitu": 174,
+      "tytul": "Podarte zaproszenie, odzyskana przyjaźń",
+      "streszczenie": "Przy herbacie z arakiem Wokulski przyznaje, że sprzedaje sklep Szlangbaumowi, i z goryczą mówi o niewdzięczności społeczeństwa. Rzecki ostrzega go przed ośmieszeniem; gdy przychodzi zaproszenie od księcia, Wokulski je drze i przyjmuje propozycję wizyty u pani Stawskiej.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Po zamknięciu sklepu przyjaciele przechodzą na herbatę do mieszkania Rzeckiego.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "rozgoryczony, rozdarty, potem odprężony",
+          "cytat": "Spełniony obowiązek powinien coś przynosić człowiekowi, gdyż inaczej byłby ofiarą, której nikt od nikogo nie ma prawa wymagać.",
+          "wyjasnienie": "Wokulski tłumaczy sprzedaż sklepu i w geście dumy odrzuca spóźnione zaproszenie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "zakłopotany, śmiały i wzruszony",
+          "cytat": "Wszystko jest możliwe na świecie, a w takim wypadku należy się zabezpieczyć, jeżeli nie od zawodu, to przynajmniej od śmieszności.",
+          "wyjasnienie": "Rzecki ośmiela się ostrzec przyjaciela i podsuwa mu wizytę u Stawskiej."
+        },
+        {
+          "nazwa": "lokaj Wokulskiego",
+          "waznosc": 0.1,
+          "nastroj": 0.2,
+          "emocje": "przejęty i pospieszny",
+          "cytat": "Około dziewiątej otworzyły się drzwi i wszedł lokaj Wokulskiego.",
+          "wyjasnienie": "Służący przynosi wyczekiwane zaproszenie od księcia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje dwie ważne decyzje: o sprzedaży sklepu i o odrzuceniu zaproszenia.",
+      "motywy": [
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.6,
+          "cytat": "Tępiąc wszystko, co lepsze, zrobiliśmy dobór sztuczny i wypielęgnowaliśmy najgorszych.",
+          "wyjasnienie": "Wokulski tłumaczy pozycję Żydów skutkami wielowiekowych prześladowań."
+        },
+        {
+          "nazwa": "zraniona duma",
+          "waznosc": 0.7,
+          "cytat": "Stach powoli otworzył kopertę, przeczytał i — rozdarłszy list na kilka kawałków, rzucił go pod piec.",
+          "wyjasnienie": "Wokulski odpowiada na upokorzenie gestem odrzucenia."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.6,
+          "cytat": "Człowiek niekiedy głupieje, ale też niekiedy odzyskuje rozum",
+          "wyjasnienie": "Szczera rozmowa przełamuje chłód między starymi przyjaciółmi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 175,
+      "do_akapitu": 180,
+      "tytul": "Sklep poświęcony dla szczęścia przyjaciela",
+      "streszczenie": "W dniu balu ani Wokulski, ani Szlangbaum nie przychodzą do sklepu, co Rzecki łączy z negocjacjami sprzedaży. Mimo to myśli tylko o szczęściu Wokulskiego i wysyła pani Stawskiej zabawki dla Heluni.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do sklepu w dniu balu u księcia.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "zdeterminowany, pomysłowy i oddany",
+          "cytat": "Co mi tam sklep! byle Stach był szczęśliwy, a przynajmniej wydobył się ze swych zgryzot.",
+          "wyjasnienie": "Rzecki przedkłada szczęście przyjaciela nad los sklepu i obmyśla swaty."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną działającą postacią i przygotowuje wieczorną wizytę.",
+      "motywy": [
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.8,
+          "cytat": "Tym sposobem zrobię obcążki z babuni i z wnuczki i tak nimi piękną mamę ścisnę za serce, że musi kapitulować przed świętym Janem",
+          "wyjasnienie": "Rzecki planuje swaty jak kampanię, zjednując babkę i córkę Stawskiej."
+        },
+        {
+          "nazwa": "sprzedaż sklepu",
+          "waznosc": 0.5,
+          "cytat": "Odgadłem, że muszą układać się o sprzedaż naszego interesu.",
+          "wyjasnienie": "Sprzedaż sklepu staje się faktem, z którym Rzecki się godzi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 181,
+      "do_akapitu": 195,
+      "tytul": "Frak zostaje na krześle",
+      "streszczenie": "Rzecki zastaje Wokulskiego wahającego się, z przygotowanym frakiem na bal. Jedno ironiczne zdanie o balu sprawia, że Wokulski zabiera futro i idzie do Stawskiej, choć lokaj przypomina, że prosił o to pan Łęcki.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Po zamknięciu sklepu Rzecki idzie do mieszkania Wokulskiego.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "niezdecydowany, urażony i porywczy",
+          "cytat": "Jakbym kolnął Stacha. Zerwał się z krzesła i kazał podać futro.",
+          "wyjasnienie": "Wokulski waha się między balem a wizytą i wybiera tę drugą z urażonej dumy."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "przebiegły i zdeterminowany",
+          "cytat": "Innym ta śnieżyca nie przeszkodzi jechać na bal, więc dlaczegóż nam miałaby psuć wieczorek — odpowiedziałem z głupia frant.",
+          "wyjasnienie": "Rzecki zręcznie przełamuje wahanie przyjaciela."
+        },
+        {
+          "nazwa": "lokaj Wokulskiego",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "zdumiony i zuchwały",
+          "cytat": "Czo pan dziś wyrabia? — zawołał. — Pan tak robi, jakby pan miał źle w głowie",
+          "wyjasnienie": "Lokaj zdradza, że Łęcki zabiegał o obecność Wokulskiego na balu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję, czy pójść za Izabelą, czy do Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "zraniona duma",
+          "waznosc": 0.7,
+          "cytat": "Wokulski prędko wyszedł z pokoju i zatrzasnął drzwi pod nosem zuchwałemu famulusowi.",
+          "wyjasnienie": "Wokulski odrzuca bal, by nie okazać, jak bardzo go zranił."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.6,
+          "cytat": "Szuman ma rację, że oni go nie zechcą wypuścić, no, ale my wam go odbierzemy!",
+          "wyjasnienie": "Rzecki toczy walkę o przyjaciela z kręgiem Łęckich."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 196,
+      "do_akapitu": 222,
+      "tytul": "Domowe ciepło przeciw balowi",
+      "streszczenie": "U pani Stawskiej przyjaciele zostają serdecznie przyjęci, a Wokulski długo i z zajęciem rozmawia półgłosem z gospodynią. Wzmianka o balu u księcia na chwilę go zasępia, a pani Misiewiczowa krytykuje wielkie damy.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki i Wokulski przyjeżdżają do pani Stawskiej.",
+      "konflikt": 0.2,
+      "waznosc": 0.7,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": 0.8,
+          "emocje": "rozpromieniona, nieśmiała i wdzięczna",
+          "cytat": "A ja pana najlepiej zapamiętałam, kiedy pan w lecie był w tej kamienicy, gdzie mieszkałyśmy.",
+          "wyjasnienie": "Stawska zdradza w rozmowie, że Wokulski od dawna zajmuje jej myśli."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "zaciekawiony, ożywiony i rozdarty",
+          "cytat": "Ja panią widziałem w roku zeszłym u Karmelitów przy grobach.",
+          "wyjasnienie": "Wokulski odnajduje przy Stawskiej spokój, choć myśl o balu wciąż go dręczy."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "gadatliwa, krytyczna i życzliwa",
+          "cytat": "Nie tak piękne, jak się wydaje — odpowiedziała staruszka. — Stroje bardzo często nie popłacone, a elegancja",
+          "wyjasnienie": "Staruszka nieświadomie wspiera plan Rzeckiego krytyką arystokracji."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.7,
+          "emocje": "zachwycony, czujny i zadowolony",
+          "cytat": "Piękna para! — rzekłem półgłosem do pani Misiewiczowej.",
+          "wyjasnienie": "Rzecki reżyseruje wieczór i z satysfakcją obserwuje parę."
+        },
+        {
+          "nazwa": "Helunia Stawska",
+          "waznosc": 0.2,
+          "nastroj": 0.8,
+          "emocje": "radosna i senna",
+          "cytat": "Mamo, ja już spać chcę — odezwała się Helunia.",
+          "wyjasnienie": "Dziewczynka cieszy się zabawkami i swoim zmęczeniem kończy wieczór."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Stawska i Wokulski nawiązują bliższą więź, na której opiera się plan Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "rodzące się uczucie",
+          "waznosc": 0.8,
+          "cytat": "Stach spoglądał na nią z wielkim zajęciem przez cały wieczór.",
+          "wyjasnienie": "Między Wokulskim a Stawską rodzi się ciepła sympatia."
+        },
+        {
+          "nazwa": "krytyka arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Ta magazynierka mówi (jak dobrze życzę!), że woli mieć do czynienia z czterema Żydówkami aniżeli z jedną wielką damą.",
+          "wyjasnienie": "Świat wielkich dam okazuje się z bliska bezduszny wobec pracujących."
+        },
+        {
+          "nazwa": "przeszkoda małżeńska",
+          "waznosc": 0.5,
+          "cytat": "Cóż z tego, choćby nieszczęśliwy Ludwik już nawet nie żył?",
+          "wyjasnienie": "Zaginiony mąż Stawskiej stoi na drodze planom Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 223,
+      "do_akapitu": 228,
+      "tytul": "Podejrzane odjechanie sanek",
+      "streszczenie": "Wokulski odwozi Rzeckiego do domu i czeka, aż ten wejdzie w bramę. Zaniepokojony Rzecki przebiera się i wychodzi za nim, a mieszkanie Wokulskiego zastaje ciemne.",
+      "miejsce": "sień domu Rzeckiego",
+      "powod_podzialu": "Po pożegnaniu z damami akcja przenosi się na zaśnieżoną ulicę i do sieni domu Rzeckiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "podejrzliwy, czujny i zdeterminowany",
+          "cytat": "Takiś to ty? — pomyślałem. — Zobaczymy, dokąd teraz pójdziesz",
+          "wyjasnienie": "Rzecki postanawia śledzić przyjaciela, bo przeczuwa jego zamiar."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "skryty i niespokojny",
+          "cytat": "Stach odwiózł mnie do domu i nie wiem, z jakiej racji czekał w sankach, aż wejdę w bramę.",
+          "wyjasnienie": "Wokulski upewnia się, że zostanie sam, i odjeżdża w nieznanym kierunku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Podejrzenia Rzeckiego prowadzą do odkrycia prawdziwego stanu Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "tajemnica Wokulskiego",
+          "waznosc": 0.6,
+          "cytat": "I dopiero, kiedy stróż zamknął bramę, usłyszałem na ulicy dzwonki odjeżdżających sanek.",
+          "wyjasnienie": "Wokulski ukrywa przed przyjacielem, dokąd naprawdę jedzie."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.5,
+          "cytat": "Kto wie — pomyślałem — czy ten jesiotr nie połknął już haczyka?",
+          "wyjasnienie": "Rzecki ma nadzieję, że jego plan już przynosi skutek."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 229,
+      "do_akapitu": 234,
+      "tytul": "Wielbiciel pod oknami balu",
+      "streszczenie": "Rzecki jedzie pod pałac księcia, gdzie trwa bal, i w śnieżycy natyka się na Wokulskiego, który stoi pod drzewem zapatrzony w oświetlone okna. Postanawia za wszelką cenę ożenić go ze Stawską.",
+      "miejsce": "ulica przed pałacem księcia",
+      "powod_podzialu": "Rzecki jedzie sankami pod dom księcia.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.8,
+          "emocje": "samotny, tęskny i upokorzony",
+          "cytat": "stał pod drzewem zasypany śniegiem, zapatrzony w okna",
+          "wyjasnienie": "Wokulski, który odrzucił zaproszenie, z ulicy wpatruje się w bal, na którym jest Izabela."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "wstrząśnięty, zrozpaczony i zawzięty",
+          "cytat": "O, żebyś zdechł, mój kochanku, musisz ożenić się z panią Stawską.",
+          "wyjasnienie": "Rzecki odkrywa skalę zauroczenia przyjaciela i zaostrza swój plan."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Obraz Wokulskiego pod oknami jest najdobitniejszym dowodem jego zniewolenia przez miłość.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "muzyka grała, a w oknach od czasu do czasu migały cienie tańczących",
+          "wyjasnienie": "Świat Izabeli pozostaje dla Wokulskiego zamknięty za oknami."
+        },
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.6,
+          "cytat": "Ledwie można dojrzeć targane przez wiatr płomyki gazowe.",
+          "wyjasnienie": "Śnieżyca podkreśla osamotnienie Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 235,
+      "do_akapitu": 250,
+      "tytul": "Szuflada pełna panny Łęckiej",
+      "streszczenie": "Rzecki opowiada Szumanowi o nocnym czuwaniu Wokulskiego pod pałacem i ogłasza, że ożeni go ze Stawską. Szuman wyśmiewa plan porównaniem serca do pełnej szuflady, a urażony Rzecki wychodzi.",
+      "miejsce": "mieszkanie Szumana",
+      "powod_podzialu": "Nazajutrz Rzecki udaje się do Szumana.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "doktor Szuman",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zniecierpliwiony, sceptyczny i drwiący",
+          "cytat": "Więc jeżeli Wokulski ma pełne serce panny Łęckiej, czy możesz mu tam wpakować panią Stawską?",
+          "wyjasnienie": "Szuman trzeźwo ocenia, że plan Rzeckiego nie ma szans."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "uparty, urażony i zdeterminowany",
+          "cytat": "Wyjmę portmonetki i włożę krawaty, rozumiesz pan, panie uczony?",
+          "wyjasnienie": "Rzecki nie przyjmuje sceptycyzmu doktora i trwa przy swoim zamiarze."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Spór Rzeckiego z Szumanem stawia pytanie, czy plan swatów ma sens.",
+      "motywy": [
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.8,
+          "cytat": "Zatem — mówię dalej — nieodwołalnie postanowiłem ożenić Stacha w tym jeszcze roku, nawet przed świętym Janem.",
+          "wyjasnienie": "Rzecki ogłasza swój plan jako nieodwołalny."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "lecz około północy wymknął się pod jego dom i stojąc na śnieżycy patrzył w okna",
+          "wyjasnienie": "Opis nocnego czuwania potwierdza, jak głęboko Wokulski jest uwikłany."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 251,
+      "do_akapitu": 281,
+      "tytul": "Zmowa z babcią",
+      "streszczenie": "Rzecki zwierza się pani Misiewiczowej, że Wokulski jest nieszczęśliwy i powinien poślubić Stawską, a staruszka ze łzami wyznaje, że to jej marzenie i że córka już kocha Wokulskiego. Oboje zawierają sekretne przymierze, lekceważąc przeszkodę w postaci zaginionego męża.",
+      "miejsce": "mieszkanie pani Misiewiczowej",
+      "powod_podzialu": "Od doktora Rzecki jedzie do pani Misiewiczowej.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.8,
+          "nastroj": 0.7,
+          "emocje": "wzruszona, uradowana i gadatliwa",
+          "cytat": "Ależ ona, przysięgnę, już dziś kocha się, biedactwo, w Wokulskim",
+          "wyjasnienie": "Staruszka z zapałem przystaje na plan i zdradza uczucia córki."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": 0.7,
+          "emocje": "konspiracyjny, wzruszony i pewny siebie",
+          "cytat": "Jej samej, pani Heleny Stawskiej, trzeba nam za żonę.",
+          "wyjasnienie": "Rzecki pozyskuje matkę Stawskiej jako sojuszniczkę swatów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki inicjuje rozmowę i kieruje nią do zawarcia przymierza.",
+      "motywy": [
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.9,
+          "cytat": "Moja głowa w tym, ażeby Wokulski bywał tu jak najczęściej",
+          "wyjasnienie": "Rzecki i Misiewiczowa dzielą się rolami w kojarzeniu pary."
+        },
+        {
+          "nazwa": "przeszkoda małżeńska",
+          "waznosc": 0.5,
+          "cytat": "Naturalnie. Za pieniądze wszystkiego można dostać.",
+          "wyjasnienie": "Spiskowcy lekkomyślnie zbywają problem nieobecnego męża Stawskiej."
+        },
+        {
+          "nazwa": "przypadek i los",
+          "waznosc": 0.4,
+          "cytat": "cóż, czy przypuściłby kto, że taka drobna rzecz jak lalka może przyczynić się do uszczęśliwienia dwojga ludzi?",
+          "wyjasnienie": "Tytułowa lalka okazuje się dla Rzeckiego narzędziem losu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 282,
+      "do_akapitu": 316,
+      "tytul": "Sekret wędrujący po kamienicy",
+      "streszczenie": "Rzecki chwali się w pamiętniku, że Wokulski i Stawska wpadli w jego pułapkę, lecz Wirski, którego zatrzymuje u siebie, wie już o wszystkim z łańcucha plotek. Rozmowa schodzi na rubaszne wspominki Wirskiego i studentów z kamienicy.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Narracja wraca do Rzeckiego, który u siebie podsumowuje swoje swaty i przyjmuje Wirskiego.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "zadowolony, potem zakłopotany",
+          "cytat": "Dziś kontent jestem z siebie i choćbym nie chciał, muszę przyznać, że mam metternichowską głowę.",
+          "wyjasnienie": "Rzecki chełpi się sukcesem, a potem odkrywa, że jego tajemnica krąży po mieście."
+        },
+        {
+          "nazwa": "pan Wirski",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "rubaszny, wesoły i gadatliwy",
+          "cytat": "Pani Kolerowej powiedziała pani Radzińska, a pani Radzińskiej pod najświętszym słowem powierzyła tę tajemnicę pani Denowa",
+          "wyjasnienie": "Wirski ujawnia, jak szybko sekret swatów rozszedł się po znajomych."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest autorem intrygi, której bezpieczeństwo właśnie zostaje podważone.",
+      "motywy": [
+        {
+          "nazwa": "plotka i opinia otoczenia",
+          "waznosc": 0.8,
+          "cytat": "W naszym domu sekret to jak w studni",
+          "wyjasnienie": "Ironiczne zapewnienie o dyskrecji kontrastuje z łańcuchem plotek."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.6,
+          "cytat": "Bo dziś nie mam już najmniejszej wątpliwości, że i pani Stawska, i Wokulski wpadli w zastawioną na nich pułapkę.",
+          "wyjasnienie": "Rzecki widzi w częstych wizytach Wokulskiego dowód powodzenia swojego planu."
+        },
+        {
+          "nazwa": "krytyka szlachty",
+          "waznosc": 0.3,
+          "cytat": "do butelki, do wojaczki i do sprośności zawsze gotów, choćby nawet trumną zalatywał",
+          "wyjasnienie": "Zachowanie Wirskiego skłania Rzeckiego do kąśliwej oceny szlachty."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 317,
+      "do_akapitu": 341,
+      "tytul": "Studencka zemsta na baronowej",
+      "streszczenie": "Wirski opowiada, jak baronowa Krzeszowska nasłała komornika na studentów, a ci wyrzucili rzeczy przez okno, Patkiewicz zjechał na krześle pod jej okno i przestraszył ją udawaniem trupa. Upokorzona baronowa porzuca procesy i z płaczem błaga o powrót męża.",
+      "miejsce": "dziedziniec kamienicy baronowej",
+      "powod_podzialu": "Opowieść Wirskiego przenosi akcję do kamienicy, z której baronowa eksmituje studentów.",
+      "konflikt": 0.7,
+      "waznosc": 0.4,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.9,
+          "nastroj": -0.8,
+          "emocje": "rozhisteryzowana, upokorzona i samotna",
+          "cytat": "Mimo to, wszystko mu zapomnę i popłacę długi, byle nawrócił się i sprowadził do domu.",
+          "wyjasnienie": "Pieniaczka baronowa ponosi klęskę i błaga o powrót męża."
+        },
+        {
+          "nazwa": "Patkiewicz",
+          "waznosc": 0.7,
+          "nastroj": 0.8,
+          "emocje": "zuchwały, kpiący i brawurowy",
+          "cytat": "Inaczej nie miałbym przyjemności pożegnać szanownej pani",
+          "wyjasnienie": "Student urządza widowisko, które ośmiesza baronową."
+        },
+        {
+          "nazwa": "Maleski",
+          "waznosc": 0.4,
+          "nastroj": 0.7,
+          "emocje": "przekorny i rozbawiony",
+          "cytat": "Maleski nagle przypomniał sobie, że oba klucze: od zamku i zatrzasku — ma w kieszeni.",
+          "wyjasnienie": "Maleski współtworzy psotę, zwodząc komornika i ślusarza."
+        },
+        {
+          "nazwa": "komornik",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "bezradny i oszołomiony",
+          "cytat": "Trzeba spisać protokół — mówi komornik. — Zresztą wyprowadzają się, więc może nie warto im przeszkadzać.",
+          "wyjasnienie": "Urzędnik nie radzi sobie z farsą studentów."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "nerwowy i przestraszony",
+          "cytat": "Panie! — woła — zobacz no, co ci dokazują",
+          "wyjasnienie": "Pomocnik baronowej alarmuje komornika i wciąga Patkiewicza przez okno."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baronowa ponosi w tej scenie klęskę, która prowadzi do jej skruchy.",
+      "motywy": [
+        {
+          "nazwa": "sprawiedliwość i Opatrzność",
+          "waznosc": 0.7,
+          "cytat": "Ale baba jest już tak zrażona do procesów, że tylko zwymyślała swego doradcę",
+          "wyjasnienie": "Pieniaczka zostaje ukarana i zniechęcona do dalszych procesów."
+        },
+        {
+          "nazwa": "młodzieńcza swawola",
+          "waznosc": 0.6,
+          "cytat": "W otwartym oknie na trzecim piętrze ukazuje się krzesło, na krześle siada Patkiewicz, dwaj koledzy spychają go",
+          "wyjasnienie": "Studenci odpowiadają na eksmisję groteskowym widowiskiem."
+        },
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.5,
+          "cytat": "Bez mężczyzny nie mogę rządzić takim domem",
+          "wyjasnienie": "Pod złośliwością baronowej kryje się osamotnienie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 342,
+      "do_akapitu": 355,
+      "tytul": "Skrucha baronowej i nowe nadzieje",
+      "streszczenie": "Wirski dodaje, że baronowa na klęczkach przeprosiła panią Stawską za proces, co niepokoi Rzeckiego. W dopisku Rzecki przyjmuje upadek MacMahona i wyjazd Napoleonka do Afryki z niezłomnym optymizmem i obiecuje ożenić Wokulskiego ze Stawską.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Po zakończeniu opowieści Wirskiego akcja wraca do mieszkania Rzeckiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "pan Wirski",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "dobroduszny i łatwowierny",
+          "cytat": "To kobieta skruszona, żałuje za grzechy i niezawodnie poprawi się.",
+          "wyjasnienie": "Wirski wierzy w szczerość nawrócenia baronowej."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": 0.4,
+          "emocje": "zaniepokojony, potem niezłomnie ufny",
+          "cytat": "Za jakie pół roku wróci okryty sławą, tak że go sami Francuzi gwałtem zaczną ciągnąć do siebie, a my tymczasem — ożenimy Stacha z panią Heleną.",
+          "wyjasnienie": "Rzecki przeczuwa kłopoty, ale kończy pamiętnik optymistycznymi przepowiedniami."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki spina rozdział, łącząc wiarę w Napoleonidów z wiarą w swaty Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "skrucha i przebaczenie",
+          "waznosc": 0.6,
+          "cytat": "prosiła obie damy prawie na klęczkach, ażeby jej zapomniały ów proces o lalkę",
+          "wyjasnienie": "Baronowa szuka pojednania z ofiarą swojego procesu."
+        },
+        {
+          "nazwa": "sprawiedliwość i Opatrzność",
+          "waznosc": 0.6,
+          "cytat": "W tym widzę karę boską — zakończył Wirski odmuchując cygaro.",
+          "wyjasnienie": "Los baronowej utwierdza Rzeckiego w wierze w moralny porządek świata."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.5,
+          "cytat": "Niech więc żyje Francja z Napoleonidami, a Wokulski z panią Stawską!",
+          "wyjasnienie": "Rzecki łączy polityczne i osobiste nadzieje w jednym naiwnym okrzyku."
+        }
+      ]
+    }
+  ]
+}

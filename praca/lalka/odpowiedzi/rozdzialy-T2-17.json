@@ -1,0 +1,80 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T2-17",
+      "streszczenie": "Schorowany i samotny Rzecki nie chce uwierzyć w śmierć młodego Napoleona, z goryczą opisuje urodziny Szlangbauma, na których dawni przyjaciele i wrogowie Wokulskiego piją zdrowie nowego pana, i spiera się z Szumanem o narastającą wrogość wobec Żydów. Martwi się wyjazdem Wokulskiego, z żalem przyjmuje zaręczyny Mraczewskiego ze Stawską i zastanawia się, czy światem rządzi plan, czy przypadek. Rozdział jest elegijnym przygotowaniem finału: gasną nadzieje pamiętnikarza, a jego świat zastępuje nowy porządek.",
+      "waznosc": 0.45,
+      "konflikt": 0.2,
+      "relacje": [
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Zadowolony i ugruntowany Szlangbaum przyjmuje hołdy jako nowy właściciel sklepu i szef spółki, a Rzecki z goryczą i ironią komentuje jego triumf nad dziełem Wokulskiego."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "goście",
+          "opis": "Hałaśliwi i interesowni goście, dawni przyjaciele i wrogowie Wokulskiego, zbiegają się na urodziny Szlangbauma, by pić zdrowie nowego pana, od którego teraz zależą ich interesy."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "goście",
+          "opis": "Rzecki z rozgoryczeniem obserwuje, jak goście, którzy niedawno zabiegali o względy Wokulskiego, z równą gorliwością schlebiają Szlangbaumowi, i widzi w tym obłudę świata."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Rzecki spiera się z cynicznym Szumanem, który z drwiną cieszy się z fermentu i wrogości wobec Żydów, a różnica ich poglądów pogłębia samotność i złe przeczucia starego subiekta."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-18",
+      "streszczenie": "Schorowany Rzecki, odsunięty w sklepie Szlangbauma, czeka na wieści o Wokulskim, poznaje jego testament sporządzony jak przez zmarłego, dowiaduje się o próbie samobójczej w Skierniewicach i czyta list Węgiełka o wybuchu w ruinach Zasławia, który Szuman uznaje za samobójstwo, a on za pożegnanie z przeszłością. Po nocy spędzonej przy wystawie i upokorzeniu przez podglądającego go subiekta Rzecki umiera, Izabela wstępuje do klasztoru, a przy zwłokach ostatniego romantyka zbierają się ludzie myślący tylko o pieniądzach. Rozdział zamyka powieść otwartym zakończeniem losów Wokulskiego, śmiercią Rzeckiego jako symbolem końca epoki idealistów i retrospekcją ukazującą początek paryskiej ucieczki bohatera.",
+      "waznosc": 1.0,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Szuman troskliwie leczy Rzeckiego i broni go przed plotkarzami, lecz ironicznie nazywa Wokulskiego romantykiem, wstrząsa przyjacielem wieścią o próbie samobójczej i uznaje wybuch w Zasławiu za samobójstwo, z czym Rzecki się nie zgadza, a po jego śmierci nazywa go ostatnim romantykiem."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Michał Szuman",
+          "opis": "Ochocki opowiada Szumanowi o wstąpieniu Izabeli do klasztoru i milknie przy wzmiance o Wokulskim, a potem obaj pędzą do zmarłego Rzeckiego, gdzie cyniczny doktor żegna ostatniego romantyka, a Ochocki przyznaje rację słowom „Non omnis moriar”."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Kazimierz, służący Rzeckiego",
+          "opis": "Posłuszny Kazimierz obsługuje chorego pana, pomaga mu tej nocy, gdy zamyka Gutmorgena w sklepie, a w południe znajduje go martwego na szezlongu."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Szlangbaum zgorszony znosi obecność chorego Rzeckiego w sklepie, zbywa jego uwagi o nadużyciach i każe subiektowi pilnować go w nocy, co dotkliwie upokarza starego subiekta, a po jego śmierci staje przy zwłokach wystraszony i wyrachowany."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "subiekci Szlangbauma",
+          "opis": "Nowi subiekci traktują Rzeckiego lekceważąco, drwią, że traktuje sklep jak trupiarnię, i swoją arogancją oraz nieuczciwością pogłębiają jego poczucie obcości w miejscu, któremu poświęcił życie."
+        },
+        {
+          "postac_a": "Kazimierz, służący Rzeckiego",
+          "postac_b": "Michał Szuman",
+          "opis": "Przerażony i zdyszany Kazimierz przybiega do Szumana z wiadomością, że jego panu coś się stało, czym sprowadza doktora do zmarłego Rzeckiego."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "Szprot",
+          "opis": "Szuman wyrzuca biernego Szprota najpierw od chorego Rzeckiego, gdy ten powtarza plotki o Wokulskim, a potem od zwłok przyjaciela, przy których Szprot myśli tylko o piwie."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "radca Węgrowicz",
+          "opis": "Szuman z gniewem przepędza napastliwego Węgrowicza, który przy chorym Rzeckim szkaluje Wokulskiego jako bankruta i oszusta, a przy zwłokach okazuje płytką obojętność."
+        }
+      ]
+    }
+  ]
+}

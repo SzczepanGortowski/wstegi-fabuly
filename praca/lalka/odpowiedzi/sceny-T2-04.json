@@ -1,0 +1,198 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 12,
+      "tytul": "Powrót do kwitnących interesów",
+      "streszczenie": "Po powrocie z Paryża Wokulski znajduje zaproszenie od prezesowej i przekonuje się, że jego handel rośnie, a Rzecki sam rozbudował firmę. Rzecki z namaszczeniem wręcza mu list Suzina z nową propozycją i deklaruje bezgraniczne zaufanie, w którym Wokulski słyszy znów podejrzenia o polityczne knowania.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "rozbawiony i lekko zniecierpliwiony",
+          "cytat": "Jesteś nieuleczony marzyciel, mój stary! — westchnął Wokulski i przerwał rozmowę.",
+          "wyjasnienie": "Wokulski przegląda interesy i z pobłażaniem zbywa domysły przyjaciela."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "uroczysty, oddany i tajemniczy",
+          "cytat": "tak ci ufam, że gdybyś nawet spalił miasto, jeszcze byłbym pewny, że zrobiłeś to w szlachetnym celu.",
+          "wyjasnienie": "Rzecki prowadzi firmę pod nieobecność pryncypała i ślepo wierzy w jego szlachetne zamiary."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest ośrodkiem sceny: to jego sukces i jego decyzje w sprawie Suzina są tematem rozmowy.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.6,
+          "cytat": "tak ci ufam, że gdybyś nawet spalił miasto, jeszcze byłbym pewny, że zrobiłeś to w szlachetnym celu.",
+          "wyjasnienie": "Rzecki okazuje przyjacielowi bezwarunkową lojalność."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Od dnia wyjazdu do Paryża obroty jego handlu znowu wzrosły i wzrastały z tygodnia na tydzień.",
+          "wyjasnienie": "Majątek Wokulskiego rośnie, a wraz z nim jego znaczenie."
+        },
+        {
+          "nazwa": "polityka i spiski",
+          "waznosc": 0.4,
+          "cytat": "Nie miał wątpliwości, że Ignacy znowu posądza go o jakieś polityczne knowania.",
+          "wyjasnienie": "Rzecki wciąż dopatruje się w interesach Wokulskiego tajnej polityki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 13,
+      "do_akapitu": 16,
+      "tytul": "Sława rodzi plotki i zawiść",
+      "streszczenie": "W mieszkaniu Wokulski znajduje stos biletów wizytowych od wpływowych osób oraz prośby i anonimy, w których nazywa się go zdrajcą i fagasem arystokracji. Na ulicy jedni mu się kłaniają, inni ostentacyjnie odwracają głowy, nawet dawni znajomi z Irkucka.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski przechodzi ze sklepu do swojego mieszkania, gdzie czeka na niego korespondencja.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1,
+          "nastroj": -0.3,
+          "emocje": "zdziwiony, ironiczny i dotknięty",
+          "cytat": "Muszą zdrowe plotki krążyć o mnie!",
+          "wyjasnienie": "Wokulski odkrywa, że stał się przedmiotem powszechnego zainteresowania i oszczerstw."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, a jej treścią jest jego reakcja na własny rozgłos.",
+      "motywy": [
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.8,
+          "cytat": "Jeden nazywał go zdrajcą, inny fagasem, który tak wprawił się do służby u Hopfera, że dziś dobrowolnie wdziewa na siebie liberię arystokracji",
+          "wyjasnienie": "Sukces Wokulskiego wywołuje falę anonimowych oszczerstw."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Mnóstwo osób kłaniało mu się; czasem zupełnie obcy wskazywali na niego, gdy przechodził",
+          "wyjasnienie": "Majątek czyni z Wokulskiego postać publiczną, otoczoną hołdem i niechęcią."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 17,
+      "do_akapitu": 83,
+      "tytul": "Cudze szczęście karmi nadzieję",
+      "streszczenie": "Wokulski jedzie nocnym pociągiem do prezesowej, rozważa wyjazd z kraju i marzy o Izabeli. Do przedziału przychodzi baron Dalski z szafirami dla narzeczonej, co Wokulski z przerażeniem bierze za oświadczyny wobec Izabeli, lecz okazuje się, że chodzi o Ewelinę Janocką, i zwierzenia zakochanego starca budzą w nim nadzieję, że i jego Izabela może pokochać.",
+      "miejsce": "przedział wagonu kolejowego",
+      "powod_podzialu": "Wokulski wyjeżdża z Warszawy pociągiem do majątku prezesowej.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "zgorzkniały, przerażony, potem pełen nadziei",
+          "cytat": "A jeżeli młoda dziewczyna może pokochać takiego dziada, to dlaczegóż by mnie nie miała pokochać tamta?",
+          "wyjasnienie": "Wokulski przechodzi od goryczy i lęku przed rywalem do odnowionej nadziei na miłość Izabeli."
+        },
+        {
+          "nazwa": "baron Dalski",
+          "waznosc": 0.7,
+          "nastroj": 0.8,
+          "emocje": "zakochany, wylewny i naiwny",
+          "cytat": "Cała moja rodzina przez całe życie nie dała mi tyle szczęścia, ile to dziecko w ciągu kilku tygodni.",
+          "wyjasnienie": "Stary baron zwierza się ze swojej namiętności do młodej narzeczonej."
+        },
+        {
+          "nazwa": "nadkonduktor",
+          "waznosc": 0.1,
+          "nastroj": 0.2,
+          "emocje": "uprzejmy i usłużny",
+          "cytat": "Pan baron Dalski pyta się, czy może tu przyjść. Jedzie tym samym wagonem.",
+          "wyjasnienie": "Kolejarz zapowiada barona i otacza Wokulskiego szczególnymi względami."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena śledzi przemianę uczuć Wokulskiego, dla którego historia barona staje się lustrem własnej miłości.",
+      "motywy": [
+        {
+          "nazwa": "miłość i pieniądz",
+          "waznosc": 0.7,
+          "cytat": "kazałem napisać projekt intercyzy, według którego, gdyby małżeństwo nie doszło do skutku z czyjejkolwiek winy (rozumie pan?) — ja płacę pięćdziesiąt tysięcy rubli pannie za zawód.",
+          "wyjasnienie": "Uczucie młodej narzeczonej do starego barona jest splecione z jego majątkiem."
+        },
+        {
+          "nazwa": "miłość jako prawo natury",
+          "waznosc": 0.6,
+          "cytat": "Przyciąganie — przywiązanie, toż to w gruncie jedno i to samo: siła tak wielka, że wszystko za sobą porywa, a tak płodna, że tryska z niej wszelkie życie.",
+          "wyjasnienie": "Wokulski tłumaczy sobie miłość jak siłę ciążenia rządzącą światami."
+        },
+        {
+          "nazwa": "rozczarowanie społeczeństwem",
+          "waznosc": 0.5,
+          "cytat": "Tu znajdowałem tylko upokorzenie, zawiść albo wątpliwej wartości poklask, gdy mi się wiodło",
+          "wyjasnienie": "Wokulski czuje, że kraj dał mu tylko upokorzenia, i myśli o wyjeździe."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 84,
+      "do_akapitu": 102,
+      "tytul": "Zapowiedź wiejskiego towarzystwa",
+      "streszczenie": "Na nowej stacji kolejowej Wokulski i baron czekają na konie od prezesowej. Baron opowiada o okolicy i o gościach dworu: Wąsowskiej, Starskim, Feli Janockiej, Ochockim, a na koniec o pannie Izabeli, której pochwały odbierają Wokulskiemu mowę.",
+      "miejsce": "stacja kolejowa",
+      "powod_podzialu": "Wokulski wysiada z pociągu i przechodzi do bufetu na stacji.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "baron Dalski",
+          "waznosc": 0.7,
+          "nastroj": 0.7,
+          "emocje": "rozpromieniony i gadatliwy",
+          "cytat": "Szczęśliwy ten, komu odda serce i rękę! Co to, panie, za wdzięk, co za rozum",
+          "wyjasnienie": "Baron przedstawia towarzystwo u prezesowej i nieświadomie porusza czułą strunę Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "zaciekawiony, potem wzruszony",
+          "cytat": "Wokulski oglądał się po okolicy nie mogąc zdobyć się na odpowiedź.",
+          "wyjasnienie": "Wokulski wypytuje o gości i milknie, gdy mowa o Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron prowadzi rozmowę i wprowadza czytelnika w krąg postaci, które Wokulski spotka u prezesowej.",
+      "motywy": [
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.6,
+          "cytat": "Szczęśliwy ten, komu odda serce i rękę! Co to, panie, za wdzięk, co za rozum",
+          "wyjasnienie": "Myśl o Izabeli wciąż obezwładnia Wokulskiego."
+        },
+        {
+          "nazwa": "dwór i wieś",
+          "waznosc": 0.4,
+          "cytat": "Na dworskim polu dużo stert, na chłopskim dużo ludzi.",
+          "wyjasnienie": "Krajobraz ziemiański odsłania układ społeczny wsi."
+        },
+        {
+          "nazwa": "salonowa gra uczuć",
+          "waznosc": 0.3,
+          "cytat": "Zdaje mi się, że krąży około niej Starski.",
+          "wyjasnienie": "Zapowiedź flirtów i rywalizacji, które czekają w dworze prezesowej."
+        }
+      ]
+    }
+  ]
+}

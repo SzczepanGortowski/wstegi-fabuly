@@ -1,0 +1,146 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 21,
+      "tytul": "Namiętność spiera się z rozsądkiem",
+      "streszczenie": "Po otrzymaniu zaproszenia na obiad do Łęckich Wokulski wybiega ze sklepu i idzie Alejami Jerozolimskimi ku Wiśle, tocząc wewnętrzny spór między namiętnością a rozsądkiem. Rozsądek wylicza mu znikome szanse małżeństwa i podsuwa, że panna Izabela może być niezdolna do miłości albo czuć do niego odrazę, co doprowadza Wokulskiego do rozpaczy i pragnienia śmierci.",
+      "miejsce": "Aleje Jerozolimskie i okolice Wisły",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.7,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "rozdrażniony, rozdarty i zrozpaczony",
+          "cytat": "We mnie jest dwu ludzi — mówił — jeden zupełnie rozsądny, drugi wariat.",
+          "wyjasnienie": "Wokulski prowadzi ze sobą dialog, w którym trzeźwa ocena szans ściera się z rozbudzoną nadzieją."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, a jej treścią jest jego wewnętrzne rozdarcie.",
+      "motywy": [
+        {
+          "nazwa": "namiętność i rozsądek",
+          "waznosc": 0.9,
+          "cytat": "Począł tak drżeć, że mu zęby szczękały; wtedy odezwał się przygłuszony rozsądek.",
+          "wyjasnienie": "Rozum próbuje ostudzić gorączkę uczucia, ale przegrywa z namiętnością."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "Kochają się miliony ludzi, kocha się cały świat czujący, dlaczegóż mnie jednemu miałoby to być zabronione?",
+          "wyjasnienie": "Wokulski usprawiedliwia swoje uczucie, które zaczyna kierować całym jego życiem."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.5,
+          "cytat": "Ach, ci kochani bliźni i to społeczeństwo, które nigdy nie troszczyło się o mnie i stawiało mi wszelkie przeszkody, a zawsze upomina się o ofiary z mojej strony",
+          "wyjasnienie": "Wokulski buntuje się przeciw żądaniom społeczeństwa, które nigdy mu nie pomogło."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 22,
+      "do_akapitu": 37,
+      "tytul": "Szczęście ważniejsze niż sława",
+      "streszczenie": "Wieczorem w domu Wokulski załatwia interesy i prosi Szlangbauma o użyczenie nazwiska do kupna kamienicy Łęckich, a nazajutrz z balkonu patrzy na pomnik Kopernika i uznaje, że chwila szczęścia jest warta więcej niż wieki sławy. Widok przechodzącego Ochockiego bierze za dobrą wróżbę, po czym przechodzi od marzeń o zemście na pannie Izabeli do bezradności wobec jej wolności.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca ze spaceru do domu.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "rozchwiany, zazdrosny i bezradny",
+          "cytat": "Trzy wieki sławy oddam za chwilę szczęścia i dziwię się tylko mojej głupocie, że kiedyś inaczej myślałem.",
+          "wyjasnienie": "Wokulski porzuca dawne ideały pracy i sławy na rzecz osobistego szczęścia z panną Izabelą."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.15,
+          "nastroj": -0.1,
+          "emocje": "zamyślony i nieobecny",
+          "cytat": "wielki maniak szedł wolno, ze spuszczoną głową i rękoma w kieszeniach.",
+          "wyjasnienie": "Ochocki mija dom Wokulskiego i staje się dla niego niechcianą wróżbą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa w tej scenie zwrot wartości, który odsłania głębię jego obsesji.",
+      "motywy": [
+        {
+          "nazwa": "sława a szczęście",
+          "waznosc": 0.8,
+          "cytat": "Pracę dla szczęścia — rozumiem, ale pracy dla fikcji nazywającej się społeczeństwem czy sławą — już bym się nie podjął.",
+          "wyjasnienie": "Pomnik Kopernika skłania Wokulskiego do odrzucenia sławy jako pustej fikcji."
+        },
+        {
+          "nazwa": "zabobon i wróżby",
+          "waznosc": 0.5,
+          "cytat": "Czy mi to nie zapowiada, że on będzie miał sławę Kopernika, a ja — szczęście?",
+          "wyjasnienie": "Racjonalista Wokulski zaczyna odczytywać przypadki jako znaki losu."
+        },
+        {
+          "nazwa": "wolność drugiego człowieka",
+          "waznosc": 0.6,
+          "cytat": "Poszanowanie cudzej osobistości i swobody było w nim tak wielkie, że przed nim uginał się nawet jego obłęd.",
+          "wyjasnienie": "Nawet zazdrość nie każe Wokulskiemu odbierać pannie Izabeli prawa wyboru."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 38,
+      "do_akapitu": 56,
+      "tytul": "Fryzjer parodiuje sprawy sercowe",
+      "streszczenie": "Po krótkiej wizycie w sklepie Wokulski wraca do domu, gdzie fryzjer Fitulski, goląc go, plecie o polityce, pojedynkach i kobietach, a w końcu proponuje mu znajome baletniczki. Wokulski, zajęty jedynie dylematem frak czy surdut, śmieje się z własnej dziecinności, wkłada frak i blady, lecz spokojny, wyjeżdża na obiad do Łęckich.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca ze sklepu do mieszkania, gdzie zaczynają się przygotowania do obiadu u Łęckich.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "autoironiczny i napięty",
+          "cytat": "Nie ma rady, jeżeli zdobyłem się na takie błazeństwa, jak własny powóz i koń wyścigowy, to już frak muszę włożyć!",
+          "wyjasnienie": "Wokulski przygotowuje się do obiadu u Łęckich, kpiąc z drobiazgów, które nagle stały się dla niego ważne."
+        },
+        {
+          "nazwa": "Fitulski",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "gadatliwy, próżny i rubaszny",
+          "cytat": "Znam kilka baletniczek, które chętnie zawarłyby z panem stosuneczki, a słowo honoru daję, że warto!",
+          "wyjasnienie": "Fryzjer swoją paplaniną o kobietach i pojedynkach tworzy komiczny kontrast z idealną miłością Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest bohaterem przygotowań, a gadanina fryzjera służy pokazaniu jego stanu ducha przed obiadem.",
+      "motywy": [
+        {
+          "nazwa": "kobieta jako towar",
+          "waznosc": 0.6,
+          "cytat": "Początkującej zaś da pan trzy tysiące rubelków na rok, kilka prezencików i będzie panu wierna",
+          "wyjasnienie": "Fryzjer sprowadza miłość do transakcji, parodiując dążenia Wokulskiego."
+        },
+        {
+          "nazwa": "pozory i rzeczywistość",
+          "waznosc": 0.4,
+          "cytat": "zobaczył, że jego operator nosi złote spinki przy bardzo brudnych mankietach.",
+          "wyjasnienie": "Elegancja fryzjera okazuje się powierzchowna jak wiele pozorów w świecie powieści."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Tak medytując śmiał się z tej otchłani dzieciństw, do której spychała go znajomość z panną Izabelą.",
+          "wyjasnienie": "Uczucie do panny Izabeli sprowadza dojrzałego człowieka do rozterek o strój."
+        }
+      ]
+    }
+  ]
+}

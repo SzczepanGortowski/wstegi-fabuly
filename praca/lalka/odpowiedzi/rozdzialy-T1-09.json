@@ -1,0 +1,196 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T1-09",
+      "streszczenie": "Po długim wahaniu Wokulski składa złoto na tacy hrabiny podczas kwesty, znosi drwiny Izabeli, ulega prośbie o przywrócenie Mraczewskiego i nieudolnie próbuje ratować upadłą Marię. Na święconym u hrabiny kupiec staje się sensacją salonu: broni go książę, prezesowa Zasławska wyznaje mu miłość do jego stryja, a Izabela wyznaje Florentynie, że boi się tego człowieka. Rozdział wprowadza Wokulskiego do świata arystokracji i pokazuje zderzenie trzech warstw społecznych.",
+      "waznosc": 0.8,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina przyjmuje złoto Wokulskiego na kweście, wymusza na nim łaskę dla Mraczewskiego, a na święconym z wyrachowaną uprzejmością prowadzi go po salonach jako użytecznego gościa."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela drwi z Wokulskiego po angielsku przy tacy, a on ulega dopiero jej prośbie i zazdrośnie śledzi ją z ukrycia, aż jego sukces w salonie budzi w niej lęk przed intruzem."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina tłumaczy siostrzenicy, że kupiec może być użyteczny, i swata ją na przyjęciu, a Izabela kwestuje u jej boku i z niechęcią przyjmuje jej rachuby."
+        },
+        {
+          "postac_a": "Maria",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski pod wpływem odruchu zaczepia płaczącą dziewczynę i prowadzi ją do Rzeckiego, lecz jej cynizm rozczarowuje go, choć mimo to daje jej list do magdalenek i obiecuje spłatę długu."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Łęcki wita Wokulskiego protekcjonalnie, lecz kupiec ucina to wspomnieniem Plewny, a pan Tomasz ze zdumieniem odkrywa jego znajomości i na pożegnanie tkliwie zachwyca się jego sukcesem."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "książę",
+          "opis": "Książę broni Wokulskiego przed drwiną hrabiów, przypominając o uczciwych dostawach, rozmawia z nim o przemyśle i zachęca go do zbliżenia z arystokracją."
+        },
+        {
+          "postac_a": "hrabina Karolowa",
+          "postac_b": "książę",
+          "opis": "Hrabina i książę wspólnie promują Wokulskiego w salonie, ona jako gospodyni wprowadzająca gościa, on jako jego patron wobec niechętnych hrabiów."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "młody elegant z kwesty",
+          "opis": "Izabela rozpromienia się przy zakochanym w niej młodym elegancie w kościele i olśniewa go na święconym, co budzi zazdrość obserwującego ich Wokulskiego."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-10",
+      "streszczenie": "W pamiętniku Rzecki opisuje rozmach nowego sklepu Wokulskiego i swoje podejrzenia, a zarazem wspomina udział w powstaniu węgierskim z Augustem Katzem, jego samobójstwo, tułaczkę i powrót do domu Minclów. Wraca do teraźniejszości: plotki kupców, swaty, sprawy subiektów i bankiet, na którym pijany Mraczewski zdradza, że wszystko robione jest dla panny Łęckiej, a Szuman przepowiada tragedię. Rozdział pogłębia postać Rzeckiego jako romantyka minionej epoki i zarazem ujawnia ukryty motyw działań Wokulskiego.",
+      "waznosc": 0.7,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "August Katz",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Milczący Katz bez słowa rusza z Rzeckim na Węgry, dzieli z nim marsze i bitwy, a jego rozpacz po klęsce i samobójstwo w chacie nad Sawą pozostawiają Rzeckiego zdruzgotanego na całe życie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki z troską tropi niezrozumiałe kroki przyjaciela, który zbywa jego obawy, ale delikatnie przenosi jego stary pokój do nowego mieszkania, wzruszając go do łez."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Mraczewski",
+          "opis": "Mraczewski zdumiewa Rzeckiego wykładem socjalizmu, pokrzyżowuje jego swaty, chełpiąc się względami pięknej wdowy, a na bankiecie po pijanemu zdradza mu, że wszystko robione jest dla panny Łęckiej."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Jan Mincel",
+          "opis": "Jan Mincel szlocha przy pożegnaniu Rzeckiego idącego na wojnę, a po jego powrocie serdecznie go przyjmuje, wyznacza termin ślubu i wciąga w rodzinne kłótnie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Szapary",
+          "opis": "Szapary jest towarzyszem Rzeckiego w ucieczce ku Turcji, dzieli z nim nadzieje i nędzę, a po śmierci Katza obaj w przygnębieniu jadą dalej nad Sawę."
+        },
+        {
+          "postac_a": "August Katz",
+          "postac_b": "stary podoficer",
+          "opis": "Doświadczony podoficer prowadzi batalion przez bitwę, w której ożywiony, a potem opętany szałem Katz rzuca się na austriackie armaty."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "stary podoficer",
+          "opis": "Opanowany stary podoficer rzeczowo objaśnia młodemu Rzeckiemu przebieg zbliżającej się bitwy i fachowo prowadzi go przez chrzest bojowy."
+        },
+        {
+          "postac_a": "August Katz",
+          "postac_b": "Liptak",
+          "opis": "Pogodny i przyziemny Liptak dzieli z coraz bardziej milczącym i wyniszczonym Katzem tułaczkę ku Turcji, nie dostrzegając, jak bliski jest on rozpaczy."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-11",
+      "streszczenie": "Pani Meliton za opłatą dostarcza Wokulskiemu wieści o Łęckich, a on drze weksle pana Tomasza i rozgorączkowany próbuje zbliżyć się do Izabeli w Łazienkach, lecz kończy się na ukłonie, a spacer z prezesową przepada przez zebranie spółki u księcia. W pałacu księcia Wokulski zjednuje magnatów dla spółki handlowej i poznaje Juliana Ochockiego, wynalazcę, w którym widzi rywala godniejszego Izabeli, co doprowadza go nocą w parku na skraj samobójstwa. Rozdział pokazuje rosnącą pozycję Wokulskiego wśród arystokracji i jednocześnie jego pogłębiający się wewnętrzny kryzys.",
+      "waznosc": 0.8,
+      "konflikt": 0.5,
+      "relacje": [
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "książę",
+          "opis": "Książę nieświadomie odciąga Wokulskiego od wymarzonego spaceru, zabierając go na zebranie spółki, a ten tłumi wściekłość i w pałacu księcia zjednuje magnatów dla wspólnego przedsięwzięcia."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski podejrzewa w Ochockim rywala, lecz ten szczerze wyznaje, że dla idei machiny latającej porzucił Izabelę, budząc w Wokulskim mieszaninę podziwu, zazdrości i rozpaczy."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "pani Meliton",
+          "opis": "Pani Meliton za opłatą dostarcza Wokulskiemu informacji o Łęckich i trzeźwo przestrzega go, że kobiet nie zdobywa się ofiarami, a on mimo to drze przy niej weksle pana Tomasza."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Meliton",
+          "opis": "Rzecki podejrzliwie obserwuje częste wizyty pani Meliton w sklepie, a ona za upominek przekazuje mu wiadomość o spacerze pań w Łazienkach."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela obojętnie odpowiada na ukłon Wokulskiego w Łazienkach i nazywa go zabawnym i nieprzyjemnym, a on, by się nie zdradzić, odchodzi zrozpaczony."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Ciotka i siostrzenica spacerują razem po Łazienkach i zgodnie lekceważą Wokulskiego, hrabina moralizując, a Izabela z obojętnością."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina odpowiada na ukłon Wokulskiego w Łazienkach, lecz protekcjonalnie uznaje go za znudzonego dorobkiewicza."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Życzliwa prezesowa odgaduje uczucie Wokulskiego do Izabeli i wybiera się z nią do Łazienek, dając mu nadzieję na zbliżenie."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-12",
+      "streszczenie": "Wokulski przelicza miłość na ruble: kupuje od Maruszewicza klacz barona Krzeszowskiego, ogląda kamienicę Łęckich i przez adwokata oraz starego Szlangbauma organizuje jej kupno tak, by ocalić posag Izabeli. Klacz staje się dla niego zabobonną wyrocznią miłości, a odmowa odsprzedania jej baronowi zjednuje mu szacunek hrabiego Licińskiego. Rozdział rozwija wątek ukrytych ofiar Wokulskiego dla Izabeli i wprowadza mieszkańców kamienicy, ważnych dla dalszej fabuły.",
+      "waznosc": 0.7,
+      "konflikt": 0.4,
+      "relacje": [
+        {
+          "postac_a": "Maruszewicz",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Zmieszany Maruszewicz nieuczciwie pośredniczy w sprzedaży klaczy barona, a ufny Wokulski płaci mu i dopiero później zaczyna podejrzewać go o fałsz."
+        },
+        {
+          "postac_a": "Maruszewicz",
+          "postac_b": "służący Wokulskiego",
+          "opis": "Sprytny służący wpuszcza Maruszewicza do mieszkania pana i z urażoną podejrzliwością przygląda się przymilnemu gościowi."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "służący Wokulskiego",
+          "opis": "Służący przynosi Wokulskiemu sprawy domowe, w tym prośbę stróża o kumostwo, a pan przyjmuje je w dobrym humorze, choć nieco urażając jego sprytne rachuby."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "dorożkarze",
+          "opis": "Zachłanni dorożkarze rzucają się do Wokulskiego i wszczynają między sobą bójkę o kurs, co on bierze za złą wróżbę."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Helunia Stawska",
+          "opis": "Łagodna matka prowadzi przez bramę kamienicy ufną i pogodną córeczkę, tworząc z nią obraz czułej pary, który przyciąga uwagę Wokulskiego."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski mija w bramie kamienicy piękną Stawską, którą pamięta z kościoła, a ona speszona jego spojrzeniem przechodzi z córeczką dalej."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Stawska i baronowa są lokatorkami tej samej kamienicy, lecz w tym rozdziale nie wchodzą ze sobą w bezpośredni kontakt, a łagodność pierwszej kontrastuje z gniewem drugiej."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "student z czarnym zarostem",
+          "opis": "Stawska i złośliwy student mieszkają w tej samej kamienicy, ale w rozdziale nie dochodzi między nimi do żadnej bezpośredniej interakcji."
+        }
+      ]
+    }
+  ]
+}

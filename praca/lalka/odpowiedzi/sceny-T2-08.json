@@ -1,0 +1,720 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 16,
+      "tytul": "Stary subiekt zbiera myśli",
+      "streszczenie": "Rzecki zaczyna nowy wpis w pamiętniku od narzekań na złowróżbny rok 1879, wojny, dżumę i anonimy przeciw sklepowi. Wspomina proces, który baronowa Krzeszowska wytoczyła pani Stawskiej, obwinia się o jego wywołanie i marzy o wyswataniu Wokulskiego ze Stawską, choć sam skrycie ją kocha.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "rozżalony, wzburzony i rozczulony",
+          "cytat": "I będę chłystkiem, jeżeli go nie wyswatam z panią Stawską.",
+          "wyjasnienie": "Narrator pamiętnika, który przez dygresje odsłania gniew na baronową, troskę o Stacha i ukrytą miłość do Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedynym uczestnikiem sceny, a jego rozproszone myśli wprowadzają wszystkie wątki rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.7,
+          "cytat": "Zdaje mi się jednak, że autorami ich są przede wszystkim kupcy, nasi współzawodnicy, albo też fabrykanci perkalików łódzkich.",
+          "wyjasnienie": "Sukces Wokulskiego ściąga na sklep falę anonimów i pomówień ze strony konkurencji."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Zresztą ja o niej wcale nie myślę, osobliwie od czasu, kiedy przekonałem się, że ona kocha Wokulskiego.",
+          "wyjasnienie": "Rzecki tłumi własne uczucie do Stawskiej i chce oddać ją przyjacielowi."
+        },
+        {
+          "nazwa": "starość i samotność",
+          "waznosc": 0.5,
+          "cytat": "Zamiast od razu przystąpić do rzeczy, baję, kręcę, nudzę",
+          "wyjasnienie": "Rozwlekła narracja pamiętnika zdradza starzenie się i osamotnienie subiekta."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 17,
+      "do_akapitu": 42,
+      "tytul": "Wokulski w oczach kupców",
+      "streszczenie": "Pewien kupiec ostrzega Rzeckiego przed Suzinem i zarzuca Wokulskiemu brak patriotyzmu z powodu moskiewskich perkalików, a Stach zbywa te plotki. Później do sklepu wpada wystrojony Maruszewicz z ofertą kupna kamienicy przez baronową Krzeszowską i niezgrabnie domaga się prowizji.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Kończą się rozważania w pamiętniku, a akcja przenosi się do sklepu, gdzie Rzecki przyjmuje gości.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "wściekły, lojalny i podejrzliwy",
+          "cytat": "Byłem wściekły. Gdyż jakkolwiek jestem eks-porucznikiem węgierskiej piechoty, nie mogę jednak pojąć: czym perkaliki niemieckie są lepsze od moskiewskich?",
+          "wyjasnienie": "Broni dobrego imienia Wokulskiego przed kupcem i przejrzyście zbywa żądania Maruszewicza."
+        },
+        {
+          "nazwa": "kupiec",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "obłudny i zawistny",
+          "cytat": "Nie, panie — mówi znowu on — ja tylko powtarzam, co gada całe miasto.",
+          "wyjasnienie": "Anonimowy konkurent, który pod pozorem życzliwości powtarza miejskie oszczerstwa o Wokulskim."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "spokojny i ironiczny",
+          "cytat": "Uspokój się, mój kochany. Ci sami ludzie, którzy mnie ostrzegają, że Suzin jest hultaj, przed miesiącem pisali do Suzina, że ja jestem bankrut, szachraj, eks-powstaniec.",
+          "wyjasnienie": "Z dystansem demaskuje dwulicowość kupieckiego środowiska."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "przymilny, chciwy i niespokojny",
+          "cytat": "O, że dojdzie, mogę ręczyć honorem! — zapewnił pan Maruszewicz.",
+          "wyjasnienie": "Pośrednik baronowej, który próbuje wyłudzić porękawiczne za sprzedaż kamienicy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki prowadzi obie rozmowy i to jego oczami poznajemy wrogość otoczenia wobec Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.8,
+          "cytat": "Stach jest złym patriotą, ponieważ tanimi perkalikami zepsuł trochę interesa łódzkim fabrykantom.",
+          "wyjasnienie": "Konkurenci przebierają zawiść w szaty patriotyzmu."
+        },
+        {
+          "nazwa": "chciwość i przekupstwo",
+          "waznosc": 0.6,
+          "cytat": "wolimy złożyć jakąś sumę wprost na pańskie ręce, o ile naturalnie interes dojdzie do skutku.",
+          "wyjasnienie": "Maruszewicz żyje z drobnych łapówek i kombinacji wokół cudzych interesów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 43,
+      "do_akapitu": 45,
+      "tytul": "Kamienica jako przedmiot targu",
+      "streszczenie": "Wokulski milczeniem zbywa wiadomość o ofercie baronowej, więc Rzecki biegnie do adwokata. Ten radzi żądać więcej niż sto tysięcy rubli, a Rzecki postanawia nie mieszać się do sprzedaży i nabiera pewności, że Maruszewicz to frant.",
+      "miejsce": "kancelaria adwokata",
+      "powod_podzialu": "Rzecki udaje się do adwokata, by przekazać mu ofertę Maruszewicza.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "gorliwy, potem zniechęcony",
+          "cytat": "Teraz dopiero, zresztą nie po raz pierwszy, przyszło mi na myśl, że Maruszewicz jest to wielki frant.",
+          "wyjasnienie": "Z własnej inicjatywy sprawdza ofertę i odkrywa, że został wciągnięty w grę o cenę."
+        },
+        {
+          "nazwa": "adwokat Wokulskiego",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "pewny siebie i wyrachowany",
+          "cytat": "W tych warunkach, drogi panie Rzecki, jeżeli sprzedamy im nasz dom za sto tysięcy rubli, zrobimy im łaskę",
+          "wyjasnienie": "Znakomity prawnik ocenia rynek i radzi wyciągnąć od baronowej jak najwięcej."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "milczący i obojętny",
+          "cytat": "Nad wieczorem powiedziałem o tym Stachowi; ale on zbył mnie milczeniem, co mnie nawet zastanowiło.",
+          "wyjasnienie": "Jego obojętność wobec sprzedaży pcha Rzeckiego do działania na własną rękę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest tu inicjatorem i narratorem, a scena kończy się jego postanowieniem.",
+      "motywy": [
+        {
+          "nazwa": "handel i spekulacja",
+          "waznosc": 0.6,
+          "cytat": "Pani baronowa bardzo pali się do tej kamienicy (jeżeli podobnego wyrażenia wolno używać o damach tak dystyngowanych) i możemy wyciągnąć z niej nierównie większą sumę",
+          "wyjasnienie": "Kamienica Łęckich staje się przedmiotem twardego targu, w którym każdy liczy na zysk."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 46,
+      "do_akapitu": 58,
+      "tytul": "Punkt obserwacyjny u Stawskiej",
+      "streszczenie": "Rzecki przyznaje, że często bywał u pani Stawskiej, tłumacząc to obowiązkami opiekuna kamienicy i życzliwym przyjęciem. Z jej okien obserwuje wojnę baronowej Krzeszowskiej ze studentami oblewającymi ją wodą oraz podejrzany tryb życia Maruszewicza.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Pamiętnik przechodzi do wspomnień wizyt w mieszkaniu pani Stawskiej w kamienicy.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "zakochany, ciekawski, usprawiedliwiający się",
+          "cytat": "Dalibóg, myślę, że bywałem za rzadko i że gdybym miał więcej rycerskich usposobień, powinienem był tam siedzieć od rana do wieczora.",
+          "wyjasnienie": "Bywalec mieszkania Stawskiej, który skrywa uczucie pod pozorem obowiązków i obserwacji kamienicy."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "serdeczna i strapiona",
+          "cytat": "a sama pani Stawska ożywiała się na mój widok i mówiła, że w tych godzinach, które u niej przepędzam, zapomina o swoich kłopotach",
+          "wyjasnienie": "Gospodyni, której życzliwość Rzecki odbiera jako zachętę."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "gościnna i serdeczna",
+          "cytat": "Pani Misiewiczowa (zacna matka pani Heleny), ile razy przyszedłem, witała mnie otwartymi rękoma",
+          "wyjasnienie": "Matka Stawskiej, która ciepło przyjmuje starego subiekta."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.4,
+          "nastroj": -0.7,
+          "emocje": "rozdrażniona i podejrzliwa",
+          "cytat": "ona wyjrzawszy przez lufcik starała się jak najprędzej cofnąć głowę",
+          "wyjasnienie": "Obserwowana z okna sąsiadka toczy groteskową wojnę z lokatorami."
+        },
+        {
+          "nazwa": "studenci",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "swawolni i złośliwi",
+          "cytat": "a oni usiłowali wylewać na nią wodę jak najczęściej i w jak największych ilościach.",
+          "wyjasnienie": "Grupa lokatorów z trzeciego piętra, która nęka baronową psotami."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "próżny i dwuznaczny",
+          "cytat": "Goli się w nim, czesze, fiksatuaruje, nawet ubiera się, rzucając bardzo dwuznaczne spojrzenia w kierunku okien pani Stawskiej.",
+          "wyjasnienie": "Podejrzany sąsiad z oficyny, który żyje z gry w karty i zastawiania sprzętów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wszystkie obserwacje przechodzą przez świadomość Rzeckiego, który w tych wizytach ujawnia swoje uczucie.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Ktoś obcy mógłby myśleć, że bywam u pani Stawskiej za często. Ja jednak po dojrzałej rozwadze doszedłem do przekonania, żem bywał za rzadko.",
+          "wyjasnienie": "Rzecki tłumaczy się z wizyt, które zdradzają jego niewyznane uczucie."
+        },
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.6,
+          "cytat": "pani baronowa Krzeszowska naprzód od dawna nie cierpiała pani Stawskiej myśląc, że wszyscy w niej się kochają",
+          "wyjasnienie": "Nienawiść baronowej do pięknej sąsiadki zapowiada nadchodzący proces."
+        },
+        {
+          "nazwa": "szpiegowanie i podglądanie",
+          "waznosc": 0.5,
+          "cytat": "Regularnie nie płaci komornego. Regularnie co parę tygodni wynoszą mu mnóstwo gratów z mieszkania",
+          "wyjasnienie": "Kamienica to świat wzajemnej obserwacji, w którym każdy śledzi okna sąsiadów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 59,
+      "do_akapitu": 71,
+      "tytul": "Rzecki namawia Stacha do wizyty",
+      "streszczenie": "Wokulski prosi Rzeckiego, by przekazał paniom wiadomość o tropie Ludwika Stawskiego w Paryżu. Rzecki nalega, by Stach sam odwiedził Stawską, i w końcu przełamuje jego niechęć.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Kończą się wspomnienia z mieszkania Stawskiej, a akcja wraca do rozmowy Rzeckiego z Wokulskim w sklepie.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "zmieszany, wzruszony, natarczywy",
+          "cytat": "Proszę cię, Stachu — dodałem nieco ochłonąwszy ze wzruszenia — zróbże mi łaskę, odwiedź te panie i sam zakomunikuj im wiadomość",
+          "wyjasnienie": "Swat, który chce zbliżyć Wokulskiego ze Stawską."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "zniecierpliwiony i obojętny",
+          "cytat": "A cóż to ja jestem grabarz, ażeby robić ludziom tego rodzaju przyjemności? — oburzył się Wokulski.",
+          "wyjasnienie": "Pomaga Stawskiej w poszukiwaniach męża, ale broni się przed osobistym zaangażowaniem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest motorem sceny: to jego namowy prowadzą do wizyty Wokulskiego u Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "swatanie Wokulskiego",
+          "waznosc": 0.7,
+          "cytat": "Gdy mu jednak zacząłem przedstawiać, jakie to zacne kobiety, jak wypytywały się: czy ich kiedy nie odwiedzi?",
+          "wyjasnienie": "Rzecki próbuje pokierować uczuciami przyjaciela ku Stawskiej."
+        },
+        {
+          "nazwa": "zniechęcenie",
+          "waznosc": 0.5,
+          "cytat": "Mało dbam o tę kamienicę — rzekł wzruszając ramionami — sprzedam ją lada dzień",
+          "wyjasnienie": "Wokulski traci zainteresowanie sprawami, które nie wiążą się z Izabelą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 72,
+      "do_akapitu": 75,
+      "tytul": "Właściciel bez zainteresowania",
+      "streszczenie": "Na podwórzu kamienicy Rzecki chwali się remontami, ale Wokulski słucha nieuważnie i ponagla, by od razu iść do pani Stawskiej. Zasłonięte sztory Maruszewicza zdradzają jego nowe nabytki.",
+      "miejsce": "podwórze kamienicy",
+      "powod_podzialu": "Wokulski i Rzecki przyjeżdżają do kamienicy i stają na podwórzu.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "dumny i gorliwy",
+          "cytat": "Słowem, z zaniedbanej zrobiliśmy wcale okazałą kamienicę.",
+          "wyjasnienie": "Opiekun kamienicy zdaje sprawę z remontów, licząc na uznanie."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "znudzony i zniecierpliwiony",
+          "cytat": "A daj że mi spokój z komornem i rządcą — mruknął Stach. — Idźmy już do tej pani Stawskiej i wracajmy do sklepu.",
+          "wyjasnienie": "Właściciel domu, któremu kamienica jest całkowicie obojętna."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski ucina sprawozdanie Rzeckiego i kieruje akcję do mieszkania Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "zniechęcenie",
+          "waznosc": 0.6,
+          "cytat": "Stach niedbale rozejrzał się po oknach domu i bez najmniejszej uwagi słuchał mego sprawozdania o melioracjach.",
+          "wyjasnienie": "Kamienica kupiona dla Łęckich przestała mieć dla Wokulskiego znaczenie."
+        },
+        {
+          "nazwa": "szpiegowanie i podglądanie",
+          "waznosc": 0.3,
+          "cytat": "Na podwórzu spostrzegłem, że sztory w lokalu Maruszewicza są starannie zasłonięte.",
+          "wyjasnienie": "Rzecki odczytuje życie sąsiadów z okien, jak detektyw."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 76,
+      "do_akapitu": 123,
+      "tytul": "Pocałunek, który mógł zmienić wszystko",
+      "streszczenie": "Wokulski przekazuje paniom wieść, że Ludwik Stawski żył niedawno w Londynie pod przybranym nazwiskiem, a mała Helunia niespodziewanie go całuje, co głęboko go wzrusza. Rozmowa o sąsiadach zawstydza Stawską, a Rzecki widzi przez okno, jak Maruszewicz i baronowa z lornetką szpiegują mieszkanie.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Wokulski i Rzecki wchodzą z podwórza do mieszkania pani Stawskiej na pierwszym piętrze oficyny.",
+      "konflikt": 0.3,
+      "waznosc": 0.7,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "wzruszony, zamyślony, powściągliwy",
+          "cytat": "potem objął Helunię za ramiona, wpatrywał się w nią ze wzruszeniem i pocałował w głowę.",
+          "wyjasnienie": "Przynosi wiadomość o mężu Stawskiej i na chwilę ulega ciepłu rodzinnego domu, ale się wycofuje."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "wzruszona, zawstydzona, zakochana",
+          "cytat": "To nieszczęśliwa kobieta — przerwała pani Stawska. — Straciła córkę.",
+          "wyjasnienie": "Skrycie zakochana w Wokulskim, łagodnie broni nawet swojej prześladowczyni."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "zniecierpliwiony, zazdrosny, czujny",
+          "cytat": "Znudził mnie już Wokulski swoją rozmową. Istotnie, trzeba być albo półgłówkiem, albo źle wychowanym człowiekiem, ażeby tak piękną kobietę wypytywać o współlokatorów!",
+          "wyjasnienie": "Narrator i swat, który zżyma się na chłód Wokulskiego i dostrzega szpiegów za oknem."
+        },
+        {
+          "nazwa": "Helunia Stawska",
+          "waznosc": 0.5,
+          "nastroj": 0.8,
+          "emocje": "ufna i spontaniczna",
+          "cytat": "Tymczasem Helunia zrobiła dyg przed Wokulskim, a następnie przypatrzywszy mu się wielkimi oczyma, nagle schwyciła go za szyję i ucałowała w same usta.",
+          "wyjasnienie": "Jej dziecięcy pocałunek budzi w Wokulskim tęsknotę za rodziną."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "wzruszona i gadatliwa",
+          "cytat": "O, już wszystko, co było potrzebne, zrobił poczciwy pan Rzecki — odparła pani Misiewiczowa zwracając się do mnie z sympatycznym uśmiechem.",
+          "wyjasnienie": "Matka Stawskiej, która płacze nad losem zięcia i bez ogródek ocenia sąsiadów."
+        },
+        {
+          "nazwa": "Marianna",
+          "waznosc": 0.1,
+          "nastroj": 0.3,
+          "emocje": "poufała i porozumiewawcza",
+          "cytat": "Jeszcze by też nie były, jak pan przychodzi — odpowiedziała mrużąc oczy.",
+          "wyjasnienie": "Kucharka, której odpowiedź zdradza częstość wizyt Rzeckiego."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.2,
+          "nastroj": -0.5,
+          "emocje": "wrogo czujna",
+          "cytat": "jak przypatruje się lokalowi pani Stawskiej przez teatralną lornetkę.",
+          "wyjasnienie": "Z okna śledzi wizytę, z której później zrobi materiał do oszczerstwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest gościem, wokół którego toczy się wizyta, a jego reakcja na pocałunek dziecka to kulminacja sceny.",
+      "motywy": [
+        {
+          "nazwa": "rodzina i ojcostwo",
+          "waznosc": 0.7,
+          "cytat": "Pozwól pani, ażebym zastąpił ojca tej kochanej dziecinie",
+          "wyjasnienie": "Rzecki widzi w czułości Wokulskiego dla Heluni szansę na rodzinę, której Stach nie podejmuje."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Owszem, bardzo — wtrąciła pani Stawska. Przy tym spojrzała na Wokulskiego i zarumieniła się.",
+          "wyjasnienie": "Stawska zdradza uczucie do Wokulskiego, który go nie odwzajemnia."
+        },
+        {
+          "nazwa": "szpiegowanie i podglądanie",
+          "waznosc": 0.6,
+          "cytat": "W jednym z okien Maruszewicza uchyliła się roleta i przez szparę z boku można było dojrzeć, że ktoś patrzy w naszą stronę.",
+          "wyjasnienie": "Niewinna wizyta jest śledzona i stanie się pożywką dla plotki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 124,
+      "do_akapitu": 138,
+      "tytul": "Wyznanie na schodach",
+      "streszczenie": "Na schodach Wokulski przyznaje, że gdyby wcześniej poznał Stawską, może by się z nią ożenił, ale teraz ożeni się z kimś innym, co budzi w Rzeckim sprzeczne uczucia. Na podwórzu baronowa woła ich z okna, lecz spłoszona przez studenta ze śledziem chowa się, a przyjaciele w milczeniu wracają do sklepu.",
+      "miejsce": "schody i podwórze kamienicy",
+      "powod_podzialu": "Wokulski i Rzecki opuszczają mieszkanie i schodzą po schodach na podwórze.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.1,
+          "emocje": "zamyślony, szczery, zdecydowany",
+          "cytat": "gdybym ją poznał wcześniej, może bym się z nią ożenił.",
+          "wyjasnienie": "Jednym zdaniem przekreśla nadzieje Rzeckiego i zdradza, że myśli o innym małżeństwie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.0,
+          "emocje": "rozdarty, zazdrosny i ulżony",
+          "cytat": "Usłyszawszy to doznałem dziwnego uczucia: byłem kontent, a jednocześnie jakby mnie kto w serce kolnął.",
+          "wyjasnienie": "Swat, który odkrywa w sobie zazdrość o kobietę, którą chciał oddać przyjacielowi."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.3,
+          "nastroj": -0.6,
+          "emocje": "natarczywa i przestraszona",
+          "cytat": "patrzę, a pani baronowa wychyla się ze swego lufcika i woła, oczywiście do nas",
+          "wyjasnienie": "Próbuje zaczepić Wokulskiego w sprawie kamienicy, ale ucieka przed psotą studentów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski wypowiada tu kluczowe zdanie o swoich planach małżeńskich, które wyklucza Stawską.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "było mi żal, że pani Stawska nie dostanie Stacha za męża, a jednocześnie jakby kto mi zdjął ciężar z piersi.",
+          "wyjasnienie": "Rzecki odsłania przed sobą własne uczucie do Stawskiej."
+        },
+        {
+          "nazwa": "swatanie Wokulskiego",
+          "waznosc": 0.6,
+          "cytat": "Ale co ciebie obchodzi dom albo nawet taka piękna kobieta!",
+          "wyjasnienie": "Plan Rzeckiego wyswatania Stacha ze Stawską rozbija się o jego myśl o Izabeli."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.3,
+          "cytat": "Jednocześnie o kilka kroków od nas spadł na podwórze śledź, na którego stróż rzucił się z taką drapieżnością, że nawet mnie nie spostrzegł.",
+          "wyjasnienie": "Wojna baronowej ze studentami dodaje scenie farsowego tła."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 139,
+      "do_akapitu": 140,
+      "tytul": "Piwo na zmartwienie",
+      "streszczenie": "Zmartwiony Rzecki idzie wieczorem na piwo i do północy spiera się z radcą Węgrowiczem o politykę europejską, snując nadzieje na powrót Bonapartych.",
+      "miejsce": "piwiarnia",
+      "powod_podzialu": "Po zamknięciu sklepu Rzecki idzie wieczorem na piwo.",
+      "konflikt": 0.2,
+      "waznosc": 0.1,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "zmartwiony i rozgoryczony",
+          "cytat": "Taki byłem nieswój, taki zmartwiony, że zamknąwszy sklep poszedłem na piwo.",
+          "wyjasnienie": "Topi zmartwienie w piwie i bonapartystycznych marzeniach."
+        },
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "zgryźliwy i kłótliwy",
+          "cytat": "Spotkałem tam radcę Węgrowicza, który wciąż psy wiesza na Wokulskim, ale miewa bardzo szczęśliwe pomysły polityczne",
+          "wyjasnienie": "Kompan od kufla, z którym Rzecki spiera się o politykę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki przeżywa tu skutki dnia i jego myśli wypełniają scenę.",
+      "motywy": [
+        {
+          "nazwa": "polityka europejska",
+          "waznosc": 0.5,
+          "cytat": "Można by się założyć, że zostanie cesarzem jako Napoleon IV, a na wiosnę zacznie taniec z Niemcami.",
+          "wyjasnienie": "Rzecki ucieka od osobistych zmartwień w bonapartystyczne nadzieje."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 141,
+      "do_akapitu": 152,
+      "tytul": "Anonim szkalujący Stawską",
+      "streszczenie": "Wokulski pokazuje Rzeckiemu anonimowy list, w którym baronowa oczernia Stawską, Rzeckiego i rządcę, namawiając do taniej sprzedaży kamienicy. Rzecki wpada w gniew, a do sklepu wchodzi podejrzany adwokat baronowej.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Kilka dni później Wokulski przychodzi do sklepu z otrzymanym listem.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.7,
+          "emocje": "oburzony i urażony",
+          "cytat": "Niech ją diabli porwą! — zawołałem domyślając się, że mówi o autorce listu.",
+          "wyjasnienie": "Czyta oszczerstwa wymierzone także w niego i wybucha gniewem."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "rozbawiony i chłodny",
+          "cytat": "No, no, uspokój się, bo już widzę jej adwokata — rzekł Stach.",
+          "wyjasnienie": "Z ironicznym dystansem rozpoznaje intrygę baronowej."
+        },
+        {
+          "nazwa": "adwokat baronowej Krzeszowskiej",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "przebiegły i czujny",
+          "cytat": "Wszedł, rozejrzał się jak ajent śledczy, zapytał Klejna, kiedy będzie pan Wokulski, potem nagle udał, że dopiero nas spostrzega",
+          "wyjasnienie": "Pojawia się w sklepie jako wykonawca planu baronowej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki najmocniej przeżywa oszczerstwa listu, a jego reakcja nadaje scenie ton.",
+      "motywy": [
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.9,
+          "cytat": "Dziś o niczym więcej nie mówi całe miasto, tylko o twoich odwiedzinach u kobiety tak źle prowadzącej się jak Stawska.",
+          "wyjasnienie": "Baronowa robi z niewinnej wizyty narzędzie oszczerstwa."
+        },
+        {
+          "nazwa": "handel i spekulacja",
+          "waznosc": 0.6,
+          "cytat": "wielką wyrządziłby ci łaskę szlachetny dobroczyńca, który by zechciał kupić tę ruderę po Łęckich z małą dla ciebie stratą.",
+          "wyjasnienie": "Oszczerstwo służy obniżeniu ceny kamienicy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 153,
+      "do_akapitu": 181,
+      "tytul": "Wokulski pokazuje drzwi",
+      "streszczenie": "Obskurny adwokat w imieniu „skąpego Litwina” proponuje osiemdziesiąt tysięcy za kamienicę, ale Wokulski demaskuje w nim pełnomocnika baronowej, żąda stu tysięcy i wyprasza go za drzwi. Rzecki rozumie, że baronowa użyje wszelkich środków, i postanawia ostrzec Stawską przed przesiadywaniem w oknie, lecz wieczorem idzie na piwo.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Wokulski, Rzecki i adwokat przechodzą ze sklepu do mieszkania Rzeckiego na rozmowę na osobności.",
+      "konflikt": 0.7,
+      "waznosc": 0.6,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "gniewny, stanowczy, pogardliwy",
+          "cytat": "Co powie świat, o to nie dbam — rzekł Wokulski. — A jeżeli zechce mnie moralizować, tak jak pan, pokażę mu drzwi.",
+          "wyjasnienie": "Przejrzał intrygę i twardo dyktuje warunki pełnomocnikowi baronowej."
+        },
+        {
+          "nazwa": "adwokat baronowej Krzeszowskiej",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "bezczelny i przymilny",
+          "cytat": "To ja tu przyjdę za parę dni. Może szanowny pan będzie lepiej dysponowany.",
+          "wyjasnienie": "Kauzyperda, który kłamie co do zleceniodawcy i próbuje zbić cenę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "zaniepokojony i pełen złych przeczuć",
+          "cytat": "Postanowiłem dziś jeszcze odwiedzić panią Stawską i ostrzec ją, ażeby się miała na baczności przed baronową.",
+          "wyjasnienie": "Świadek rozmowy, który przewiduje zemstę baronowej, ale nie zdąży ostrzec Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski prowadzi i rozstrzyga starcie z adwokatem, odsłaniając intrygę baronowej.",
+      "motywy": [
+        {
+          "nazwa": "handel i spekulacja",
+          "waznosc": 0.8,
+          "cytat": "Powiedz pan zatem swojemu Litwinowi — przerwał mu Stach — że sprzedam kamienicę, ale za sto tysięcy rubli.",
+          "wyjasnienie": "Targ o kamienicę przybiera formę jawnej wojny cenowej."
+        },
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.6,
+          "cytat": "Jednym z nich był ów list anonimowy, w którym szkaluje panią Stawską, a o mnie mówi, że osiwiałem w rozpuście.",
+          "wyjasnienie": "Rzecki łączy anonim z planem baronowej i przeczuwa dalsze oszczerstwa."
+        },
+        {
+          "nazwa": "szpiegowanie i podglądanie",
+          "waznosc": 0.5,
+          "cytat": "Toteż widać wszystko, co się dzieje w ich mieszkaniu, jak w latarni.",
+          "wyjasnienie": "Otwartość Stawskich wobec sąsiadów czyni je bezbronnymi wobec śledzącej baronowej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 182,
+      "do_akapitu": 206,
+      "tytul": "Kłótnia przy kuflu",
+      "streszczenie": "W piwiarni Szprot i Węgrowicz powtarzają plotki, że Wokulski sprzedaje sklep Żydom i stara się o pannę Łęcką. Rzecki wybucha, żąda od Szprota satysfakcji, a ten wyśmiewa pojedynek i grozi sądem.",
+      "miejsce": "piwiarnia",
+      "powod_podzialu": "Rzecki zamiast do pań idzie na piwo i zasiada przy stole z Węgrowiczem i Szprotem.",
+      "konflikt": 0.8,
+      "waznosc": 0.4,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "wzburzony, honorowy, porywczy",
+          "cytat": "Satysfakcji żądam od pana — krzyknąłem, wciąż bijąc w stół.",
+          "wyjasnienie": "Staje w obronie Wokulskiego z dawną żołnierską porywczością, która okazuje się anachroniczna."
+        },
+        {
+          "nazwa": "Szprot",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "drwiący i tchórzliwy",
+          "cytat": "Ale ja, panie, jestem ajent handlowy, mam żonę, dzieci i terminowe interesa",
+          "wyjasnienie": "Ajent handlowy, który rozpuszcza plotki o Wokulskim i wykręca się od pojedynku."
+        },
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zawistny i zrzędliwy",
+          "cytat": "Złożą się we trzech, bodaj w dziesięciu, i zaparszywią Krakowskie Przedmieście z łaski jaśnie wielmożnego pana Wokulskiego, co trzyma własny powóz i jeździ do arystokracji na letnie mieszkanie.",
+          "wyjasnienie": "Zazdrości Wokulskiemu awansu, a na koniec próbuje godzić kłócących się."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki wywołuje konflikt i najmocniej go przeżywa, broniąc honoru przyjaciela.",
+      "motywy": [
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.8,
+          "cytat": "Przecież pan wie lepiej aniżeli ja, co to znaczy. Wokulski sprzedaje sklep",
+          "wyjasnienie": "Miejskie plotki rosną wokół każdego kroku Wokulskiego."
+        },
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.6,
+          "cytat": "A jakbyś mi pan coś podobnego powiedział po trzeźwemu, to bym poszedł do cyrkułu i daliby panu pojedynek.",
+          "wyjasnienie": "Rycerski kodeks Rzeckiego zderza się z mieszczańską praktycznością."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.4,
+          "cytat": "Wokulski stara się o pannę Łęcką, a choć zrazu dostał odkosza, jednak dziś znowu tam bywa, więc musi mieć widoki",
+          "wyjasnienie": "Starania Wokulskiego o Izabelę są już tematem miejskich plotek."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 207,
+      "do_akapitu": 217,
+      "tytul": "Plotki okazują się prawdą",
+      "streszczenie": "Następnego dnia Wokulski spokojnie potwierdza, że może sprzedać sklep i ożenić się z panną Łęcką. Rzecki rozumie, dla kogo przyjaciel zdobywał majątek, i znów nie zdąża ostrzec Stawskiej.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Następnego dnia akcja przenosi się do sklepu, gdzie Rzecki rozmawia z Wokulskim.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "zawiedziony, pogodzony, smutny",
+          "cytat": "Dziś już na pewno wiem, za kim on tęsknił w Bułgarii, dla kogo zębami i pazurami zdobywał majątek",
+          "wyjasnienie": "Pojmuje wreszcie prawdziwe motywy Wokulskiego i godzi się z rozpadem swoich planów."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.2,
+          "emocje": "spokojny i pewny siebie",
+          "cytat": "A choćbym sprzedał, cóż by w tym było złego?",
+          "wyjasnienie": "Rzeczowo potwierdza plotki, nie tłumacząc się z planów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To Rzecki dokonuje odkrycia, które zamyka rozdział i zmienia jego spojrzenie na przyjaciela.",
+      "motywy": [
+        {
+          "nazwa": "swatanie Wokulskiego",
+          "waznosc": 0.6,
+          "cytat": "Cóż to, jemu nie wolno żenić się, z kim by chciał, nawet z panią Stawską?",
+          "wyjasnienie": "Rzecki musi porzucić plan połączenia Stacha ze Stawską."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Mówię: żeni się, bo on nie mając pod tym względem pewności nie wyraziłby się tak stanowczo, nawet przede mną.",
+          "wyjasnienie": "Majątek i sklep okazują się dla Wokulskiego środkiem do zdobycia arystokratki."
+        }
+      ]
+    }
+  ]
+}

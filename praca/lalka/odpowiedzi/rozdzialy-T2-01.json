@@ -1,0 +1,176 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T2-01",
+      "streszczenie": "Rzecki na prośbę Wokulskiego obejmuje zarząd kupionej od Łęckich kamienicy i poznaje jej mieszkańców: zubożałego rządcę Wirskiego, studentów, którzy z zasady nie płacą komornego, histeryczną baronową Krzeszowską oraz piękną i ubogą panią Stawską. Zamiast uporządkować finanse domu, obniża Stawskiej komorne i zaczyna w myślach swatać ją z Wokulskim. Rozdział otwiera tom drugi z perspektywy pamiętnika, wprowadza kamienicę jako nową scenę akcji, konflikt z baronową i postać Stawskiej, która stanie się ważną alternatywą dla Izabeli.",
+      "waznosc": 0.6,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Wirski",
+          "opis": "Wirski oprowadza Rzeckiego po kamienicy, obnaża jej opłakane finanse i zachwala panią Stawską, a wspólne wspomnienie bitwy pod Magentą łączy obu starych weteranów w serdeczną sympatię."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "student z czarnym zarostem",
+          "opis": "Student zuchwale oświadcza Rzeckiemu, że z zasady nie płaci komornego, i podważa uczciwość majątku Wokulskiego, a zdumiony i zniecierpliwiony Rzecki daremnie broni pryncypała."
+        },
+        {
+          "postac_a": "Wirski",
+          "postac_b": "student z czarnym zarostem",
+          "opis": "Bezradny rządca nie potrafi wyegzekwować od studenta czynszu, a ten zaczepia go przekornie, okazując lekceważenie dla jego władzy w domu."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Klejn",
+          "opis": "Rzecki zagaduje zakłopotanego Klejna o sprawy kamienicy, w której ten mieszka, lecz subiekt odpowiada niechętnie i wymijająco."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "zasmolona baba",
+          "opis": "Opryskliwa i nieufna baba z podwórza zbywa Rzeckiego, ale mimochodem uświadamia mu skalę zaniedbań, mówiąc, że stróż siedzi w areszcie, bo gospodarz nie płacił mu pensji."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Kazia, córka Wirskiego",
+          "opis": "Smutna i podejrzliwa Kazia przygląda się nieufnie obcemu przybyszowi w ubogim mieszkaniu rodziców, a Rzecki widzi w niej świadectwo nędzy rodziny rządcy."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Wicek",
+          "opis": "Żywy i zuchwały chłopiec ożywia wizytę u Wirskich, a Rzecki traktuje jego swawolę z pobłażliwą życzliwością starego kawalera."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "żona Wirskiego",
+          "opis": "Zmieszana i rozżalona żona rządcy skarży się Rzeckiemu na nędzę rodziny, budząc w nim współczucie dla zubożałych dawnych ziemian."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-02",
+      "streszczenie": "Wokulski, uciekając przed myślą o Izabeli, jedzie do Paryża, gdzie Suzin zatrudnia go jako tłumacza i powiernika w tajemniczych interesach. W Paryżu bohater przeżywa apatię, lęk przed sobowtórem, ataki zazdrości i pije, ale zarazem odkrywa prawidłowości rządzące wielkim miastem i po raz pierwszy postanawia sprzedać sklep i osiąść za granicą. Rozdział pokazuje głęboki kryzys psychiczny bohatera i otwiera przed nim alternatywę życia poza Warszawą.",
+      "waznosc": 0.75,
+      "konflikt": 0.5,
+      "relacje": [
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Suzin",
+          "opis": "Wylewny i rubaszny Suzin serdecznie wita dawnego przyjaciela z Irkucka, wciąga go jako tłumacza w sekretny interes ze statkami za dziesięć procent zysku i dyskretnie troszczy się o niego, choć apatyczny Wokulski przyjmuje to biernie i nieufnie."
+        },
+        {
+          "postac_a": "Jumart",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Ironiczny i wyrafinowany marszałek dworu wykłada Wokulskiemu cyniczną filozofię świata jako teatru, a potem oprowadza go po zakątkach Paryża nieznanych turystom, stając się jego chłodnym przewodnikiem."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "współpasażerowie",
+          "opis": "Hałaśliwi i swobodni współpasażerowie zmieniają się za oknem pociągu razem z krajobrazem i językiem, ale odrętwiały Wokulski pozostaje na nich obojętny."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "elegant z monoklem",
+          "opis": "Impertynencki elegant drwi z Wokulskiego w kawiarni, lecz ten samym spojrzeniem zmusza go do speszenia i ustąpienia."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "dorożkarz",
+          "opis": "Jowialny dorożkarz zagaduje zagubionego Wokulskiego, wypytuje o pochodzenie i okazuje sympatię Polakom, co na chwilę uspokaja bohatera."
+        },
+        {
+          "postac_a": "Miler",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Usłużny i interesowny służący wręcza Wokulskiemu bilet Suzina i stos listów, figlarnie ostrzegając go przed tajemniczą baronową."
+        },
+        {
+          "postac_a": "Hannibal Escabeau",
+          "postac_b": "Jumart",
+          "opis": "Jumart obserwuje pewnego siebie wynalazcę karabinu jako kolejny okaz paryskich interesantów, a jego chłodna obecność podkreśla śmieszność pretensji Escabeau."
+        },
+        {
+          "postac_a": "Hannibal Escabeau",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Escabeau z pewnością siebie próbuje sprzedać Wokulskiemu swój wynalazek, lecz wobec nieufności i znużenia bohatera traci rezon i odchodzi zmieszany."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-03",
+      "streszczenie": "W Paryżu Wokulski poznaje genialnego chemika Geista, który pokazuje mu próbki metali przeczących naturze i szuka metalu lżejszego od powietrza, a pokazy magnetyzera Palmieriego każą bohaterowi zastanawiać się, czy Izabela nie zawładnęła nim jak medium. Rozdarty między nauką i nowym życiem w Paryżu a miłością, po przestrogach Suzina zaczyna czuć pogardę dla Izabeli i postanawia zostać przy Geiście, lecz jeden list prezesowej o rumieńcu Izabeli każe mu natychmiast wracać do kraju. Rozdział jest punktem zwrotnym: ustanawia wątek Geista jako alternatywy życiowej i pokazuje, że namiętność wygrywa z rozumem.",
+      "waznosc": 0.95,
+      "konflikt": 0.65,
+      "relacje": [
+        {
+          "postac_a": "Jumart",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Jumart z ironią sieje w Wokulskim zwątpienie co do Geista, porównując go do magnetyzera, i prowadzi go na pokaz Palmieriego, przez co bohater czuje się oszukany i zawstydzony."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "profesor Geist",
+          "opis": "Przenikliwy Geist odgaduje samobójcze myśli Wokulskiego, przekonuje go pokazem w laboratorium o prawdziwości swoich metali i proponuje współpracę, a nieufny początkowo bohater staje się zafascynowany i niemal gotów porzucić dla niego dotychczasowe życie."
+        },
+        {
+          "postac_a": "Palmieri",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski płaci władczemu magnetyzerowi za próbę uśpienia i rozmowy, a Palmieri, stwierdzając, że bohater nie jest medium, zarazem podsuwa mu myśl, że kobieta może zawładnąć człowiekiem jak przedmiot."
+        },
+        {
+          "postac_a": "Jumart",
+          "postac_b": "profesor Geist",
+          "opis": "Jumart lekceważy Geista, nazywając go wariatem i dawnym wielkim chemikiem, a jego sceptycyzm podważa wiarygodność starego uczonego w oczach Wokulskiego."
+        },
+        {
+          "postac_a": "Jumart",
+          "postac_b": "Palmieri",
+          "opis": "Obeznany i spokojny Jumart traktuje Palmieriego jako paryską atrakcję, przyprowadzając Wokulskiego na jego pokaz jako punkt odniesienia dla rzekomych cudów Geista."
+        },
+        {
+          "postac_a": "Jumart",
+          "postac_b": "zamagnetyzowany młodzieniec",
+          "opis": "Jumart spokojnie przygląda się zakochanemu w łopatce młodzieńcowi jako znanemu zjawisku, nie okazując wzruszenia, które wstrząsa Wokulskim."
+        },
+        {
+          "postac_a": "Palmieri",
+          "postac_b": "zamagnetyzowany młodzieniec",
+          "opis": "Palmieri władczo usypia młodzieńca i każe mu kochać łopatkę od węgli jak kobietę, a potem rozpaczać po jej rzekomej śmierci, demonstrując pełną władzę nad medium."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "zamagnetyzowany młodzieniec",
+          "opis": "Widok młodzieńca kochającego łopatkę jak kobietę wstrząsa Wokulskim, który rozpoznaje w nim karykaturę własnego zaślepienia Izabelą i w upokorzeniu ucieka z sali."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-04",
+      "streszczenie": "Po powrocie z Paryża Wokulski zastaje kwitnący handel, ale także falę zaproszeń, próśb i oszczerczych anonimów, które świadczą o jego nowej, dwuznacznej pozycji społecznej. W drodze do majątku prezesowej poznaje zakochanego starego barona Dalskiego, którego zwierzenia o narzeczonej Ewelinie budzą w nim nadzieję, że i Izabela może go pokochać. Rozdział przygotowuje wiejski epizod w Zasławiu i zapowiada towarzystwo, wśród którego Wokulski spotka Izabelę.",
+      "waznosc": 0.5,
+      "konflikt": 0.25,
+      "relacje": [
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "baron Dalski",
+          "opis": "Zakochany i naiwny baron zwierza się Wokulskiemu w pociągu z miłości do Eweliny Janockiej, wywołując w nim najpierw przerażenie, że chodzi o Izabelę, a potem nadzieję, a na stacji opowiada mu o gościach prezesowej i pochwałami Izabeli odbiera mu mowę."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki z namaszczeniem zdaje Wokulskiemu sprawę z rozbudowanego handlu i wręcza list Suzina, deklarując bezgraniczne zaufanie, w którym rozbawiony i lekko zniecierpliwiony Wokulski słyszy jego dawne podejrzenia o polityczne knowania."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "nadkonduktor",
+          "opis": "Uprzejmy nadkonduktor usłużnie obsługuje Wokulskiego w nocnym pociągu, nie wchodząc z nim w bliższe relacje."
+        },
+        {
+          "postac_a": "baron Dalski",
+          "postac_b": "nadkonduktor",
+          "opis": "Nadkonduktor z uprzejmą usłużnością wprowadza barona do przedziału Wokulskiego, umożliwiając spotkanie obu podróżnych."
+        }
+      ]
+    }
+  ]
+}

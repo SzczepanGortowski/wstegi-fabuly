@@ -1,0 +1,746 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 20,
+      "tytul": "Izabela traci konkurentów",
+      "streszczenie": "Wezwana przez prezesową Izabela niechętnie opuszcza majątek hrabiny, a narrator przypomina, jak podczas wakacji odpadli jej konkurenci: Starski, pozbawiony nadziei na spadek, i baron, który zaręczył się z Eweliną. Zaniepokojona Izabela wspomniała życzliwie o Wokulskim, co skłoniło prezesową do zaproszenia go na wieś.",
+      "miejsce": "majątek hrabiny",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "dumna, zaniepokojona i wyrachowana",
+          "cytat": "Choćbym nawet musiała kiedyś wyjść za niego — mówiła sobie — to jeszcze nie mam racji śpieszyć na powitanie.",
+          "wyjasnienie": "Rozważa swoje położenie po utracie konkurentów i niechętnie zaczyna brać pod uwagę Wokulskiego."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "chłodna i pragmatyczna",
+          "cytat": "Nie radzę ani odradzam. Masz rozum, wiesz, jakie jest położenie, więc sama musisz coś postanowić i przyjąć konsekwencje.",
+          "wyjasnienie": "Żegna siostrzenicę dwuznaczną radą, która sugeruje małżeństwo z rozsądku."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.4,
+          "nastroj": -0.1,
+          "emocje": "cyniczny i wyrachowany",
+          "cytat": "Za mniejszy dochód nie warto ryzykować przyszłości — powiedział.",
+          "wyjasnienie": "Pozbawiony spadku kuzyn otwarcie szuka bogatej żony i wypada z grona konkurentów Izabeli."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "życzliwa i swatająca",
+          "cytat": "On brylant między mężczyznami, ona także dobre dziecko, więc może się porozumieją.",
+          "wyjasnienie": "Postanawia zbliżyć Izabelę i Wokulskiego, zapraszając go do Zasławka."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.1,
+          "nastroj": -0.4,
+          "emocje": "rozstrojony i wzruszony",
+          "cytat": "Pan Łęcki, ciągle rozstrojony, przecierał oczy",
+          "wyjasnienie": "Ojciec żegna córkę w milczeniu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia sytuację i rachuby Izabeli, która po raz pierwszy poważnie bierze pod uwagę Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.8,
+          "cytat": "Nie mógł żenić się z panną ubogą, musiał szukać żony bogatej; były to dwie nieprzebyte między nimi przepaście.",
+          "wyjasnienie": "Związki w świecie Izabeli zależą przede wszystkim od majątku."
+        },
+        {
+          "nazwa": "próżność i kokieteria",
+          "waznosc": 0.6,
+          "cytat": "Jak to, więc na świecie są kobiety, dla których można wyrzec się jej?!",
+          "wyjasnienie": "Utrata wielbicieli rani przede wszystkim próżność Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 21,
+      "do_akapitu": 24,
+      "tytul": "Wąsowska nie znosi rywalek",
+      "streszczenie": "Prezesowa zwierza się pani Wąsowskiej, że chce ożenić Wokulskiego, który może kochać Izabelę. Urażona w swojej słabości Wąsowska porywa Wokulskiego na przejażdżkę i na widok powozu rywalki urządza mu nieudaną scenę.",
+      "miejsce": "Zasławek",
+      "powod_podzialu": "Narracja przenosi się z majątku hrabiny do Zasławka, gdzie prezesowa rozmawia z panią Wąsowską.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "zaczepna, próżna i zazdrosna",
+          "cytat": "Żenić się dla interesu ma prawo; pani Wąsowska gotowa mu była nawet pomagać, ale uwielbiać — można było tylko ją.",
+          "wyjasnienie": "Z próżności postanawia przyciągnąć uwagę Wokulskiego, zanim zjawi się Izabela."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "rozmowna i życzliwa",
+          "cytat": "że przyjedzie do Zasławka Wokulski, bardzo bogaty wdowiec, człowiek ze wszech miar niepospolity, którego chciałaby ożenić",
+          "wyjasnienie": "Jej zwierzenia nieopatrznie rozbudzają rywalizację Wąsowskiej."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "bierny i zaskoczony",
+          "cytat": "pani Wąsowska gwałtem zabrała na spacer Wokulskiego",
+          "wyjasnienie": "Staje się przedmiotem gry Wąsowskiej, nie wiedząc o jej pobudkach."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wąsowska jest motorem tej sceny, bo to jej próżność wywołuje przejażdżkę i scenę na łące.",
+      "motywy": [
+        {
+          "nazwa": "próżność i kokieteria",
+          "waznosc": 0.8,
+          "cytat": "dowiedziawszy się zaś, że może kochać pannę Izabelę, rzuciła się jak rumak szlachetnej krwi, niebacznie dotknięty ostrogą.",
+          "wyjasnienie": "Sama możliwość, że ktoś woli inną kobietę, budzi w Wąsowskiej ducha rywalizacji."
+        },
+        {
+          "nazwa": "rywalizacja o względy",
+          "waznosc": 0.6,
+          "cytat": "skręciła na łąkę i tam zrobiła wielką scenę z siodłem, która jej się nie udała.",
+          "wyjasnienie": "Kobieca rywalizacja o uwagę Wokulskiego zaczyna kształtować życie towarzyskie w Zasławku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 25,
+      "do_akapitu": 29,
+      "tytul": "Powitanie pełne Wokulskiego",
+      "streszczenie": "Na ganku towarzystwo wita Izabelę wiadomością o przyjeździe Wokulskiego. Baron chwali znakomitego gościa, a Felicja ze łzami w głosie zdradza swoją zazdrość o przejażdżkę Wokulskiego z panią Wąsowską.",
+      "miejsce": "ganek pałacu w Zasławku",
+      "powod_podzialu": "Izabela przyjeżdża do Zasławka i zostaje powitana na ganku dworu.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Felicja Janocka",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "egzaltowana, zazdrosna i naiwna",
+          "cytat": "Ale wolę ci nic nie mówić, bo i ty jeszcze pomyślisz, że jestem nim zajęta",
+          "wyjasnienie": "Mimowolnie zdradza swoje zauroczenie Wokulskim i zazdrość o Wąsowską."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "zaskoczona i powściągliwa",
+          "cytat": "Tymczasem panna Izabela dojechała do dworu. Całe towarzystwo przyjęło ją na ganku witając prawie tymi samymi wyrazami",
+          "wyjasnienie": "Od progu słyszy tylko o Wokulskim, co zmienia jej nastawienie do niego."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "uprzejmy i entuzjastyczny",
+          "cytat": "Tylko pani nam brakło — zawołał baron — ażeby Zasławek był podobny do raju.",
+          "wyjasnienie": "Komplementuje Izabelę i nazywa Wokulskiego znakomitym gościem."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "zadowolona i porozumiewawcza",
+          "cytat": "Wiesz — szepnęła jej prezesowa — przyjechał Wokulski.",
+          "wyjasnienie": "Pierwsza dyskretnie przekazuje Izabeli wiadomość o Wokulskim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Felicja swoją zazdrością pokazuje Izabeli, że Wokulski stał się w Zasławku przedmiotem pożądania.",
+      "motywy": [
+        {
+          "nazwa": "rywalizacja o względy",
+          "waznosc": 0.6,
+          "cytat": "pani Wąsowska kazała mu jechać ze sobą na spacer, sam na sam",
+          "wyjasnienie": "Wokulski okazuje się obiektem zainteresowania kilku kobiet naraz."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 30,
+      "do_akapitu": 54,
+      "tytul": "Prezesowa broni uczciwego kupca",
+      "streszczenie": "W swoim pokoju Izabela, dotknięta tym, że Wokulski pojechał z Wąsowską, zauważa w nim kogoś więcej niż kupca. Prezesowa gani hrabinę za pogardę dla Wokulskiego, wywodzi, że urodzenie nie jest zasługą, i wychwala go jako człowieka czynu, a Izabela zaczyna widzieć w nim możliwego następcę barona.",
+      "miejsce": "pokój panny Izabeli w Zasławku",
+      "powod_podzialu": "Izabela odchodzi od witających do przeznaczonego dla niej pokoju.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.1,
+          "emocje": "urażona, dumna i zaintrygowana",
+          "cytat": "Więc naprawdę — mówiła sobie — chcą mnie oddać temu parweniuszowi?",
+          "wyjasnienie": "Jej pogarda dla Wokulskiego ustępuje mieszaninie urazy, zazdrości i rachuby."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "wzburzona, szczera i stanowcza",
+          "cytat": "Wierz mi, Belu, że urodzenie jest najmniejszą zasługą tych, którzy się rodzą.",
+          "wyjasnienie": "Broni Wokulskiego przed arystokratycznymi uprzedzeniami, opierając się na własnej nieszczęśliwej miłości do jego stryja."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest osią sceny, bo to w jej myślach Wokulski zmienia się z parweniusza w poważnego kandydata.",
+      "motywy": [
+        {
+          "nazwa": "praca a urodzenie",
+          "waznosc": 0.8,
+          "cytat": "Wolę uczciwego kupca aniżeli dziesięciu austriackich hrabiów.",
+          "wyjasnienie": "Prezesowa przeciwstawia zasługę pracy pustym tytułom arystokracji."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.6,
+          "cytat": "Tamto człowiek zużyty i śmieszny, tego przynajmniej szanują ludzie.",
+          "wyjasnienie": "Izabela porównuje konkurentów jak kandydatów do korzystnego związku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 55,
+      "do_akapitu": 71,
+      "tytul": "Lęk przed spotkaniem",
+      "streszczenie": "Wróciwszy z przejażdżki, Wokulski przeczuwa przyjazd Izabeli i w swoim pokoju miota się między gniewem na nią a uwielbieniem. Wezwany przez lokaja na obiad, z trudem zbiera się na odwagę, by wejść do jadalni.",
+      "miejsce": "pokój Wokulskiego w Zasławku",
+      "powod_podzialu": "Akcja przenosi się do Wokulskiego, który wraca z przejażdżki do swojego pokoju w pałacu.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "wzburzony, gniewny i onieśmielony",
+          "cytat": "Zobaczymy, panno Izabelo: kim ty jesteś i co jesteś warta? Teraz ja będę twoim sędzią",
+          "wyjasnienie": "Próbuje przyjąć postawę sędziego Izabeli, ale jej bliskość odbiera mu pewność siebie."
+        },
+        {
+          "nazwa": "stary lokaj",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "dyskretny i usłużny",
+          "cytat": "Jaśnie pani kazała powiedzieć, że jest panna Łęcka i że jeżeli jaśnie pan gotów, to prosi na obiad",
+          "wyjasnienie": "Przynosi wiadomość o przyjeździe Izabeli i wzywa Wokulskiego na obiad."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje wewnętrzne rozdarcie Wokulskiego przed pierwszym spotkaniem z Izabelą po Paryżu.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Ale tak mówiąc czuł, że ona dla niego jest inną niż inne kobiety i że gdyby zażądała, złożyłby u jej nóg majątek, nawet życie.",
+          "wyjasnienie": "Mimo paryskiego otrzeźwienia uczucie do Izabeli wraca z pełną siłą."
+        },
+        {
+          "nazwa": "kompleks pochodzenia",
+          "waznosc": 0.6,
+          "cytat": "czując, że zamiera w nim wszelka energia, że jest jak prostak, który ma stanąć przed królem.",
+          "wyjasnienie": "Wobec Izabeli bogaty kupiec znów czuje się niższy stanem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 72,
+      "do_akapitu": 112,
+      "tytul": "Obiad pełen aluzji",
+      "streszczenie": "Przy obiedzie Wokulski z ulgą widzi, że Izabela żartuje ze Starskiego, a ten zerka na Ewelinę, narzeczoną barona. Po obiedzie Izabela wyrzuca mu, że bawił się w Paryżu i z Wąsowską, a towarzystwo, przekomarzając się o lekcje meteorologii Ochockiego i Felicji, wybiera się do parku.",
+      "miejsce": "jadalnia pałacu w Zasławku",
+      "powod_podzialu": "Wokulski wchodzi do jadalni, gdzie zgromadziło się całe towarzystwo.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "czujny, ulżony i zraniony",
+          "cytat": "Choćby dlatego, że pani nie było tam, gdzie mieliśmy być razem.",
+          "wyjasnienie": "Obserwuje Izabelę i Starskiego, a potem nieśmiało wyznaje jej swoją tęsknotę."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "swobodna, kąśliwa i zazdrosna",
+          "cytat": "O ile wiem, umie pan jednak bawić się dobrze tam, gdzie mnie nie ma — odparła panna Izabela i odeszła.",
+          "wyjasnienie": "Odpycha Starskiego i daje Wokulskiemu odczuć, że ma żal o Wąsowską."
+        },
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "zaczepna i władcza",
+          "cytat": "Panie Wokulski, pan siada przy mnie — odezwała się pani Wąsowska.",
+          "wyjasnienie": "Demonstracyjnie zawłaszcza Wokulskiego przy stole."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "ironiczny i nonszalancki",
+          "cytat": "Alboż mi ją wolno było kiedy mieć! — westchnął Starski.",
+          "wyjasnienie": "Udaje rezygnację wobec Izabeli, ukradkiem spoglądając na Ewelinę."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "rozbawiony i nieświadomy",
+          "cytat": "Byłem pewny, że tak będzie, ale nie sądziłem, że tak prędko",
+          "wyjasnienie": "Komentuje komitywę Wąsowskiej z Wokulskim, nie dostrzegając flirtu własnej narzeczonej."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "pogodna i dobrotliwa",
+          "cytat": "Czy już wzięła cię pod komendę, panie Stanisławie? — zapytała z uśmiechem prezesowa.",
+          "wyjasnienie": "Gospodyni łagodnie podtrzymuje towarzyską rozmowę."
+        },
+        {
+          "nazwa": "Ewelina Janocka",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "zmieszana i niespokojna",
+          "cytat": "która szepcząc z baronem, rumieniła się i bladła",
+          "wyjasnienie": "Jej zmieszanie zdradza tajemny związek ze Starskim."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "porywczy i urażony",
+          "cytat": "Pani może ze mną jeździć po wertepach, ale pannie Felicji nie wolno nawet zajrzeć do obserwatorium.",
+          "wyjasnienie": "Buntuje się przeciw konwenansom, które utrudniają mu lekcje z Felicją."
+        },
+        {
+          "nazwa": "Felicja Janocka",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "przejęta i dumna",
+          "cytat": "Pan Ochocki ma mnie dziś uczyć meteorologii — odezwała się panna Felicja.",
+          "wyjasnienie": "Chwali się lekcjami u Ochockiego, wywołując drwiny Wąsowskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest w centrum sceny, bo wszystko widzimy przez jego obserwację Izabeli i jej otoczenia.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.7,
+          "cytat": "Oczywiście — myślał — jeżeli w tym towarzystwie Starski zajmuje się kimś, to tylko panną Eweliną, a ona nim",
+          "wyjasnienie": "Odkrycie flirtu Starskiego z narzeczoną barona uwalnia Wokulskiego od zazdrości."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Przypomniałam sobie, że mieliśmy we troje jechać do Paryża: ja, ojciec i pan, i że z naszej trójki los był dobry tylko dla pana.",
+          "wyjasnienie": "Izabela zręcznie przypomina wspólne plany, budząc w Wokulskim nadzieję."
+        },
+        {
+          "nazwa": "pozory i maski społeczne",
+          "waznosc": 0.5,
+          "cytat": "Po manowcach jeździć najprzyjemniej — odparł Wokulski.",
+          "wyjasnienie": "Rozmowa przy stole jest grą dwuznaczności, pod którą kryją się prawdziwe uczucia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 113,
+      "do_akapitu": 160,
+      "tytul": "Spowiedź niewiernej narzeczonej",
+      "streszczenie": "W parku Ochocki kłóci się z Felicją o lekcje, a baron szepcze Ewelinie o upadku Starskiego. Zostawiony z Eweliną Wokulski słucha jej usprawiedliwień małżeństwa z baronem z litości, a gdy Starski przybiega po nią, Wokulski pojmuje, że narzeczona zdradza barona, i ucieka z tej sieci intryg.",
+      "miejsce": "park w Zasławku",
+      "powod_podzialu": "Towarzystwo wychodzi z pałacu na spacer do parku.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "wzburzony, zniesmaczony i czujny",
+          "cytat": "To tylko wiem jako mężczyzna, że nie potrafiłbym żebrać nawet o miłość.",
+          "wyjasnienie": "Odkrywa obłudę Eweliny i z niesmakiem przenosi tę lekcję na własną sytuację."
+        },
+        {
+          "nazwa": "Ewelina Janocka",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zmieszana, nieszczera i słaba",
+          "cytat": "Babcia mówi, że pan jest człowiekiem wielkiego charakteru; ja dotychczas nigdy nie spotykałam ludzi z wielkim charakterem, a sama mam bardzo słaby.",
+          "wyjasnienie": "Usprawiedliwia przed Wokulskim zaręczyny z baronem, równocześnie umawiając się ze Starskim."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "zakochany, łatwowierny i żałosny",
+          "cytat": "Jest to jeden z tych młodych ludzi, których całą ozdobę stanowiły widoki na duży spadek.",
+          "wyjasnienie": "Oczernia Starskiego przed narzeczoną, nie wiedząc, że to jego rywal."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "zaaferowany i przebiegły",
+          "cytat": "Panie Wokulski, damy szukają pana w lipowej alei",
+          "wyjasnienie": "Pod pretekstem odsyła Wokulskiego, by zostać sam na sam z Eweliną."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.3,
+          "nastroj": -0.1,
+          "emocje": "zirytowany i gwałtowny",
+          "cytat": "Więc cóż z tego? Niech się kocha. Czy lepiej, ażeby i nie kochała się, i była głupia?",
+          "wyjasnienie": "Z pasją wykłada Felicji wyższość nauki nad konwenansem."
+        },
+        {
+          "nazwa": "Felicja Janocka",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "pruderyjna i przekorna",
+          "cytat": "Bo gdyby młode panny ciągle sam na sam przebywały z młodymi ludźmi, to mogłaby się która zakochać",
+          "wyjasnienie": "Broni zasad przyzwoitości przed naporem Ochockiego."
+        },
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.1,
+          "nastroj": 0.6,
+          "emocje": "rozbawiona",
+          "cytat": "ku wielkiemu zadowoleniu pani Wąsowskiej, która zanosiła się ze śmiechu",
+          "wyjasnienie": "Z rozbawieniem przysłuchuje się sprzeczce Ochockiego i Felicji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest świadkiem i powiernikiem intrygi, a jego refleksje nadają scenie sens.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.8,
+          "cytat": "Ale panna oszukująca narzeczonego jest zupełnie nowym zjawiskiem",
+          "wyjasnienie": "Zdrada Eweliny ukazuje zakłamanie salonowej moralności."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.7,
+          "cytat": "Sama przyznaje głośno, że nie ma charakteru, a po cichu — że trzeba jej pieniędzy, których nie posiada i bez których, jak ryba bez wody, żyć nie potrafi.",
+          "wyjasnienie": "Ewelina wychodzi za starego barona dla pieniędzy, ukrywając to pod pozorem litości."
+        },
+        {
+          "nazwa": "romantyczna wizja miłości",
+          "waznosc": 0.5,
+          "cytat": "Doprawdy, należałoby trochę mniej ufać poetom, kiedy zachwalają miłość jako najwyższe szczęście",
+          "wyjasnienie": "Wokulski konfrontuje poetycki ideał miłości z rzeczywistością salonu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 161,
+      "do_akapitu": 220,
+      "tytul": "Spór o arystokrację i pojednanie",
+      "streszczenie": "W bocznej alei prezesowa i Wąsowska odchodzą do koni, a Wokulski zostaje sam z Izabelą. Spierają się o Paryż i rolę arystokracji: on broni pracy, ona dobrej rasy i wykwintnych obyczajów, po czym Izabela przeprasza za dawne podejrzenia i dziękuje mu za ratunek ojca, a Wokulski całuje jej rękę i uznaje ją za anioła.",
+      "miejsce": "boczna aleja parku w Zasławku",
+      "powod_podzialu": "Wokulski uchodzi przed baronem i w bocznej alei przy folwarku spotyka panie.",
+      "konflikt": 0.5,
+      "waznosc": 0.9,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "stanowczy, wzruszony i oczarowany",
+          "cytat": "Pomimo to nigdy nie uwierzę w przywileje bez pracy i zawsze będę wyżej stawiał źle urodzone zasługi od dobrze urodzonych pretensyj.",
+          "wyjasnienie": "Broni wartości pracy przeciw arystokratycznym przywilejom, by na końcu znów ulec urokowi Izabeli."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "dumna, zręczna i ujmująca",
+          "cytat": "Próżniacy i arystokracja! — zawołała panna Izabela. — Myślę, że zdanie to jest raczej silne aniżeli słuszne.",
+          "wyjasnienie": "Broni swojej sfery, a potem miękkim tonem przeprasza i dziękuje, odzyskując serce Wokulskiego."
+        },
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "zadąsana i urażona",
+          "cytat": "Pan Wokulski mógłby także poczęstować cukrem swego konia, który tak go dziś dobrze nosił",
+          "wyjasnienie": "Odchodzi obrażona, że Wokulski woli towarzystwo Izabeli."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "dobrotliwa i taktowna",
+          "cytat": "Dajże mu spokój — przerwała prezesowa. — Mężczyźni lubią tylko jeździć, ale nie pieścić się.",
+          "wyjasnienie": "Dyskretnie zostawia Wokulskiego sam na sam z Izabelą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przechodzi w tej scenie od ideowego sporu z Izabelą do ponownego zachwytu, co przesądza o dalszym biegu ich relacji.",
+      "motywy": [
+        {
+          "nazwa": "praca a urodzenie",
+          "waznosc": 0.9,
+          "cytat": "Sądzę tylko, że zajmują oni uprzywilejowane miejsca bez zasługi i że dla utrzymania się na nich apostołują w społeczeństwach pogardę dla pracy, a cześć dla próżniaczego zbytku.",
+          "wyjasnienie": "Spór kochanków jest zarazem starciem dwóch światopoglądów: mieszczańskiego etosu pracy i arystokratycznej wiary w rasę."
+        },
+        {
+          "nazwa": "idealizacja kobiety",
+          "waznosc": 0.7,
+          "cytat": "Tą lampą, której blaski ozłacają drogę cywilizacji, jest kobieta.",
+          "wyjasnienie": "Wokulski przypisuje kobiecie rolę, której odmawia arystokracji, myśląc o Izabeli."
+        },
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.4,
+          "cytat": "U nas praca ludzka wydaje mierne rezultaty: jesteśmy ubodzy i zaniedbani. Ale tam praca jaśnieje jak słońce.",
+          "wyjasnienie": "Paryskie doświadczenie daje Wokulskiemu dumę z pracy i miarę zacofania kraju."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 221,
+      "do_akapitu": 246,
+      "tytul": "Nocne podszepty wątpliwości",
+      "streszczenie": "Po kolacji Ochocki odprowadza Wokulskiego i drwi, że Izabela powtarza wyuczone argumenty o arystokracji. Potem baron, udając brak zazdrości, wylewa żale na Starskiego, a Wokulski cierpko mówi o kobietach jako samicach i zostaje sam z podejrzeniem, że wzruszenia Izabeli były tylko lekcją.",
+      "miejsce": "pokój Wokulskiego w Zasławku",
+      "powod_podzialu": "Towarzystwo wraca do pałacu, a Ochocki odprowadza Wokulskiego do jego pokoju.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "dotknięty, cierpki i podejrzliwy",
+          "cytat": "Ten jest panem kasy, kto posiada właściwy klucz do zamku, baronie! — zakończył ze śmiechem.",
+          "wyjasnienie": "Pod wpływem słów Ochockiego i barona traci świeżo odzyskaną wiarę w Izabelę."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "rozgorączkowany, zazdrosny i zaślepiony",
+          "cytat": "To nie kobieta, to anioł, któremu każdej chwili powierzyłbym cały majątek, życie",
+          "wyjasnienie": "Zapewnia o zaufaniu do narzeczonej, zdradzając jednocześnie palącą zazdrość o Starskiego."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "kpiący i znudzony",
+          "cytat": "Ale ta dobra krew musi być ciągle odświeżana, gdyż inaczej prędko się psuje — odpowiedział Ochocki.",
+          "wyjasnienie": "Mimochodem podważa szczerość argumentów Izabeli, siejąc w Wokulskim wątpliwość."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak w Wokulskim zachwyt nad Izabelą natychmiast ustępuje podejrzliwości.",
+      "motywy": [
+        {
+          "nazwa": "idealizacja kobiety",
+          "waznosc": 0.8,
+          "cytat": "Nas nauczono widzieć w kobietach anioły i tak też je traktujemy.",
+          "wyjasnienie": "Wokulski zaczyna kwestionować romantyczny kult kobiety, który sam wyznaje."
+        },
+        {
+          "nazwa": "pozory i maski społeczne",
+          "waznosc": 0.7,
+          "cytat": "Więc to, co słyszałem od niej, nie było wybuchem zadraśniętego uczucia, ale dawno wyuczoną lekcją?",
+          "wyjasnienie": "Bohater podejrzewa, że uczucia Izabeli są salonową pozą."
+        },
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.6,
+          "cytat": "akurat zetknąłem się z panem Starskim, który z przeciwnego końca alei szedł ku naszej stronie",
+          "wyjasnienie": "Baron, choć zaprzecza, wie o schadzkach narzeczonej ze Starskim."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 247,
+      "do_akapitu": 252,
+      "tytul": "Deszczowy wist i odtrącenie",
+      "streszczenie": "Przez dwa deszczowe dni towarzystwo siedzi w pałacu przy wiście i lekturze. Wąsowska jest obojętna wobec Wokulskiego, ostro odtrąca Starskiego, który chciał ją pocałować w rękę, i ostentacyjnie pozwala na to triumfującemu baronowi.",
+      "miejsce": "salon pałacu w Zasławku",
+      "powod_podzialu": "Narrator przechodzi do deszczowych dni spędzonych przez gości w salonie przy kartach.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.7,
+          "nastroj": -0.1,
+          "emocje": "obrażona, chłodna i demonstracyjna",
+          "cytat": "Panu owszem — odparła podając mu rękę.",
+          "wyjasnienie": "Okazuje obojętność Wokulskiemu i gniew Starskiemu, prowadząc własną grę uczuć."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "uważny i sceptyczny",
+          "cytat": "Przy tej okazji Wokulski spostrzegł, że pani Wąsowska zamiast kokietować go, do czego ciągle nastręczała się sposobność, zachowuje się bardzo obojętnie.",
+          "wyjasnienie": "Obserwuje towarzyskie manewry i nie podziela triumfu barona."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "triumfujący i zadowolony",
+          "cytat": "Czy i mnie nie pozwoli pani ucałować swej rączki?",
+          "wyjasnienie": "Cieszy się z upokorzenia Starskiego, nie wiedząc, że nie ma powodu do radości."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "zmieszany i udający obojętność",
+          "cytat": "Starski z takim zajęciem patrzył w karty, że zdawał się nie uważać na to, co zaszło.",
+          "wyjasnienie": "Upokorzony przez Wąsowską kryje zmieszanie za grą."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.1,
+          "nastroj": 0.3,
+          "emocje": "spokojna",
+          "cytat": "a reszta towarzystwa, pod przewodnictwem prezesowej, zasiadła do wista",
+          "wyjasnienie": "Przewodniczy partii wista w deszczowe dni."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wąsowska swoimi demonstracyjnymi gestami zmienia układ sympatii w towarzystwie.",
+      "motywy": [
+        {
+          "nazwa": "rywalizacja o względy",
+          "waznosc": 0.6,
+          "cytat": "Gniew jej był tak szczery, że sam Starski zdziwił się i zmieszał",
+          "wyjasnienie": "Wąsowska karze i nagradza mężczyzn, prowadząc grę o uwagę Wokulskiego."
+        },
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.4,
+          "cytat": "który pomyślał, że jego utytułowany przyjaciel może nie ma powodu do zbyt wielkiej uciechy",
+          "wyjasnienie": "Wokulski wie, że triumf barona jest złudny wobec zdrady narzeczonej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 253,
+      "do_akapitu": 265,
+      "tytul": "Wybór par na rydze",
+      "streszczenie": "Gdy się wypogadza, towarzystwo wybiera się brekiem na rydze, a Wąsowska każe panom wybrać damy. Baron bierze Ewelinę, Starski Wąsowską, Ochocki Izabelę, a Wokulskiemu przypada Felicja, co Wąsowska kwituje piorunującym spojrzeniem i zjadliwymi żartami.",
+      "miejsce": "podjazd przed pałacem w Zasławku",
+      "powod_podzialu": "Akcja przenosi się przed pałac, gdzie zajeżdża brek na wyprawę po grzyby.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Kazia Wąsowska",
+          "waznosc": 0.8,
+          "nastroj": 0.0,
+          "emocje": "rozdrażniona, kąśliwa i zawiedziona",
+          "cytat": "Myślałam, że już mnie pan nigdy nie wybierze",
+          "wyjasnienie": "Liczyła, że wybierze ją Wokulski, i ukrywa zawód pod ironią wobec Starskiego."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "zuchwały i żartobliwy",
+          "cytat": "Jestem pierwszy z nich — odezwał się Starski — jeżeli chodzi o zjedzenie",
+          "wyjasnienie": "Wybiera Wąsowską i odpowiada na jej docinki żartami."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "swobodny i pewny siebie",
+          "cytat": "To my, kuzynko, będziemy trzymać się razem — odezwał się Ochocki do panny Izabeli.",
+          "wyjasnienie": "Bierze za towarzyszkę Izabelę i zamierza powozić."
+        },
+        {
+          "nazwa": "Felicja Janocka",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "przejęta i zaniepokojona",
+          "cytat": "Pani Wąsowska nie pozwala, bo pan wywróci!",
+          "wyjasnienie": "Los przydziela jej Wokulskiego za towarzysza wyprawy."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "skwapliwy i zadowolony",
+          "cytat": "baron podskoczył do panny Eweliny",
+          "wyjasnienie": "Natychmiast wybiera swoją narzeczoną."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "bierny i zdystansowany",
+          "cytat": "",
+          "wyjasnienie": "Spóźnia się z wyborem i zostaje przydzielony Felicji, czym nieświadomie urąża Wąsowską."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "spokojna",
+          "cytat": "",
+          "wyjasnienie": "Zostaje towarzyszką Ochockiego w wyprawie."
+        },
+        {
+          "nazwa": "Ewelina Janocka",
+          "waznosc": 0.1,
+          "nastroj": 0.1,
+          "emocje": "uległa",
+          "cytat": "",
+          "wyjasnienie": "Daje się wybrać baronowi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wąsowska aranżuje wybór par i najmocniej przeżywa jego wynik.",
+      "motywy": [
+        {
+          "nazwa": "rywalizacja o względy",
+          "waznosc": 0.7,
+          "cytat": "A teraz — dodała, przelotnie spojrzawszy na Wokulskiego — każdy z panów wybierze sobie damę",
+          "wyjasnienie": "Zabawa w dobieranie par staje się próbą sympatii mężczyzn."
+        },
+        {
+          "nazwa": "próżność i kokieteria",
+          "waznosc": 0.5,
+          "cytat": "Owszem, jeżeli zgodzisz się pan na poprzednie ucięcie głowy — odpowiedziała pani Wąsowska.",
+          "wyjasnienie": "Zraniona próżność Wąsowskiej wyładowuje się w kąśliwym flircie."
+        }
+      ]
+    }
+  ]
+}

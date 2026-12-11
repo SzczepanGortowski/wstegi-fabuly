@@ -1,0 +1,181 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T1-01",
+      "streszczenie": "W jadłodajni na Krakowskim Przedmieściu kupcy przy piwie wróżą bankructwo Wokulskiemu, który z całą gotówką wyjechał na wojnę turecką, a radca Węgrowicz opowiada Szprotowi jego życiorys: od subiekta u Hopfera, przez naukę i zesłanie, po małżeństwo z wdową Minclową. Wbrew plotkom sklep kwitnie pod okiem wiernego Ignacego Rzeckiego. Rozdział wprowadza tytułowego bohatera przez cudze, nieżyczliwe oczy i ustawia napięcie między nim a mieszczańską opinią.",
+      "waznosc": 0.75,
+      "konflikt": 0.25,
+      "relacje": [
+        {
+          "postac_a": "Józio",
+          "postac_b": "Szprot",
+          "opis": "Józio usłużnie podaje piwo ciekawskiemu Szprotowi, który jako gość jadłodajni korzysta z jego obsługi, nie wchodząc z nim w żadną bliższą rozmowę."
+        },
+        {
+          "postac_a": "Józio",
+          "postac_b": "bywalcy jadłodajni",
+          "opis": "Józio pogodnie obsługuje stałych bywalców, stanowiąc tło ich plotkarskich narad przy piwie."
+        },
+        {
+          "postac_a": "Józio",
+          "postac_b": "pan Deklewski",
+          "opis": "Józio jako usłużny chłopiec podaje surowemu i zadowolonemu z siebie Deklewskiemu, który traktuje go jak element lokalu."
+        },
+        {
+          "postac_a": "Józio",
+          "postac_b": "radca Węgrowicz",
+          "opis": "Podchmielony radca Węgrowicz z pobłażliwą swobodą stałego gościa zamawia u Józia kolejne kufle, a ten gorliwie spełnia jego życzenia."
+        },
+        {
+          "postac_a": "Szprot",
+          "postac_b": "bywalcy jadłodajni",
+          "opis": "Szprot przymila się do bywalców i wchłania ich sceptyczne przepowiednie o upadku Wokulskiego, stając się słuchaczem miejskiej plotki."
+        },
+        {
+          "postac_a": "Szprot",
+          "postac_b": "pan Deklewski",
+          "opis": "Szprot słucha surowych sądów Deklewskiego o lekkomyślności Wokulskiego, nie podważając pewności siebie starszego kupca."
+        },
+        {
+          "postac_a": "Szprot",
+          "postac_b": "radca Węgrowicz",
+          "opis": "Ciekawski Szprot wypytuje, a zgryźliwy Węgrowicz z pobłażliwą wyższością opowiada mu cały życiorys Wokulskiego, będąc głównym źródłem informacji w rozdziale."
+        },
+        {
+          "postac_a": "bywalcy jadłodajni",
+          "postac_b": "pan Deklewski",
+          "opis": "Deklewski wraz z innymi bywalcami tworzy chór sceptycznych mieszczan, który zgodnie przepowiada Wokulskiemu bankructwo."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-02",
+      "streszczenie": "Rozdział pokazuje dzień Ignacego Rzeckiego: grobowy pokoik przy sklepie, poranny przegląd towarów, utarczki z subiektami Klejnem, Lisieckim i Mraczewskim, wieczorne rachunki i bezsenność, niedzielne układanie wystaw z nakręcanymi lalkami. Rzecki, samotny i nieśmiały, tęskni za światem i zaczyna potajemnie pisać pamiętnik. Rozdział wprowadza drugiego narratora powieści i motyw ludzi-marionetek.",
+      "waznosc": 0.6,
+      "konflikt": 0.2,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Ir",
+          "opis": "Stary pudel Ir jest jedynym domowym towarzyszem samotnego Rzeckiego, skrobie rano do drzwi i wiernie trwa przy nim w pustym sklepie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Lisiecki",
+          "opis": "Rzecki spiera się z cierpkim Lisieckim o siwiznę, a mimo jego złośliwości ufa mu na tyle, że powierza mu rzeczowe sprawy sklepu."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Klejn",
+          "opis": "Rzecki kłóci się z cichym, zbuntowanym Klejnem o politykę i bonapartyzm, zderzając swoje napoleońskie złudzenia z jego radykalizmem."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Mraczewski",
+          "opis": "Rzecki gani wiecznie spóźnionego Mraczewskiego za zaniedbania, lecz podziwia jego brawurową sprzedaż kaloszy i ostatecznie daje mu urlop."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Paweł",
+          "opis": "Gorliwy Paweł usłużnie wykonuje polecenia Rzeckiego przy otwieraniu i porządkowaniu sklepu."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "gość kupujący kalosze",
+          "opis": "Rzecki z boku przygląda się, jak oszołomiony klient zostaje zagadany przez Mraczewskiego, i traktuje go jako przykład sklepowego handlu."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "kobieta w salopie",
+          "opis": "Rzecki obsługuje albo obserwuje rzeczową i obojętną klientkę jako część codziennego ruchu w sklepie, bez głębszej więzi."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Lisiecki",
+          "opis": "Klejn i Lisiecki pracują ramię w ramię jako subiekci, a cichy bunt jednego i złośliwość drugiego tworzą wspólny front wobec zrzędliwego Rzeckiego."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-03",
+      "streszczenie": "W pierwszym fragmencie pamiętnika Rzecki wspomina dzieciństwo przy ojcu bonapartyście, który kazał mu czekać na nowego Napoleona, oraz naukę zawodu w sklepie Minclów na Podwalu pod okiem surowego, lecz troskliwego pryncypała. Opisuje upadek dawnego kupiectwa, przejście firmy w ręce Wokulskiego i swoje zaniepokojenie jego wyjazdem do Bułgarii. Rozdział buduje biografię i wiarę Rzeckiego oraz tło historyczne sklepu.",
+      "waznosc": 0.65,
+      "konflikt": 0.3,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "matka Jana Mincla starszego (Grossmutter)",
+          "opis": "Pogodna i matczyna Grossmutter otacza terminującego Ignasia ciepłem, a on wspomina z czułością jej krzątaninę i powolne odchodzenie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Raczek",
+          "opis": "Zgryźliwy Raczek drwi z bonapartystycznej wiary w domu Rzeckich, a po śmierci ojca współdecyduje o oddaniu chłopca do sklepu Mincla."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "ciotka Zuzanna",
+          "opis": "Płaczliwa ciotka Zuzanna jest dla osieroconego Ignasia namiastką opiekunki, która wraz z innymi rozstrzyga o jego przyszłości."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "ojciec Ignacego Rzeckiego",
+          "opis": "Ojciec musztruje ufnego syna, zaszczepia mu wiarę w powrót Napoleona i umierając każe wszystko pamiętać, co kształtuje Ignacego na całe życie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pan Domański",
+          "opis": "Praktyczny Domański, przyjaciel ojca, po jego śmierci staje się jednym z opiekunów Ignasia i przyczynia się do oddania go na naukę kupiectwa."
+        },
+        {
+          "postac_a": "Raczek",
+          "postac_b": "ciotka Zuzanna",
+          "opis": "Raczek kłóci się z zgorszoną ciotką Zuzanną, a przy okazji narady o losie Ignasia niespodziewanie się jej oświadcza."
+        },
+        {
+          "postac_a": "Raczek",
+          "postac_b": "ojciec Ignacego Rzeckiego",
+          "opis": "Sceptyczny Raczek wciąż spiera się z żarliwym ojcem Rzeckiego o Napoleona, wyśmiewając jego niezłomną wiarę."
+        },
+        {
+          "postac_a": "Raczek",
+          "postac_b": "pan Domański",
+          "opis": "Raczek i Domański, stali kompani ojca Rzeckiego, razem spierają się przy kieliszku, a potem wspólnie decydują o losie sieroty."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-04",
+      "streszczenie": "Wokulski niespodziewanie wraca z wojny z wielkim majątkiem, przy winie wybucha żalem na upokorzenia z czasów Minclów i ostrożnie wypytuje Rzeckiego o Łęckich. W sklepie zamiast towarów ogląda księgę dłużników i kupuje portmonetkę, którą oglądała panna Łęcka. Rozdział ujawnia ukrytą miłość bohatera i jej związek z fortuną, otwierając główny wątek powieści.",
+      "waznosc": 0.85,
+      "konflikt": 0.4,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wzruszony Rzecki wita przyjaciela, który zwierza mu się z żalu i tęsknoty, lecz ukrywa jej przedmiot, a stary subiekt domyśla się, że fortuna przeznaczona jest dla kogoś innego."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Ir",
+          "opis": "Ir czujnie reaguje na niespodziewanego gościa w pokoju Rzeckiego, dzieląc z panem chwilę radosnego poruszenia."
+        },
+        {
+          "postac_a": "Ir",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Pudel najpierw czujnie obwąchuje przybysza, a potem radośnie rozpoznaje w nim Wokulskiego."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Paweł",
+          "opis": "Paweł obojętnie towarzyszy Rzeckiemu, gdy ten z dumą prowadzi pryncypała po sklepie."
+        },
+        {
+          "postac_a": "Paweł",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Paweł obojętnie obsługuje wracającego pryncypała, który zajęty Łęckimi nie zwraca na niego uwagi."
+        }
+      ]
+    }
+  ]
+}

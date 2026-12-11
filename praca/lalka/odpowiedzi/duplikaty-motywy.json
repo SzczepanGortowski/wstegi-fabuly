@@ -1,0 +1,156 @@
+{
+  "grupy": [
+    {
+      "nazwa": "miłość nieodwzajemniona",
+      "warianty": ["miłość nieodwzajemniona", "nadzieja i oczekiwanie", "nadzieja na wzajemność", "kobieta niedostępna", "rozstanie i tęsknota", "zabiegi Wokulskiego o Izabelę"]
+    },
+    {
+      "nazwa": "miłość jako obsesja",
+      "warianty": ["miłość jako obsesja", "fascynacja i odraza", "zmysłowość i pożądanie", "instynkt silniejszy od rozsądku", "kobieca uroda i zauroczenie", "miłość jako prawo natury", "namiętność", "ślepota miłości"]
+    },
+    {
+      "nazwa": "idealizacja i romantyczne złudzenia",
+      "warianty": ["idealizacja ukochanej", "miłość jako złudzenie", "romantyczne złudzenia", "romantyczna wizja miłości", "idealizacja kobiety", "miłość idealna", "romantyzm i złudzenia"]
+    },
+    {
+      "nazwa": "miłość i poświęcenie",
+      "warianty": ["rodzące się uczucie", "idealizm i poświęcenie", "miłość a altruizm", "dobroć i bezinteresowność", "miłość z litości", "ofiara z miłości", "poświęcenie dla ludzkości", "poświęcenie z miłości", "prosta miłość", "próba bezinteresowności", "rodzina i ojcostwo", "ukryte poświęcenie Wokulskiego", "wyrzeczenie i rezygnacja"]
+    },
+    {
+      "nazwa": "pieniądz i pozycja społeczna",
+      "warianty": ["pieniądz i pozycja społeczna", "miłość i ambicja", "awans społeczny", "naiwność finansowa", "nauka i awans społeczny", "pieniądz w służbie miłości", "ambicja i awans społeczny", "chciwość i targ", "długi i lichwa", "chciwość i przekupstwo", "potęga pieniądza", "wyrachowanie i interes"]
+    },
+    {
+      "nazwa": "handel i kupiectwo",
+      "warianty": ["pieniądz i interes", "handel i kupiectwo", "handel i praca kupiecka", "dawny etos kupiecki", "sprzedaż sklepu", "handel i spekulacja", "praca i kupiectwo", "przywiązanie do sklepu", "ryzyko i hazard", "sklep jako rodzina", "spekulacja i interesy", "uczciwość i praca"]
+    },
+    {
+      "nazwa": "arystokracja a mieszczaństwo",
+      "warianty": ["arystokracja a mieszczaństwo", "pogarda arystokracji dla kupca", "arystokracja i jej pogarda", "podziały społeczne", "pycha arystokratyczna", "duma arystokratyczna", "fascynacja arystokracją", "kompleks pochodzenia", "miłość a różnice stanowe", "praca a urodzenie", "szlachectwo i pochodzenie", "miłość a konwenans", "pan i służący", "praca a przywileje urodzenia", "przemoc i hierarchia", "przesądy społeczne", "równość społeczna", "sojusz arystokracji i mieszczaństwa", "walka ze światem arystokracji"]
+    },
+    {
+      "nazwa": "upadek arystokracji",
+      "warianty": ["upadek arystokracji", "arystokracja i wielki świat", "pustka salonowego życia", "arystokracja i jej zepsucie", "krytyka arystokracji", "krytyka szlachty", "satyra na arystokrację", "wyścigi i hazard"]
+    },
+    {
+      "nazwa": "małżeństwo z rozsądku",
+      "warianty": ["małżeństwo z rozsądku", "małżeństwo i pieniądz", "małżeństwo jako transakcja", "przeszkoda małżeńska", "miłość i pieniądz", "miłość jako towar", "miłość kontra interes", "tyrania domowa", "uroda jako kapitał", "kobieta jako towar", "małżeństwo bez miłości", "małżeństwo jako handel", "małżeństwo jako wojna", "miłość a interes", "wolny wybór w miłości"]
+    },
+    {
+      "nazwa": "swaty i swatanie",
+      "warianty": ["swaty Rzeckiego", "małżeństwo i swatanie", "swatanie Wokulskiego", "swatanie i plany małżeńskie", "małżeństwo i swaty", "swatanie i intryga"]
+    },
+    {
+      "nazwa": "przyjaźń i lojalność",
+      "warianty": ["przyjaźń i lojalność", "przyjaźń męska", "przyjaźń i troska", "przyjaźń i wdzięczność"]
+    },
+    {
+      "nazwa": "zazdrość i zdrada",
+      "warianty": ["zazdrość", "zazdrość i zdrada", "rywalizacja o względy", "zdrada i niewierność", "zdrada w miłości"]
+    },
+    {
+      "nazwa": "flirt i kokieteria",
+      "warianty": ["flirt i kokieteria", "kobiety i kokieteria", "próżność i kokieteria", "flirt i salonowa gra", "kokieteria i gra pozorów", "salonowa gra uczuć", "igranie uczuciami", "kobieta i władza nad mężczyzną", "zmienność uczuć"]
+    },
+    {
+      "nazwa": "komizm i groteska",
+      "warianty": ["komizm i groteska", "komizm obyczajowy", "młodzieńcza swawola"]
+    },
+    {
+      "nazwa": "polityka i bonapartyzm",
+      "warianty": ["bonapartyzm i wiara w Napoleona", "polityka i bonapartyzm", "polityka i spiski", "polityka i wojna", "wojna i śmierć", "spisek i konspiracja", "człowieczeństwo wobec wroga", "narodowość i polityka", "polityka europejska", "socjalizm i rewolucja", "spory polityczne", "wojna i interes", "złudne nadzieje polityczne"]
+    },
+    {
+      "nazwa": "pamięć i wspomnienia",
+      "warianty": ["pamięć i wspomnienia", "nostalgia za przeszłością", "romantyzm i przeszłość", "ucieczka przed wspomnieniem", "pamięć i nieśmiertelność", "młodość i wspomnienia", "pamiętnik i pamięć", "zniszczenie przeszłości"]
+    },
+    {
+      "nazwa": "plotka i opinia publiczna",
+      "warianty": ["plotka i opinia publiczna", "plotka i oszczerstwo", "zawiść i oszczerstwo", "plotka i opinia otoczenia", "plotka salonowa", "satyra na prasę"]
+    },
+    {
+      "nazwa": "intryga i zemsta",
+      "warianty": ["zawiść i intryga", "manipulacja i intryga", "szpiegowanie i podglądanie", "zemsta i rywalizacja", "intryga i manipulacja", "intryga i podejrzliwość", "intryga i szpiegostwo", "oszustwo i intryga", "oszustwo i nieuczciwość", "podejrzliwość i uprzedzenia", "spór sąsiedzki", "zemsta"]
+    },
+    {
+      "nazwa": "honor i zraniona duma",
+      "warianty": ["honor i pojedynek", "zraniona duma", "honor i dobre imię", "honor i nazwisko", "kompromitacja i wstyd", "honor żołnierski", "nieufność i upokorzenie", "odwaga i lęk", "zraniona godność"]
+    },
+    {
+      "nazwa": "jednostka a społeczeństwo",
+      "warianty": ["jednostka a społeczeństwo", "jednostka wobec społeczeństwa", "darwinizm i walka o byt", "porządek i prawo w społeczeństwie", "wybór drogi życiowej"]
+    },
+    {
+      "nazwa": "samotność",
+      "warianty": ["samotność", "samotność i odrzucenie", "samotność i tęsknota", "samotność w tłumie", "cudzoziemiec w obcym mieście", "lęk przed ludźmi", "samotność i oczekiwanie"]
+    },
+    {
+      "nazwa": "Zachód a zacofanie kraju",
+      "warianty": ["Zachód a zacofanie kraju", "nowe idee społeczne", "konflikt pokoleń", "obraz Warszawy", "praca i obowiązek społeczny", "praca i odrodzenie kraju", "przemiana obyczajów", "przemiany społeczne"]
+    },
+    {
+      "nazwa": "filantropia i nędza",
+      "warianty": ["filantropia i nędza", "współczucie i filantropia", "nędza", "dobroczynność i pomoc", "ukryta pomoc Wokulskiego", "bieda i zaniedbanie", "dobroczynność i opieka", "dobroczynność na pokaz", "filantropia Wokulskiego", "dobroczynność", "litość i dobroczynność", "obojętność wobec cierpienia", "salonowa filantropia", "ubóstwo i godność"]
+    },
+    {
+      "nazwa": "pozory i maski społeczne",
+      "warianty": ["pozór i rzeczywistość", "pozory i maski społeczne", "kult sławy i pozoru", "próżność i pozory", "teatr i pozory", "konwenans i etykieta", "pozory i rzeczywistość", "artysta i sława", "obłuda i koniunkturalizm", "pozory i gra towarzyska", "pozory i kłamstwo", "pozory i maskowanie uczuć", "religijność i interes", "sława a szczęście"]
+    },
+    {
+      "nazwa": "złudzenia i rozczarowanie",
+      "warianty": ["rozczarowanie i utrata złudzeń", "klęska i rozczarowanie", "przejrzenie na oczy", "rzeczywistość a złudzenie", "złudzenie szczęścia", "marzenia Izabeli", "samooszukiwanie się", "ulotność sukcesu", "złudne szczęście", "marzenia i złudzenia", "marzenie i iluzja", "pustka spełnionych pragnień", "rozczarowanie społeczeństwem", "rozczarowanie światem", "trzeźwienie z miłości", "ulotność szczęścia", "złudzenia i rzeczywistość"]
+    },
+    {
+      "nazwa": "nauka i wynalazki",
+      "warianty": ["nauka i postęp", "nauka i wynalazek", "nauka a miłość", "nauka i wiedza", "nauka i wynalazki", "marzenie o lataniu", "miłość kontra nauka", "nauka i pasja", "nauka jako ocalenie", "sława i powołanie"]
+    },
+    {
+      "nazwa": "romantyzm a pozytywizm",
+      "warianty": ["romantyzm i rozsądek", "rozum a serce", "idealizm a praktycyzm", "romantyzm a rzeczywistość", "romantyzm i pozytywizm", "namiętność i rozsądek", "romantyczny mit bohatera", "romantyzm a pozytywizm", "rozum i uczucie"]
+    },
+    {
+      "nazwa": "kwestia żydowska",
+      "warianty": ["uprzedzenia wobec Żydów", "antysemityzm", "kwestia żydowska", "stosunek do Żydów", "sytuacja Żydów"]
+    },
+    {
+      "nazwa": "apatia i rozpacz",
+      "warianty": ["apatia", "apatia i rozpacz", "apatia i myśli o śmierci", "apatia i pustka", "zniechęcenie", "powrót do życia", "egzystencja i cierpienie", "obłęd i halucynacje", "praca jako lekarstwo", "przemiana i odrodzenie", "radość życia a melancholia", "rozpacz i upadek", "sens życia"]
+    },
+    {
+      "nazwa": "śmierć i samobójstwo",
+      "warianty": ["śmierć i samobójstwo", "myśl o samobójstwie", "samobójstwo i rozpacz", "myśli samobójcze", "testament i pożegnanie", "żałoba i strata", "żałoba po dziecku"]
+    },
+    {
+      "nazwa": "przemijanie i starość",
+      "warianty": ["przemijanie i śmierć", "przemijanie", "starość i samotność", "starość i śmierć", "śmierć i przemijanie", "choroba i starość", "przemijanie i niezmienność", "przemijanie i wspomnienia", "starość i choroba", "starość i przemijanie"]
+    },
+    {
+      "nazwa": "los i przeczucia",
+      "warianty": ["sen i przeczucie", "zabobon i wróżby", "los i przeznaczenie", "los i przypadek", "zapowiedź klęski", "przeczucie śmierci", "przypadek i los", "lęk przed klęską", "przeczucie i wizja", "przeczucie nieszczęścia", "strach i niepewność", "ład świata czy przypadek"]
+    },
+    {
+      "nazwa": "tajemnica Wokulskiego",
+      "warianty": ["zagadka Wokulskiego", "tajemnica Wokulskiego", "ucieczka i zniknięcie"]
+    },
+    {
+      "nazwa": "patriotyzm i ojczyzna",
+      "warianty": ["tęsknota za ojczyzną", "romantyczny patriotyzm", "patriotyzm i interes", "tożsamość narodowa", "tułaczka i wygnanie"]
+    },
+    {
+      "nazwa": "los kobiety",
+      "warianty": ["los kobiety", "emancypacja kobiet", "kobieta i wychowanie", "praca i niezależność kobiety", "równouprawnienie kobiet"]
+    },
+    {
+      "nazwa": "lalka jako symbol",
+      "warianty": ["lalka jako symbol", "lalka i marionetka", "kobieta jako lalka"]
+    },
+    {
+      "nazwa": "wieś i natura",
+      "warianty": ["wieś i natura", "dwór i wieś", "natura i człowiek", "tęsknota za naturą", "upadek prowincji", "wiosna i odrodzenie", "ziemiaństwo"]
+    },
+    {
+      "nazwa": "moralność i wiara",
+      "warianty": ["sprawiedliwość i Opatrzność", "egoizm i obojętność", "religia i wiara", "sumienie i obowiązek", "kara i sprawiedliwość", "ludzka niewdzięczność", "miłosierdzie i przebaczenie", "miłosierdzie i sprawiedliwość", "przemiana moralna", "skrucha i przebaczenie", "sprawiedliwość i prawda", "wiara i ocalenie", "wolność drugiego człowieka", "wyrzuty sumienia"]
+    }
+  ]
+}

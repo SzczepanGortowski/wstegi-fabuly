@@ -1,0 +1,916 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 10,
+      "tytul": "Targowanie się z własną namiętnością",
+      "streszczenie": "W Wielki Piątek i Wielką Sobotę Wokulski waha się, czy iść na kwestę hrabiny i panny Izabeli, wciąż zmieniając liczbę półimperiałów w rulonie. W końcu w sobotę po południu, gdy sklep jest zamykany, bierze dwadzieścia pięć półimperiałów i rusza ku kościołowi.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "rozdarty, wstydliwy, zakochany",
+          "cytat": "Jeżeli nie pieniędzmi, czym zwrócę na siebie jej uwagę?",
+          "wyjasnienie": "Wokulski toczy wewnętrzny spór, czy kupować sobie uwagę Izabeli hojnością na pokaz."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest monologiem wewnętrznym Wokulskiego i pokazuje, jak namiętność przełamuje jego pogardę dla jarmarcznej dobroczynności.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.7,
+          "cytat": "posłałem im już dywany, ptaszki śpiewające, pozytywkę, nawet fontannę!",
+          "wyjasnienie": "Wokulski liczy, ile pieniędzy wystarczy, by zaistnieć w oczach arystokratek."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "nie będę należał do tej jarmarcznej dobroczynności",
+          "wyjasnienie": "Postanowienia Wokulskiego upadają jedno po drugim pod naciskiem uczucia do Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 11,
+      "do_akapitu": 21,
+      "tytul": "Kościół oczami niewierzącego",
+      "streszczenie": "Wokulski krąży po ulicy naprzeciw kościoła, wstydząc się swojego złota i własnego wahania. Uświadamia sobie, jak dawno nie był w kościele, i rozmyśla o potężnej sile, która wzniosła świątynie, oraz o możliwości istnienia innego świata.",
+      "miejsce": "ulica naprzeciw kościoła",
+      "powod_podzialu": "Wokulski wychodzi ze sklepu i zatrzymuje się na ulicy przed kościołem.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "zawstydzony, niepewny, zadumany",
+          "cytat": "Chciał zobaczyć pannę Izabelę, a jednocześnie lękał się tego i wstydził się swoich półimperiałów.",
+          "wyjasnienie": "Wokulski patrzy na kościół jak obcy i zaczyna pytać o sens wiary."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, a jego rozmyślania przygotowują wizję trzech światów w kościele.",
+      "motywy": [
+        {
+          "nazwa": "religia i wiara",
+          "waznosc": 0.7,
+          "cytat": "dlaczego te dziwne budynki nie miałyby stwierdzać rzeczywistości innego świata?",
+          "wyjasnienie": "Pozytywista Wokulski dopuszcza myśl o istnieniu wyższego świata."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Jakie to imponujące w papierowych czasach i — jakie to dorobkiewiczowskie",
+          "wyjasnienie": "Wokulski widzi w swoim złocie zarazem siłę i piętno dorobkiewicza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 22,
+      "do_akapitu": 84,
+      "tytul": "Złoto u stóp wzgardliwej panny",
+      "streszczenie": "W kościele Wokulski widzi trzy światy: dawnych budowniczych, pokornych ubogich i bawiących się przy tacach elegantów, po czym składa złoto na tacy hrabiny. Panna Izabela drwi z niego po angielsku, hrabina wymusza na nim łaskę dla Mraczewskiego, a Wokulski ustępuje dopiero wobec Izabeli. Po jego odejściu hrabina tłumaczy siostrzenicy, że ten człowiek może być użyteczny.",
+      "miejsce": "stolik kwestarski hrabiny w kościele",
+      "powod_podzialu": "Wokulski wchodzi do wnętrza kościoła.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "zmieszany, dumny, wdzięczny",
+          "cytat": "Im wolno, one za to płacą — odpowiedział spokojnie Wokulski. — Nam nie.",
+          "wyjasnienie": "Wokulski składa hojną ofiarę i z godnością odpiera przytyki Izabeli."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "kpiąca, wyniosła, zmieszana",
+          "cytat": "Mówiłam cioci, że przyjdzie, i do tego z workiem złota — odezwała się po angielsku panna Izabela.",
+          "wyjasnienie": "Izabela szydzi z kupca w języku, którego on rzekomo nie zna, a potem sama prosi za Mraczewskim."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "uprzejma, wyrachowana, zakłopotana",
+          "cytat": "Jestem stara kobieta i twoja przyjaciółka, panie Wokulski — dodała z naciskiem — więc zrobisz mi pewne ustępstwo",
+          "wyjasnienie": "Hrabina zabiega o pieniądze i przychylność Wokulskiego, zapraszając go na święcone."
+        },
+        {
+          "nazwa": "Ksawery",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "usłużny i obojętny",
+          "cytat": "Na kiedy jaśnie pani rozkaże? — spytał służący.",
+          "wyjasnienie": "Służący hrabiny zostaje posłany po cudzy powóz."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To Wokulski przechodzi przez kościół jako obcy, składa ofiarę i zostaje wystawiony na próbę przez obie damy.",
+      "motywy": [
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.8,
+          "cytat": "trzeci, który dla siebie murował pałace, ale już zapomniał o modlitwie i z domów bożych zrobił miejsce schadzek",
+          "wyjasnienie": "Wizja trzech światów ukazuje arystokrację jako warstwę, która zamieniła religię w salon."
+        },
+        {
+          "nazwa": "dobroczynność na pokaz",
+          "waznosc": 0.7,
+          "cytat": "Pozwolisz, że ułożę twoje imperiały na wierzchu, dla zawstydzenia tych panów, którzy wolą wydawać pieniądze na szampana",
+          "wyjasnienie": "Kwesta jest dla dam okazją do rywalizacji i popisu, a nie aktem pobożności."
+        },
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.6,
+          "cytat": "Twój ojciec ma słuszność — odparła hrabina — ten człowiek może być użyteczny.",
+          "wyjasnienie": "Arystokratki traktują Wokulskiego jako użytecznego dostawcę pieniędzy, nie jako równego sobie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 85,
+      "do_akapitu": 137,
+      "tytul": "Podglądanie z ukrycia konfesjonału",
+      "streszczenie": "Ukryty w pustym konfesjonale Wokulski obserwuje znudzoną Izabelę, rozmyśla o małżeńskim targu i o obietnicach Chrystusa wobec modlących się ubogich. Zachwyca go piękna matka z córeczką Helusią, a zazdrość budzi młody elegant, przy którym Izabela się rozpromienia. Po wyjściu dam idzie za płaczącą, uróżowaną dziewczyną.",
+      "miejsce": "konfesjonał w bocznej nawie kościoła",
+      "powod_podzialu": "Wokulski przechodzi do bocznej nawy i chowa się w konfesjonale przy grobie Chrystusa.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "zazdrosny, wzruszony, gorzki",
+          "cytat": "Zamiast po prostu pytać się: kochasz mnie czy nie kochasz? albo: chcesz mnie czy nie chcesz? ja wyrzucam setki rubli, a ona kilka godzin nudzi się na wystawie i udaje pobożną.",
+          "wyjasnienie": "Wokulski z ukrycia ocenia świat kwestarek, ubogich i własną namiętność."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "znudzona, potem rozpromieniona",
+          "cytat": "Na twarzy jej malowało się zmęczenie i nudy.",
+          "wyjasnienie": "Izabela, obserwowana z ukrycia, nudzi się przy kweście i ożywia dopiero na widok eleganta."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "senna i obojętna",
+          "cytat": "Przy bliższym stoliku hrabina drzemała, a panna Izabela ziewała",
+          "wyjasnienie": "Hrabina drzemie przy tacy, potwierdzając pozorność pobożnej kwesty."
+        },
+        {
+          "nazwa": "matka Helusi",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "strapiona, smutna, czuła",
+          "cytat": "Heluniu, bądź cicho, bo nigdy cię nie pocałuję — szepnęła strapiona matka.",
+          "wyjasnienie": "Piękna, smutna kobieta budzi w Wokulskim myśl o rodzinie, której nie ma."
+        },
+        {
+          "nazwa": "Helusia",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "ciekawa, swawolna, niewinna",
+          "cytat": "A widzi mama — zawołała powracając — pocałowałam i Pan Jezus nic nie powiedział.",
+          "wyjasnienie": "Dziewczynka swoją szczerością rozczula Wokulskiego."
+        },
+        {
+          "nazwa": "młody elegant z kwesty",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "zapatrzony i ożywiony",
+          "cytat": "młody człowiek zapatrzony w pannę Izabelę i ona — rozpromieniona",
+          "wyjasnienie": "Elegant, przy którym Izabela się rumieni, staje się dla Wokulskiego rywalem."
+        },
+        {
+          "nazwa": "uróżowana dziewczyna w aksamitnym kaftaniku",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "zawstydzona, płacząca, pokorna",
+          "cytat": "Położyła srebrną czterdziestówkę, ale nie śmiała dotknąć krzyża.",
+          "wyjasnienie": "Upadła dziewczyna modli się ze łzami i przyciąga uwagę Wokulskiego jako obiekt możliwego ratunku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena jest widziana oczami Wokulskiego, którego myśli łączą religię, miłość i pieniądz.",
+      "motywy": [
+        {
+          "nazwa": "religia i wiara",
+          "waznosc": 0.7,
+          "cytat": "Z głębokim wzruszeniem przypatrywał się Wokulski pogrążonemu w kościelnym mroku tłumowi, który z tak cierpliwą wiarą od osiemnastu wieków oczekuje spełnienia się boskich obietnic.",
+          "wyjasnienie": "Niewierzący Wokulski wzrusza się wiarą ubogich i pyta, kiedy spełnią się obietnice Chrystusa."
+        },
+        {
+          "nazwa": "małżeństwo jako transakcja",
+          "waznosc": 0.7,
+          "cytat": "panna na wydaniu musi mieć kilku albo i kilkunastu wielbicieli i wabić wszystkich",
+          "wyjasnienie": "Wokulski podejrzewa, że spojrzenia Izabeli są elementem targu o najlepszą partię."
+        },
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.5,
+          "cytat": "Dlaczego wzniosłe obietnice Chrystusa nie mają być spełnione, choćby przez takich jak ja niedowiarków, skoro pobożni zajmują się czym innym?",
+          "wyjasnienie": "Wokulski postanawia sam pomagać nieszczęśliwym, skoro pobożni się tym nie zajmują."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 138,
+      "do_akapitu": 146,
+      "tytul": "Pochopny odruch miłosierdzia",
+      "streszczenie": "W kruchcie Wokulski widzi, jak dziewczyna rozdaje jałmużnę, i uznaje ją za czystszą od panny sprzedającej się za majątek. Na ulicy zaczepia ją i prowadzi w stronę sklepu, sam drwiąc ze swego apostolstwa.",
+      "miejsce": "kruchta kościoła i ulica",
+      "powod_podzialu": "Wokulski wychodzi z kościoła za dziewczyną do kruchty i na ulicę.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "zbolały, impulsywny, autoironiczny",
+          "cytat": "Trzeba być kompletnym błaznem, ażeby robić coś podobnego — pomyślał Wokulski idąc w stronę sklepu.",
+          "wyjasnienie": "Wokulski pod wpływem wzruszenia podejmuje próbę ratowania upadłej dziewczyny."
+        },
+        {
+          "nazwa": "uróżowana dziewczyna w aksamitnym kaftaniku",
+          "waznosc": 0.6,
+          "nastroj": -0.4,
+          "emocje": "apatyczna i zapłakana",
+          "cytat": "Na jej twarzy znać było ślady łez.",
+          "wyjasnienie": "Dziewczyna przyjmuje zaczepkę Wokulskiego jak zwykłą propozycję klienta."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski inicjuje całe zdarzenie i to jego myśli zestawiają dwie kobiety sprzedające się na różne sposoby.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo jako transakcja",
+          "waznosc": 0.7,
+          "cytat": "z dwu kobiet, z których jedna chce się sprzedać za majątek, a druga już się sprzedaje z nędzy",
+          "wyjasnienie": "Wokulski zrównuje małżeński targ Izabeli z prostytucją z nędzy."
+        },
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.6,
+          "cytat": "ta druga, okryta hańbą, wobec jakiegoś wyższego trybunału może byłaby lepszą i czystszą",
+          "wyjasnienie": "Wokulski idealizuje upadłą dziewczynę jako ofiarę biedy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 147,
+      "do_akapitu": 209,
+      "tytul": "Rozczarowanie ratowaniem upadłej",
+      "streszczenie": "W pokoju Rzeckiego Wokulski wypytuje dziewczynę, która okazuje się cyniczna i wyrachowana, mimo to daje jej list do magdalenek i obiecuje spłatę długu. Po jej wyjściu mówi Rzeckiemu, że społeczeństwo musi się przebudować albo zgnije, a w myślach z ulgą wraca do jaśniejącego obrazu Izabeli.",
+      "miejsce": "pokój Rzeckiego przy sklepie",
+      "powod_podzialu": "Wokulski wchodzi z dziewczyną w bramę domu i do pokoju Rzeckiego.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "zniesmaczony, rozczarowany, ostudzony",
+          "cytat": "Tępienie ich do niczego nie doprowadzi, bo ciągle się odradzają, więc wniosek, że prędzej czy później społeczeństwo musi się przebudować od fundamentów do szczytu.",
+          "wyjasnienie": "Wokulski próbuje ratować dziewczynę, ale jej cynizm odbiera mu wiarę w taką filantropię."
+        },
+        {
+          "nazwa": "uróżowana dziewczyna w aksamitnym kaftaniku",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "cyniczna, nieufna, rozbawiona",
+          "cytat": "Ale z ośmiu rubli na miesiąc nikt nie wyżyje. Wreszcie — jestem tyle jeszcze warta, że mogę nikogo nie obszywać.",
+          "wyjasnienie": "Dziewczyna obnaża przed Wokulskim realia swojej nędzy i brak chęci do uczciwej pracy."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "zdziwiony i kwaśny",
+          "cytat": "Cóż to za znajomość? — spytał kwaśno.",
+          "wyjasnienie": "Rzecki z dezaprobatą przyjmuje dziwne zachowanie pryncypała i jego słowa o przebudowie społeczeństwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski prowadzi rozmowę i wyciąga z niej wnioski o granicach swojej filantropii.",
+      "motywy": [
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.8,
+          "cytat": "Majątek mój nie wystarczyłby na uszlachetnianie instynktów nieludzkich.",
+          "wyjasnienie": "Zderzenie z cynizmem dziewczyny zawęża zamiary dobroczynne Wokulskiego."
+        },
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.6,
+          "cytat": "Obraz panny Izabeli ukazał mu się otoczony jaśniejszym niż kiedykolwiek blaskiem.",
+          "wyjasnienie": "Rozczarowanie dziewczyną wzmacnia w Wokulskim idealny obraz Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 210,
+      "do_akapitu": 232,
+      "tytul": "Na progu świata form",
+      "streszczenie": "W Wielką Niedzielę Wokulski przyjeżdża najętym powozem na święcone do hrabiny, płaci lokajowi Józefowi i, zostawiony sam na schodach, wzbiera w nim gniew na świat wykwintnych form. Wita go Tomasz Łęcki, którego protekcjonalny ton Wokulski ucina wspomnieniem Plewny.",
+      "miejsce": "przedsionek i schody pałacu hrabiny",
+      "powod_podzialu": "Akcja przenosi się do Wielkiej Niedzieli pod mieszkanie hrabiny.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "niepewny, gniewny, dumny",
+          "cytat": "Panie Łęcki — odparł chłodno — w moim namiocie pod Plewną bywali więksi panowie.",
+          "wyjasnienie": "Wokulski wkracza do arystokratycznego domu z poczuciem obcości i gotowością do walki."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "majestatyczny, protekcjonalny, uniżony",
+          "cytat": "Nie wyobrażaj sobie, że arystokracja jest tak straszną",
+          "wyjasnienie": "Łęcki wita Wokulskiego z wyższością, ale natychmiast mięknie wobec jego dumy."
+        },
+        {
+          "nazwa": "Józef",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "usłużny i sprawny",
+          "cytat": "Jaśnie pani czeka — rzekł Józef.",
+          "wyjasnienie": "Lokaj hrabiny prowadzi gościa i przyjmuje od niego napiwek."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje wejście Wokulskiego do obcego mu świata i jego wewnętrzną reakcję na ten świat.",
+      "motywy": [
+        {
+          "nazwa": "walka ze światem arystokracji",
+          "waznosc": 0.7,
+          "cytat": "między nim a tym czcigodnym światem form wykwintnych musi się stoczyć walka, w której albo ten świat runie, albo — on zginie.",
+          "wyjasnienie": "Wokulski przeczuwa nieuchronne starcie z arystokratycznym konwenansem."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Jestem tylko dorobkiewicz, który w tym państwie musi opłacać się każdemu na każdym kroku.",
+          "wyjasnienie": "Wokulski czuje, że jako dorobkiewicz kupuje sobie każdy krok w tym środowisku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 233,
+      "do_akapitu": 259,
+      "tytul": "Kupiec pod okiem hrabiów",
+      "streszczenie": "Łęcki prowadzi Wokulskiego przez salon męski i ze zdumieniem widzi, że kupiec zna bankiera i jenerała. Hrabina przejmuje gościa, a pozostali hrabiowie drwią z kupca galanteryjnego, którego broni książę, przypominając o uczciwych dostawach wojennych.",
+      "miejsce": "pierwszy salon hrabiny",
+      "powod_podzialu": "Łęcki wprowadza Wokulskiego do pierwszego salonu, gdzie są sami mężczyźni.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "czujny, spokojny, ironiczny",
+          "cytat": "Rozstawili pikiety — pomyślał Wokulski — ażeby nie skompromitować dorobkiewicza.",
+          "wyjasnienie": "Wokulski spokojnie przechodzi przez salon, w którym zna więcej ludzi, niż się spodziewano."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "uroczysty, zdziwiony, przymilny",
+          "cytat": "Pan Tomasz stawał się coraz tkliwszym dla Wokulskiego",
+          "wyjasnienie": "Łęcki przedstawia gościa i coraz bardziej się do niego przymila."
+        },
+        {
+          "nazwa": "bankier",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zaaferowany i rzeczowy",
+          "cytat": "Bój się pan Boga, z Paryża ogromnie ekscytują nas o te bulwary",
+          "wyjasnienie": "Bankier traktuje Wokulskiego jako partnera w interesach."
+        },
+        {
+          "nazwa": "jenerał",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "życzliwy i rzeczowy",
+          "cytat": "On taki kupiec jak ja i pan — odparł jenerał.",
+          "wyjasnienie": "Jenerał wita Wokulskiego jak starego znajomego i broni go przed hrabią."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "uradowana i opiekuńcza",
+          "cytat": "Jest tu właśnie osoba, która pragnie poznać się z panem.",
+          "wyjasnienie": "Hrabina przejmuje Wokulskiego od Łęckiego i prowadzi go dalej."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "życzliwy, stanowczy, rzeczowy",
+          "cytat": "Miałby, ale nie byłby dziś tutaj — odparł książę i kiwnąwszy głową hrabiemu odszedł.",
+          "wyjasnienie": "Książę ręczy za uczciwość Wokulskiego wobec sceptycznego hrabiego."
+        },
+        {
+          "nazwa": "hrabia",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "wzgardliwy i podejrzliwy",
+          "cytat": "Jenerale — mówił hrabia — hrabina zaczyna nam sprowadzać kupców galanteryjnych.",
+          "wyjasnienie": "Hrabia uosabia arystokratyczną niechęć do kupca w salonie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest przedmiotem wszystkich rozmów i ocen w salonie, choć sam niewiele mówi.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.7,
+          "cytat": "Nie mam przesądu co do kupców — ciągnął dalej hrabia — ale ten Wokulski, który zajmował się dostawą w czasie wojny i zrobił na niej majątek",
+          "wyjasnienie": "Hrabiowie podważają prawo kupca do bywania w salonie."
+        },
+        {
+          "nazwa": "uczciwość i praca",
+          "waznosc": 0.5,
+          "cytat": "Otóż o Wokulskim było jedno zdanie, że dostawa, której się on dotknął, była uczciwa.",
+          "wyjasnienie": "Książę przeciwstawia pogardzie hrabiów reputację uczciwego dostawcy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 260,
+      "do_akapitu": 354,
+      "tytul": "Sensacja salonu, rozpacz zakochanego",
+      "streszczenie": "W sali z bufetem Wokulski widzi olśniewającą Izabelę i zakochanego w niej młodzieńca, co pogrąża go w rozpaczy, a książę rozmawia z nim o konkurencji dla fabrykantów i zachęca do zbliżenia z arystokracją. Prezesowa Zasławska wypytuje go o stryja i wybucha płaczem, przez co Wokulski staje się sensacją i tematem plotek. Izabela, słysząc pochwały księcia, blednie i pyta, czy potrafiłaby walczyć.",
+      "miejsce": "sala z bufetem u hrabiny",
+      "powod_podzialu": "Wokulski wchodzi z hrabiną do trzeciego salonu z bufetem.",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "zrozpaczony, zazdrosny, zmieszany",
+          "cytat": "Mnie się zdaje, że jest to dość po obywatelsku dostarczyć konsumentom tańszego towaru i złamać monopol fabrykantów",
+          "wyjasnienie": "Wokulski imponuje salonowi rzeczowością, a w duchu cierpi z powodu Izabeli i rywala."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": -0.4,
+          "emocje": "przerażona, smutna, buntownicza",
+          "cytat": "Przychodzi mi do głowy dziwne pytanie — dodała po chwili — czy ja też potrafiłabym walczyć?",
+          "wyjasnienie": "Izabela zastępuje gospodynię i z niepokojem obserwuje rosnący sukces Wokulskiego."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "entuzjastyczny, patriotyczny, gadatliwy",
+          "cytat": "Mnie zresztą nie obchodzą fabrykanci, ale kraj, nasz kraj, biedny kraj",
+          "wyjasnienie": "Książę zabiega o Wokulskiego jako sojusznika w sprawach kraju."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "wzruszona, niespokojna, roztrzęsiona",
+          "cytat": "Widzisz, moje dziecko, że nie jesteś mi tak nie znany",
+          "wyjasnienie": "Prezesowa rozpoznaje w Wokulskim bratanka dawnej miłości i wybucha płaczem."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "swatająca i zadowolona",
+          "cytat": "Jest panem bardzo zajęta — ciągnęła hrabina z uśmiechem — jest bezdzietna i ma parę ładnych wnuczek.",
+          "wyjasnienie": "Hrabina kieruje Wokulskiego do prezesowej i wyprowadza go z salonu."
+        },
+        {
+          "nazwa": "młody człowiek z kwesty",
+          "waznosc": 0.3,
+          "nastroj": -0.4,
+          "emocje": "zakochany i przygnębiony",
+          "cytat": "Czy z sercem? — zapytał. — Nie warto",
+          "wyjasnienie": "Młodzieniec samotnie wpatrzony w Izabelę wydaje się Wokulskiemu szczęśliwszym rywalem."
+        },
+        {
+          "nazwa": "dama w brylantach",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "zaciekawiona i plotkarska",
+          "cytat": "Jakaś zagadkowa figura ten pan — mówiła po francusku dama w brylantach do damy w strusim piórze.",
+          "wyjasnienie": "Dama w brylantach podsyca salonową plotkę o Wokulskim."
+        },
+        {
+          "nazwa": "dama w strusim piórze",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "pewna siebie i plotkarska",
+          "cytat": "Maniery bardzo złe, ale cóż to za fizjognomia, jaka duma!",
+          "wyjasnienie": "Dama snuje romansową legendę o rzekomo szlachetnym pochodzeniu Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest w centrum wszystkich wątków sceny: rozmowy z księciem, wzruszenia prezesowej i plotek salonu.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "doznał takiego wrażenia, jakby owionął go chłód grobu",
+          "wyjasnienie": "Widok rywala odbiera Wokulskiemu radość z towarzyskiego sukcesu."
+        },
+        {
+          "nazwa": "plotka salonowa",
+          "waznosc": 0.6,
+          "cytat": "W każdym razie zrobił ktoś złośliwego figla hrabinie i prezesowej wprowadzając tego jegomościa.",
+          "wyjasnienie": "Salon natychmiast tworzy własną, fałszywą historię o pochodzeniu Wokulskiego."
+        },
+        {
+          "nazwa": "praca i odrodzenie kraju",
+          "waznosc": 0.5,
+          "cytat": "jeden tytuł: pracę, drugi: uczciwość, trzeci: zdolności, czwarty: energię",
+          "wyjasnienie": "Książę widzi w mieszczańskich zaletach Wokulskiego ratunek dla kraju."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 355,
+      "do_akapitu": 361,
+      "tytul": "Prostota prawdziwej arystokracji",
+      "streszczenie": "Prowadzony przez hrabinę Wokulski mija pokój, w którym młodzież bawi się przy fortepianie, naśladując instrumenty. Hrabina wyjaśnia, że to najwyższa arystokracja, a Wokulski dostrzega w niej prostotę i wesołość.",
+      "miejsce": "pokój z fortepianem i schody",
+      "powod_podzialu": "Hrabina wyprowadza Wokulskiego z salonu do dalszych pokojów.",
+      "konflikt": 0.0,
+      "waznosc": 0.2,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "zaskoczony i ujęty",
+          "cytat": "zdawało mu się, że między tymi ludźmi życie upływa prościej i weselej aniżeli między nadętym mieszczaństwem albo arystokratyzującą szlachtą",
+          "wyjasnienie": "Wokulski ulega urokowi swobodnej arystokratycznej młodzieży."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "pobłażliwa i dumna",
+          "cytat": "Ot, widzisz — rzekła hrabina — to jest najwyższa arystokracja.",
+          "wyjasnienie": "Hrabina z pobłażaniem pokazuje gościowi swobodę swojej sfery."
+        },
+        {
+          "nazwa": "arystokratyczna młodzież",
+          "waznosc": 0.4,
+          "nastroj": 0.8,
+          "emocje": "wesoła i swawolna",
+          "cytat": "Odpowiedzieli wybuchem śmiechu, nie przerywając zabawy.",
+          "wyjasnienie": "Młodzież bawi się z dala od gości, nie zważając na konwenanse."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje zmianę w spojrzeniu Wokulskiego na arystokrację.",
+      "motywy": [
+        {
+          "nazwa": "fascynacja arystokracją",
+          "waznosc": 0.6,
+          "cytat": "z dwu bardzo przystojnych dam, stojących przy nim, jedna udawała skrzypce, druga klarnet",
+          "wyjasnienie": "Beztroska zabawa młodych arystokratów uwodzi Wokulskiego prostotą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 362,
+      "do_akapitu": 403,
+      "tytul": "Spowiedź zabitej miłości",
+      "streszczenie": "Na osobności prezesowa Zasławska wyznaje, że kochała stryja Wokulskiego, ubogiego oficera, z którym rozdzielono ją z powodu różnicy stanów. Prosi, by Wokulski postawił stryjowi nagrobek z kamienia spod zamku w Zasławiu, a jej słowa o zabitej miłości budzą w nim myśl o śmierci.",
+      "miejsce": "pokój prezesowej na piętrze",
+      "powod_podzialu": "Hrabina wprowadza Wokulskiego na górę do odosobnionego pokoju, gdzie czeka prezesowa.",
+      "konflikt": 0.3,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "rozżalona, czuła, pełna wspomnień",
+          "cytat": "Bywają wielkie zbrodnie na świecie, ale chyba największą jest zabić miłość.",
+          "wyjasnienie": "Prezesowa wyznaje dawną miłość do stryja Wokulskiego i prosi o nagrobek dla niego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "poruszony, zdławiony, przerażony",
+          "cytat": "Nic — odparł z uśmiechem. — Śmierć zajrzała mi w oczy.",
+          "wyjasnienie": "Wokulski słucha historii, która odnawia jego własne rany, i zgadza się spełnić prośbę."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.1,
+          "nastroj": 0.3,
+          "emocje": "taktowna i zajęta",
+          "cytat": "Zostawiam was tu, moi państwo — rzekła hrabina. — Nagadajcie się, bo ja muszę wracać.",
+          "wyjasnienie": "Hrabina doprowadza Wokulskiego do prezesowej i zostawia ich samych."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Prezesowa opowiada historię, która jest lustrem losu Wokulskiego zakochanego w kobiecie z wyższej sfery.",
+      "motywy": [
+        {
+          "nazwa": "miłość a różnice stanowe",
+          "waznosc": 0.9,
+          "cytat": "Ale on był ubożuchny oficer, a ja na nieszczęście bogata, i do tego jeszcze bliska krewna dwu jenerałów.",
+          "wyjasnienie": "Dawna miłość prezesowej zapowiada przeszkody stojące między Wokulskim a Izabelą."
+        },
+        {
+          "nazwa": "przemijanie i śmierć",
+          "waznosc": 0.6,
+          "cytat": "czy by się do tej studni nie rzucić? Nikt by nas tam nie odszukał i na wieki zostalibyśmy razem.",
+          "wyjasnienie": "Wspomnienie studni łączy miłość ze śmiercią i wstrząsa Wokulskim."
+        },
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.5,
+          "cytat": "Sam tylko żal nie przeszedł i pozostał, mówię ci, taki świeży, jakby to było wczoraj.",
+          "wyjasnienie": "Prezesowa pokazuje, że niespełniona miłość trwa w pamięci całe życie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 404,
+      "do_akapitu": 435,
+      "tytul": "Daremne szukanie panny Izabeli",
+      "streszczenie": "Odurzony rozmową Wokulski wraca do salonów, gdzie wszyscy go obserwują, zbywa wyniosłą damę w brylantach żądającą płótna i żegna hrabinę, księcia oraz Łęckiego, który zachwyca się jego sukcesem. Na próżno szuka wzrokiem Izabeli i wychodzi z desperacją w sercu.",
+      "miejsce": "salony hrabiny",
+      "powod_podzialu": "Wokulski opuszcza pokój prezesowej i wraca do sali z gośćmi.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "odurzony, niespokojny, zdesperowany",
+          "cytat": "Po świętach — dodał — będę miał honor na ręce pani hrabiny przysłać płótno",
+          "wyjasnienie": "Wokulski zbiera owoce sukcesu towarzyskiego, ale myśli tylko o tym, by zobaczyć Izabelę."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "uprzejma, potem zmieszana",
+          "cytat": "Ma pan w niej wielką przyjaciółkę, nie większą jednak aniżeli we mnie.",
+          "wyjasnienie": "Hrabina zapewnia Wokulskiego o przyjaźni i przedstawia go damie w brylantach."
+        },
+        {
+          "nazwa": "dama w brylantach",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "wyniosła i urażona",
+          "cytat": "Ależ to impertynent! — rzekła dama w brylantach do swej towarzyszki w strusim piórze.",
+          "wyjasnienie": "Dama traktuje Wokulskiego jako dostawcę darów i obraża się na jego chłodną odpowiedź."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "entuzjastyczny i natarczywy",
+          "cytat": "musicie zbliżyć się do nas, pan i panu podobni i — razem idźmy.",
+          "wyjasnienie": "Książę chce przystąpić do spółki i namawia Wokulskiego do sojuszu sfer."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.3,
+          "nastroj": 0.7,
+          "emocje": "tkliwy i rozentuzjazmowany",
+          "cytat": "Nie można było marzyć o zdobyciu lepszej pozycji",
+          "wyjasnienie": "Łęcki gratuluje Wokulskiemu efektu, jaki wywarł na salonie."
+        },
+        {
+          "nazwa": "staruszek z siwymi faworytami",
+          "waznosc": 0.1,
+          "nastroj": 0.3,
+          "emocje": "rozbawiony i życzliwy",
+          "cytat": "No, tylko patrzcie, jak on sobie nic z was nie robi!",
+          "wyjasnienie": "Staruszek komentuje obojętność Wokulskiego wobec spojrzeń salonu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przechodzi przez salony jako bohater dnia, ale jego jedynym celem jest Izabela.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "Niepokój jego wzrastał; na próżno szukał panny Izabeli.",
+          "wyjasnienie": "Brak Izabeli odbiera znaczenie całemu sukcesowi Wokulskiego."
+        },
+        {
+          "nazwa": "dobroczynność na pokaz",
+          "waznosc": 0.5,
+          "cytat": "spojrzał na brylanty wyniosłej damy, reprezentujące wartość kilkuset sztuk najcieńszego płótna",
+          "wyjasnienie": "Wokulski demaskuje dobroczynność damy, która żąda darów, nosząc fortunę na szyi."
+        },
+        {
+          "nazwa": "sojusz arystokracji i mieszczaństwa",
+          "waznosc": 0.4,
+          "cytat": "Wasze firmy są także herbami, nasze herby są także firmami, które gwarantują rzetelność w prowadzeniu interesów",
+          "wyjasnienie": "Książę głosi program zbliżenia arystokracji z ludźmi pracy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 436,
+      "do_akapitu": 446,
+      "tytul": "Gorzki smak szybkiego awansu",
+      "streszczenie": "Na ulicy Wokulski odsyła najęty powóz i idzie pieszo Alejami, mijając jadących na spacer kupców i rzemieślników, z których tylko on był na święconym u hrabiny. Myśli o nieprawdopodobnym szczęściu i błyskawicznym awansie, ale z tajemną trwogą.",
+      "miejsce": "Aleje Ujazdowskie przed pałacem hrabiny",
+      "powod_podzialu": "Wokulski wychodzi z pałacu na ulicę.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "dumny, zawstydzony, zaniepokojony",
+          "cytat": "Z komórki przy sklepie do buduaru hrabiny, co za skok!",
+          "wyjasnienie": "Wokulski mierzy swój awans, patrząc na dawnych równych sobie mieszczan."
+        },
+        {
+          "nazwa": "szwajcar",
+          "waznosc": 0.1,
+          "nastroj": 0.4,
+          "emocje": "usłużny i podchmielony",
+          "cytat": "Konie pana Wokulskiego! — zawołał z sieni szwajcar, pobożnie ściskając trzyrublówkę.",
+          "wyjasnienie": "Odźwierny głośno przywołuje powóz hojnego gościa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia refleksję Wokulskiego nad jego nowym miejscem w społeczeństwie.",
+      "motywy": [
+        {
+          "nazwa": "awans społeczny",
+          "waznosc": 0.8,
+          "cytat": "Z całego mnóstwa tych kupców, przemysłowców i rzemieślników, równych mu stanowiskiem, niekiedy bogatszych od niego i dawniej znanych w Warszawie, on tylko jeden był dziś na święconym u hrabiny.",
+          "wyjasnienie": "Wokulski wyróżnia się z mieszczaństwa, ale czuje się wobec niego obco."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.5,
+          "cytat": "Cóż mi po świetnej pozycji, jeżeli jej tam nie ma?",
+          "wyjasnienie": "Pozycja towarzyska ma dla Wokulskiego wartość tylko jako droga do Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 447,
+      "do_akapitu": 454,
+      "tytul": "Przestroga chwilowego triumfatora",
+      "streszczenie": "Na placu Ujazdowskim wśród ludowej zabawy Wokulski wspomina radości ubogiego dzieciństwa i uświadamia sobie, że jako bogacz czuje tylko niepokój i nudę. Zdobywcę słupa, o którym tłum zapomina po kilku minutach, odbiera jako przestrogę dla siebie.",
+      "miejsce": "plac Ujazdowski z zabawami ludowymi",
+      "powod_podzialu": "Wokulski dochodzi na plac Ujazdowski, gdzie trwa ludowa zabawa.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "wyobcowany, znudzony, niespokojny",
+          "cytat": "Tyle tysięcy otacza mnie rozradowanych biedaków, a ja, bogacz przy nich, cóż mam?",
+          "wyjasnienie": "Wokulski porównuje dziecięcą radość z obecną pustką mimo bogactwa."
+        },
+        {
+          "nazwa": "tłum na placu",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "rozbawiony i zmienny",
+          "cytat": "który biegł, klaskał, wiwatował, wskazywał palcami bohatera, pytał o jego nazwisko",
+          "wyjasnienie": "Tłum wynosi zwycięzcę i natychmiast o nim zapomina."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem refleksji Wokulskiego nad ulotnością sukcesu i pustką pragnień.",
+      "motywy": [
+        {
+          "nazwa": "ulotność sukcesu",
+          "waznosc": 0.8,
+          "cytat": "Chwilowy triumfator zsunął się ze szczytu i w parę minut zapomniano o nim.",
+          "wyjasnienie": "Los zdobywcy słupa zapowiada kruchość towarzyskiego triumfu Wokulskiego."
+        },
+        {
+          "nazwa": "pustka spełnionych pragnień",
+          "waznosc": 0.6,
+          "cytat": "Właśnie kiedy mógłbym posiadać to, co kiedyś było moim marzeniem, nie mam nic, bo dawne pragnienia wygasły.",
+          "wyjasnienie": "Bogactwo nie daje Wokulskiemu radości, którą dawały mu dawne proste przyjemności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 455,
+      "do_akapitu": 463,
+      "tytul": "Widmo Izabeli w każdym powozie",
+      "streszczenie": "Wracając przez Aleje, plac Aleksandra i Nowy Świat, Wokulski w każdej bladoniebieskiej sukni i pięknej twarzy widzi Izabelę i ciągle doznaje zawodu. Pierwszy raz czuje tęsknotę do snu bez pragnień i zaczyna wątpić, czy śmierć jest złem.",
+      "miejsce": "Aleje Ujazdowskie i Nowy Świat",
+      "powod_podzialu": "Wokulski opuszcza plac i wraca do miasta Alejami.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "tęskniący, zawiedziony, zrezygnowany",
+          "cytat": "Nie pragnę tego, co mógłbym mieć, a szarpię się za tym, czego nie mam.",
+          "wyjasnienie": "Wokulski uświadamia sobie, że jego szczęście zależy od nieosiągalnej Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, która pokazuje jego pogłębiającą się obsesję.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.8,
+          "cytat": "I tak szedł przez całe Aleje, plac Aleksandra, przez Nowy Świat, ciągle upatrując kogoś i ciągle doznając zawodu.",
+          "wyjasnienie": "Wokulski wszędzie szuka Izabeli i wszędzie doznaje rozczarowania."
+        },
+        {
+          "nazwa": "przemijanie i śmierć",
+          "waznosc": 0.6,
+          "cytat": "Kto wie, czy śmierć jest takim złem, jak wyobrażają sobie ludzie.",
+          "wyjasnienie": "Po raz pierwszy w Wokulskim pojawia się tęsknota do śmierci jako ukojenia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 464,
+      "do_akapitu": 474,
+      "tytul": "Lęk Izabeli przed intruzem",
+      "streszczenie": "Po powrocie od ciotki Izabela oburza się przed panną Florentyną, że kupiec Wokulski był na przyjęciu i został jego bohaterem. Florentyna spokojnie przypomina, że salon co sezon ma nowego bohatera, ale Izabela wyznaje, że boi się tego człowieka.",
+      "miejsce": "mieszkanie Łęckich",
+      "powod_podzialu": "Akcja przenosi się do domu Łęckich, dokąd wraca panna Izabela.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "oburzona, zaniepokojona, przestraszona",
+          "cytat": "ciotka jest nim oczarowana, książę nieledwie mu się narzuca, a wszyscy chórem uważają go za jakąś znakomitość",
+          "wyjasnienie": "Izabela nie może znieść, że kupiec podbił jej sferę, i zaczyna się go bać."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "spokojna, smutna, doświadczona",
+          "cytat": "Znam to. Bohater sezonu. W zimie był takim pan Kazimierz",
+          "wyjasnienie": "Florentyna studzi oburzenie Izabeli, przypominając o przelotności salonowych mód."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela ujawnia w tej scenie swoje prawdziwe uczucia wobec Wokulskiego: pogardę i lęk.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.7,
+          "cytat": "Boję się tego człowieka — szepnęła panna Izabela.",
+          "wyjasnienie": "Pogarda Izabeli dla kupca zamienia się w lęk przed jego siłą."
+        },
+        {
+          "nazwa": "ulotność sukcesu",
+          "waznosc": 0.5,
+          "cytat": "pamiętam sezony, kiedy nasz świat zachwycał się nawet cyrkowcami. Przejdzie i to.",
+          "wyjasnienie": "Florentyna przewiduje, że moda na Wokulskiego szybko minie."
+        }
+      ]
+    }
+  ]
+}

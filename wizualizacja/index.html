@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wstęgi fabuły „Lalki” Bolesława Prusa: postacie, miejsca i nastrój w 38 rozdziałach, z danymi wyciągniętymi przez model językowy.">
+<!-- Na stronie ten plik jest osadzony w ramce we wpisie na blogu. -->
+<meta name="robots" content="noindex, indexifembedded">
+<title>Wstęgi fabuły: „Lalka”</title>
+<script>
+/* Motyw jak na stronie-rodzicu (klasa `dark`), potem klucz `theme`, potem system. */
+(function () {
+  var m = null;
+  try { if (window.parent !== window) m = window.parent.document.documentElement.classList.contains('dark') ? 'dark' : 'light'; } catch (e) {}
+  if (!m) { try { var z = localStorage.getItem('theme'); if (z === 'light' || z === 'dark') m = z; } catch (e) {} }
+  if (!m) m = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', m);
+})();
+</script>
+<link rel="stylesheet" href="wstegi.css">
+</head>
+<body>
+<div class="ramka" id="ramka">
+  <header class="naglowek">
+    <h1 id="tytul">Wstęgi fabuły</h1>
+    <p id="podtytul" class="podtytul"></p>
+  </header>
+
+  <div class="sterowanie" role="group" aria-label="Ustawienia wykresu">
+    <label>Widok
+      <select id="widok">
+        <option value="rozdzialy">Rozdziały</option>
+        <option value="sceny">Sceny rozdziału</option>
+      </select>
+    </label>
+    <label id="wybor-rozdzialu-et" hidden>Rozdział
+      <select id="wybor-rozdzialu"></select>
+    </label>
+    <label>Oś pionowa
+      <select id="os-y"></select>
+    </label>
+    <label>Kolor wstęg
+      <select id="kolor"></select>
+    </label>
+    <label>Postacie
+      <select id="ile">
+        <option value="8">8</option>
+        <option value="12" selected>12</option>
+        <option value="20">20</option>
+        <option value="30">30</option>
+      </select>
+    </label>
+    <label class="przelacznik"><input type="checkbox" id="dlugosc"> szerokość wg długości</label>
+    <button type="button" id="tabela-przycisk" aria-pressed="false">Tabela</button>
+  </div>
+
+  <div class="scena-wykresu">
+    <div class="przewijak" id="przewijak" tabindex="0" aria-label="Wykres wstęg fabuły, przewijany w poziomie">
+      <div class="os" id="os-kontener"><svg id="os" aria-hidden="true"></svg></div>
+      <div class="plotno-kontener"><svg id="plotno" role="img" aria-labelledby="opis-wykresu"></svg></div>
+    </div>
+    <div class="tabela" id="tabela" hidden tabindex="0"></div>
+    <aside class="panel" id="panel" hidden aria-live="polite">
+      <div class="panel-gora">
+        <div class="zakladki" role="tablist">
+          <button type="button" role="tab" id="z-opis" aria-selected="true">Opis</button>
+          <button type="button" role="tab" id="z-tekst" aria-selected="false">Tekst rozdziału</button>
+        </div>
+        <button type="button" class="zamknij" id="panel-zamknij" aria-label="Zamknij panel">×</button>
+      </div>
+      <div class="panel-tresc" id="panel-tresc"></div>
+    </aside>
+  </div>
+
+  <div class="dol">
+    <div class="legendy" id="legendy"></div>
+    <label class="pytania">Zapytaj model
+      <select id="pytania"><option value="">przykładowe pytania…</option></select>
+    </label>
+  </div>
+  <p class="zrodlo" id="zrodlo"></p>
+  <p class="sr-only" id="opis-wykresu"></p>
+</div>
+<div class="dymek" id="dymek" role="tooltip" hidden></div>
+<script src="wstegi.js"></script>
+</body>
+</html>

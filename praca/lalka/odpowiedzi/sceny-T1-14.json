@@ -1,0 +1,464 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 27,
+      "tytul": "Pycha mierzy niepospolitego kupca",
+      "streszczenie": "Panna Izabela przegląda kolejne fazy swoich wrażeń o Wokulskim: od nienawiści do nikczemnika, który ośmielił się wspierać jej dom, przez uznanie jego delikatności, po zdumienie jego pozycją w salonie ciotki. Opuszczona przez świat z powodu ubóstwa i otoczona tylko przez starych wielbicieli, z ulgą myśli o człowieku niepospolitym, choć kupiec mógłby być dla niej najwyżej przyjacielem, nigdy kochankiem.",
+      "miejsce": "gabinet panny Izabeli",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "upokorzona, dumna i zaintrygowana",
+          "cytat": "Wszystko mogłaby przebaczyć, oprócz tego ciosu, jaki zadano jej dumie.",
+          "wyjasnienie": "Izabela rozważa swój stosunek do Wokulskiego, rozdarta między pogardą dla kupca a fascynacją jego osobowością."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena to wewnętrzny monolog Izabeli, który odsłania jej system wartości i obraz Wokulskiego w jej oczach.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "pojąć nie mogła, ażeby kobietę, tak jak ona piękną, dobrą i dobrze wychowaną, świat opuszczał dlatego tylko, że — nie ma majątku",
+          "wyjasnienie": "Izabela odkrywa, że w jej świecie wartość kobiety zależy od majątku."
+        },
+        {
+          "nazwa": "pycha arystokratyczna",
+          "waznosc": 0.8,
+          "cytat": "W razie potrzeby najarystokratyczniejsze damy kąpią się w błotnych wannach; lecz bawić się w błocie mógłby tylko szaleniec.",
+          "wyjasnienie": "Miłość do kupca wydaje się Izabeli poniżeniem niegodnym jej rodu."
+        },
+        {
+          "nazwa": "samotność i odrzucenie",
+          "waznosc": 0.5,
+          "cytat": "W tym czasie od panny Izabeli odsunęli się prawie wszyscy.",
+          "wyjasnienie": "Zubożała Izabela traci adoratorów i czuje się porzucona przez salon."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 28,
+      "do_akapitu": 41,
+      "tytul": "Daremne czekanie na wielbiciela",
+      "streszczenie": "Panna Izabela spotyka Wokulskiego w Łazienkach i zaczyna widzieć go w korzystniejszym świetle, a prezesowa zapowiada, że zatrzyma go podczas wspólnego spaceru. Izabela postanawia traktować go z góry, lecz Wokulski w ogóle się nie zjawia, co ją głęboko uraża.",
+      "miejsce": "park łazienkowski",
+      "powod_podzialu": "Akcja przenosi się do Łazienek, gdzie panna Izabela spotyka Wokulskiego podczas spacerów.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "kokieteryjna, urażona i zagniewana",
+          "cytat": "Jeżeli punktualność — mówiła sobie dalej — jest grzecznością królów, to już co najmniej powinna być obowiązkiem kupców!",
+          "wyjasnienie": "Izabela, pewna swojej władzy nad Wokulskim, czuje się dotknięta jego nieobecnością."
+        },
+        {
+          "nazwa": "prezesowa",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "życzliwa i figlarna",
+          "cytat": "Mam przeczucie, że go tu gdzieś spotkamy",
+          "wyjasnienie": "Prezesowa popiera Wokulskiego i próbuje zbliżyć go do Izabeli."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "chłodna i obojętna",
+          "cytat": "hrabina zimna jak zwykle, prezesowa nieco roztargniona, a panna Izabela rozgniewana",
+          "wyjasnienie": "Ciotka Izabeli towarzyszy spacerowi jako chłodna przyzwoitka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak w Izabeli rodzi się zainteresowanie Wokulskim maskowane urażoną dumą.",
+      "motywy": [
+        {
+          "nazwa": "pycha arystokratyczna",
+          "waznosc": 0.7,
+          "cytat": "Nie sądziła, ażeby Wokulski miał jakiś pilniejszy interes na świecie aniżeli widzenie się z nią",
+          "wyjasnienie": "Izabela uważa się za centrum świata Wokulskiego."
+        },
+        {
+          "nazwa": "kokieteria i gra pozorów",
+          "waznosc": 0.6,
+          "cytat": "Panna Izabela lekko zarumieniła się i postanowiła wcale nie rozmawiać z Wokulskim, a przynajmniej traktować go z góry, ażeby sobie nic nie wyobrażał.",
+          "wyjasnienie": "Izabela planuje chłodną grę, by nie zdradzić zainteresowania."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.5,
+          "cytat": "Gdybyż on miał dobra ziemskie, z parkiem, pałacem, sadzawką?",
+          "wyjasnienie": "Wokulski mógłby się Izabeli podobać, gdyby należał do ziemiaństwa."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 42,
+      "do_akapitu": 60,
+      "tytul": "Kupiec staje się modny",
+      "streszczenie": "Ojciec opowiada Izabeli o spółce Wokulskiego i o swoich nadziejach związanych ze sprzedażą kamienicy, a salony i Ochocki rozpływają się w zachwytach nad kupcem. Izabela uznaje go za ambitnego spekulanta, który przestał jej potrzebować, lecz wkrótce dowiaduje się od pani Meliton i panny Florentyny, że to on kupił klacz barona Krzeszowskiego.",
+      "miejsce": "mieszkanie Łęckich",
+      "powod_podzialu": "Wieczorem panna Izabela jest już w domu i rozmawia z ojcem, który wrócił z sesji u księcia.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "oburzona, zazdrosna i ciekawa",
+          "cytat": "Ma wszystkie zalety potrzebne do zrobienia kariery: niebrzydki, zdolny, energiczny, a nade wszystko — bezczelny i nikczemny",
+          "wyjasnienie": "Izabela błędnie odgaduje motywy Wokulskiego i czuje się przez niego porzucona."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "pełen złudzeń i urazy",
+          "cytat": "że przy pomocy tego człowieka uwolnię się od troskliwości mojej familii i znowu stanę, jak powinienem!",
+          "wyjasnienie": "Pan Tomasz widzi w Wokulskim narzędzie odzyskania dawnej pozycji."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "zamyślony i pełen uznania",
+          "cytat": "Wokulski jest chyba jedynym człowiekiem w Warszawie, z którym można o tym mówić.",
+          "wyjasnienie": "Kuzyn Izabeli potwierdza, że Wokulski jest człowiekiem wyjątkowym."
+        },
+        {
+          "nazwa": "pani Meliton",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "plotkarska i rzeczowa",
+          "cytat": "Może nawet państwo baronowie pogodzą się przy tej okazji",
+          "wyjasnienie": "Pani Meliton przynosi Izabeli wiadomość o klaczy barona."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "dyskretna i usłużna",
+          "cytat": "",
+          "wyjasnienie": "Panna Florentyna zdradza Izabeli w sekrecie, że klacz kupił Wokulski."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przetwarza wszystkie docierające do niej wieści o Wokulskim i zmienia swój stosunek do niego.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.7,
+          "cytat": "pięknie byśmy wyglądały, gdyby spotkał nas kto znajomy na spacerze z kupcem galanteryjnym!",
+          "wyjasnienie": "Izabela wstydzi się nawet towarzyskiego kontaktu z kupcem."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Dlatego też pozwalam sprzedać naszą kamienicę; wprawdzie długi pochłoną ze sześćdziesiąt tysięcy rubli, ale zawsze zostanie mi jeszcze",
+          "wyjasnienie": "Pan Tomasz łudzi się co do wartości domu i swojej finansowej przyszłości."
+        },
+        {
+          "nazwa": "zemsta i rywalizacja",
+          "waznosc": 0.5,
+          "cytat": "Ach, cóż bym dała za to, ażeby baron nie dostał klaczy i przegrał zakłady!",
+          "wyjasnienie": "Niechęć Izabeli do barona sprawia, że kupno klaczy przez Wokulskiego staje się dla niej przysługą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 61,
+      "do_akapitu": 69,
+      "tytul": "Zakład o charakter Wokulskiego",
+      "streszczenie": "U ciotki panna Izabela zastaje naradę nad pogodzeniem Krzeszowskich za pomocą klaczy i zakłada się z hrabiną o szafirową bransoletę, że baron klaczy nie odzyska. Plotki o pośrednictwie hrabiego Licińskiego budzą jej niepokój, lecz Wokulski nie sprzedaje klaczy, co Izabela odczytuje jako dowód, że nie jest chciwym parweniuszem.",
+      "miejsce": "salon hrabiny",
+      "powod_podzialu": "Panna Izabela idzie z wizytą do ciotki hrabiny.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "pewna siebie i niespokojna",
+          "cytat": "Zgodzi się, jeżeli jest chciwym parweniuszem, ale nie zgodzi się, jeżeli",
+          "wyjasnienie": "Izabela zakłada się o postępowanie Wokulskiego i traktuje je jako sprawdzian jego uczucia."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "chłodna i sceptyczna",
+          "cytat": "Może założysz się? — spytała chłodno hrabina.",
+          "wyjasnienie": "Ciotka podejmuje zakład, wierząc w pogodzenie Krzeszowskich."
+        },
+        {
+          "nazwa": "prezesowa",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zatroskana i ugodowa",
+          "cytat": "",
+          "wyjasnienie": "Prezesowa wraz z hrabiną obmyśla pogodzenie małżonków Krzeszowskich."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela posiada tajemnicę, która czyni ją stroną zakładu i sędzią postępowania Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "wyścigi i hazard",
+          "waznosc": 0.5,
+          "cytat": "Zakład stanął, dzięki czemu hrabina i panna Izabela były wysoce zainteresowane w wyścigach.",
+          "wyjasnienie": "Wyścigi stają się areną towarzyskiej rywalizacji."
+        },
+        {
+          "nazwa": "próba bezinteresowności",
+          "waznosc": 0.6,
+          "cytat": "On jednakże nie jest tak nikczemnym",
+          "wyjasnienie": "Odmowa sprzedaży klaczy łagodzi uprzedzenia Izabeli wobec Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 70,
+      "do_akapitu": 83,
+      "tytul": "Triumf Izabeli i wyzwanie",
+      "streszczenie": "Na wyścigach Izabela rozmawia z Wokulskim łaskawie, jego klacz wygrywa, a on składa nagrodę na jej ręce na rzecz ochrony. Wściekły baron Krzeszowski robi skandal przy powozie, Wokulski wyzywa go na pojedynek, a Izabela znacząco ściska mu rękę, czego w drodze powrotnej żałuje, choć przyznaje, że nie jest on byle kim.",
+      "miejsce": "plac wyścigowy",
+      "powod_podzialu": "Akcja przenosi się na wyścigi, gdzie Izabela rozmawia z Wokulskim.",
+      "konflikt": 0.8,
+      "waznosc": 0.8,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "triumfująca, urażona i wzruszona",
+          "cytat": "Całą wygranę (stanowczy dowód bezinteresowności) złożył na ochronę, i to na moje ręce (baron widział to).",
+          "wyjasnienie": "Izabela przeżywa triumf nad baronem i po raz pierwszy okazuje Wokulskiemu życzliwość."
+        },
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "oddany i stanowczy",
+          "cytat": "I nie tylko przerwał baronowi tok jego niezadowoleń, ale wyzwał go na pojedynek.",
+          "wyjasnienie": "Wokulski broni honoru Izabeli i rzuca wyzwanie baronowi."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.6,
+          "nastroj": -0.8,
+          "emocje": "wściekły i upokorzony",
+          "cytat": "Wprawdzie przyjechał na plac i udawał bardzo wesołego, ale w sercu kipiał mu gniew.",
+          "wyjasnienie": "Baron, pokonany na wyścigach, obraża Izabelę i prowokuje pojedynek."
+        },
+        {
+          "nazwa": "prezesowa",
+          "waznosc": 0.3,
+          "nastroj": -0.4,
+          "emocje": "zalękniona i zatroskana",
+          "cytat": "Więc sami powiedzcie — mówiła wzruszonym głosem prezesowa — czy godzi się pojedynkować o taką drobnostkę?",
+          "wyjasnienie": "Prezesowa boi się o swojego faworyta."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "bierny i pobłażliwy",
+          "cytat": "ależ Wokulski nie ma obowiązku wiedzieć o tym, a upomnieć się musiał.",
+          "wyjasnienie": "Pan Tomasz milczy wobec skandalu, a potem usprawiedliwia wyzwanie."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "spokojna i obojętna",
+          "cytat": "Pogodzą się! — wtrąciła niedbale hrabina i kazała jechać do domu.",
+          "wyjasnienie": "Hrabina bagatelizuje zajście, zachowując arystokratyczny chłód."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wydarzenia na wyścigach są przedstawione z perspektywy Izabeli, która jest stawką rywalizacji obu mężczyzn.",
+      "motywy": [
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.8,
+          "cytat": "No, dzisiejsze pojedynki kończą się zwykle szampanem; ale zawsze baron przekona się, że jeszcze nie jestem tak starą",
+          "wyjasnienie": "Pojedynek ma pomścić zranioną dumę Izabeli."
+        },
+        {
+          "nazwa": "zemsta i rywalizacja",
+          "waznosc": 0.6,
+          "cytat": "Wiedziała, że nazywał ją za oczy — starzejącą się panną, która wyjdzie za swego lokaja.",
+          "wyjasnienie": "Długoletnia wrogość między Izabelą a baronem znajduje ujście na wyścigach."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.5,
+          "cytat": "Szkoda tylko, że jest galanteryjnym kupcem.",
+          "wyjasnienie": "Nawet podziw dla Wokulskiego nie przezwycięża w Izabeli przesądu klasowego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 84,
+      "do_akapitu": 109,
+      "tytul": "Opłakiwanie żywego wybawcy",
+      "streszczenie": "Po powrocie do domu Izabela szydzi z myśli, że Wokulski przyjmie przeprosiny, lecz nazajutrz ojciec oznajmia, że odrzucił je i pojedynek odbędzie się rano. Przez bezsenną noc Izabela opłakuje Wokulskiego jako wiernego sługę, a zarazem uznaje jego ewentualną śmierć za karę Opatrzności za obrazę jej dumy; w południe ojciec przynosi wieść, że Wokulski jest cały, a baron ranny.",
+      "miejsce": "mieszkanie Łęckich",
+      "powod_podzialu": "Panna Izabela wraca z wyścigów do domu.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "niespokojna, pyszna i rozżalona",
+          "cytat": "W każdym razie ten, który poważył się pannie Izabeli Łęckiej ofiarować pomoc pieniężną.",
+          "wyjasnienie": "Izabela przeżywa groźbę pojedynku, ujawniając okrutną pychę i zarazem przywiązanie do Wokulskiego."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.6,
+          "nastroj": -0.4,
+          "emocje": "zakłopotany i wyrachowany",
+          "cytat": "Gdyby zaś ten człowiek zginął, wszystkie moje rachuby na nic.",
+          "wyjasnienie": "Pan Tomasz przynosi wieści o pojedynku i martwi się głównie o swoje interesy."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "spokojna i przekonana",
+          "cytat": "",
+          "wyjasnienie": "Panna Florentyna słucha opowieści Izabeli o wyścigach i podziela przekonanie o ugodzie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena odsłania wnętrze Izabeli, której reakcje na groźbę śmierci Wokulskiego kompromitują jej uczucia.",
+      "motywy": [
+        {
+          "nazwa": "pycha arystokratyczna",
+          "waznosc": 0.8,
+          "cytat": "ale korzyła się przed wyrokami Opatrzności, która nie przebacza obrazy wyrządzonej pannie Łęckiej.",
+          "wyjasnienie": "Izabela uważa, że nawet Bóg mści się za urażoną dumę Łęckich."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Gdyby Wokulski mógł w tej chwili zajrzeć w jej duszę, uciekłby z przestrachem i uleczyłby się ze swego obłędu.",
+          "wyjasnienie": "Narrator wprost pokazuje przepaść między uczuciem Wokulskiego a myślami Izabeli."
+        },
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.6,
+          "cytat": "Pod grupą zielonych drzew dwaj czarno ubrani mężczyźni mierzyli do siebie z pistoletów.",
+          "wyjasnienie": "Pojedynek rozgrywa się w wyobraźni Izabeli jako romantyczny obraz."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 110,
+      "do_akapitu": 113,
+      "tytul": "Wybawca jako użyteczny doradca",
+      "streszczenie": "Na spacerze w Alejach pogoda i ukłony znajomych z powozów przywracają Izabeli dobry humor. Uznaje, że Bóg ocalił człowieka, który może się rodzinie przydać, choć słowo przyjaciel wydaje się jej zbyt wysokie dla kupca galanteryjnego.",
+      "miejsce": "Aleje",
+      "powod_podzialu": "Panna Izabela wychodzi przed obiadem na krótki spacer w Aleje.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "uspokojona i zadowolona",
+          "cytat": "O ileż mniej w życiu doznałabym zawodów mając rozumnego i energicznego przyjaciela.",
+          "wyjasnienie": "Izabela przewartościowuje swój stosunek do Wokulskiego, widząc w nim pożytecznego doradcę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Jedyna postać sceny, której myśli wyznaczają nowe miejsce Wokulskiego w jej świecie.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.7,
+          "cytat": "Ale kupiec galanteryjny kwalifikował się tylko na doradcę i wykonawcę.",
+          "wyjasnienie": "Izabela wyznacza Wokulskiemu rolę zgodną z hierarchią stanową."
+        },
+        {
+          "nazwa": "wyrachowanie i interes",
+          "waznosc": 0.5,
+          "cytat": "gdy ocalił człowieka, który może się nam przydać.",
+          "wyjasnienie": "Ocalenie Wokulskiego cieszy Izabelę głównie z powodu jego użyteczności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 114,
+      "do_akapitu": 141,
+      "tytul": "Kupiec awansuje na powiernika",
+      "streszczenie": "Uradowany pan Tomasz chwali Wokulskiego jako dżentelmena i postanawia uczynić go swoim zaufanym człowiekiem, a dom Łęckich znów wypełniają goście. Baron Krzeszowski przysyła Izabeli przeprosiny wraz z wybitym w pojedynku zębem, co Izabela przypisuje Wokulskiemu; marzy o nim jako o wiernym, idealnie kochającym słudze i prosi ojca, by zaprosił go na obiad.",
+      "miejsce": "mieszkanie Łęckich",
+      "powod_podzialu": "Panna Izabela wraca ze spaceru do domu, gdzie zastaje ojca w wybornym humorze.",
+      "konflikt": 0.2,
+      "waznosc": 0.7,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.6,
+          "emocje": "triumfująca i rozmarzona",
+          "cytat": "Naturalnie — wtrąciła panna Izabela — przecież nawet wierną służbę dopuszczamy do niejakiej poufałości.",
+          "wyjasnienie": "Izabela postanawia zbliżyć się do Wokulskiego, traktując go jak oddanego sługę."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": 0.8,
+          "emocje": "uradowany i pełen złudzeń",
+          "cytat": "on to pojmuje, że więcej zrobi i lepszą zyska reputację pomagając dźwigać się dawnemu rodowi, aniżeli gdyby sam wyrywał się naprzód.",
+          "wyjasnienie": "Pan Tomasz wierzy, że Wokulski garnie się do niego, i chce go związać z domem."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zatroskany i protekcjonalny",
+          "cytat": "To niepotrzebne; to dobre dla ludzi młodych, ale nie dla poważnych i zasłużonych obywateli",
+          "wyjasnienie": "Książę odwiedza pana Tomasza, by Wokulski nie zniechęcił się do arystokracji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przechodzi w tej scenie od niechęci do decyzji o zbliżeniu, co otwiera nowy etap jej relacji z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.7,
+          "cytat": "przyznawała w duchu, że należy trochę więcej zbliżyć się z tym kupcem i przebaczyć mu jego — stanowisko społeczne.",
+          "wyjasnienie": "Izabela łaskawie godzi się na kontakt z kupcem, nie porzucając poczucia wyższości."
+        },
+        {
+          "nazwa": "marzenia i złudzenia",
+          "waznosc": 0.7,
+          "cytat": "Wszystko to robił, ponieważ kochał ją miłością idealną, więcej niż własne życie.",
+          "wyjasnienie": "W marzeniach Izabeli Wokulski jest wiernym sługą, a nie równym jej mężczyzną."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "a w kuchni szeptano, że pan Łęcki musiał odebrać jakieś wielkie pieniądze",
+          "wyjasnienie": "Nagła popularność domu Łęckich wynika z blasku Wokulskiego, a nie z ich własnej pozycji."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+
+# Tekst źródłowy i jego kopie (krok 1 i 4 odtwarzają je z Wolnych Lektur) — nie trzymamy w repo
+dane/zrodla/
+praca/*/rozdzialy.json
+wizualizacja/dane/*/
+
+# Zapytania do modelu zawierają pełny tekst rozdziałów i powstają od nowa przy każdym przebiegu.
+# Odpowiedzi modelu (praca/*/odpowiedzi/) SĄ w repo: pozwalają odtworzyć wyniki bez kosztów API.
+praca/*/zapytania/
+
+# Sekrety
+.env

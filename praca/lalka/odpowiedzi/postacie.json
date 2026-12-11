@@ -1,0 +1,716 @@
+{
+  "postacie": [
+    {
+      "postac": "Stanisław Wokulski",
+      "grupa": "główni bohaterowie",
+      "opis": "Kupiec i dawny zesłaniec, który dorobił się fortuny i podporządkował ją beznadziejnej miłości do Izabeli Łęckiej. Rozdarty między romantycznym marzycielstwem a pozytywistycznym działaniem, przechodzi od nadziei do apatii i rozpaczy.",
+      "kolor": "#8b1a1a",
+      "kolor_dlaczego": "Głęboka karmazynowa czerwień oddaje jego gwałtowną namiętność, siłę działania i ranę, jaką zadaje mu miłość.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "Ignacy Rzecki",
+      "grupa": "główni bohaterowie",
+      "opis": "Stary subiekt i najwierniejszy przyjaciel Wokulskiego, pedantyczny bonapartysta i weteran wojny na Węgrzech. Jego pamiętnik jest drugim, nostalgicznym głosem powieści, a jego śmierć zamyka epokę romantyków.",
+      "kolor": "#2f4f8f",
+      "kolor_dlaczego": "Granat napoleońskich mundurów oddaje jego wierność bonapartyzmowi, sumienność i staroświecką szlachetność.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Izabela Łęcka",
+      "grupa": "główni bohaterowie",
+      "opis": "Piękna córka zrujnowanego arystokraty i obiekt uwielbienia Wokulskiego, która traktuje świat jak widowisko urządzone dla niej. Waha się między odrazą do kupca a utratą pozycji i kocha raczej marmurowy posąg niż żywych ludzi.",
+      "kolor": "#c8b4dc",
+      "kolor_dlaczego": "Chłodny, perłowo-liliowy odcień przywodzi na myśl marmur i salonową elegancję, czyli piękno pozbawione ciepła.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Tomasz Łęcki",
+      "grupa": "arystokracja i salony",
+      "opis": "Zrujnowany arystokrata, ojciec Izabeli, który pozuje na demokratę i sprytnego finansistę, a w rzeczywistości tonie w długach. Z czasem widzi w Wokulskim jedyną podporę rodziny i powierza mu swoje pieniądze.",
+      "kolor": "#b8a26a",
+      "kolor_dlaczego": "Spłowiałe złoto przypomina dawną świetność rodu, z której zostały już tylko pozory.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Kazimiera Wąsowska",
+      "grupa": "arystokracja i salony",
+      "opis": "Piękna, inteligentna wdowa z kręgu prezesowej, która z nudów i próżności flirtuje z Wokulskim. Drwiąc z jego romantyzmu, trzeźwo ostrzega go przed Izabelą i sama ulega jego oryginalności.",
+      "kolor": "#e0533d",
+      "kolor_dlaczego": "Żywy koral oddaje jej temperament, kokieterię i odwagę mówienia prawdy prosto w oczy.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Michał Szuman",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Lekarz i uczony, przyjaciel Wokulskiego i Rzeckiego, który z cynizmem naturalisty diagnozuje romantyczną miłość bohatera. Po klęsce przyjaciela ogłasza nowy program, w którym pieniądz i spryt zastępują ideały.",
+      "kolor": "#5f7470",
+      "kolor_dlaczego": "Chłodna, stalowa szarozieleń skalpela i laboratorium oddaje jego analityczny, bezlitosny umysł.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Julian Ochocki",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Młody kuzyn Izabeli i wynalazca, który marzy o machinie latającej i stawia naukę wyżej niż miłość; Wokulski widzi w nim własną młodość. To on przynosi wieść, że Izabela wstępuje do klasztoru.",
+      "kolor": "#5aa9e6",
+      "kolor_dlaczego": "Błękit nieba, które chce zdobyć swoją machiną, oddaje jego idealizm i marzycielstwo.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Helena Stawska",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Uboga, łagodna kobieta porzucona przez męża, która z pomocą Wokulskiego zaczyna samodzielne życie i cicho się w nim zakochuje. Fałszywie oskarżona przez baronową o kradzież lalki, zostaje oczyszczona w sądzie.",
+      "kolor": "#9fb1c4",
+      "kolor_dlaczego": "Gołębia, szaroniebieska barwa oddaje jej łagodność, skromność i ciche, ukrywane uczucie.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "prezesowa Zasławska",
+      "grupa": "arystokracja i salony",
+      "opis": "Stara, mądra arystokratka z Zasławka, która w młodości kochała stryja Wokulskiego. Broni kupca przed uprzedzeniami swojej sfery, otacza go macierzyńską życzliwością i delikatnie przestrzega przed złudzeniami.",
+      "kolor": "#b5651d",
+      "kolor_dlaczego": "Ciepły, jesienny bursztyn oddaje jej dobroć, mądrość wieku i melancholię dawnej, utraconej miłości.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Kazimierz Starski",
+      "grupa": "arystokracja i salony",
+      "opis": "Zadłużony kuzyn i dawny adorator Izabeli, cyniczny światowiec i uwodziciel, który wychwala małżeństwo z rozsądku i potęgę pieniądza. Jego flirt z Izabelą w pociągu ostatecznie łamie Wokulskiego.",
+      "kolor": "#2f5d45",
+      "kolor_dlaczego": "Butelkowa zieleń karcianego stolika oddaje jego hazardowy, cyniczny styl życia na kredyt.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "hrabina Karolowa",
+      "grupa": "arystokracja i salony",
+      "opis": "Bogata ciotka Izabeli i filantropka, która aranżuje małżeństwa siostrzenicy jak rodzinne interesy. Dostrzega uczucie Wokulskiego i wykorzystuje je na rzecz swojej ochronki.",
+      "kolor": "#b0607f",
+      "kolor_dlaczego": "Malinowy róż łączy arystokratyczną słodycz z wyrachowaniem ukrytym pod czułością.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Maruszewicz",
+      "grupa": "arystokracja i salony",
+      "opis": "Zubożały szlachcic, pieczeniarz i szpieg barona Krzeszowskiego, który oczernia Wokulskiego i fałszuje kwity. Zdemaskowany odgrywa komedię samobójstwa i odchodzi z nienawiścią do kupca.",
+      "kolor": "#8a7f3a",
+      "kolor_dlaczego": "Mętna, oliwkowa żółć kojarzy się z fałszem, zawiścią i podejrzanymi interesami.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "baronowa Krzeszowska",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Histeryczna i skąpa żona barona, która po śmierci córki żyje żałobą i nienawiścią do męża, a w kamienicy w Alejach Jerozolimskich rządzi jak właścicielka i terroryzuje lokatorów. Oskarża panią Stawską o kradzież lalki i zostaje w sądzie ośmieszona.",
+      "kolor": "#2e2433",
+      "kolor_dlaczego": "Żałobna czerń z fioletowym odcieniem oddaje jej obsesyjną żałobę po córce i zatrutą nienawiścią duszę.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "panna Florentyna",
+      "grupa": "arystokracja i salony",
+      "opis": "Uboga kuzynka mieszkająca u Łęckich, cicha powiernica Izabeli i gospodyni domu. Trzeźwo ocenia salonowe mody i ludzi, a w imieniu Łęckiego pisze listy do Wokulskiego.",
+      "kolor": "#b5a894",
+      "kolor_dlaczego": "Stonowany szarobeżowy odcień oddaje jej skromną, usuniętą w cień pozycję ubogiej krewnej.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "pani Misiewiczowa",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Matka pani Stawskiej, gadatliwa i lękliwa staruszka, która lamentuje nad biedą i porzuceniem córki. Zdradza uczucia Heleny do Wokulskiego, a po wygranym procesie przypisuje sobie wiarę w zwycięstwo.",
+      "kolor": "#c79a9a",
+      "kolor_dlaczego": "Wyblakły róż starej koronki oddaje jej sentymentalizm, rozczulenie i skłonność do lamentów.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "książę",
+      "grupa": "arystokracja i salony",
+      "opis": "Arystokrata-patriota, który wciąż mówi o ratowaniu „nieszczęśliwego kraju”, lecz ogranicza się do frazesów i zwoływania sesji. Protekcjonalnie przyjmuje Wokulskiego do swego kręgu, a pod wpływem plotek zmienia o nim zdanie.",
+      "kolor": "#5d3f7a",
+      "kolor_dlaczego": "Ciemna purpura to barwa książęcej godności i patosu, za którymi nie idą czyny.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "baron Dalski",
+      "grupa": "arystokracja i salony",
+      "opis": "Stary, schorowany baron, bałwochwalczo zakochany w młodej Ewelinie Janockiej, z którą się zaręcza. Wylewnie wprowadza Wokulskiego w towarzystwo Zasławka i nie dostrzega, że narzeczona woli Starskiego.",
+      "kolor": "#e8a0b4",
+      "kolor_dlaczego": "Cukierkowy róż oddaje jego starczą, naiwną i nieco śmieszną egzaltację zakochanego.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Henryk Szlangbaum",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Subiekt pochodzenia żydowskiego, któremu Wokulski dał pracę i obronę przed szykanami. Z czasem przejmuje sklep i spółkę, stając się ambitnym, twardym pryncypałem.",
+      "kolor": "#2a7f7a",
+      "kolor_dlaczego": "Chłodny, morski turkus oddaje jego rzeczowość, ambicję i dystans, z jakim zajmuje miejsce Wokulskiego.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Klejn",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Mizerny, cichy subiekt w sklepie Wokulskiego, który nieśmiało przeciwstawia bonapartyzmowi Rzeckiego idee socjalistyczne. Przynosi do sklepu anonimy i plotki.",
+      "kolor": "#b56b6b",
+      "kolor_dlaczego": "Wyblakła czerwień oddaje jego nieśmiały, skrywany socjalizm.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Felicja Janocka",
+      "grupa": "arystokracja i salony",
+      "opis": "Młodziutka wnuczka prezesowej i siostra Eweliny, egzaltowana i naiwna, która zadurza się w Wokulskim. Zdradza się zazdrością o Wąsowską i kłóci z Ochockim.",
+      "kolor": "#f29e7e",
+      "kolor_dlaczego": "Brzoskwiniowa barwa rumieńca oddaje jej dziewczęcą egzaltację i łatwe zapłonienie się.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "baron Krzeszowski",
+      "grupa": "arystokracja i salony",
+      "opis": "Zbankrutowany arystokrata, mąż baronowej, który żyje z długów, gardzi kupcem i staje z Wokulskim do pojedynku. Podjudzany przez Maruszewicza szkaluje go, ale po wykryciu fałszerstwa honorowo przeprasza.",
+      "kolor": "#4a4a58",
+      "kolor_dlaczego": "Grafit wytartego fraka oddaje dumę zbankrutowanego arystokraty, który żyje z pozorów honoru.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Mraczewski",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Młody, lekkomyślny subiekt, kuzyn Krzeszowskich, który efektownie głosi poglądy socjalistyczne i krytykuje pryncypała. Ściąga na siebie gniew Wokulskiego i traci posadę, a później zakochuje się w pani Stawskiej.",
+      "kolor": "#f08a24",
+      "kolor_dlaczego": "Krzykliwy pomarańcz oddaje jego zapalczywość, lekkomyślność i młodzieńczą zarozumiałość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Lisiecki",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Brodaty, zgryźliwy subiekt, który docina Rzeckiemu i kolegom, lecz z godnością obsługuje klientów. Broni Wokulskiego przed Szlangbaumem, a zarazem uosabia codzienny antysemityzm sklepu.",
+      "kolor": "#8a9a3a",
+      "kolor_dlaczego": "Kwaśna zieleń niedojrzałego jabłka oddaje jego cierpkość i zgryźliwe uprzedzenia.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Wirski",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Zubożały były ziemianin, rządca kamienicy kupionej przez Wokulskiego, rubaszny gawędziarz i nostalgik. Ostrzega przed baronową i relacjonuje skutki oskarżenia pani Stawskiej.",
+      "kolor": "#9b7653",
+      "kolor_dlaczego": "Ciepły, spłowiały brąz przywodzi na myśl zubożałego ziemianina o dobrym sercu i rubasznym humorze.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Mikołaj",
+      "grupa": "służba i domownicy",
+      "opis": "Stary lokaj Łęckich, który podaje do stołu, wnosi listy i opryskliwie odprawia wierzycieli pana.",
+      "kolor": "#6d6d6d",
+      "kolor_dlaczego": "Neutralna szarość liberii oddaje jego bezosobową, służbową obecność.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "służący Wokulskiego",
+      "grupa": "służba i domownicy",
+      "opis": "Gadatliwy, wścibski lokaj Wokulskiego, który podsłuchuje pana, wyprasza drobne łaski i komicznie zrzędzi na ciężką służbę.",
+      "kolor": "#b0906a",
+      "kolor_dlaczego": "Płowy, pospolity odcień pasuje do zrzędliwego, wścibskiego sługi o komicznym sposobie mówienia.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Węgiełek",
+      "grupa": "lud i ubodzy",
+      "opis": "Młody stolarz z Zasławia, którego szczerość zjednuje Wokulskiego; dzięki niemu opuszcza miasteczko i decyduje się poślubić Mariannę. W finale z wdzięcznością szuka śladu Wokulskiego w gruzach zamku.",
+      "kolor": "#d2a86a",
+      "kolor_dlaczego": "Barwa jasnego, sosnowego drewna przypomina jego stolarski fach i prostą, szczerą naturę.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Helunia Stawska",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Mała córeczka pani Stawskiej, ufna i szczera, której spontaniczny pocałunek budzi w Wokulskim tęsknotę za rodziną. Jej świadectwo i płacz nad lalką wzruszają salę sądową.",
+      "kolor": "#ffd36e",
+      "kolor_dlaczego": "Słoneczna żółć oddaje dziecięcą radość, ciepło i niewinność.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "August Katz",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Małomówny towarzysz broni Rzeckiego z wojny na Węgrzech, walczący w bitewnym szale. Nie umie znieść klęski i tułaczki, więc odbiera sobie życie.",
+      "kolor": "#4f4a45",
+      "kolor_dlaczego": "Dymna szarość prochu oddaje jego bitewny szał i ponurą rozpacz po klęsce.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Suzin",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Bogaty rosyjski kupiec i przyjaciel Wokulskiego z czasów irkuckich, który z wdzięczności wciąga go w zyskowne interesy. Rubaszny i trzeźwy, próbuje wyleczyć go z zakochania.",
+      "kolor": "#e3b505",
+      "kolor_dlaczego": "Jaskrawe złoto oddaje jego kupiecki rozmach, wiarę w miliony i rubaszną serdeczność.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "mecenas, adwokat księcia i Wokulskiego",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Znakomity, przenikliwy prawnik, który prowadzi sprawy księcia i Wokulskiego i radzi kupić kamienicę przez podstawioną osobę. Ostro krytykuje romantyczną metodę zdobywania Izabeli i wyczuwa intrygę przeciw klientowi.",
+      "kolor": "#34495e",
+      "kolor_dlaczego": "Ciemny, łupkowy granat togi oddaje jego chłodną przenikliwość i prawniczą rzeczowość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Ewelina Janocka",
+      "grupa": "arystokracja i salony",
+      "opis": "Blada, słaba wnuczka prezesowej, zaręczona ze starym baronem Dalskim, która potajemnie spotyka się ze Starskim. Uwięziona między interesem a uczuciem, popada w rozpacz.",
+      "kolor": "#e6e3ef",
+      "kolor_dlaczego": "Blada, niemal biała barwa oddaje jej bladość, słabość charakteru i smutek.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "stary Szlangbaum",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Ojciec Henryka, stary, przebiegły kupiec i lichwiarz, który z wdzięczności za obronę syna staje się dyskretnym sojusznikiem Wokulskiego. Kieruje licytacją i kupuje dla niego kamienicę Łęckich.",
+      "kolor": "#6b5b3e",
+      "kolor_dlaczego": "Ciemny, oszczędny brąz oddaje jego cierpliwość, przebiegłość i dbałość o każdy grosz.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "radca Węgrowicz",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Mieszczanin i stały kompan Rzeckiego od piwa, który zrzędzi, plotkuje i uparcie nazywa Wokulskiego wariatem. Uosabia mieszczańską niechęć do ryzyka, ambicji i obcych.",
+      "kolor": "#b8860b",
+      "kolor_dlaczego": "Bursztynowa barwa piwa przywołuje knajpiane biesiady, przy których rozpuszcza swoje plotki.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "hrabia Liciński",
+      "grupa": "arystokracja i salony",
+      "opis": "Sztywny, flegmatyczny arystokrata, sekundant barona Krzeszowskiego i udziałowiec spółki Wokulskiego. Początkowo go ceni, lecz pod wpływem oszczerstwa uznaje za zbogaconego parweniusza.",
+      "kolor": "#708090",
+      "kolor_dlaczego": "Chłodna, łupkowa szarość oddaje jego flegmę, sztywność i chwiejną życzliwość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Szprot",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Ajent handlowy z piwnego towarzystwa radcy Węgrowicza, który rozpuszcza plotki o Wokulskim i podsyca wrogość, a wezwany do satysfakcji wykręca się od pojedynku.",
+      "kolor": "#a8b0b5",
+      "kolor_dlaczego": "Srebrzysty, rybi odcień nawiązuje do nazwiska i do jego śliskiej, tchórzliwej natury.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Ir",
+      "grupa": "służba i domownicy",
+      "opis": "Stary, jednooki pudel Rzeckiego, jego jedyny stały towarzysz, który podkreśla samotność pana.",
+      "kolor": "#cfc6b0",
+      "kolor_dlaczego": "Brudnokremowa biel starego pudla oddaje jego senną, wierną obecność.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Jan Mincel",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Dawny pryncypał i przyjaciel Rzeckiego, porywczy romantyk i bonapartysta, który upiera się przy swym polskim rodowodzie. Rozpacza po wyjeździe Rzeckiego na wojnę, a po jego powrocie wita go wzruszony i bierze ślub.",
+      "kolor": "#b5124a",
+      "kolor_dlaczego": "Amarant, barwa polskiej tradycji, oddaje jego romantyczny patriotyzm i porywczy temperament.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "Zięba",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Subiekt, który zastępuje Mraczewskiego i umiejętnie zjednuje sobie wszystkich. Wyczuwa zmianę sił w sklepie, nadskakuje Szlangbaumowi i przyłącza się do drwin z Rzeckiego.",
+      "kolor": "#c98b6b",
+      "kolor_dlaczego": "Rdzawo-różowa pierś zięby nawiązuje do nazwiska i do jego gładkiej, przymilnej uprzejmości.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Małgorzata Mincel",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Wdowa po Minclu, która pod pozorem swatania i dobroczynności zabiega o młodego Wokulskiego i zostaje jego żoną. Zaborcza i próżna, otacza go duszącą czułością, a po jej śmierci majątek przechodzi na męża.",
+      "kolor": "#d35d8e",
+      "kolor_dlaczego": "Jaskrawy róż szminki oddaje jej próżność i zaborczą kokieterię.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "pani Meliton",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Dawna nauczycielka, która po życiowych rozczarowaniach została płatną swatką. Za drobne wynagrodzenie sprzedaje Wokulskiemu wiadomości o Izabeli i trzeźwo przestrzega go przed naiwnością.",
+      "kolor": "#8e6c88",
+      "kolor_dlaczego": "Przygaszona śliwkowa lila oddaje jej dyskrecję, przebiegłość i rozczarowanie życiem.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Jumart",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Wykształcony kosmopolita, który w Paryżu służy Wokulskiemu za przewodnika i objaśnia mu reguły świata opartego na pieniądzu. Ironicznie podważa jego wiarę w odkrycia Geista.",
+      "kolor": "#607d8b",
+      "kolor_dlaczego": "Chłodny, elegancki szaroniebieski odcień oddaje jego wyrafinowanie i ironiczny dystans.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "matka Jana Mincla starszego (Grossmutter)",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Stara matka Minclów, która co rano wita subiektów kawą i bułkami, tworząc rodzinną atmosferę dawnego sklepu. Odchodzi jako ostatni świadek tamtych czasów.",
+      "kolor": "#c9a77c",
+      "kolor_dlaczego": "Kolor kawy z mlekiem przywołuje jej poranne powitania i domową serdeczność.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "Wysocki, furman",
+      "grupa": "lud i ubodzy",
+      "opis": "Zubożały furman z Powiśla, któremu Wokulski realnie pomaga wyjść z nędzy. Z wdzięczności otacza opieką Marię i jako jedyny szczerze żegna dawnego dobroczyńcę.",
+      "kolor": "#7b6a58",
+      "kolor_dlaczego": "Szarobrązowa barwa zgrzebnej sukmany oddaje jego ubóstwo i prostą, serdeczną wdzięczność.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "Maria",
+      "grupa": "lud i ubodzy",
+      "opis": "Upadła dziewczyna, którą Wokulski spotyka modlącą się ze łzami w kościele i postanawia ratować. Odmieniona przez pracę, dostaje szansę na samodzielne, uczciwe życie.",
+      "kolor": "#a88bb0",
+      "kolor_dlaczego": "Pokutny, przygaszony fiolet oddaje jej wstyd, łzy i drogę do nowego życia.",
+      "cytat_nr": 4
+    },
+    {
+      "postac": "student z czarnym zarostem",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Zuchwały lokator z trzeciego piętra kamienicy, który radykalną teorią umowy społecznej usprawiedliwia niepłacenie czynszu i wojuje z baronową psotami.",
+      "kolor": "#1c1c1c",
+      "kolor_dlaczego": "Głęboka czerń nawiązuje do jego zarostu i buntowniczego, radykalnego temperamentu.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Konstanty",
+      "grupa": "służba i domownicy",
+      "opis": "Kamerdyner barona Krzeszowskiego, zrzędliwy, ale przywiązany do pana, któremu bez ogródek wytyka długi. Staje w obronie Wokulskiego i demaskuje Maruszewicza, za co zostaje wyrzucony.",
+      "kolor": "#6e7f5b",
+      "kolor_dlaczego": "Stonowana oliwka liberii oddaje jego zrzędliwą, ale wierną i szczerą służbę.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "adwokat baronowej Krzeszowskiej",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Kauzyperda baronowej, który kłamie co do zleceniodawcy, próbuje zbić cenę kamienicy i licytuje bez przekonania, bardziej zajęty efektowną sprawą o zabójstwo.",
+      "kolor": "#6f5e4b",
+      "kolor_dlaczego": "Brudny, nijaki brąz oddaje jego przymilność i kauzyperdzką nieuczciwość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Leon",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Pod tym imieniem występują dwie postacie: pan Leon, egzaltowany przywódca młodzieży, który rozpalił idealizm młodego Wokulskiego, oraz zuchwały lokaj barona Krzeszowskiego, który upokarza baronową.",
+      "kolor": "#c0392b",
+      "kolor_dlaczego": "Płomienna czerwień oddaje egzaltowany zapał pana Leona i zuchwałość jego imiennika.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Kazimierz, służący Rzeckiego",
+      "grupa": "służba i domownicy",
+      "opis": "Posłuszny służący Rzeckiego, który pomaga przy wystawie sklepowej i jako pierwszy odkrywa śmierć swego pana.",
+      "kolor": "#8d8d7a",
+      "kolor_dlaczego": "Cicha, bezbarwna szarość oddaje jego posłuszną i niezauważaną obecność.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Franc Mincel",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Brat Jana Mincla, republikanin i Niemiec z wyboru, który wiecznie kłóci się z bratem, a mimo to zapisuje mu majątek. Serdecznie i kpiąco wita Rzeckiego.",
+      "kolor": "#6b8e23",
+      "kolor_dlaczego": "Lodenowa zieleń kojarzy się z jego niemieckim, mieszczańskim stylem i zgryźliwą życzliwością.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Szapary",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Węgierski towarzysz tułaczki Rzeckiego, który wierzy w rychły powrót do walki pod Kossuthem i martwi się o zdrowie Katza.",
+      "kolor": "#477148",
+      "kolor_dlaczego": "Zieleń węgierskiego sztandaru oddaje jego wiarę w Kossutha i nadzieję na powrót do walki.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Miller",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Dyrektor rajtszuli, który z urazy do barona Krzeszowskiego gorliwie przygotowuje klacz Wokulskiego do wyścigu i podsyca jego sportowy zapał.",
+      "kolor": "#8b5a2b",
+      "kolor_dlaczego": "Siodłowy brąz maneżu przywołuje jego świat koni i wyścigowej gorączki.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Oberman",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Stary inkasent, któremu Wokulski w tajemnicy okazuje litość; z wdzięczności dyskretnie wykonuje poufne zlecenia pryncypała.",
+      "kolor": "#7d8f69",
+      "kolor_dlaczego": "Zgaszona zieleń starych banknotów przypomina jego pracę inkasenta i lęk o oszczędności.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "okazały jegomość",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Zubożały jegomość o wyglądzie hrabiego, który za kilka rubli występuje jako podstawiony licytant przy sprzedaży kamienicy Łęckich.",
+      "kolor": "#a68b3c",
+      "kolor_dlaczego": "Tani mosiądz udający złoto oddaje jego pozorną okazałość i chciwość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Jan Machalski",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Stary, jowialny kiper, u którego pracował młody Wokulski; przedstawia go Rzeckiemu i gości w swojej piwnicy tajne zebranie młodzieży.",
+      "kolor": "#722f37",
+      "kolor_dlaczego": "Ciemna barwa wina nawiązuje do jego piwnicy i serdecznej gościnności kipera.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "profesor Geist",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Zubożały, genialny chemik w Paryżu, który pracuje nad metalem lżejszym od powietrza i szuka w Wokulskim majętnego wspólnika. Wskazuje mu pracę naukową jako alternatywę dla śmierci.",
+      "kolor": "#a7c7d9",
+      "kolor_dlaczego": "Chłodny, metaliczny błękit przywołuje jego tajemnicze metale i marzenie o lekkości.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Palmieri",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Paryski magnetyzer, który na pokazach dowodzi, jak łatwo wmówić ludziom nieistniejące rzeczy. Nie potrafi uśpić Wokulskiego, lecz utwierdza go w podejrzeniu, że miłość może być skutkiem magnetyzmu.",
+      "kolor": "#6a0dad",
+      "kolor_dlaczego": "Mistyczny fiolet oddaje teatralność i tajemniczą aurę jego magnetycznych pokazów.",
+      "cytat_nr": 3
+    },
+    {
+      "postac": "stary lokaj prezesowej",
+      "grupa": "służba i domownicy",
+      "opis": "Dyskretny, uprzejmy służący w Zasławku, który przynosi wiadomości i zaprasza Wokulskiego do stołu.",
+      "kolor": "#9e9e8e",
+      "kolor_dlaczego": "Spokojna szarość liberii oddaje jego dyskrecję i dworską uprzejmość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Maleski",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Student z kamienicy, który wraz z kolegami płata baronowej psoty, zwodzi komornika i zamienia rozprawę sądową w przedstawienie.",
+      "kolor": "#ffb300",
+      "kolor_dlaczego": "Jaskrawa żółć oddaje jego psotny, bezczelny humor.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Patkiewicz",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Student z kamienicy, który straszy baronową udawaniem trupa i swoim błazeństwem ośmiesza ją przed sądem.",
+      "kolor": "#8fa58f",
+      "kolor_dlaczego": "Trupia, zielonkawa bladość nawiązuje do jego błazeńskiego numeru z udawaniem nieboszczyka.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Kacper",
+      "grupa": "służba i domownicy",
+      "opis": "Stróż kamienicy w Alejach Jerozolimskich, umęczony niekończącymi się poleceniami baronowej Krzeszowskiej.",
+      "kolor": "#5d4037",
+      "kolor_dlaczego": "Ciemny brąz roboczego fartucha oddaje jego umęczenie i ciężką pracę.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Paweł",
+      "grupa": "służba i domownicy",
+      "opis": "Służący sklepowy, który otwiera sklep i wykonuje polecenia subiektów przy obsłudze klientów.",
+      "kolor": "#9e8f7a",
+      "kolor_dlaczego": "Stonowany, płowy odcień oddaje jego skromną, usłużną rolę w sklepie.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Raczek",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Sceptyczny i rubaszny kolega ojca Rzeckiego, bonapartysta, który żeni się z ciotką Ignacego, a przykuty do łóżka błogosławi go na wojnę.",
+      "kolor": "#3e4a6b",
+      "kolor_dlaczego": "Wytarty granat starego munduru oddaje jego bonapartystowską tęsknotę i zgryźliwy humor.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "młody elegant z kwesty",
+      "grupa": "arystokracja i salony",
+      "opis": "Młodzieniec wpatrzony w Izabelę podczas kwesty, w którym Wokulski widzi szczęśliwszego rywala.",
+      "kolor": "#f5d0e0",
+      "kolor_dlaczego": "Delikatny róż oddaje jego młodzieńcze zapatrzenie i rumieniec, jaki budzi u Izabeli.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "dama w brylantach",
+      "grupa": "arystokracja i salony",
+      "opis": "Salonowa dama, która traktuje Wokulskiego jak dostawcę darów, obraża się na jego chłodną odpowiedź i podsyca plotki o nim.",
+      "kolor": "#d0e7f5",
+      "kolor_dlaczego": "Lodowy blask brylantów oddaje jej wyniosłość i chłód.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "szwajcar",
+      "grupa": "służba i domownicy",
+      "opis": "Odźwierny, który za hojny napiwek usłużnie przywołuje powóz Wokulskiego i prowadzi go do mieszkania baronowej.",
+      "kolor": "#9c7c38",
+      "kolor_dlaczego": "Złocisty galon liberii odźwiernego oddaje jego usłużność wobec hojnych gości.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "stary podoficer",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Doświadczony weteran z kampanii węgierskiej, który fachowo objaśnia przebieg bitwy i ginie od kuli podczas natarcia.",
+      "kolor": "#556b2f",
+      "kolor_dlaczego": "Wojskowa oliwka munduru oddaje jego żołnierskie doświadczenie i spokój w ogniu.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Liptak",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Pogodny towarzysz tułaczki Rzeckiego, który zamiast o polityce marzy o noclegu, ciepłej strawie i kielichu śliwowicy.",
+      "kolor": "#7b4b6b",
+      "kolor_dlaczego": "Śliwkowa barwa nawiązuje do śliwowicy, o której marzy, i do jego przyziemnej pogody ducha.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Stein",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Towarzysz tułaczki Rzeckiego, który żywi złudną nadzieję na pomoc Turcji i dostrzega gorączkę Katza.",
+      "kolor": "#8fa4b3",
+      "kolor_dlaczego": "Blady, chłodny błękit oddaje jego ostrożny optymizm i złudne nadzieje.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "furman",
+      "grupa": "lud i ubodzy",
+      "opis": "Sprytny woźnica, który w zabawnym epizodzie przechytrza naiwnego weterana, a w innej scenie pierwszy dostrzega nadjeżdżające towarzystwo.",
+      "kolor": "#8b7d6b",
+      "kolor_dlaczego": "Szarobrązowy odcień kurzu gościńca oddaje jego prosty, przebiegły charakter.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Wiliam Colins",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Nauczyciel angielskiego, który udziela Wokulskiemu lekcji, budząc w Rzeckim podejrzenia o polityczne spiski.",
+      "kolor": "#7a6a52",
+      "kolor_dlaczego": "Tweedowy brąz kojarzy się z angielską rzeczowością i dyskrecją nauczyciela.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Yung",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Flegmatyczny dżokej, który z chłodnym spokojem prowadzi klacz Wokulskiego do zwycięstwa i z rozbawieniem ocenia jego sportową gorączkę.",
+      "kolor": "#4f86c6",
+      "kolor_dlaczego": "Chłodny błękit dżokejskiej kurtki oddaje jego flegmę i opanowanie.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "egiptolog",
+      "grupa": "arystokracja i salony",
+      "opis": "Uczony egiptolog, drugi sekundant barona Krzeszowskiego, komicznie milczący przy rokowaniach, który podczas pojedynku komenderuje strzałami.",
+      "kolor": "#d2b48c",
+      "kolor_dlaczego": "Piaskowa barwa pustyni nawiązuje do jego egiptologicznych zainteresowań.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "dorożkarz",
+      "grupa": "lud i ubodzy",
+      "opis": "Woźnica dorożki: w Paryżu jowialny człowiek z ludu, który rozładowuje panikę Wokulskiego, w Warszawie zaś uparty fiakier wymuszający od Szlangbauma wyższą zapłatę.",
+      "kolor": "#9b8b6e",
+      "kolor_dlaczego": "Płowy odcień kurzu i końskiej sierści oddaje jego prostą, ludową swobodę.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "adwokat Łęckiego",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Znudzony prawnik o pozorach próżniaka, który zbywa nadzieje Łęckiego i wylicza mu realny wynik licytacji kamienicy.",
+      "kolor": "#a9a9a9",
+      "kolor_dlaczego": "Nudna, jasna szarość oddaje jego obojętność i znudzenie sprawą klienta.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "komornik",
+      "grupa": "prawnicy, pośrednicy i fachowcy",
+      "opis": "Urzędnik sądowy, który przeprowadza licytację kamienicy Łęckich, a w kamienicy bezradnie przygląda się farsie studentów.",
+      "kolor": "#3b5323",
+      "kolor_dlaczego": "Zieleń sukna, o które uderza młotkiem przy licytacji, oddaje jego urzędową rolę.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Dawid Szpigelman",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Lichwiarz, który natarczywie upomina się u Łęckich o dług i podważa wiarę Izabeli w dochody od Wokulskiego, a na widok kupca natychmiast zmienia ton.",
+      "kolor": "#8e8e7e",
+      "kolor_dlaczego": "Szara barwa weksli i niezapłaconych rachunków oddaje jego natarczywą, wierzycielską rolę.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "ojciec Wokulskiego",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Zdziwaczały, zubożały ojciec bohatera, który żyje złudzeniem odzyskania majątku w procesie i wyciąga od syna pieniądze, hamując jego ambicje naukowe.",
+      "kolor": "#5c4b3b",
+      "kolor_dlaczego": "Ciemny, zbutwiały brąz starych akt procesowych oddaje jego uporczywą, jałową obsesję.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "zebrana młodzież",
+      "grupa": "wspomnienia: wojna i młodość",
+      "opis": "Słuchacze pana Leona na tajnym zebraniu w piwnicy, rozentuzjazmowani w słowach, lecz cofający się, gdy przychodzi do czynu.",
+      "kolor": "#f4a261",
+      "kolor_dlaczego": "Ciepła pomarańcz entuzjazmu, który gaśnie przy pierwszej próbie czynu.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "baronowa paryska",
+      "grupa": "uczeni i ludzie Paryża",
+      "opis": "Piękna paryska awanturnica podająca się za baronową, która próbuje sprzedać Wokulskiemu tajemnicę, a potem za wysoką opłatą przyjmuje od niego zlecenie.",
+      "kolor": "#9b111e",
+      "kolor_dlaczego": "Rubinowa czerwień oddaje uwodzicielski, ryzykowny urok paryskiej awanturnicy.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "nadkonduktor",
+      "grupa": "służba i domownicy",
+      "opis": "Kolejarz, który pomaga Wokulskiemu upozorować telegram, by mógł zostać na stacji, a w innej podróży z szacunkiem zapowiada barona Dalskiego.",
+      "kolor": "#1f4e5f",
+      "kolor_dlaczego": "Ciemny, morski granat kolejowego munduru oddaje jego służbową uprzejmość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "matka Węgiełka",
+      "grupa": "lud i ubodzy",
+      "opis": "Pobożna matka stolarza z Zasławia, która błogosławi syna na nowe życie, a po wybuchu w ruinach zamku od razu lęka się o Wokulskiego.",
+      "kolor": "#a1887f",
+      "kolor_dlaczego": "Ciepła szarość wiejskiej chustki oddaje jej pobożność i troskliwość.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "studenci",
+      "grupa": "kamienica i proces o lalkę",
+      "opis": "Grupa lokatorów z trzeciego piętra kamienicy, Maleski, Patkiewicz i ich towarzysz, którzy nękają baronową psotami i dokuczają Maruszewiczowi.",
+      "kolor": "#f9a825",
+      "kolor_dlaczego": "Psotna, jaskrawa żółć oddaje ich swawolę i młodzieńczą bezczelność.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "Marianna",
+      "grupa": "służba i domownicy",
+      "opis": "Służąca rozdarta między despotyczną panią a natarczywym lokajem Leonem; w innej scenie porozumiewawczo zdradza, jak często bywa Rzecki.",
+      "kolor": "#bcaaa4",
+      "kolor_dlaczego": "Szarobeżowy kolor fartucha służącej oddaje jej skromną, zalęknioną pozycję.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Milerowa",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Wylewna kupcowa i wdowa, która zatrudnia panią Stawską jako kasjerkę; figlarnie zdradza zainteresowanie Wokulskim i insynuuje jego związek ze Stawską.",
+      "kolor": "#e57373",
+      "kolor_dlaczego": "Figlarny, ciepły róż oddaje jej wylewność i skłonność do plotek.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "Pieczarkowski",
+      "grupa": "arystokracja i salony",
+      "opis": "Salonowy bywalec i wielbiciel Izabeli, który zabawia ją błahymi relacjami z rautów i zmienia zdanie o artystach jak modę.",
+      "kolor": "#e0d6c2",
+      "kolor_dlaczego": "Blady, pieczarkowy beż nawiązuje do nazwiska i do jego błahej, plotkarskiej natury.",
+      "cytat_nr": 2
+    },
+    {
+      "postac": "dróżnik Wysocki",
+      "grupa": "lud i ubodzy",
+      "opis": "Kolejowy dróżnik, któremu Wokulski niegdyś pomógł; z wdzięczności ratuje go spod pociągu i pociesza słowami psalmu.",
+      "kolor": "#4b6043",
+      "kolor_dlaczego": "Zieleń sygnałowej latarni oddaje ratunek, jaki przynosi Wokulskiemu w ciemności.",
+      "cytat_nr": 1
+    },
+    {
+      "postac": "subiekci Szlangbauma",
+      "grupa": "kupcy, subiekci i mieszczanie",
+      "opis": "Nowa załoga sklepu po przejęciu go przez Szlangbauma, lekceważąca Rzeckiego i arogancka wobec klientów, przez co psuje dawną renomę firmy.",
+      "kolor": "#7a7a6a",
+      "kolor_dlaczego": "Obca, bezbarwna szarość oddaje ich obojętność wobec tradycji dawnego sklepu.",
+      "cytat_nr": 2
+    }
+  ]
+}

@@ -1,0 +1,1416 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 7,
+      "tytul": "Rozmach budzący niepokój starego subiekta",
+      "streszczenie": "Rzecki zapisuje w pamiętniku, że Wokulski otworzył wielki nowy sklep i kupił powóz, choć Europa szykuje się do wojny. Wokulski zbywa jego obawy, a interes kwitnie, lecz Rzecki coraz częściej pyta, po co przyjaciel to wszystko robi.",
+      "miejsce": "nowy sklep Wokulskiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "zatroskany i zaciekawiony",
+          "cytat": "Kto by Stasia nie znał, powiedziałby, że to genialny kupiec; ale że ja go znam, więc coraz częściej pytam się: na co to wszystko?",
+          "wyjasnienie": "Narrator pamiętnika ostrzega przed ryzykiem i stawia pytanie o cel działań Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "pewny siebie i spokojny",
+          "cytat": "a my śmiać się będziemy ze wszystkich kupców, kiedy nadejdą czasy pewniejsze. Dziś właśnie jest pora do robienia interesów.",
+          "wyjasnienie": "Wokulski z kupiecką przenikliwością lekceważy groźbę wojny i rozwija interes."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest narratorem pamiętnika, a jego pytanie o sens działań Wokulskiego otwiera cały rozdział.",
+      "motywy": [
+        {
+          "nazwa": "zagadka Wokulskiego",
+          "waznosc": 0.7,
+          "cytat": "Kto by Stasia nie znał, powiedziałby, że to genialny kupiec; ale że ja go znam, więc coraz częściej pytam się: na co to wszystko?",
+          "wyjasnienie": "Nawet najbliższy przyjaciel nie rozumie, czemu służy nagły rozmach Wokulskiego."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Mamy jeszcze powóz błyszczący jak świeżo wyglancowane buty, parę kasztanowatych koni, furmana i lokaja — w liberii.",
+          "wyjasnienie": "Powóz i liberia to oznaki awansu, które Wokulski gromadzi w zawrotnym tempie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 8,
+      "do_akapitu": 23,
+      "tytul": "Wezwanie do wojny o wolność",
+      "streszczenie": "Rzecki wspomina lata 1846–1848, gdy w Europie wrzało, a on radził się wuja Raczka, czy iść na wojnę. Po śnie o zmarłym ojcu postanawia wyruszyć, a schorowany wuj daje mu pieniądze na drogę i żegna go ze łzami.",
+      "miejsce": "mieszkanie wuja Raczka w Warszawie",
+      "powod_podzialu": "Pamiętnik przenosi akcję we wspomnienie z lat czterdziestych, do mieszkania wuja Raczka.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0,
+          "emocje": "niespokojny i zdeterminowany",
+          "cytat": "Ale już sklep mi obrzydł. Nawet do śp. Małgosi Pfeifer straciłem skłonność i ciasno zrobiło mi się na Podwalu tak, żem nie mógł wytrzymać.",
+          "wyjasnienie": "Młody Rzecki dojrzewa do decyzji o udziale w Wiośnie Ludów."
+        },
+        {
+          "nazwa": "Raczek",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "wzruszony i rubaszny",
+          "cytat": "Ale ja, gdyby nie podłe moje nogi, dawno bym już był za granicą.",
+          "wyjasnienie": "Wuj, bonapartysta przykuty do łóżka, błogosławi bratanka na wojnę i daje mu pieniądze."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To decyzja Rzeckiego o wyjeździe na wojnę jest osią sceny.",
+      "motywy": [
+        {
+          "nazwa": "romantyczny patriotyzm",
+          "waznosc": 0.7,
+          "cytat": "Pamiętaj, wisusie, czegom cię uczył!",
+          "wyjasnienie": "Pamięć ojca i ducha czasu popycha Rzeckiego do walki o wolność."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.5,
+          "cytat": "Mówiłem, że Bonapart wypłynie i piwa im nawarzy!",
+          "wyjasnienie": "Wiara w Napoleonidów jako zbawców Europy łączy wuja Raczka i Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 24,
+      "do_akapitu": 28,
+      "tytul": "Rozpacz przyjaciela przy pożegnaniu",
+      "streszczenie": "Rzecki żegna się z Janem Minclem, który dotąd zachęcał go do bicia Niemców, a teraz posmutniał. W chwili wyjścia Mincel wybucha żalem i szlocha na jego łóżku.",
+      "miejsce": "izba w sklepie Mincla na Podwalu",
+      "powod_podzialu": "Rzecki wraca od wuja do sklepu Mincla, by się z nim pożegnać.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Jan Mincel",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "smutny i rozżalony",
+          "cytat": "A potem rzucił się na moje łóżko szlochając jak dzieciak.",
+          "wyjasnienie": "Pryncypał i przyjaciel, który w słowach był wojowniczy, nie umie pogodzić się z odejściem Rzeckiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "zaskoczony i wzruszony",
+          "cytat": "Ponieważ od roku już gadaliśmy o tych rzeczach, a on zawsze zachęcał mnie, ażebym szedł bić Niemców, więc zdawało mi się, że mój zamiar zrobi mu wielką przyjemność.",
+          "wyjasnienie": "Rzecki odchodzi z poczuciem wdzięczności i nie spodziewa się takiego żalu Mincla."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wybuch żalu Mincla nadaje pożegnaniu emocjonalny sens i pokazuje siłę przyjaźni.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.7,
+          "cytat": "A potem rzucił się na moje łóżko szlochając jak dzieciak.",
+          "wyjasnienie": "Szorstka przyjaźń kupców okazuje się głęboka w chwili rozstania."
+        },
+        {
+          "nazwa": "romantyczny patriotyzm",
+          "waznosc": 0.4,
+          "cytat": "Ale zwykła wojowniczość opuściła go i ani razu nie powtórzył swego ulubionego wykrzyknika",
+          "wyjasnienie": "Deklarowany zapał do walki ustępuje przed realnym kosztem rozstania."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 29,
+      "do_akapitu": 37,
+      "tytul": "Milczący towarzysz rusza na wojnę",
+      "streszczenie": "W sieni czeka na Rzeckiego August Katz, który bez słowa wsiada z nim na żydowską furę i jedzie na Węgry. Rzecki z czułością wspomina wspólne marsze, biwaki i tarte kartofle z okresu kampanii.",
+      "miejsce": "fura na drodze z Warszawy na Węgry",
+      "powod_podzialu": "Rzecki opuszcza izbę Mincla i w sieni, a potem na placu Grzybowskim spotyka Katza i rusza w drogę.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.7,
+          "nastroj": 0.2,
+          "emocje": "małomówny i zdecydowany",
+          "cytat": "Twardo i trzęsie, spać nie można.",
+          "wyjasnienie": "Katz bez zapowiedzi dołącza do Rzeckiego i staje się jego towarzyszem broni."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "nostalgiczny i czuły",
+          "cytat": "Tylem razy jadał od tej pory kartofle, ale żadne nie smakowały mi tak jak wówczas.",
+          "wyjasnienie": "Rzecki po latach z tęsknotą zwraca się do zmarłego przyjaciela."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pojawienie się Katza jest wydarzeniem sceny i zapowiada jego ważną rolę we wspomnieniach Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.8,
+          "cytat": "Ej! Katz, jeżeli w niebie nie ma węgierskiej piechoty i tartych kartofli, niepotrzebnieś się tam pospieszył.",
+          "wyjasnienie": "Braterstwo broni z Katzem jest dla Rzeckiego najcenniejszym wspomnieniem."
+        },
+        {
+          "nazwa": "nostalgia za przeszłością",
+          "waznosc": 0.6,
+          "cytat": "Pamiętasz te długie marsze na spiekocie, kiedy nieraz piliśmy wodę z kałuży",
+          "wyjasnienie": "Trudy kampanii po latach jawią się Rzeckiemu jako szczęśliwy czas."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 38,
+      "do_akapitu": 41,
+      "tytul": "Zabawa przed burzą bitwy",
+      "streszczenie": "Rzecki wspomina dzień wielkiej bitwy, do której tęsknili z Katzem. Brygada bawi się we wsi węgierskiej, aż wieść o bliskości Austriaków przerywa hulankę i zapowiada walną bitwę.",
+      "miejsce": "wieś węgierska przed bitwą",
+      "powod_podzialu": "Wspomnienie przenosi się do węgierskiej wsi, gdzie brygada stacjonuje przed bitwą.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "rozmarzony i podniosły",
+          "cytat": "Ja bo nawet w grobie jej nie zapomnę, a jeżeli kiedyś zapyta mnie Pan Bóg: po com żył na świecie?",
+          "wyjasnienie": "Rzecki uznaje dzień bitwy za najważniejszy w swoim życiu."
+        },
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "niecierpliwy i spragniony walki",
+          "cytat": "",
+          "wyjasnienie": "Katz z ulgą wita wieść o zbliżającej się bitwie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki nadaje wspomnieniu sens całego swojego życia.",
+      "motywy": [
+        {
+          "nazwa": "nostalgia za przeszłością",
+          "waznosc": 0.6,
+          "cytat": "Ja bo nawet w grobie jej nie zapomnę, a jeżeli kiedyś zapyta mnie Pan Bóg: po com żył na świecie?",
+          "wyjasnienie": "Bitwa sprzed lat jest dla starego subiekta szczytem życia."
+        },
+        {
+          "nazwa": "wojna i śmierć",
+          "waznosc": 0.4,
+          "cytat": "nasi zakłuli i zarąbali trzech chłopów, a chłopi zabili nam drągami huzara",
+          "wyjasnienie": "Nawet zabawa żołnierzy kończy się przemocą i śmiercią."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 42,
+      "do_akapitu": 69,
+      "tytul": "Marsz ku nieznanej grozie",
+      "streszczenie": "Batalion przez dwa dni posuwa się naprzód, mija uciekających mieszkańców i słyszy coraz gęstszą kanonadę. Żołnierze liczą armaty, żartują i żegnają się, a Rzecki czuje na dźwięk słowa „bitwa” wzruszenie bliższe ciekawości niż strachowi.",
+      "miejsce": "gościniec i wzgórza w drodze na pole bitwy",
+      "powod_podzialu": "Brygada opuszcza wieś i maszeruje gościńcem ku miejscu bitwy.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "przejęty, ciekawy i niespokojny",
+          "cytat": "Uczułem, że mi na chwilę serce bić przestało, nie ze strachu, ale jakby w odpowiedzi na ten wyraz",
+          "wyjasnienie": "Rzecki przeżywa zbliżanie się do pierwszej wielkiej bitwy."
+        },
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "ożywiony i rozmowny",
+          "cytat": "Jest z piętnaście armat — mruknął Katz, który w podobnych chwilach stawał się rozmowniejszy.",
+          "wyjasnienie": "Milczący zwykle Katz ożywia się w obliczu walki."
+        },
+        {
+          "nazwa": "stary podoficer",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "doświadczony i rzeczowy",
+          "cytat": "Chyba ze sto — odparł kręcąc głową. — Ale — dodał — porządnie prowadzą interes, bo odezwały się wszystkie razem.",
+          "wyjasnienie": "Weteran fachowo ocenia siłę nieprzyjacielskiej artylerii."
+        },
+        {
+          "nazwa": "żołnierze batalionu",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "podnieceni i hałaśliwi",
+          "cytat": "Częstowano się winem, oglądano broń, mówiono, że najdalej za pół godziny wejdziemy w ogień",
+          "wyjasnienie": "Batalion jako zbiorowość przeżywa napięcie przed wejściem do walki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest opowiedziana przez Rzeckiego i skupia się na jego przeżyciach przed bitwą.",
+      "motywy": [
+        {
+          "nazwa": "wojna i śmierć",
+          "waznosc": 0.7,
+          "cytat": "Kto takiej burzy przy jasnym niebie nie słyszał, bracie Katz, ten nie zna się na muzyce!",
+          "wyjasnienie": "Kanonada jest dla żołnierzy groźną, a zarazem fascynującą muzyką."
+        },
+        {
+          "nazwa": "romantyzm a rzeczywistość",
+          "waznosc": 0.4,
+          "cytat": "Nie strach, ale tak coś jakby żal i ciekawość",
+          "wyjasnienie": "Wyobrażenie bitwy z dzieciństwa zderza się z realnym napięciem marszu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 70,
+      "do_akapitu": 140,
+      "tytul": "Chrzest bojowy i cena zwycięstwa",
+      "streszczenie": "Batalion wchodzi do walki, ucieka w dymie, wraca na pole i w szturmie na bagnety zdobywa austriackie armaty. Rzecki widzi śmierć towarzyszy, depcze rannego oficera i powstrzymuje rozjuszonego Katza przed zabiciem kanoniera, a po zwycięstwie pole jest usłane trupami.",
+      "miejsce": "pole bitwy na węgierskiej równinie",
+      "powod_podzialu": "Batalion wchodzi na ostatnie wzgórze i ma przed sobą pole bitwy.",
+      "konflikt": 0.95,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "ogłuszony, rozgniewany i zrozpaczony",
+          "cytat": "Opanował mnie gniew i desperacja; czułem, że zginę, jeżeli nie zabiję niewidzialnego wroga.",
+          "wyjasnienie": "Rzecki przechodzi chrzest bojowy i zachowuje człowieczeństwo, ratując kanoniera."
+        },
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "opętany szałem, potem melancholijny",
+          "cytat": "krzyczał nieludzkim głosem Katz, rwąc się naprzód. A że nie mógł wydobyć się z ciżby, więc podniósł karabin i walił kolbą w tornistry stojących przed nami kolegów.",
+          "wyjasnienie": "Katz wpada w bitewny szał, a po walce popada w smutek nad poległymi."
+        },
+        {
+          "nazwa": "stary podoficer",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "fachowy i opanowany",
+          "cytat": "Herr Gott! — Panie Boże! — zawołał stary podoficer — jak nasi strzelają",
+          "wyjasnienie": "Weteran objaśnia przebieg bitwy i ginie od kuli w czasie natarcia."
+        },
+        {
+          "nazwa": "Kratochwil",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "blady, ale nadrabiający miną",
+          "cytat": "Drugi granat pękł nad naszymi głowami i jedna z jego skorup padła Kratochwiłowi pod nogi. Pobladł, ale śmiał się.",
+          "wyjasnienie": "Towarzysz z szeregu pokazuje lęk żołnierzy maskowany żartem."
+        },
+        {
+          "nazwa": "oficer austriacki",
+          "waznosc": 0.3,
+          "nastroj": -0.9,
+          "emocje": "cierpiący i smutny",
+          "cytat": "Spojrzał na mnie ciemnymi oczyma z nieopisanym smutkiem i wyszeptał chrapliwym głosem",
+          "wyjasnienie": "Ranny wróg przypomina Rzeckiemu, że po drugiej stronie także są ludzie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Bitwa jest opowiedziana przez Rzeckiego i to jego doświadczenie walki i litości stanowi sedno sceny.",
+      "motywy": [
+        {
+          "nazwa": "wojna i śmierć",
+          "waznosc": 0.9,
+          "cytat": "Gdzie oko sięgło, widzieliśmy w rozmaitych miejscach jakby skrawki białego i granatowego papieru, bez ładu porozrzucane na zdeptanej trawie.",
+          "wyjasnienie": "Zwycięstwo okupione jest masową śmiercią, którą Rzecki opisuje z bolesnym dystansem."
+        },
+        {
+          "nazwa": "romantyzm a rzeczywistość",
+          "waznosc": 0.6,
+          "cytat": "Pomyślałem, że tak wychwalane przez poetów świstanie kul nie jest bynajmniej poetyczne, ale raczej ordynaryjne.",
+          "wyjasnienie": "Poetycki obraz wojny rozpada się w zetknięciu z jej brutalną rzeczywistością."
+        },
+        {
+          "nazwa": "człowieczeństwo wobec wroga",
+          "waznosc": 0.5,
+          "cytat": "Schwyciłem kanoniera za kołnierz i nagłym ruchem w tył przewróciłem go na ziemię. Katz i jego chciał przebić.",
+          "wyjasnienie": "Rzecki nawet w szale walki broni bezbronnego przeciwnika."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 141,
+      "do_akapitu": 145,
+      "tytul": "Klęska, kapitulacja i pokusa śmierci",
+      "streszczenie": "Po kolejnych porażkach powstanie upada pod Vilagos, a Rzecki z Katzem przedzierają się do twierdzy Komorn. Gdy forteca kapituluje, koledzy siłą wyprowadzają Katza, który krąży koło prochowni z myślą o śmierci.",
+      "miejsce": "twierdza Komorn",
+      "powod_podzialu": "Akcja przenosi się z pola bitwy do oblężonej twierdzy Komorn.",
+      "konflikt": 0.6,
+      "waznosc": 0.4,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.8,
+          "nastroj": -0.9,
+          "emocje": "zrozpaczony i bliski samobójstwa",
+          "cytat": "Pamiętam, że tego dnia Katz kręcił się około prochowni, a miał taki wyraz na twarzy jak wówczas, kiedy to chciał przebić leżącego kanoniera.",
+          "wyjasnienie": "Klęska Węgier odbiera Katzowi sens życia."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "przygnębiony, lecz pełen nadziei",
+          "cytat": "Ja jednak pamiętając, że we Francji już siedzi Napoleon, dodałem mu otuchy",
+          "wyjasnienie": "Rzecki podtrzymuje przyjaciela wiarą w Napoleona."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rozpacz Katza zapowiada jego tragiczny koniec, który jest kulminacją wspomnień wojennych.",
+      "motywy": [
+        {
+          "nazwa": "klęska i rozczarowanie",
+          "waznosc": 0.7,
+          "cytat": "dopóki wreszcie pod Vilagos nie opadły z drzewców jak liście na jesieni",
+          "wyjasnienie": "Upadek powstania węgierskiego niweczy nadzieje ochotników."
+        },
+        {
+          "nazwa": "samobójstwo i rozpacz",
+          "waznosc": 0.6,
+          "cytat": "Dowiedziawszy się o tym Katz rzucił szpadę na ziemię (byliśmy już obaj oficerami) i powiedział, że teraz tylko sobie w łeb strzelić.",
+          "wyjasnienie": "Myśl o samobójstwie rodzi się w Katzu wraz z klęską sprawy."
+        },
+        {
+          "nazwa": "honor żołnierski",
+          "waznosc": 0.4,
+          "cytat": "Ej! Katz, węgierska piechota nie tchórzy i nie łamie słowa danego",
+          "wyjasnienie": "Koledzy odwołują się do żołnierskiego honoru, by powstrzymać Katza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 146,
+      "do_akapitu": 151,
+      "tytul": "Wesoła tułaczka pokonanych",
+      "streszczenie": "Pięciu oficerów, przebranych za chłopów, przez trzy tygodnie przedziera się w deszczu i błocie ku Turcji. Mimo nędzy i pościgu dopisuje im humor, tylko Katz mizernieje i milknie.",
+      "miejsce": "bezdroża w drodze do Turcji",
+      "powod_podzialu": "Po kapitulacji twierdzy uciekinierzy ruszają lasami i bezdrożami w stronę Turcji.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "wytrwały i ufny",
+          "cytat": "a ja mówiłem, że kto jak kto, ale Napoleon nas nie opuści",
+          "wyjasnienie": "Rzecki w biedzie podtrzymuje towarzyszy wiarą w Napoleona."
+        },
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.6,
+          "nastroj": -0.7,
+          "emocje": "pochmurny i wyniszczony",
+          "cytat": "On najczęściej odpoczywał i jakoś prędzej mizerniał; miał spieczone usta, a w oczach blade iskry.",
+          "wyjasnienie": "Katz jako jedyny nie podziela humoru kompanii i gaśnie w oczach."
+        },
+        {
+          "nazwa": "Szapary",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "pełen nadziei, zatroskany",
+          "cytat": "Boję się, żeby nie dostał zgniłej gorączki — rzekł raz do mnie Szapary.",
+          "wyjasnienie": "Towarzysz tułaczki wierzy w Kossutha i martwi się o zdrowie Katza."
+        },
+        {
+          "nazwa": "Liptak",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "pogodny i przyziemny",
+          "cytat": "Żeby tak jeszcze z kielich śliwowicy do poduszki!",
+          "wyjasnienie": "Liptak marzy tylko o noclegu i ciepłej strawie, rozładowując napięcie."
+        },
+        {
+          "nazwa": "Stein",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "ufny w pomoc z zewnątrz",
+          "cytat": "Stein był pewny, że odezwie się za nami Turcja",
+          "wyjasnienie": "Stein żywi złudzenia co do pomocy Turcji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Narastające przygnębienie Katza wyróżnia go na tle wesołej kompanii i przygotowuje tragedię.",
+      "motywy": [
+        {
+          "nazwa": "tułaczka i wygnanie",
+          "waznosc": 0.7,
+          "cytat": "Pod nogami błoto, nad głowami deszcz jesienny, za plecami patrole, a przed nami wieczne wygnanie — oto byli nasi towarzysze.",
+          "wyjasnienie": "Pokonani żołnierze stają się bezdomnymi tułaczami."
+        },
+        {
+          "nazwa": "złudne nadzieje polityczne",
+          "waznosc": 0.5,
+          "cytat": "Szapary ciągle gadał, że Kossuth jeszcze coś wymyśli",
+          "wyjasnienie": "Uciekinierzy karmią się wiarą w Kossutha, Turcję i Napoleona."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 152,
+      "do_akapitu": 172,
+      "tytul": "Samobójstwo Katza w chacie",
+      "streszczenie": "W gościnnej chacie nad Sawą towarzysze piją i snują nadzieje, a gorączkujący Katz wykrzykuje, że nie ma sprawiedliwości dla tych, którzy nie umieli zginąć. W nocy Rzeckiemu śni się Wigilia z dzieciństwa, a po przebudzeniu gospodarz pokazuje mu Katza zastrzelonego z własnego pistoletu.",
+      "miejsce": "chata nad Sawą",
+      "powod_podzialu": "Uciekinierzy zatrzymują się na nocleg w chacie nad Sawą.",
+      "konflikt": 0.8,
+      "waznosc": 0.6,
+      "nastroj": -0.9,
+      "postacie": [
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.9,
+          "nastroj": -1,
+          "emocje": "rozgorączkowany, zgorzkniały i zrozpaczony",
+          "cytat": "Nie ma sprawiedliwości dla tych, którzy nie umieli zginąć z bronią w ręku!",
+          "wyjasnienie": "Katz nie znosi klęski i wygnania, więc w nocy odbiera sobie życie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.7,
+          "emocje": "zatroskany, potem wstrząśnięty",
+          "cytat": "Obudziłem się, łkając z żalu za moim dzieciństwem.",
+          "wyjasnienie": "Rzecki próbuje uspokoić przyjaciela, a potem odkrywa jego śmierć i mdleje."
+        },
+        {
+          "nazwa": "Szapary",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "wojowniczy i ufny",
+          "cytat": "Przysięgam — wołał Szapary — że najdalej w marcu Kossuth powoła nas do szeregów. Głupstwo zrobiliśmy łamiąc szpady",
+          "wyjasnienie": "Szapary krzepi kompanię nadzieją na rychły powrót do walki."
+        },
+        {
+          "nazwa": "Stein",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "ostrożnie optymistyczny",
+          "cytat": "Może jeszcze w grudniu Turek wojska posunie — dodał Stein.",
+          "wyjasnienie": "Stein liczy na Turcję i dostrzega gorączkę Katza."
+        },
+        {
+          "nazwa": "Liptak",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zmęczony i senny",
+          "cytat": "kładźcie się, do diabła, spać, bo inaczej ani Kossuth, ani Turek nas nie rozbudzi.",
+          "wyjasnienie": "Liptak sprowadza polityczne rozmowy do potrzeby snu."
+        },
+        {
+          "nazwa": "gospodarz chaty",
+          "waznosc": 0.2,
+          "nastroj": -0.6,
+          "emocje": "przerażony",
+          "cytat": "Podniósł mnie z grochowin i wskazując w stronę Katza mówił przerażony",
+          "wyjasnienie": "Chłop budzi Rzeckiego i odkrywa przed nim śmierć Katza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Śmierć Katza jest tragicznym punktem kulminacyjnym wspomnień wojennych Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "samobójstwo i rozpacz",
+          "waznosc": 0.9,
+          "cytat": "Katz leżał na barłogu skurczony, z wystrzelonym pistoletem w ręku.",
+          "wyjasnienie": "Klęska idei prowadzi idealistę do samobójstwa."
+        },
+        {
+          "nazwa": "klęska i rozczarowanie",
+          "waznosc": 0.6,
+          "cytat": "W szczelinach chaty wiatr jęczał, jakby całe Węgry płakały, a nas zmorzył sen.",
+          "wyjasnienie": "Upadek sprawy węgierskiej przenika nastrój nocy w chacie."
+        },
+        {
+          "nazwa": "nostalgia za przeszłością",
+          "waznosc": 0.4,
+          "cytat": "Śniło mi się, że jestem małym chłopcem i że jest Boże Narodzenie.",
+          "wyjasnienie": "Sen o ubogiej Wigilii przeciwstawia bezpieczne dzieciństwo grozie wygnania."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 173,
+      "do_akapitu": 175,
+      "tytul": "Żałoba w drodze nad Sawę",
+      "streszczenie": "Rzecki ocyka się na furze nad Sawą i daremnie szuka wzrokiem Katza, dusząc się od płaczu. Po latach wyobraża sobie przyjaciela na warcie przed bożym tronem i karci się, że zamiast o Wokulskim pisze o sobie.",
+      "miejsce": "fura w drodze nad Sawę",
+      "powod_podzialu": "Rzecki budzi się już poza chatą, na furze zbliżającej się do Sawy.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.8,
+          "emocje": "zdruzgotany i tęskniący",
+          "cytat": "Nie pytałem o niego; płacz ścisnął mnie za gardło i myślałem, że mnie udusi.",
+          "wyjasnienie": "Rzecki przeżywa stratę przyjaciela i po latach wciąż go opłakuje."
+        },
+        {
+          "nazwa": "Szapary",
+          "waznosc": 0.3,
+          "nastroj": -0.6,
+          "emocje": "przygnębiony i skryty",
+          "cytat": "Szapary patrzył na bok i tylko pogwizdywał Rakoczego, chociaż ciągle się mylił.",
+          "wyjasnienie": "Szapary ukrywa żal pod pogwizdywaniem marsza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem żałoby samego Rzeckiego, który wraca do teraźniejszości pamiętnika.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.7,
+          "cytat": "Czasem zdaje mi się, żeś znalazł tam w niebie i węgierską piechotę, i swój wystrzelany pluton",
+          "wyjasnienie": "Przyjaźń z Katzem trwa w pamięci Rzeckiego mimo upływu lat."
+        },
+        {
+          "nazwa": "nostalgia za przeszłością",
+          "waznosc": 0.4,
+          "cytat": "Myślałem o Wokulskim, a piszę o sobie i o Katzu.",
+          "wyjasnienie": "Wspomnienia młodości wciąż wypierają u Rzeckiego teraźniejszość."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 176,
+      "do_akapitu": 178,
+      "tytul": "Tęsknota tułacza na obczyźnie",
+      "streszczenie": "Przez dwa lata Rzecki tuła się w nędzy po Włoszech, Francji, Niemczech i Anglii, dręczony tęsknotą za krajem. Od rozpaczy ratują go tylko wieści o rosnącej potędze Ludwika Napoleona.",
+      "miejsce": "obczyzna (Włochy, Francja, Niemcy, Anglia)",
+      "powod_podzialu": "Akcja przenosi się na obczyznę, gdzie Rzecki tuła się po śmierci Katza.",
+      "konflikt": 0.3,
+      "waznosc": 0.2,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1,
+          "nastroj": -0.6,
+          "emocje": "samotny, zbiedzony i stęskniony",
+          "cytat": "Nieraz oddałbym życie, ażeby choć spojrzeć na las sosnowy i chałupy poszyte słomą.",
+          "wyjasnienie": "Rzecki jest jedynym bohaterem tej części wspomnień o emigracji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, a jej treścią jest jego tęsknota.",
+      "motywy": [
+        {
+          "nazwa": "tęsknota za ojczyzną",
+          "waznosc": 0.8,
+          "cytat": "Nieraz jak dziecko wołałem przez sen: ja chcę do kraju!",
+          "wyjasnienie": "Emigracja okazuje się dla Rzeckiego udręką tęsknoty."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.6,
+          "cytat": "Było mi lżej dźwigać nędzę i tłumić wybuchy żalu, kiedym słuchał o triumfach człowieka, który miał wykonać testament Napoleona I i zrobić porządek w świecie.",
+          "wyjasnienie": "Wiara w Napoleonidów daje Rzeckiemu siłę do przetrwania."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 179,
+      "do_akapitu": 197,
+      "tytul": "Powrót przez więzienie w Zamościu",
+      "streszczenie": "Rzecki wraca do kraju i trafia do twierdzy w Zamościu, skąd po ponad roku uwalniają go starania Mincla. Po wyjściu żydowski pośrednik przekazuje mu list i pieniądze od Mincla, ugaszcza go i ze zdumieniem dowiaduje się, że weteran nie przywiózł z wojny żadnych kosztowności.",
+      "miejsce": "Zamość",
+      "powod_podzialu": "Rzecki przekracza granicę w Tomaszowie i zostaje osadzony w Zamościu.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "uradowany powrotem i skromny",
+          "cytat": "Nigdy zaś nie zapomnę radości, jakiej doznałem usłyszawszy, że mam jechać do Zamościa.",
+          "wyjasnienie": "Rzecki z radością przyjmuje nawet więzienie, byle w kraju."
+        },
+        {
+          "nazwa": "Żydek z Zamościa",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "gościnny i zdziwiony",
+          "cytat": "Nie ma pan? — powtórzył, szeroko otwierając oczy. — To po co pan chodził na Węgry?",
+          "wyjasnienie": "Pośrednik Mincla bezinteresownie pomaga Rzeckiemu, ale nie rozumie bezinteresownej wojny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena domyka tułaczkę Rzeckiego i pokazuje jego powrót do kraju.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.6,
+          "cytat": "Od tej też pory mówię, że najtrwalsze stosunki zawiązują się na placu bitwy.",
+          "wyjasnienie": "Pomoc Mincla i dawnych towarzyszy broni wyzwala Rzeckiego z więzienia."
+        },
+        {
+          "nazwa": "idealizm a praktycyzm",
+          "waznosc": 0.5,
+          "cytat": "Pan dobrodziej był na węgierskie wojne i pan nie ma dukatów?",
+          "wyjasnienie": "Praktyczny człowiek nie pojmuje walki, z której nie ma zysku."
+        },
+        {
+          "nazwa": "tęsknota za ojczyzną",
+          "waznosc": 0.4,
+          "cytat": "A nuż mnie i stąd wypędzą?",
+          "wyjasnienie": "Największym lękiem Rzeckiego jest ponowne wygnanie z kraju."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 198,
+      "do_akapitu": 210,
+      "tytul": "Komiczna podróż do upragnionej Warszawy",
+      "streszczenie": "Furman wynajęty tylko dla Rzeckiego zabiera po drodze całą rodzinę i znajomych, którzy przez cztery dni gniotą go i palą tytoń. W Warszawie furman zaprzecza, że wiózł innych pasażerów, i każe Rzeckiemu zapłacić za całość, a na koniec proponuje mu przemycany tytoń.",
+      "miejsce": "żydowska fura w drodze z Zamościa do Warszawy",
+      "powod_podzialu": "Rzecki wyjeżdża z Zamościa wynajętą furą do Warszawy.",
+      "konflikt": 0.2,
+      "waznosc": 0.1,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "cierpliwy i szczęśliwy",
+          "cytat": "Pomimo to nie pomieniałbym mego ciasnego kąta na najwygodniejsze miejsce we francuskich dyliżansach albo angielskich wagonach. Byłem już w kraju.",
+          "wyjasnienie": "Rzecki znosi niewygody z radością człowieka, który wrócił do ojczyzny."
+        },
+        {
+          "nazwa": "furman",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "sprytny i bezczelny",
+          "cytat": "Wielmożny pan to jest pasażer, ale tamto — same parchy.",
+          "wyjasnienie": "Furman przechytrza naiwnego weterana w zabawnym epizodzie obyczajowym."
+        },
+        {
+          "nazwa": "pasażerowie fury",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "hałaśliwi i natrętni",
+          "cytat": "zepchnęli mnie na tylną oś wozu, deptali po nogach, palili szkaradny tytuń, a przede wszystkim wrzeszczeli jak opętani",
+          "wyjasnienie": "Krewni furmana jako grupa uprzykrzają Rzeckiemu podróż."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Podróż jest opowiedziana z perspektywy Rzeckiego, dla którego liczy się tylko powrót do kraju.",
+      "motywy": [
+        {
+          "nazwa": "tęsknota za ojczyzną",
+          "waznosc": 0.6,
+          "cytat": "Pomimo to nie pomieniałbym mego ciasnego kąta na najwygodniejsze miejsce we francuskich dyliżansach albo angielskich wagonach. Byłem już w kraju.",
+          "wyjasnienie": "Radość z powrotu przeważa nad wszelkimi niewygodami."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.5,
+          "cytat": "Tego jeszcze brakowało, ażeby aresztowali mnie za defraudację.",
+          "wyjasnienie": "Epizod z furmanem jest humorystycznym obrazkiem obyczajowym."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 211,
+      "do_akapitu": 248,
+      "tytul": "Powrót do kupieckiej rodziny",
+      "streszczenie": "Wzruszony Rzecki odnajduje nowy sklep Jana Mincla na Krakowskim Przedmieściu i zostaje serdecznie przywitany przez Jana, który od razu wyznacza termin ślubu, oraz przez Grossmutter z kawą. Wpada też Franc Mincel i bracia natychmiast się kłócą o Napoleona i rodowód.",
+      "miejsce": "sklep Jana Mincla na Krakowskim Przedmieściu",
+      "powod_podzialu": "Rzecki przybywa do sklepu Mincla na Krakowskim Przedmieściu.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.6,
+          "emocje": "wzruszony i szczęśliwy",
+          "cytat": "Wszedłem drżąc jak galareta i stanąłem naprzeciw Jasia.",
+          "wyjasnienie": "Rzecki wraca do miejsca, które zastępuje mu dom i rodzinę."
+        },
+        {
+          "nazwa": "Jan Mincel",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "wzruszony i porywczy",
+          "cytat": "Aleś też walił Szwabów! Wiem, wiem — szepnął mi do ucha.",
+          "wyjasnienie": "Jan wita przyjaciela, a powrót Rzeckiego skłania go do ślubu."
+        },
+        {
+          "nazwa": "Grossmutter",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "czuła i krzątająca się",
+          "cytat": "Nalała mi kubek kawy, wręczyła trzy świeże bułki i znikła jak zwykle.",
+          "wyjasnienie": "Babka Minclów wita Rzeckiego domową troską o kawę."
+        },
+        {
+          "nazwa": "Franc Mincel",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "kpiący i serdeczny",
+          "cytat": "Do widzenia, kochany Ignacy, wpadnij do mnie dziś wieczorem, to przy dobrej butelce pogadamy.",
+          "wyjasnienie": "Franc serdecznie wita Rzeckiego i drażni brata."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Jan Mincel i Rzecki odnawiają przyjaźń, która nadaje scenie ciepło powrotu do domu.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.7,
+          "cytat": "Potem wyciągnął do mnie obie ręce ponad kontuarem i długo ściskaliśmy się milcząc.",
+          "wyjasnienie": "Milczące powitanie wyraża więź, której nie przerwały lata rozłąki."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.4,
+          "cytat": "To podłe Szwabisko ciągle drwi z Napoleona!",
+          "wyjasnienie": "Spór o Napoleona dzieli braci Minclów."
+        },
+        {
+          "nazwa": "klęska i rozczarowanie",
+          "waznosc": 0.3,
+          "cytat": "Obaj myśleliśmy o biednym Katzu i o naszych zawiedzionych nadziejach.",
+          "wyjasnienie": "Radość powrotu przyćmiewa pamięć o klęsce i stracie Katza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 249,
+      "do_akapitu": 268,
+      "tytul": "Kłótliwa czułość domu Minclów",
+      "streszczenie": "Rzecki opisuje nieustanne kłótnie i godzenie się braci Minclów, spór o ich polskie lub niemieckie pochodzenie, wesele Jana i śmierć Franca. Wieczorami u Grossmutter opowiada o wojnie, a staruszka wciąż pyta, po co poszedł na Węgry, skoro miał dobrą kawę i obiady.",
+      "miejsce": "dom Minclów (mieszkanie Franca i pokój Grossmutter)",
+      "powod_podzialu": "Akcja przenosi się ze sklepu do domów Minclów, najpierw na wieczór u Franca.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.3,
+          "emocje": "rozbawiony i refleksyjny",
+          "cytat": "Gdybym nie czuł się tak rześkim, jak jestem, mógłbym posądzić się o gadulstwo zapowiadające bliską starość.",
+          "wyjasnienie": "Rzecki jest kronikarzem rodziny Minclów i opowiadaczem swoich wojennych przeżyć."
+        },
+        {
+          "nazwa": "Jan Mincel",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "egzaltowany i porywczy",
+          "cytat": "Dość było jednego kieliszka wina, ażeby Jan Mincel zaczął bić pięściami w stół albo w plecy swoich sąsiadów i wrzeszczeć",
+          "wyjasnienie": "Jan, romantyk i bonapartysta, upiera się przy swym polskim rodowodzie."
+        },
+        {
+          "nazwa": "Franc Mincel",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "zgryźliwy, ale życzliwy",
+          "cytat": "Franc zaś był i na ślubie, i na weselu, lecz choć nie gadał z bratem, na śmierć zatańcowywał mu żonę",
+          "wyjasnienie": "Franc, republikanin i Niemiec z wyboru, kłóci się z bratem, a mimo to zapisuje mu majątek."
+        },
+        {
+          "nazwa": "Grossmutter",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "zdziwiona i poruszona",
+          "cytat": "Der Kaffee war ja immer gut und zu Mittag hat er sich doch immer vollgegessen",
+          "wyjasnienie": "Babka swoim pytaniem o sens wyprawy na Węgry wyraża mieszczański zdrowy rozsądek."
+        },
+        {
+          "nazwa": "Małgorzata Pfeifer",
+          "waznosc": 0.2,
+          "nastroj": 0.6,
+          "emocje": "zakochana i czuła",
+          "cytat": "Małgosia przytulała się do Jana (do mnie nikt się tak nie przytulał)",
+          "wyjasnienie": "Narzeczona Jana słucha opowieści Rzeckiego w objęciach ukochanego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pytanie Grossmutter o sens czynów Rzeckiego zostaje przez niego przeniesione na Wokulskiego, co wiąże wspomnienia z główną fabułą.",
+      "motywy": [
+        {
+          "nazwa": "idealizm a praktycyzm",
+          "waznosc": 0.7,
+          "cytat": "Aber sag mir, lieher Ignaz, wozu also bist du denn nach Ungarn gegangen?",
+          "wyjasnienie": "Mieszczański rozsądek nie pojmuje bezinteresownego poświęcenia."
+        },
+        {
+          "nazwa": "tożsamość narodowa",
+          "waznosc": 0.5,
+          "cytat": "Franc Mincel przyznawał się do niemieckiego pochodzenia, podczas gdy Jan uroczyście twierdził, że Minclowie pochodzą ze starożytnej polskiej rodziny Miętusów",
+          "wyjasnienie": "Bracia z jednej rodziny wybierają odmienne tożsamości narodowe."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.4,
+          "cytat": "Mimochodem wspomnę, że nie było tygodnia, w ciągu którego bracia Minclowie nie pokłóciliby się i nie pogodzili przynajmniej ze dwa razy.",
+          "wyjasnienie": "Kłótnie braci są zabawnym rytuałem, pod którym kryje się przywiązanie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 269,
+      "do_akapitu": 285,
+      "tytul": "Rzecki tropi tajemnice Wokulskiego",
+      "streszczenie": "Rzecki wylicza niezrozumiałe kroki Wokulskiego: wyjazd do Bułgarii, rozbudowę sklepu, spółkę, powóz, zabiegi o arystokrację i opiekę nad biedakami. Podejrzewa go o politykę, gdy ten z zimną krwią komentuje zamach Hödla, i opisuje urządzenie nowego magazynu, którym Wokulski już się nie interesuje.",
+      "miejsce": "nowy sklep Wokulskiego",
+      "powod_podzialu": "Pamiętnik wraca od wspomnień do teraźniejszości i do nowego sklepu Wokulskiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "podejrzliwy, urażony i oddany",
+          "cytat": "Kochany Stasiu, tyś sprytny, alem i ja nie w ciemię bity: wiem więcej, aniżeli przypuszczasz, i to mi tylko bolesne, że nie masz do mnie zaufania.",
+          "wyjasnienie": "Rzecki snuje domysły o politycznych sekretach Wokulskiego i cierpi z powodu jego skrytości."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0,
+          "emocje": "obojętny i roztargniony",
+          "cytat": "I słusznie — on odpowiada — nie będzie się mnożył ród wariacki.",
+          "wyjasnienie": "Wokulski zbywa Rzeckiego i nie interesuje się sklepem, co tylko podsyca domysły przyjaciela."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki formułuje tu wprost pytania o sens działań Wokulskiego, które są tematem całego pamiętnika.",
+      "motywy": [
+        {
+          "nazwa": "zagadka Wokulskiego",
+          "waznosc": 0.8,
+          "cytat": "Po co pnie się do arystokracji, a unika kupców, którzy mu tego darować nie mogą?",
+          "wyjasnienie": "Rzecki nie zna prawdziwej przyczyny przemiany Wokulskiego, czyli miłości do Izabeli."
+        },
+        {
+          "nazwa": "polityka i spiski",
+          "waznosc": 0.5,
+          "cytat": "Żeby mu przy tym drgnął choć jeden muskuł, nic. Skamieniałem wobec jego zimnej krwi.",
+          "wyjasnienie": "Rzecki błędnie dopatruje się w zachowaniu Wokulskiego udziału w polityce."
+        },
+        {
+          "nazwa": "dobroczynność",
+          "waznosc": 0.4,
+          "cytat": "Po co kilku biednym czeladnikom założył warsztaty?",
+          "wyjasnienie": "Pomoc ubogim jest kolejnym rysem Wokulskiego, którego Rzecki nie rozumie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 286,
+      "do_akapitu": 302,
+      "tytul": "Delikatność ukryta pod surowością",
+      "streszczenie": "Rzeckiemu żal rozstać się z pokojem, w którym mieszkał dwadzieścia pięć lat. Wokulski prowadzi go do nowego mieszkania, gdzie obok eleganckiego salonu stoi wiernie przeniesiony stary pokój subiekta, co wzrusza Rzeckiego do łez.",
+      "miejsce": "stary pokój i nowe mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja przenosi się ze sklepu do starego pokoju Rzeckiego i jego nowego mieszkania.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.7,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.7,
+          "emocje": "przywiązany, potem wzruszony",
+          "cytat": "Może to się wyda komuś śmiesznym, ale ja miałem łzy w oczach",
+          "wyjasnienie": "Rzecki doświadcza troskliwości przyjaciela, która rozwiewa jego żal za starym kątem."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "troskliwy i dyskretny",
+          "cytat": "Tak — odpowiada Staś — przenieśli ci każdy ćwieczek, nawet płachtę dla Ira.",
+          "wyjasnienie": "Wokulski okazuje przyjacielowi delikatność uczuć, odgadując jego tęsknotę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wzruszenie Rzeckiego jest sednem sceny, a jego perspektywa odsłania dobre serce Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.8,
+          "cytat": "On sam odgadł, że mogę tęsknić za dawną siedzibą, i sam czuwał nad przeprowadzeniem moich gratów.",
+          "wyjasnienie": "Gest Wokulskiego pokazuje głęboką, choć niewypowiedzianą przyjaźń."
+        },
+        {
+          "nazwa": "nostalgia za przeszłością",
+          "waznosc": 0.6,
+          "cytat": "Żal mi jednak było mego pokoju, w którym dwadzieścia pięć lat przemieszkałem.",
+          "wyjasnienie": "Stary subiekt kurczowo trzyma się przedmiotów, które przechowują jego życie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 303,
+      "do_akapitu": 318,
+      "tytul": "Swaty w kupieckim magazynie",
+      "streszczenie": "Do sklepu przychodzą swaci: bogata wdowa Szperlingowa, rymarz Szmeterling i radca Wroński namawiają Rzeckiego, by Wokulski się ożenił, a matki przyprowadzają panny na wydaniu. Wokulski jednak nie zwraca na nie uwagi, a poza ich kręgiem nie cieszy się sympatią kupców.",
+      "miejsce": "nowy sklep Wokulskiego",
+      "powod_podzialu": "Akcja wraca do sklepu, w którym Rzecki przyjmuje swatów Wokulskiego.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "rozbawiony i życzliwy",
+          "cytat": "I zaraz myślę, że gdybym ja był Wokulskim, w jednej chwili ożeniłbym się z tą bogatą wdową.",
+          "wyjasnienie": "Rzecki pośredniczy między swatami a Wokulskim i sam marzy o jego ożenku."
+        },
+        {
+          "nazwa": "Szperlingowa",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "zalotna i wyrachowana",
+          "cytat": "Gdyby zaś pan Wokulski wybrał sobie jaką poważną i majętną kobietę, wzmocniłby się nawet jego kredyt.",
+          "wyjasnienie": "Bogata wdowa pod pozorem zakupów zabiega o Wokulskiego."
+        },
+        {
+          "nazwa": "Szmeterling",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "rubaszny i zachwycony",
+          "cytat": "Chłop, panie, ognisty, kark jak u byka",
+          "wyjasnienie": "Rymarz chętnie oddałby Wokulskiemu córkę z posagiem."
+        },
+        {
+          "nazwa": "Wroński",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "cichy i wzdychający",
+          "cytat": "Ma tu Polska nie ginąć, mój Boże, kiedy tacy jak Wokulski nie żenią się.",
+          "wyjasnienie": "Ubogi radca ubolewa, że Wokulski pozostaje kawalerem."
+        },
+        {
+          "nazwa": "panny na wydaniu",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "kokieteryjne i wystawiające się na pokaz",
+          "cytat": "panna chodzi po sklepie, siada, bierze się pod boki, ażeby zwrócić uwagę na swoją figurę",
+          "wyjasnienie": "Panny przyprowadzane do sklepu daremnie próbują zwrócić uwagę Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest stałym adresatem swatów i narratorem tego obyczajowego obrazka.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo i swaty",
+          "waznosc": 0.7,
+          "cytat": "a w posagu dałbym im rocznie za dziesięć tysięcy, panie tego, rubli towaru",
+          "wyjasnienie": "Małżeństwo w kupieckim świecie jest przede wszystkim interesem."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.5,
+          "cytat": "które zdają się być odważniejszymi od węgierskiej piechoty",
+          "wyjasnienie": "Polowanie na majętnego kawalera przedstawione jest z humorem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 319,
+      "do_akapitu": 342,
+      "tytul": "Oszczerstwa mieszczańskiej zawiści",
+      "streszczenie": "W zadymionym handelku Rzecki przypadkiem słyszy, jak zamożni kupcy obmawiają Wokulskiego: zarzucają mu kryminalne zyski z dostaw, wysługiwanie się arystokracji i zabijanie krajowego przemysłu. Jeden z nich broni go, przywołując pomoc dla furmana Wysockiego, a Rzecki wymyka się bez słowa.",
+      "miejsce": "handelek (restauracja)",
+      "powod_podzialu": "Rzecki idzie w niedzielę na śniadanie do handelku.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "kupcy w handelku",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "zawistni i złośliwi",
+          "cytat": "Za młodu wysługiwał się takim jak my, a ku starości chce mu się fagasować wielkim panom.",
+          "wyjasnienie": "Bezimienni kupcy wyrażają opinię mieszczaństwa o Wokulskim jako parweniuszu i spekulancie."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.6,
+          "emocje": "oburzony i bezsilny",
+          "cytat": "Nie wmieszałem się do tej rozmowy, gdyż znając Stacha od dziecka, mógłbym im powiedzieć tylko dwa wyrazy",
+          "wyjasnienie": "Rzecki w milczeniu przysłuchuje się oszczerstwom wobec przyjaciela."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rozmowa kupców jest treścią sceny i pokazuje, jak widzi Wokulskiego warszawskie mieszczaństwo.",
+      "motywy": [
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.8,
+          "cytat": "Ale te miliony, zarobione na dostawach w czasie wojny, z daleka pachną kryminałem.",
+          "wyjasnienie": "Majątek Wokulskiego rodzi podejrzenia i zawiść."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "Gdzie by to dawniej w hrabskim domu przyjmowali eks-kupczyka, który przez ożenek dorobił się majątku",
+          "wyjasnienie": "Kupcy nie wybaczają Wokulskiemu zbliżenia do arystokracji."
+        },
+        {
+          "nazwa": "patriotyzm i interes",
+          "waznosc": 0.5,
+          "cytat": "W każdym razie nie dałbym trzech groszy za jego patriotyzm",
+          "wyjasnienie": "Kupcy podważają patriotyzm Wokulskiego, łącząc go z interesem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 343,
+      "do_akapitu": 415,
+      "tytul": "Sklep jako zwierciadło niespokojnych czasów",
+      "streszczenie": "Rzecki opisuje wdzięczność dróżnika Wysockiego, tajemnicze wizyty Colinsa i pani Meliton, po których przychodzą wieści polityczne, oraz niesnaski między subiektami. Wokulski staje w obronie przyjętego do pracy Szlangbauma, nękanego przez Lisieckiego, a Mraczewski wraca z Moskwy z podejrzanymi „prykaszczykami”, co Rzecki bierze za dowód spisku.",
+      "miejsce": "nowy sklep Wokulskiego",
+      "powod_podzialu": "Rzecki wraca z handelku do sklepu i opisuje wydarzenia, które się w nim rozegrały.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zaniepokojony, podejrzliwy i zasmucony",
+          "cytat": "Słuchając tego, czasem myślę, że na ludzkość spada jakiś mrok duchowy, podobny do nocy.",
+          "wyjasnienie": "Rzecki obserwuje sklep, snuje domysły polityczne i boleje nad niechęcią do Żydów."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.2,
+          "emocje": "stanowczy i lojalny",
+          "cytat": "Kochany Henryku, nie bierz do serca drobnych przycinków, bo my tu sobie po koleżeńsku wszyscy docinamy.",
+          "wyjasnienie": "Wokulski bierze w obronę dawnego towarzysza z Syberii przed antysemickimi przytykami."
+        },
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.6,
+          "nastroj": -0.6,
+          "emocje": "upokorzony i zgorzkniały",
+          "cytat": "Dziś zrozumiałem, że jako Żyd jestem tylko nienawistny dla chrześcijan, a jako meches byłbym wstrętny i dla chrześcijan, i dla Żydów.",
+          "wyjasnienie": "Szlangbaum jest ofiarą narastającej niechęci do Żydów, mimo pracowitości i uczciwości."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "złośliwy i uprzedzony",
+          "cytat": "Jak te kanalie Żydy cisną się na Krakowskie Przedmieście!",
+          "wyjasnienie": "Subiekt uosabia codzienny antysemityzm w sklepie."
+        },
+        {
+          "nazwa": "Meliton",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "trajkocząca i bezceremonialna",
+          "cytat": "Niech pan powie panu Wokulskiemu, ażeby mi to przysłał, on wie mój adres",
+          "wyjasnienie": "Pani Meliton umawia Wokulskiego na tajemnicze spotkania, które Rzecki bierze za politykę."
+        },
+        {
+          "nazwa": "Wiliam Colins",
+          "waznosc": 0.2,
+          "nastroj": 0,
+          "emocje": "tajemniczy",
+          "cytat": "Proszę powiedzieć pan Wokulski, ja będę dziś siódma",
+          "wyjasnienie": "Nauczyciel angielskiego budzi w Rzeckim podejrzenia o spiski."
+        },
+        {
+          "nazwa": "Wysocki",
+          "waznosc": 0.2,
+          "nastroj": 0.8,
+          "emocje": "wdzięczny i pokorny",
+          "cytat": "Przypatrzże się, Pietrek, panu, bo to nasz największy dobrodziej",
+          "wyjasnienie": "Dróżnik dziękuje Wokulskiemu za pomoc, dając świadectwo jego dobroci."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "zadowolony z siebie",
+          "cytat": "Mówi, że Moskwa mu się podobała, a nade wszystko tamtejsze kobiety",
+          "wyjasnienie": "Subiekt wraca z Moskwy z towarzyszami, których Rzecki podejrzewa o rewolucyjne plany."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest ośrodkiem wszystkich opisanych zdarzeń, a jego obrona Szlangbauma jest najmocniejszym czynem sceny.",
+      "motywy": [
+        {
+          "nazwa": "antysemityzm",
+          "waznosc": 0.8,
+          "cytat": "nawet ci, którzy przed kilkoma laty nazywali ich Polakami mojżeszowego wyznania, dziś zwą ich Żydami.",
+          "wyjasnienie": "Rzecki dostrzega narastającą niechęć do Żydów w społeczeństwie."
+        },
+        {
+          "nazwa": "polityka i spiski",
+          "waznosc": 0.5,
+          "cytat": "Z czego wnoszę, że Stach musi być grubo zaawansowany w stosunkach z nihilistami.",
+          "wyjasnienie": "Rzecki przypisuje Wokulskiemu spiskowe kontakty, mylnie odczytując jego tajemnice."
+        },
+        {
+          "nazwa": "dobroczynność",
+          "waznosc": 0.4,
+          "cytat": "Ma Staś rację, że zajął się losem tych biedaków",
+          "wyjasnienie": "Pomoc ubogim i upadłym pokazuje szlachetność Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 416,
+      "do_akapitu": 418,
+      "tytul": "Wykład socjalizmu przy herbacie",
+      "streszczenie": "Na herbacie u Rzeckiego Mraczewski, niedawno zwolniony za wymyślanie socjalistom, wykłada skrajne teorie socjalistyczne. Zdumiony Rzecki milczy, Klejn cieszy się po cichu, a narrator przyznaje, że spodobała mu się wspólność żon.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki zaprasza Klejna i Mraczewskiego do siebie na herbatę.",
+      "konflikt": 0.3,
+      "waznosc": 0.2,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "zapalczywy i pewny siebie",
+          "cytat": "że wszyscy kapitaliści to złodzieje, że ziemia powinna należeć do tych, którzy ją uprawiają",
+          "wyjasnienie": "Mraczewski wygłasza socjalistyczne poglądy, ku zdumieniu gospodarza."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "oniemiały i rozbawiony",
+          "cytat": "przyznam więc, że mi się ta wspólność żon trochę podobała",
+          "wyjasnienie": "Rzecki z naiwnym humorem komentuje nowe teorie."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "zadowolony i skryty",
+          "cytat": "tylko Klejn cieszył się po cichu, a Mraczewski rozprawiał",
+          "wyjasnienie": "Klejn milcząco popiera socjalistyczne wywody kolegi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Mraczewski prowadzi rozmowę i jego przemiana poglądów jest tematem sceny.",
+      "motywy": [
+        {
+          "nazwa": "socjalizm i rewolucja",
+          "waznosc": 0.7,
+          "cytat": "Wreszcie zakończył, że dopiero wówczas nastanie raj na ziemi, kiedy wszystko będzie wspólne: ziemia, budynki, maszyny, a nawet żony.",
+          "wyjasnienie": "Nowe idee społeczne docierają do świata subiektów."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.5,
+          "cytat": "Po co oni jednak koniecznie chcą robić rewolucję, kiedy i bez niej ludzie miewali wspólne żony?",
+          "wyjasnienie": "Rzecki sprowadza wielkie teorie do zabawnej obyczajowej uwagi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 419,
+      "do_akapitu": 446,
+      "tytul": "Pokrzyżowane swaty i reklama",
+      "streszczenie": "Rzecki upatrzył dla Wokulskiego piękną wdowę z córeczką Helunią, by oderwać go od nihilistów, lecz Mraczewski przychodzi z nią do sklepu i chełpi się jej względami. W przeddzień poświęcenia magazynu zjawia się niechlujny reporter, który szuka sensacji i oburza się na propozycję prezentu.",
+      "miejsce": "nowy sklep Wokulskiego",
+      "powod_podzialu": "Akcja wraca z mieszkania Rzeckiego do sklepu, gdzie Mraczewski zjawia się z wdową.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.1,
+          "emocje": "zazdrosny, oburzony i onieśmielony",
+          "cytat": "Nawiasowo powiem, że serdecznie chcę, ażeby się Stach ożenił.",
+          "wyjasnienie": "Rzecki snuje plany matrymonialne dla Wokulskiego i z obawą przyjmuje reportera."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.5,
+          "nastroj": 0.6,
+          "emocje": "zarozumiały i lubieżny",
+          "cytat": "Szampan, nie kobieta — dodał, bezwstydnie mrugając okiem.",
+          "wyjasnienie": "Mraczewski krzyżuje plany Rzeckiego, chwaląc się podbojem wdowy."
+        },
+        {
+          "nazwa": "reporter",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "nadęty i cyniczny",
+          "cytat": "Najlepszą reklamą dla sklepu byłoby, gdyby się tak kto w nim powiesił",
+          "wyjasnienie": "Dziennikarz szuka sensacji i z pozą uczciwości odrzuca łapówkę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest narratorem i bohaterem obu epizodów: swatów i wizyty reportera.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo i swaty",
+          "waznosc": 0.6,
+          "cytat": "Stach, gdyby się z nią ożenił, od razu musiałby zerwać z nihilistami",
+          "wyjasnienie": "Rzecki widzi w małżeństwie ratunek dla Wokulskiego przed polityką."
+        },
+        {
+          "nazwa": "przemiana obyczajów",
+          "waznosc": 0.5,
+          "cytat": "Obiad bowiem stanowił główną wagę uroczystości, gdyż i zaproszeni nie o to troszczyli się: kto będzie święcił, ale co podadzą do stołu?",
+          "wyjasnienie": "Nowe czasy zamieniają religijny obrzęd w wystawną ucztę."
+        },
+        {
+          "nazwa": "satyra na prasę",
+          "waznosc": 0.4,
+          "cytat": "Mamy zwyczaj — dodał — to, co nam się podoba, kupować; prezentów nie przyjmujemy od nikogo.",
+          "wyjasnienie": "Reporter jest satyrycznym portretem prasy żądnej sensacji."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 447,
+      "do_akapitu": 464,
+      "tytul": "Bankiet odsłania prawdziwy cel",
+      "streszczenie": "Wystawny obiad z okazji poświęcenia magazynu gromadzi w Hotelu Europejskim kupców, fabrykantów i arystokratów, a wiwaty nie cieszą Wokulskiego, który krąży koło pana Łęckiego. Pijany Mraczewski zdradza Rzeckiemu, że wszystko, spółki, sklep i obiad, robione jest dla panny Łęckiej.",
+      "miejsce": "sala Hotelu Europejskiego",
+      "powod_podzialu": "Akcja przenosi się na uroczysty obiad do Hotelu Europejskiego.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0,
+          "emocje": "wzruszony, potem zły i zdumiony",
+          "cytat": "Byłem zły jak diabeł i chciałem zwymyślać przynajmniej Mraczewskiego.",
+          "wyjasnienie": "Rzecki najpierw wzrusza się wiwatami, a potem poznaje sekret Wokulskiego, nie dając mu wiary."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "chłodny i nieobecny",
+          "cytat": "Zauważyłem, że wiwaty nic go nie obchodzą. Nie rozchmurzył się nawet",
+          "wyjasnienie": "Wokulski jest obojętny na hołdy, bo jego celem jest zbliżenie do Łęckich."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "pijany i gadatliwy",
+          "cytat": "Żabcia ze starym wszystko zrobi, co się jej podoba",
+          "wyjasnienie": "Pijany subiekt wyjawia, że działania Wokulskiego mają związek z Izabelą."
+        },
+        {
+          "nazwa": "goście bankietu",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "rozbawieni i pijani",
+          "cytat": "coraz któryś z biesiadników zabierał głos i gadał tak, jakby chciał odgadać wypite wino i zjedzone potrawy",
+          "wyjasnienie": "Biesiadnicy jako grupa tworzą tło pustej, wystawnej uroczystości."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki dostaje tu pierwszy klucz do zagadki Wokulskiego, wokół której obraca się jego pamiętnik.",
+      "motywy": [
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.8,
+          "cytat": "To tak dla panny Łęckiej",
+          "wyjasnienie": "Okazuje się, że rozmach Wokulskiego wynika z miłości do Izabeli."
+        },
+        {
+          "nazwa": "próżność i pozory",
+          "waznosc": 0.5,
+          "cytat": "O trunkach nie wspominam, gdyż naprawdę nie wiem, czego było więcej: listków na roślinach zdobiących salę czy butelek.",
+          "wyjasnienie": "Bankiet jest pokazem przepychu, za którym nie stoi prawdziwa wspólnota."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.4,
+          "cytat": "Znalazło się też dwu hrabiów, jeden książę i sporo szlachty.",
+          "wyjasnienie": "Wokulski zbliża do siebie kupców i arystokrację, dążąc do świata Łęckich."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 465,
+      "do_akapitu": 482,
+      "tytul": "Proroctwo tragedii w dzień triumfu",
+      "streszczenie": "Po bankiecie Rzecki zaprasza na herbatę doktora Szumana i wypytuje go o Wokulskiego. Szuman tłumaczy, że w Wokulskim stopili się romantyk i pozytywista, i przepowiada, że skończy się to tragedią, przez co Rzecki nie śpi całą noc.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki opuszcza hotel i zabiera Szumana do swojego mieszkania na herbatę.",
+      "konflikt": 0.4,
+      "waznosc": 0.8,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "przenikliwy, sceptyczny i powściągliwy",
+          "cytat": "Stopiło się w nim dwu ludzi: romantyk sprzed roku sześćdziesiątego i pozytywista z siedemdziesiątego.",
+          "wyjasnienie": "Doktor stawia diagnozę charakteru Wokulskiego i przepowiada jego klęskę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "zatroskany i przestraszony",
+          "cytat": "Całą noc spać nie mogłem. Takie straszne zapowiedzi w dzień triumfu",
+          "wyjasnienie": "Rzecki szuka u Szumana wyjaśnienia i dostaje złowieszczą przepowiednię."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman wypowiada kluczową interpretację postaci Wokulskiego i zapowiada tragiczny rozwój fabuły.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm a pozytywizm",
+          "waznosc": 0.8,
+          "cytat": "Stopiło się w nim dwu ludzi: romantyk sprzed roku sześćdziesiątego i pozytywista z siedemdziesiątego.",
+          "wyjasnienie": "Wokulski łączy dwie epoki i dwa sposoby myślenia, co tłumaczy jego sprzeczności."
+        },
+        {
+          "nazwa": "zapowiedź klęski",
+          "waznosc": 0.7,
+          "cytat": "Więc możemy zobaczyć tragedię — zakończył Szuman.",
+          "wyjasnienie": "Przepowiednia Szumana zapowiada tragiczny los bohatera."
+        },
+        {
+          "nazwa": "zagadka Wokulskiego",
+          "waznosc": 0.6,
+          "cytat": "Tacy ludzie jak on albo wszystko naginają do siebie, albo trafiwszy na wielką przeszkodę rozbijają sobie łeb o nią.",
+          "wyjasnienie": "Szuman objaśnia naturę Wokulskiego jako człowieka czynu, który nie cofa się przed niczym."
+        }
+      ]
+    }
+  ]
+}

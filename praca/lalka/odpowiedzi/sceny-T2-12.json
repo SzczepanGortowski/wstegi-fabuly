@@ -1,0 +1,930 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 70,
+      "tytul": "Szuman nawraca się na pieniądz",
+      "streszczenie": "Rzecki zastaje Szumana nad rachunkami sklepu od Szlangbauma; doktor ogłasza kult pieniądza i wyższość żydowskiego systemu nad bankrutującym polskim, wyszydzając marzycielstwo Wokulskiego i Ochockiego. Rzecki broni marzycieli i wychodzi urażony, gdy Szuman zbywa sprawę zakochanej Stawskiej.",
+      "miejsce": "mieszkanie Szumana",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "doktor Szuman",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "zgorzkniały, cyniczny i rozgorączkowany",
+          "cytat": "Pieniądz jest spiżarnią najszlachetniejszej siły w naturze, bo ludzkiej pracy.",
+          "wyjasnienie": "Szuman wygłasza nowy program, w którym pieniądz i spryt zastępują ideały."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "zdumiony, urażony i wierny ideałom",
+          "cytat": "Lecz gdyby takiemu na przykład Ochockiemu udało się ją zbudować, pomyśl pan, co byłoby więcej warte dla świata: czy spryt Szlangbaumów, czy marzycielstwo Wokulskich i Ochockich?",
+          "wyjasnienie": "Rzecki broni marzycieli przed cynizmem doktora i wychodzi zawiedziony przyjaźnią."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman narzuca rozmowie swoją diagnozę upadku dawnego świata i wzrostu nowych sił.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "Kto nie idzie naprzód, cofa się.",
+          "wyjasnienie": "Szuman uznaje bogacenie się za jedyną miarę sukcesu."
+        },
+        {
+          "nazwa": "przemiany społeczne",
+          "waznosc": 0.7,
+          "cytat": "Społeczeństwo jest jak gotująca się woda: co wczoraj było na dole, dziś pędzi w górę",
+          "wyjasnienie": "Szlangbaumowie wypierają zubożałych Łęckich i marzycieli pokroju Wokulskiego."
+        },
+        {
+          "nazwa": "romantyzm i złudzenia",
+          "waznosc": 0.6,
+          "cytat": "To nieuleczony marzyciel, który już nie odzyska rozsądku.",
+          "wyjasnienie": "Szuman widzi w Wokulskim ofiarę romantycznych mrzonek."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 71,
+      "do_akapitu": 78,
+      "tytul": "Okrutna królowa wielkiego postu",
+      "streszczenie": "W czasie postu salony bawią się filantropią, a Izabela błyszczy na koncertach i w amatorskim teatrze, zbierając hołdy wielbicieli i ciesząc się rozgłosem rzekomo zrozpaczonego Szastalskiego. Wokulski nie rozumie szeptów towarzystwa, a pani Wąsowska dostrzega w nim prawdziwie nieszczęśliwą miłość.",
+      "miejsce": "salony warszawskie",
+      "powod_podzialu": "Narracja przechodzi od rozmowy u Szumana do życia towarzyskiego warszawskich salonów w czasie postu.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "próżna, triumfująca i zalotna",
+          "cytat": "patrzcie, to mnie on kocha, przeze mnie jest nieszczęśliwy!",
+          "wyjasnienie": "Izabela rozkoszuje się rolą okrutnej piękności, wokół której cierpią wielbiciele."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zagubiony i nieświadomy",
+          "cytat": "widział lornetki dam skierowane na Szastalskiego i pannę Izabelę, nawet słyszał uwagi, które brzęczały mu około uszu jak osy, ale nic nie rozumiał",
+          "wyjasnienie": "Wokulski bywa w salonach jako konkurent, ale nie widzi gry wokół Izabeli."
+        },
+        {
+          "nazwa": "pani Wąsowska",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "przenikliwa i współczująca",
+          "cytat": "Kto wie, gdzie tu naprawdę jest miłość nieszczęśliwa, a nawet tragiczna",
+          "wyjasnienie": "Wąsowska jako jedyna dostrzega cierpienie Wokulskiego."
+        },
+        {
+          "nazwa": "panna Rzeżuchowska",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "sentymentalna i zainteresowana",
+          "cytat": "Nieszczęśliwa miłość budzi daleko więcej interesu — szepnęła raz panna Rzeżuchowska do pani Wąsowskiej.",
+          "wyjasnienie": "Panna Rzeżuchowska szuka romantycznej przygody w cierpieniu Wokulskiego."
+        },
+        {
+          "nazwa": "pan Szastalski",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "teatralnie zrozpaczony",
+          "cytat": "że prawdopodobnie w tym jeszcze roku będzie musiał odebrać sobie życie",
+          "wyjasnienie": "Wielbiciel Izabeli robi z zapowiedzi samobójstwa salonową atrakcję."
+        },
+        {
+          "nazwa": "damy z towarzystwa",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "ciekawskie i złośliwe",
+          "cytat": "Z nieopisanym współczuciem przypatrywały się przez lornetki cierpieniom młodego człowieka; prawie starczyło im to za koncert.",
+          "wyjasnienie": "Starsze damy jako grupa reżyserują i oglądają salonowy romans."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest ośrodkiem salonowego widowiska, które Wokulski ogląda, nie rozumiejąc go.",
+      "motywy": [
+        {
+          "nazwa": "salonowa filantropia",
+          "waznosc": 0.6,
+          "cytat": "Potem Szegedyn uległ powodzi, co znowu wywołało wprawdzie nieduże składki, ale za to ogromny ruch w salonach.",
+          "wyjasnienie": "Cudze nieszczęścia służą salonom głównie za pretekst do zabawy."
+        },
+        {
+          "nazwa": "flirt i salonowa gra",
+          "waznosc": 0.7,
+          "cytat": "Panowie Niwiński, Malborg, Rydzewski i Pieczarkowski prawie zasypali ją bukietami",
+          "wyjasnienie": "Izabela żyje uwielbieniem tłumu wielbicieli."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "że jej zdaniem najpiękniejszą rolą kobiety jest pielęgnować ranione serca, które cierpią w milczeniu",
+          "wyjasnienie": "Milczące cierpienie Wokulskiego zaczyna budzić zainteresowanie innych kobiet."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 79,
+      "do_akapitu": 96,
+      "tytul": "Spór o sławę skrzypka",
+      "streszczenie": "Izabela zachwyca się przybyciem słynnego skrzypka Molinariego, a Wokulski szczerze mówi, że to mierny artysta, którego słyszał w taniej sali w Paryżu. Urażona Izabela chłodnieje, a Wokulski wyrzuca sobie prostactwo i brak szacunku dla jej gustu.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Wokulski przychodzi z wizytą do panny Izabeli.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "rozentuzjazmowana, potem urażona",
+          "cytat": "On dostał order od Ojca świętego, od szacha perskiego, ma tytuł",
+          "wyjasnienie": "Izabela ocenia artystę po rozgłosie i odznaczeniach, a sprzeciw bierze za obrazę."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.5,
+          "emocje": "szczery, zawstydzony i skruszony",
+          "cytat": "Głupiec jestem! — pomyślał wychodząc. — Zawsze muszę się wyrwać z czymś, co jej robi przykrość.",
+          "wyjasnienie": "Wokulski mówi prawdę, a potem obwinia siebie za niezadowolenie Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Oboje są równorzędni: zderzenie ich ocen Molinariego odsłania przepaść w sposobie patrzenia na świat.",
+      "motywy": [
+        {
+          "nazwa": "kult sławy i pozoru",
+          "waznosc": 0.7,
+          "cytat": "Otóż wszyscy europejscy recenzenci nazywają go genialnym.",
+          "wyjasnienie": "Dla Izabeli wartość artysty wyznacza reputacja, nie sztuka."
+        },
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.7,
+          "cytat": "I przez cały następny dzień gorzko wyrzucał sobie nieznajomość sztuki, prostactwo, niedelikatność, a nawet brak szacunku dla panny Izabeli.",
+          "wyjasnienie": "Wokulski woli zwątpić w siebie niż w nieomylność ukochanej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 97,
+      "do_akapitu": 119,
+      "tytul": "Upokarzające przedpokoje półbożka",
+      "streszczenie": "Na prośbę Izabeli Wokulski próbuje poznać Molinariego przez znajomego muzyka i idzie do hotelu, gdzie szwajcar opowiada o tłumach wielbicielek skrzypka. Zniecierpliwiony czekaniem Wokulski odchodzi i postanawia, że nie będzie pośrednikiem między Izabelą a Molinarim.",
+      "miejsce": "hotel Molinariego",
+      "powod_podzialu": "Liścik Izabeli wysyła Wokulskiego na poszukiwanie dostępu do Molinariego, co prowadzi go do hotelu skrzypka.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "upokorzony, gniewny i rozczarowany",
+          "cytat": "Pozna go i ochłonie — pomyślał. — Tylko już ja nie będę im służył za pośrednika.",
+          "wyjasnienie": "Wokulski odmawia dalszego płaszczenia się przed skrzypkiem dla kaprysu Izabeli."
+        },
+        {
+          "nazwa": "znajomy muzyk",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "ważny i protekcjonalny",
+          "cytat": "O, to sprawa trudna, bardzo trudna, ale dla pana postaramy się.",
+          "wyjasnienie": "Muzyk z namaszczeniem pośredniczy w dostępie do mistrza."
+        },
+        {
+          "nazwa": "szwajcar hotelowy",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "gadatliwy i kpiący",
+          "cytat": "To, wielmożny panie, mamy ruch w hotelu z tym Włochem!",
+          "wyjasnienie": "Szwajcar odsłania kulisy uwielbienia, jakim kobiety darzą Molinariego."
+        },
+        {
+          "nazwa": "pomocnik szwajcara",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "zadowolony i pogardliwy",
+          "cytat": "Przynajmniej znalazł się choć jeden pan, co się poznał na tym kundlu Włochu",
+          "wyjasnienie": "Hotelowa służba otwarcie gardzi skrzypkiem, którego wielbi towarzystwo."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa upokorzenie, które pierwszy raz każe mu ocenić krytycznie entuzjazm Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "kult sławy i pozoru",
+          "waznosc": 0.7,
+          "cytat": "Taka najpierwej przysyła mu list, potem bukiet, a nareszcie sama przychodzi za woalką, bo myśli, że jej nikt nie pozna",
+          "wyjasnienie": "Za fasadą sławy kryje się podrzędny uwodziciel i próżność wielbicielek."
+        },
+        {
+          "nazwa": "zraniona duma",
+          "waznosc": 0.6,
+          "cytat": "Upłynęło z dziesięć minut na czekaniu, więc pożegnał szwajcara i poszedł na schody czując, że gniew zaczyna w nim kipieć.",
+          "wyjasnienie": "Kazanie czekać jak petentowi rani godność Wokulskiego."
+        },
+        {
+          "nazwa": "przejrzenie na oczy",
+          "waznosc": 0.6,
+          "cytat": "Jak można zapalać się do człowieka, z którego nawet hotelowa służba żartuje!",
+          "wyjasnienie": "Wokulski po raz pierwszy czuje żal do Izabeli za jej zachwyt."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 120,
+      "do_akapitu": 167,
+      "tytul": "Prosta miłość przebacza przeszłość",
+      "streszczenie": "Węgiełek prosi Wokulskiego o pomoc przy powrocie do Zasławia i wyznaje, że chce poślubić Mariannę, choć zna jej przeszłość, bo wzruszyła go jej opieka i pokora. Upewniwszy się, że Wokulski jej nie odwiedza, Węgiełek dostaje obietnicę posagu, a Wokulski podziwia logikę prostego serca.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z hotelu do domu, gdzie czeka na niego Węgiełek.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "nieśmiały, szczery i wzruszony",
+          "cytat": "Przecie ona za nie swoje grzechy cierpieć nie może. Nie jej to była wola.",
+          "wyjasnienie": "Młody rzemieślnik z prostotą przezwycięża uprzedzenia i decyduje się na małżeństwo z Marianną."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "życzliwy, hojny i poruszony",
+          "cytat": "Oto logika prostych serc! — pomyślał Wokulski. — Pogarda dla występku, miłosierdzie dla nieszczęścia.",
+          "wyjasnienie": "Wokulski wspiera małżeństwo swoich podopiecznych i podziwia moralną prostotę Węgiełka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Opowieść i decyzja Węgiełka nadają scenie sens moralny.",
+      "motywy": [
+        {
+          "nazwa": "miłosierdzie i przebaczenie",
+          "waznosc": 0.8,
+          "cytat": "Naiwny mieszczanin w jego oczach wyrósł na posłannika odwiecznej sprawiedliwości, który zdeptanej kobiecie przyniósł spokój i przebaczenie.",
+          "wyjasnienie": "Węgiełek przywraca Mariannie godność, przebaczając jej krzywdę, którą wyrządzili inni."
+        },
+        {
+          "nazwa": "prosta miłość",
+          "waznosc": 0.6,
+          "cytat": "Aż mnie, z przeproszeniem łaski pańskiej, zemdliło z wielkiej litości, kiedym to usłyszał.",
+          "wyjasnienie": "Uczucie Węgiełka rodzi się z litości i wdzięczności, nie z rachunku."
+        },
+        {
+          "nazwa": "filantropia Wokulskiego",
+          "waznosc": 0.5,
+          "cytat": "Ona będzie miała pięćset rubli posagu, no i co potrzeba na bieliznę i gospodarstwo.",
+          "wyjasnienie": "Wokulski konsekwentnie zabezpiecza los ludzi, którym kiedyś pomógł."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 168,
+      "do_akapitu": 275,
+      "tytul": "Zasłona spada podczas rautu",
+      "streszczenie": "Na raucie u Rzeżuchowskich Wokulski widzi Izabelę odurzoną grą Molinariego i siedzącą z nim przy kolacji, po czym w szale ucieka na ulicę. Ochocki i Wąsowska komentują zachowanie Izabeli i uczucia Wokulskiego, a Izabela, choć zrażona impertynencją skrzypka, pogodzi się z nim i oświadcza, że dla Wokulskiego nie wyrzeknie się swoich upodobań.",
+      "miejsce": "salon Rzeżuchowskich",
+      "powod_podzialu": "Akcja przenosi się na raut z Molinarim u państwa Rzeżuchowskich.",
+      "konflikt": 0.8,
+      "waznosc": 0.9,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.9,
+          "emocje": "wstrząśnięty, zrozpaczony i oszołomiony",
+          "cytat": "Boże miłosierny! — szepnął — zdejmijże ze mnie to przekleństwo",
+          "wyjasnienie": "Wokulski pierwszy raz widzi Izabelę bez złudzeń i ucieka, bojąc się utraty rozumu."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "zauroczona, kapryśna i wyniosła",
+          "cytat": "Otóż oświadczam ci raz na zawsze, że ani myślę wyrzekać się dla Wokulskiego moich sympatyj i upodobań.",
+          "wyjasnienie": "Izabela ulega urokowi skrzypka i broni swojej swobody wobec konkurenta."
+        },
+        {
+          "nazwa": "Molinari",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "znużony, pewny siebie i natarczywy",
+          "cytat": "Grał dobrze i wyglądał przyzwoicie, lecz było widać po nim, że już pogodził się z rolą półbożka łaskawego dla swoich wiernych.",
+          "wyjasnienie": "Modny skrzypek uwodzi Izabelę na oczach całego towarzystwa."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "przenikliwy, szczery i zadziorny",
+          "cytat": "Przegra kobieta, i to na łeb, na szyję. Przecież dlatego kobiety wszędzie są niewolnicami, że lgną do tych, którzy je lekceważą.",
+          "wyjasnienie": "Ochocki demaskuje kuzynkę i wypowiada wiarę w siłę Wokulskiego."
+        },
+        {
+          "nazwa": "pani Wąsowska",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "współczująca, zmieszana i bystra",
+          "cytat": "Panią Wąsowską oblał mocny rumieniec; zmieszała się tak, że wachlarz upadł jej na posadzkę.",
+          "wyjasnienie": "Wąsowska zdradza się z uczuciem do Wokulskiego, a mimo to wspiera jego starania o Izabelę."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "wyniosły i dowcipny",
+          "cytat": "W parę minut dowcip księcia obleciał wszystkie sale",
+          "wyjasnienie": "Książę jednym żartem przesądza o towarzyskim losie Molinariego."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "dumna i chłodna",
+          "cytat": "Wcale go nie prosiłam — odpowiedziała dumnie hrabina.",
+          "wyjasnienie": "Ciotka odmawia zaproszenia skrzypka, co studzi entuzjazm Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Zachowanie Izabeli wobec Molinariego jest osią rautu i źródłem przełomu w Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "przejrzenie na oczy",
+          "waznosc": 0.9,
+          "cytat": "Wokulskiemu znowu zdawało się, że z oczu spada mu zasłona, poza którą widać zupełnie inny świat i inną pannę Izabelę.",
+          "wyjasnienie": "Raut jest momentem, w którym Wokulskiemu zaczynają się otwierać oczy."
+        },
+        {
+          "nazwa": "kult sławy i pozoru",
+          "waznosc": 0.6,
+          "cytat": "Były tam namiętnie odrzucone głowy, zarumienione policzki, pałające oczy, rozchylone i drgające usta, jakby pod wpływem narkotyku.",
+          "wyjasnienie": "Uwielbienie dla skrzypka przypomina zbiorowe odurzenie."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "To właśnie będzie interesować się takim, który ją lekceważy.",
+          "wyjasnienie": "Wąsowska trafnie diagnozuje, że Izabelę pociąga lekceważenie, a nie oddanie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 276,
+      "do_akapitu": 288,
+      "tytul": "Apollo zmienia twarze",
+      "streszczenie": "W domu Izabela widzi w posągu Apolla rysy Molinariego i rozpamiętuje jego zuchwałe wyznania, potem broni go jako ofiary zawiści, aż wspomnienie blednie i Apollo zaczyna przypominać innych. Po tygodniu wraca dawna wizja z twarzą Wokulskiego i Izabela uświadamia sobie, że on przestał ich odwiedzać.",
+      "miejsce": "pokój Izabeli",
+      "powod_podzialu": "Izabela wraca z rautu do swojego pokoju.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "rozmarzona, niespokojna i zmienna",
+          "cytat": "Nie mogła zasnąć, w sercu jej walczyły najsprzeczniejsze uczucia: gniew, obawa, ciekawość i jakaś tkliwość.",
+          "wyjasnienie": "Izabela przeżywa krótkie zauroczenie skrzypkiem i jego szybkie wygaśnięcie."
+        },
+        {
+          "nazwa": "pan Pieczarkowski",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "plotkarski i chwiejny",
+          "cytat": "że tak mierny skrzypek i pospolity człowiek tylko w Warszawie mógł doznać podobnych owacyj",
+          "wyjasnienie": "Wielbiciel, który niedawno wychwalał Molinariego, teraz go potępia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje wnętrze Izabeli i zmienność jej uczuć.",
+      "motywy": [
+        {
+          "nazwa": "zmienność uczuć",
+          "waznosc": 0.8,
+          "cytat": "Apollo zaczyna być podobnym do Szastalskiego i że Molinari szybko zaciera się w jej pamięci",
+          "wyjasnienie": "Posąg Apolla odbija kolejne przelotne fascynacje Izabeli."
+        },
+        {
+          "nazwa": "marzenia Izabeli",
+          "waznosc": 0.6,
+          "cytat": "zdawało jej się, że marmurowy bożek ma coś z postawy i rysów skrzypka",
+          "wyjasnienie": "Izabela kocha raczej wyobrażony ideał niż żywego człowieka."
+        },
+        {
+          "nazwa": "przeczucie i wizja",
+          "waznosc": 0.5,
+          "cytat": "W tej chwili wionął wiatr i z tumanów ukazała się twarz Wokulskiego, także w olbrzymich rozmiarach.",
+          "wyjasnienie": "Powracająca wizja łączy los rodziny Łęckich z osobą Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 289,
+      "do_akapitu": 304,
+      "tytul": "Apatia po szaleństwie",
+      "streszczenie": "Po raucie Wokulski zapada w apatię, liczy godziny i rozmyśla o Darwinie oraz złudności lęku przed śmiercią. Rzecki przypomina mu o procentach dla Łęckiego i namawia na wizytę u pani Stawskiej, a potem z radością biegnie ją zapowiedzieć.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Narracja cofa się do nocy po raucie, gdy Wokulski wraca do swojego mieszkania.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "apatyczny, pusty i zrezygnowany",
+          "cytat": "Istotnie, obawa śmierci jest najkomiczniejszym złudzeniem, jakiemu od tylu wieków ulega ludzkość.",
+          "wyjasnienie": "Wokulski traci zainteresowanie życiem i oswaja się z myślą o śmierci."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "zatroskany i pełen nadziei",
+          "cytat": "Pani Stawska jest jakaś markotna. Może byś ją odwiedził?",
+          "wyjasnienie": "Rzecki próbuje wyrwać przyjaciela z apatii i skierować go do Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Stan Wokulskiego po raucie jest zapowiedzią jego późniejszych kryzysów.",
+      "motywy": [
+        {
+          "nazwa": "apatia i myśli o śmierci",
+          "waznosc": 0.9,
+          "cytat": "nie mógł oprzeć się uwadze, że całe to życie, pełne niepokoju i udręczeń, jest kapitalnym głupstwem",
+          "wyjasnienie": "Rozczarowanie miłością zamienia się w pogardę dla życia."
+        },
+        {
+          "nazwa": "darwinizm i walka o byt",
+          "waznosc": 0.5,
+          "cytat": "Co to jest dobór naturalny? Jest to skutek walki o byt, w której giną istoty nie posiadające pewnych uzdolnień, a zwyciężają więcej uzdolnione.",
+          "wyjasnienie": "Wokulski szuka w nauce racjonalnego uzasadnienia swojej rezygnacji."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.5,
+          "cytat": "Bardzo czule pożegnał Wokulskiego, wpadł do sklepu po pieniądze, potem siadł w dorożkę i kazał jechać do pani Misiewiczowej.",
+          "wyjasnienie": "Rzecki wykorzystuje kryzys przyjaciela, by zbliżyć go do Stawskiej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 305,
+      "do_akapitu": 321,
+      "tytul": "Wieczory u pani Stawskiej",
+      "streszczenie": "Rzecki zapowiada pani Misiewiczowej, że Wokulski zerwał z Łęckimi i przyjdzie wieczorem. Wokulski zaczyna bywać co wieczór, słucha Stawskiej i mówi przypowieściami o ćmie i o przyjaciołach mijających się w drodze, które ona odczytuje jako znaki nadziei.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki przyjeżdża dorożką do mieszkania pani Misiewiczowej i jej córki.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "zamyślony, melancholijny i nieobecny",
+          "cytat": "Człowiek jest jak ćma: na oślep rwie się do ognia, choć go boli i choć się w nim spali.",
+          "wyjasnienie": "Wokulski szuka u Stawskiej ukojenia, mówiąc zagadkami o własnej miłości."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "zakochana, wzruszona i pełna nadziei",
+          "cytat": "Z nami tak nie będzie!",
+          "wyjasnienie": "Stawska odczytuje słowa Wokulskiego jako zapowiedź wspólnej przyszłości."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": 0.7,
+          "emocje": "uradowany i konspiracyjny",
+          "cytat": "Zdaje mi się (ale mówię to pani w największej tajemnicy), że Wokulski już stanowczo zerwał z Łęckimi",
+          "wyjasnienie": "Rzecki przekazuje matce Stawskiej pomyślną nowinę."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "uradowana i pełna nadziei",
+          "cytat": "rzekła pani Misiewiczowa składając ręce",
+          "wyjasnienie": "Matka Stawskiej z nadzieją przyjmuje wieść o zerwaniu z Łęckimi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski i Stawska tworzą tu złudną więź, na której opierają się nadzieje Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "rodzące się uczucie",
+          "waznosc": 0.8,
+          "cytat": "pomyślała pani Stawska i serce jej spieszniej uderzyło",
+          "wyjasnienie": "Stawska coraz głębiej zakochuje się w Wokulskim."
+        },
+        {
+          "nazwa": "przypadek i los",
+          "waznosc": 0.5,
+          "cytat": "Los czasami mocno żartuje z ludzi",
+          "wyjasnienie": "Przypowieść o dwóch przyjaciołach zapowiada mijanie się Wokulskiego i Stawskiej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 322,
+      "do_akapitu": 331,
+      "tytul": "Pustka i plan sklepu Stawskiej",
+      "streszczenie": "Poza wieczorami u Stawskiej Wokulski tkwi w apatii, zaniedbuje interesy i żałuje, że nie został w Paryżu przy wynalazku. Ożywia się dopiero, gdy Rzecki wspomina o prześladowaniach Stawskiej przez Milerową, i postanawia sfinansować jej własny sklep.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Narracja wraca do dni, które Wokulski spędza samotnie w swoim mieszkaniu.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.6,
+          "emocje": "apatyczny, gorzki i wstydliwy",
+          "cytat": "Pogardzałbym sam sobą, gdyby z tego świata miała mnie wymieść spódnica",
+          "wyjasnienie": "Wokulski walczy z rezygnacją i szuka pociechy w pomocy Stawskiej."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "zatroskany i przestraszony",
+          "cytat": "zawołał przestraszony Rzecki. — Zgubiłbyś tym panią Stawską.",
+          "wyjasnienie": "Rzecki pilnuje, by pomoc Wokulskiego nie skompromitowała Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski pogrąża się w kryzysie, ale podejmuje decyzję o pomocy Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "apatia i myśli o śmierci",
+          "waznosc": 0.8,
+          "cytat": "Zdawało mu się, że potęga, której nie umiałby nazwać, wyrzuciła go poza obręb wszelkich spraw, nadziei, pragnień",
+          "wyjasnienie": "Życie Wokulskiego traci sens i kierunek."
+        },
+        {
+          "nazwa": "nauka i wynalazek",
+          "waznosc": 0.5,
+          "cytat": "Kto wie, czy już dziś nie posiadałbym broni, która prędzej czy później wytępi potwory z ludzką twarzą.",
+          "wyjasnienie": "Porzucona w Paryżu praca naukowa wraca jako alternatywa dla miłości."
+        },
+        {
+          "nazwa": "filantropia Wokulskiego",
+          "waznosc": 0.5,
+          "cytat": "Namów Stawską, ażeby sama na siebie założyła sklep, a my jej dostarczymy funduszów.",
+          "wyjasnienie": "Wokulski zamienia współczucie dla Stawskiej w konkretną pomoc."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 332,
+      "do_akapitu": 337,
+      "tytul": "Bezwarunkowe oddanie Stawskiej",
+      "streszczenie": "Rzecki przynosi paniom wieść o funduszach na sklep. Stawska oświadcza, że zrobi wszystko, czego zechce Wokulski, czym przeraża matkę.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki biegnie do mieszkania pań z nowiną.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.9,
+          "nastroj": 0.4,
+          "emocje": "oddana, stanowcza i zakochana",
+          "cytat": "Zrobię tak, jak zechce pan Wokulski. Każe mi otworzyć sklep, otworzę; każe zostać u Milerowej, zostanę.",
+          "wyjasnienie": "Stawska otwarcie zdradza całkowite oddanie Wokulskiemu."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "zakłopotana i przestraszona",
+          "cytat": "Pomyśl, na co się narażasz mówiąc w podobny sposób?",
+          "wyjasnienie": "Matka obawia się, że wyznanie córki ją skompromituje."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.6,
+          "emocje": "ożywiony i przekonujący",
+          "cytat": "Spłacicie nas panie w ciągu paru lat, i basta.",
+          "wyjasnienie": "Rzecki rozwiewa skrupuły pań co do przyjęcia pomocy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wyznanie Stawskiej odsłania, jak głęboko związała się z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "rodzące się uczucie",
+          "waznosc": 0.8,
+          "cytat": "którą przerażała stanowczość córki dotychczas tak łagodnej i uległej",
+          "wyjasnienie": "Miłość zmienia łagodną Stawską w kobietę gotową na wszystko."
+        },
+        {
+          "nazwa": "filantropia Wokulskiego",
+          "waznosc": 0.5,
+          "cytat": "Nie wiem, czy nam wypada przyjmować taką ofiarę?",
+          "wyjasnienie": "Hojność Wokulskiego budzi u ubogich, ale dumnych kobiet skrupuły."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 338,
+      "do_akapitu": 368,
+      "tytul": "Wąsowska prowadzi go z powrotem",
+      "streszczenie": "Pani Wąsowska zabiera Wokulskiego do karety i wyrzuca mu zazdrość o Molinariego, a on wyjaśnia, że ołtarz okazał się krzesłem. Gdy Wąsowska sugeruje, że kokieteria Izabeli była odwetem za plotki o Stawskiej, Wokulski cofa podejrzenia i biegnie do Izabeli, nie dostrzegając uczucia swojej rozmówczyni.",
+      "miejsce": "kareta pani Wąsowskiej",
+      "powod_podzialu": "Wokulski spotyka na ulicy karetę pani Wąsowskiej i wsiada do niej.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.1,
+          "emocje": "zgorzkniały, potem skruszony i ożywiony",
+          "cytat": "Pani wie, że dla mężczyzny kochającego kobieta jest świętością jak ołtarz.",
+          "wyjasnienie": "Wokulski tłumaczy swoje rozczarowanie, a potem daje się przekonać, że krzywdził Izabelę."
+        },
+        {
+          "nazwa": "pani Wąsowska",
+          "waznosc": 0.8,
+          "nastroj": 0.0,
+          "emocje": "energiczna, wzruszona i ukrycie zakochana",
+          "cytat": "Proszę się do mnie nie umizgać, bo dla zakochanej kobiety mężczyzna jest ołtarzem",
+          "wyjasnienie": "Wąsowska wbrew własnemu uczuciu godzi Wokulskiego z Izabelą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski zmienia w tej rozmowie decyzję i wraca do Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "przejrzenie na oczy",
+          "waznosc": 0.8,
+          "cytat": "Zaczynamy przypuszczać, że ów ołtarz jest naprawdę tylko krzesłem.",
+          "wyjasnienie": "Wokulski formułuje swoje rozczarowanie, ale zaraz się z niego wycofuje."
+        },
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.7,
+          "cytat": "Przysięgam pani, że czczę pannę Izabelę i że największym dla mnie nieszczęściem jest moje nierozważne słowo",
+          "wyjasnienie": "Wystarczy cień usprawiedliwienia, by Wokulski znów ubóstwiał Izabelę."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Głos jej drgnął, ale Wokulski nie spostrzegł tego.",
+          "wyjasnienie": "Wąsowska cierpi w milczeniu, pchając ukochanego ku innej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 369,
+      "do_akapitu": 390,
+      "tytul": "Zaręczyny za cenę wynalazku",
+      "streszczenie": "Wokulski przeprasza Izabelę za podejrzenia, a ona przebacza i pozwala mu mieć nadzieję. W uniesieniu oddaje jej medalion z blaszką cudownego metalu, symbolem porzuconej pracy naukowej, a Izabela przyjmuje go słowami, że bierze go do niewoli.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Wokulski wysiada z karety i wchodzi do mieszkania Łęckich.",
+      "konflikt": 0.3,
+      "waznosc": 1.0,
+      "nastroj": 0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.8,
+          "emocje": "skruszony, uniesiony i szczęśliwy",
+          "cytat": "Odtąd, oprócz pani, już nie mam innego szczęścia na świecie; została mi pani albo śmierć.",
+          "wyjasnienie": "Wokulski stawia całą przyszłość na Izabelę, rezygnując z naukowego powołania."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "zarumieniona, łaskawa i zwycięska",
+          "cytat": "Jeżeli tak, więc biorę pana do niewoli — rzekła panna Izabela i zawiesiła medalion na szyi.",
+          "wyjasnienie": "Izabela przyjmuje oświadczyny jak hołd i zdobycz."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję, która wiąże jego los z Izabelą i zamyka drogę do nauki.",
+      "motywy": [
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.8,
+          "cytat": "Otom podły — pomyślał Wokulski. — I ja taką kobietę podejrzywałem",
+          "wyjasnienie": "Wokulski znów widzi w Izabeli ideał i oskarża siebie."
+        },
+        {
+          "nazwa": "miłość kontra nauka",
+          "waznosc": 0.8,
+          "cytat": "ale w każdym razie myśl o niej była jedyną rywalką pani",
+          "wyjasnienie": "Wokulski oddaje ukochanej symbol porzuconej pracy nad wynalazkiem."
+        },
+        {
+          "nazwa": "nauka i wynalazek",
+          "waznosc": 0.6,
+          "cytat": "A jednak jest to klejnot, jakiego nie posiada żaden skarbiec, nasienie wielkiego wynalazku, który może ludzkość przemienić.",
+          "wyjasnienie": "Blaszka w medalionie przypomina o wielkiej szansie, z której Wokulski rezygnuje."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 391,
+      "do_akapitu": 398,
+      "tytul": "Szczęście i wieść z Algieru",
+      "streszczenie": "Rozpromieniony Wokulski ogłasza Rzeckiemu zaręczyny z Izabelą. Pobladły Rzecki przekazuje list Mraczewskiego, z którego wynika, że mąż Stawskiej żyje w Algierze pod fałszywym nazwiskiem.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Wokulski wraca od Łęckich i wpada do sklepu.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.8,
+          "emocje": "rozpromieniony i spokojny",
+          "cytat": "Powinszuj mi. Jestem narzeczonym panny Łęckiej.",
+          "wyjasnienie": "Wokulski dzieli się szczęściem i obojętnie przyjmuje wieść o Stawskim."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.6,
+          "emocje": "zaskoczony, pobladły i zawiedziony",
+          "cytat": "Ano pisze mi teraz z Lyonu, że Ludwik Stawski żyje i mieszka w Algierze, tylko pod nazwiskiem Ernesta Waltera.",
+          "wyjasnienie": "Rzecki widzi upadek swoich planów i przynosi wieść, która je przekreśla."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Zderzenie radości Wokulskiego z rozpaczą Rzeckiego zamyka wątek swatów.",
+      "motywy": [
+        {
+          "nazwa": "złudne szczęście",
+          "waznosc": 0.7,
+          "cytat": "był tak rozpromieniony, że pan Ignacy nieledwie przeraził się",
+          "wyjasnienie": "Radość Wokulskiego budzi w przyjacielu lęk zamiast ulgi."
+        },
+        {
+          "nazwa": "swaty Rzeckiego",
+          "waznosc": 0.6,
+          "cytat": "Ale Rzecki, zamiast winszować, mocno pobladł.",
+          "wyjasnienie": "Plany Rzeckiego wobec Stawskiej rozpadają się w jednej chwili."
+        },
+        {
+          "nazwa": "przeszkoda małżeńska",
+          "waznosc": 0.6,
+          "cytat": "Sprawdzimy to — odpowiedział Wokulski i spokojnie zanotował w katalogu adres.",
+          "wyjasnienie": "Odnalezienie męża Stawskiej ostatecznie zamyka jej drogę do Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 399,
+      "do_akapitu": 407,
+      "tytul": "Narzeczony zapomina o Stawskiej",
+      "streszczenie": "Wokulski spędza teraz popołudnia u Łęckich i żartobliwie wita Rzeckiego. Stary subiekt mówi mu o chorobie Stawskiej i jej zamiarze wyjazdu oraz o tym, że pożyczył jej własne oszczędności.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Narracja przechodzi do dni po zaręczynach, gdy Rzecki odwiedza Wokulskiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "pogodny, roztargniony i beztroski",
+          "cytat": "Cóż, mój stary! — zawołał Wokulski. — Jakże tam z księciem Lulu?",
+          "wyjasnienie": "Szczęśliwy Wokulski traci z oczu cierpienie Stawskiej."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "smutny, powściągliwy i ofiarny",
+          "cytat": "Pani Stawska — rzekł — już nie jest u Milerowej",
+          "wyjasnienie": "Rzecki dyskretnie upomina się o Stawską i sam ją wspiera."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rozmowa pokazuje, jak zaręczyny odcięły Wokulskiego od ludzi, którzy go kochają.",
+      "motywy": [
+        {
+          "nazwa": "złudne szczęście",
+          "waznosc": 0.6,
+          "cytat": "Odtąd każde popołudnie spędzał u państwa Łęckich, a nawet raz na zawsze został zaproszony na obiady.",
+          "wyjasnienie": "Wokulski wchodzi do domu Łęckich, myśląc, że osiągnął cel."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.6,
+          "cytat": "Owszem; pożyczyłem jej nawet tysiąc dwieście rubli.",
+          "wyjasnienie": "Rzecki ofiarnie pomaga Stawskiej z własnych skromnych oszczędności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 408,
+      "do_akapitu": 413,
+      "tytul": "Ciche pożegnanie z nadzieją",
+      "streszczenie": "Wokulski odwiedza wychudłą panią Stawską, która mówi o wyjeździe i możliwym powrocie męża. Gdy obiecuje sprawdzić wiadomość, Stawska płacze i życzy mu szczęścia.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Wokulski jedzie do pani Stawskiej.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.9,
+          "nastroj": -0.7,
+          "emocje": "smutna, zrezygnowana i czuła",
+          "cytat": "Pan taki dobry dla nas — szepnęła. — Niechże pan będzie szczęśliwy",
+          "wyjasnienie": "Stawska z godnością rezygnuje z nadziei i życzy Wokulskiemu szczęścia z inną."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "uprzejmy i nieświadomy",
+          "cytat": "Mówił mi o tym Rzecki i pozwoli pani, że postaram się o sprawdzenie tej wiadomości",
+          "wyjasnienie": "Wokulski odpowiada rzeczową pomocą, nie dostrzegając uczucia Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cierpienie Stawskiej jest ciężarem emocjonalnym tej sceny.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Była bardzo mizerna; jej słodkie oczy wydawały się jeszcze większe i jeszcze smutniejsze.",
+          "wyjasnienie": "Stawska kocha Wokulskiego bez wzajemności i bez skargi."
+        },
+        {
+          "nazwa": "wyrzeczenie i rezygnacja",
+          "waznosc": 0.6,
+          "cytat": "Pani Stawska zalała się łzami.",
+          "wyjasnienie": "Łzy Stawskiej zamykają jej nadzieje na wspólną przyszłość."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 414,
+      "do_akapitu": 421,
+      "tytul": "Narzeczeni, którzy się nie znają",
+      "streszczenie": "Izabela mówi pani Wąsowskiej, że przyjęła Wokulskiego, chwaląc go jako idealnego, bogatego i niezazdrosnego męża. Wąsowska sceptycznie zauważa, że oboje zupełnie się nie znają.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "O tej samej godzinie akcja przenosi się do Izabeli, którą odwiedza pani Wąsowska.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "zadowolona, wyrachowana i pewna siebie",
+          "cytat": "W każdym razie jest to idealny mąż: bogaty, nietuzinkowy, a nade wszystko człowiek gołębiego serca.",
+          "wyjasnienie": "Izabela traktuje zaręczyny jako korzystny układ z łatwym do kierowania mężczyzną."
+        },
+        {
+          "nazwa": "pani Wąsowska",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zamyślona, sceptyczna i smutna",
+          "cytat": "Że jeżeli on tak zna ciebie, jak ty jego, to oboje bardzo się nie znacie.",
+          "wyjasnienie": "Wąsowska przepowiada, że związek opiera się na wzajemnym niezrozumieniu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Słowa Izabeli odsłaniają, jak naprawdę postrzega Wokulskiego i zaręczyny.",
+      "motywy": [
+        {
+          "nazwa": "ślepota miłości",
+          "waznosc": 0.8,
+          "cytat": "Prawdziwa miłość ma zawiązane oczy.",
+          "wyjasnienie": "Izabela liczy na ślepotę Wokulskiego, nie widząc własnej."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.7,
+          "cytat": "Tym przyjemniej zejdzie nam miodowy miesiąc.",
+          "wyjasnienie": "Izabela traktuje związek lekko i wygodnie, bez prawdziwego uczucia."
+        }
+      ]
+    }
+  ]
+}

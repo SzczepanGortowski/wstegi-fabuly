@@ -1,0 +1,246 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 3,
+      "tytul": "Stary subiekt zaczyna świadectwo",
+      "streszczenie": "Rzecki, siadając do pamiętnika, narzeka na modę, która psuje subiektów i polityków, i zapowiada, że opisze, jak dawniej kształtowali się dobrzy subiekci. Już na wstępie zdradza wiarę w ród Bonapartych.",
+      "miejsce": "pokój Rzeckiego przy sklepie",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "zgorzkniały, nostalgiczny i pouczający",
+          "cytat": "W tej bowiem pisaninie chcę mówić nie o Bonapartym, ale o sobie, ażeby wiedziano, jakim sposobem tworzyli się dobrzy subiekci i choć nie uczeni, ale rozsądni politycy.",
+          "wyjasnienie": "Narrator pamiętnika ustala ton i cel swoich zapisków."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedynym głosem tej sceny i wprowadza czytelnika w swój pamiętnik.",
+      "motywy": [
+        {
+          "nazwa": "dawny etos kupiecki",
+          "waznosc": 0.7,
+          "cytat": "Ze smutkiem od kilku lat uważam, że na świecie jest coraz mniej dobrych subiektów i rozumnych polityków, bo wszyscy stosują się do mody.",
+          "wyjasnienie": "Rzecki przeciwstawia dawną solidność subiektów współczesnej pogoni za modą."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.6,
+          "cytat": "Zobaczycie, co jeszcze zrobi Napoleonek IV, który po cichu uczy się sztuki wojennej u Anglików!",
+          "wyjasnienie": "Wiara w Bonapartych od pierwszych zdań wyznacza polityczną naiwność narratora."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 4,
+      "do_akapitu": 80,
+      "tytul": "Dziedzictwo ojca bonapartysty",
+      "streszczenie": "Mały Ignaś dorasta na Starym Mieście przy ojcu, który musztruje go i uczy czekać na nowego Napoleona, spierając się z panami Raczkiem i Domańskim. Ojciec umiera na wieść o pojawieniu się Ludwika Napoleona, każąc synowi wszystko pamiętać. Opiekunowie postanawiają oddać chłopca do sklepu Mincla, a przy okazji Raczek oświadcza się ciotce.",
+      "miejsce": "mieszkanie ojca na Starym Mieście",
+      "powod_podzialu": "Narrator przechodzi od uwag ogólnych do wspomnień z dzieciństwa w mieszkaniu ojca na Starym Mieście.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "ojciec Ignacego Rzeckiego",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "niezłomny, żarliwy i ufny",
+          "cytat": "Pamiętaj, że Bonapartów Bóg zesłał, ażeby zrobili porządek na świecie, a dopóty nie będzie porządku ani sprawiedliwości, dopóki nie wypełni się testament cesarza.",
+          "wyjasnienie": "Były żołnierz wychowuje syna w kulcie Napoleona i umiera z wiarą w jego powrót."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "ufny, posłuszny i zapatrzony",
+          "cytat": "Już wówczas zdania mego ojca głęboko wyrzynały mi się w pamięci, ale dopiero późniejsze wypadki nadały im cudowny, nieomal proroczy charakter.",
+          "wyjasnienie": "Chłopiec chłonie wiarę ojca, po jego śmierci sam wybiera naukę w sklepie."
+        },
+        {
+          "nazwa": "pan Raczek",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "zgryźliwy, sceptyczny i rubaszny",
+          "cytat": "E! wiesz, stary, że już za długo czekamy na nowego Napoleona. Ja siwieć zaczynam i coraz gorzej podupadam, a jego jak nie było, tak i nie ma.",
+          "wyjasnienie": "Sceptyczny kolega ojca przynosi wieść o Napoleonie, a potem żeni się z ciotką."
+        },
+        {
+          "nazwa": "pan Domański",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "przygnębiony, praktyczny i podchmielony",
+          "cytat": "Po co robić duże ceregiele. Jejmość nie masz opieki, on nie ma gospodyni; pobierzcie się i przygarnijcie Ignasia, a będziecie nawet mieli dziecko.",
+          "wyjasnienie": "Drugi kolega ojca kojarzy małżeństwo ciotki z Raczkiem i załatwia Ignasiowi miejsce u Mincla."
+        },
+        {
+          "nazwa": "ciotka Zuzanna",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "zgorszona, płaczliwa i kłótliwa",
+          "cytat": "Zobaczysz, niedowiarku — lamentowała nieraz ciotka — że za te sztuki będą cię pławić w smole.",
+          "wyjasnienie": "Ciotka prowadzi dom, sprzecza się z gośćmi i w końcu przyjmuje oświadczyny Raczka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ojciec przekazuje synowi wiarę w Napoleona i sprawiedliwość, która ukształtuje całe życie Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.9,
+          "cytat": "Będzie sprawiedliwość, choćby i Napoleona nie stało. Ale i Napoleon się znajdzie.",
+          "wyjasnienie": "Kult Napoleona jako zapowiedzi sprawiedliwości jest ojcowskim dziedzictwem Rzeckiego."
+        },
+        {
+          "nazwa": "śmierć i przemijanie",
+          "waznosc": 0.6,
+          "cytat": "Tylko wyciągnął do mnie rękę i patrząc wzrokiem, którego nie zapomnę, wyszeptał",
+          "wyjasnienie": "Śmierć ojca zamyka dzieciństwo Ignasia i zostawia mu nakaz pamięci."
+        },
+        {
+          "nazwa": "wybór drogi życiowej",
+          "waznosc": 0.5,
+          "cytat": "Lecz gdy zapytano mnie: do czego mam ochotę? odpowiedziałem, że do sklepu.",
+          "wyjasnienie": "Decyzja o terminie u Mincla otwiera kupiecką drogę Rzeckiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 81,
+      "do_akapitu": 139,
+      "tytul": "Szkoła subiekta u Mincla",
+      "streszczenie": "Ignaś terminuje w ciemnym sklepie Mincla na Podwalu, gdzie surowy, ale troskliwy pryncypał uczy go dyscypliną, oszczędnością i niedzielnymi lekcjami towaroznawstwa. Sklep dzieli się na stronnictwo proniemieckie i antyniemieckie, a nienawiść starego do Napoleona kończy się wybijaniem szyb, aresztem i jego śmiercią przy księdze handlowej.",
+      "miejsce": "sklep Mincla na Podwalu",
+      "powod_podzialu": "Akcja przenosi się z domu ojca do sklepu Mincla na Podwalu, gdzie Ignaś rozpoczyna termin.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Jan Mincel starszy",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "surowy, czujny i opiekuńczy",
+          "cytat": "Sag mir — powiedz mi: was ist das? co to jest? Das ist Schublade — to jest szublada. Zobacz, co jest w te szublade.",
+          "wyjasnienie": "Pryncypał wychowuje Ignasia na kupca, a jego nienawiść do Napoleona prowadzi go do upadku i śmierci."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "pilny, przywiązany i lojalny",
+          "cytat": "Wolałbym dostać cięgi wszystkimi dyscyplinami, aniżeli znowu kiedy usłyszeć ten drżący głos i zobaczyć wylęknione spojrzenie pryncypała.",
+          "wyjasnienie": "Uczeń przechodzi przez surową szkołę sklepu i przywiązuje się do pryncypała jak do rodziny."
+        },
+        {
+          "nazwa": "Franc Mincel",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "zaspany, niedbały i znudzony",
+          "cytat": "Wchodził z oczyma zaspanymi, ziewający, obojętnie całował stryja w ramię i przez cały dzień skrobał się w głowę",
+          "wyjasnienie": "Starszy synowiec obsługuje towary kolonialne i najczęściej obrywa od stryja."
+        },
+        {
+          "nazwa": "Jan Mincel młodszy",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "łagodny, przekorny i niezdarny",
+          "cytat": "Baje stary, baje! Napoleon był chwat, choćby za to samo, że wygnał hyclów Szwabów. Nieprawda, Katz?",
+          "wyjasnienie": "Młodszy synowiec prowadzi galanterię i staje po stronie przeciwników Niemców, zyskując sympatię Ignasia."
+        },
+        {
+          "nazwa": "August Katz",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "milczący, punktualny i skryty",
+          "cytat": "Najraniej przychodził do roboty, krajał mydło i ważył krochmal jak automat; jadł, co mu podano, w najciemniejszym kącie sklepu, prawie wstydząc się tego, że doświadcza ludzkich potrzeb.",
+          "wyjasnienie": "Cichy subiekt od mydła należy do stronnictwa antyniemieckiego i może wybija szybę."
+        },
+        {
+          "nazwa": "matka Jana Mincla starszego",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "pogodna, krzątliwa i matczyna",
+          "cytat": "Gut Morgen, meine Kinder! Der Kaffee ist schon fertig",
+          "wyjasnienie": "Staruszka co rano rozdaje kawę i bułki, tworząc rodzinną atmosferę sklepu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Stary Mincel jest nauczycielem i sumieniem sklepu, a jego zasady i dziwactwa kształtują Rzeckiego jako subiekta.",
+      "motywy": [
+        {
+          "nazwa": "dawny etos kupiecki",
+          "waznosc": 0.9,
+          "cytat": "W tym otoczeniu upłynęło mi osiem lat, z których każdy dzień był podobny do wszystkich innych dni, jak kropla jesiennego deszczu do innych kropli jesiennego deszczu.",
+          "wyjasnienie": "Monotonna praca, oszczędność i nauka towarów tworzą wzór subiekta, który Rzecki będzie wyznawał."
+        },
+        {
+          "nazwa": "sklep jako rodzina",
+          "waznosc": 0.6,
+          "cytat": "Powoli, w ciągu paru lat, tak przywykliśmy do siebie, że stary Mincel nie mógł obejść się beze mnie, a ja nawet jego dyscypliny począłem uważać za coś, co należało do familijnych stosunków.",
+          "wyjasnienie": "Sklep zastępuje osieroconemu Ignasiowi dom i rodzinę."
+        },
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.6,
+          "cytat": "Dobry ten człowiek miał jedną wadę, oto — nienawidził Napoleona.",
+          "wyjasnienie": "Spór o Napoleona dzieli sklep na stronnictwa i doprowadza pryncypała do kompromitacji."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 140,
+      "do_akapitu": 146,
+      "tytul": "Koniec epoki, zagadka Wokulskiego",
+      "streszczenie": "Rzecki streszcza losy sklepu: podział między synowców, przeniesienie na Krakowskie Przedmieście i przejście interesu w ręce Wokulskiego. Wspomina odejście matki Mincla, żali się na upadek dawnego kupiectwa i zastanawia się, co Wokulski robi w Bułgarii.",
+      "miejsce": "sklep na Krakowskim Przedmieściu",
+      "powod_podzialu": "Narracja opuszcza Podwale i przenosi się do lokalu na Krakowskim Przedmieściu, który sklep zajmuje obecnie.",
+      "konflikt": 0.1,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "nostalgiczny, ciekawy i zaniepokojony",
+          "cytat": "Ponieważ nigdy nie był fanfaronem, więc chyba być musi bardzo wtajemniczonym w politykę; a w takim razie siedzi w Bułgarii nie przez miłość do handlu.",
+          "wyjasnienie": "Narrator łączy historię sklepu z teraźniejszością i snuje domysły o Wokulskim."
+        },
+        {
+          "nazwa": "matka Jana Mincla starszego",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "pogodna i gasnąca",
+          "cytat": "Tylko głos jej z roku na rok przyciszał się, dopóki wreszcie nie umilknął na wieki.",
+          "wyjasnienie": "Staruszka do końca powtarza poranne powitanie i odchodzi jako ostatnia świadkini dawnego sklepu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki spina dzieje sklepu z teraźniejszością i stawia pytanie o zamiary Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "dawny etos kupiecki",
+          "waznosc": 0.7,
+          "cytat": "Za moich czasów pryncypał był ojcem i nauczycielem praktykantów i najczujniejszym sługą sklepu; jego matka lub żona były gospodyniami, a wszyscy członkowie rodziny pracownikami.",
+          "wyjasnienie": "Rzecki przeciwstawia rodzinny model kupiectwa współczesnym pryncypałom."
+        },
+        {
+          "nazwa": "tajemnica Wokulskiego",
+          "waznosc": 0.7,
+          "cytat": "Ponieważ nigdy nie był fanfaronem, więc chyba być musi bardzo wtajemniczonym w politykę; a w takim razie siedzi w Bułgarii nie przez miłość do handlu.",
+          "wyjasnienie": "Rzecki dopatruje się w wyjeździe Wokulskiego ukrytych celów politycznych."
+        },
+        {
+          "nazwa": "śmierć i przemijanie",
+          "waznosc": 0.5,
+          "cytat": "Tylko głos jej z roku na rok przyciszał się, dopóki wreszcie nie umilknął na wieki.",
+          "wyjasnienie": "Odchodzą kolejni ludzie dawnego sklepu, a z nimi cały świat młodości Rzeckiego."
+        }
+      ]
+    }
+  ]
+}

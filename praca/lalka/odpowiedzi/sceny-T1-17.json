@@ -1,0 +1,712 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 8,
+      "tytul": "Upojenie nadzieją wzajemności",
+      "streszczenie": "Wracając wieczorem do domu, Wokulski rozpamiętuje każdy gest panny Izabeli i nie znajduje w nim śladu niechęci. Ogarnia go wielka życzliwość dla całej ludzkości i gotowość do poświęceń w imię ukochanej.",
+      "miejsce": "ulice Warszawy",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.5,
+      "nastroj": 0.8,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.9,
+          "emocje": "szczęśliwy, ufny, rozmarzony",
+          "cytat": "Cóż to za rozkoszna żona może być z takiej kobiety! Naturalnie, że powinienem na nią zasłużyć.",
+          "wyjasnienie": "Wokulski przeżywa euforię po życzliwym przyjęciu u Łęckich i buduje złudzenia co do Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem myśli Wokulskiego, jedynej postaci, i pokazuje szczyt jego nadziei.",
+      "motywy": [
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.8,
+          "cytat": "Traktowała go jak równego sobie i jak przyjaciela, zapraszała, aby ich częściej odwiedzał",
+          "wyjasnienie": "Wokulski odczytuje grzeczność Izabeli jako dowód sympatii."
+        },
+        {
+          "nazwa": "miłość a altruizm",
+          "waznosc": 0.6,
+          "cytat": "Zdawało się Wokulskiemu, że każdy uliczny przechodzień jest jego krewnym, bliższym lub dalszym, wesołym lub smutnym.",
+          "wyjasnienie": "Szczęście miłosne rozlewa się w Wokulskim w życzliwość dla wszystkich ludzi."
+        },
+        {
+          "nazwa": "fascynacja arystokracją",
+          "waznosc": 0.5,
+          "cytat": "byłem niesprawiedliwie uprzedzony do wielkich panów",
+          "wyjasnienie": "Wokulski porzuca dawną nieufność i idealizuje sferę arystokratyczną."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 9,
+      "do_akapitu": 36,
+      "tytul": "Litość zrodzona ze szczęścia",
+      "streszczenie": "W sklepie Wokulski zastaje płaczącego inkasenta Obermana, który zgubił ponad czterysta rubli; przy subiektach każe mu zapłacić, ale potajemnie obiecuje zwrot pieniędzy. Rzecki gani pryncypała za miękkość i ostrzega, że ludzie nie odpłacą mu współczuciem.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Wokulski wchodzi przez tylne drzwi do sklepu, w którym jeszcze pali się światło.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.8,
+          "emocje": "wspaniałomyślny, rozradowany, pobłażliwy",
+          "cytat": "Lękałbym się — odparł — gniewu boskiego, gdybym w takim dniu skrzywdził człowieka.",
+          "wyjasnienie": "Szczęśliwy Wokulski ratuje inkasenta przed utratą oszczędności."
+        },
+        {
+          "nazwa": "Oberman",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "zrozpaczony, potem uradowany",
+          "cytat": "Toż te pięćset rubli, co mam u panów, to mój cały majątek.",
+          "wyjasnienie": "Stary inkasent błaga o litość i otrzymuje ją w tajemnicy."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "rozdrażniony, surowy, zatroskany",
+          "cytat": "Byłeś nim zawsze i aż zanadto — oburzył się pan Ignacy — i przekonasz się, że dla ciebie ludzie takimi nie będą.",
+          "wyjasnienie": "Rzecki broni interesu firmy i przestrzega przyjaciela przed naiwną wiarą w ludzi."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "obojętny i wyczekujący",
+          "cytat": "Klejn i Lisiecki, obaj ubrani, czekali na wyrok pryncypała.",
+          "wyjasnienie": "Subiekt oznajmia przybycie pryncypała i czeka na rozstrzygnięcie sprawy."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "usłużny i cichy",
+          "cytat": "Klejn wdrapywał się na drabinkę, ażeby coś poprawić na półkach.",
+          "wyjasnienie": "Subiekt jest świadkiem sprawy Obermana."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski rozstrzyga los Obermana, a jego decyzja wynika z miłosnego uniesienia.",
+      "motywy": [
+        {
+          "nazwa": "litość i dobroczynność",
+          "waznosc": 0.7,
+          "cytat": "Dziś dopiero widzę, że trzeba być litościwym.",
+          "wyjasnienie": "Wokulski okazuje miłosierdzie, bo czuje się obdarowany przez los."
+        },
+        {
+          "nazwa": "ludzka niewdzięczność",
+          "waznosc": 0.5,
+          "cytat": "Nie życzę ci, abyś potrzebował kiedy wystawiać na próbę ich współczucia",
+          "wyjasnienie": "Rzecki zapowiada, że dobroć Wokulskiego nie zostanie odwzajemniona."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.4,
+          "cytat": "Już zesłał najlepsze — rzekł Wokulski myśląc o pannie Izabeli.",
+          "wyjasnienie": "Nawet decyzje handlowe Wokulskiego podporządkowane są myśli o Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 37,
+      "do_akapitu": 97,
+      "tytul": "Dobroczynność ofiarowana ukochanej",
+      "streszczenie": "W domu Wokulski uczy się angielskiego, postanawia wydobyć z długów barona Krzeszowskiego i odpowiada na list Marii, dawnej upadłej dziewczyny, która wyszła od magdalenek. Rano zleca furmanowi Wysockiemu przygotowanie dla niej pokoju, a gdy odmieniona i nieśmiała Maria przychodzi, urządza jej samodzielne życie szwaczki i pożycza pieniądze.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski opuszcza sklep i wraca do swojego mieszkania.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "spokojny, pewny siebie, opiekuńczy",
+          "cytat": "Jeżeli błogosławieństwo ma jaką wartość — mówił do siebie — cały kapitał błogosławieństw Obermana, wraz ze składanym procentem, ceduję jej",
+          "wyjasnienie": "Wokulski pomaga kolejnym ludziom, traktując dobre uczynki jako dar dla Izabeli."
+        },
+        {
+          "nazwa": "Maria",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "zawstydzona, nieśmiała, wzruszona",
+          "cytat": "patrzyła w ziemię, a na rzęsach jej błysnęły krople łez",
+          "wyjasnienie": "Dawna magdalenka, odmieniona przez pracę, otrzymuje szansę na samodzielne życie."
+        },
+        {
+          "nazwa": "Wysocki",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "wdzięczny, gorliwy, zdziwiony",
+          "cytat": "Z takiego interesu wielmożny pan mógłby się tylko nabawić nieszczęścia",
+          "wyjasnienie": "Furman, sam zobowiązany Wokulskiemu, ma zapewnić Marii mieszkanie i opiekę."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "zaspany, gadatliwy, zrzędliwy",
+          "cytat": "u pana to taka służba, że gorzej niż w kryminale: nawet szpać nie można iść, kiedy się chce",
+          "wyjasnienie": "Służący wykonuje polecenia i plotkuje o sprawie Obermana."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje wszystkie decyzje sceny, a jego filantropia jest motywowana miłością.",
+      "motywy": [
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.8,
+          "cytat": "Pożyczam je; zwróci mi je pani ratami, jak już zacznie iść robota.",
+          "wyjasnienie": "Wokulski pomaga Marii mądrze, dając jej narzędzia do pracy zamiast jałmużny."
+        },
+        {
+          "nazwa": "przemiana moralna",
+          "waznosc": 0.6,
+          "cytat": "Zdumiały go nadzwyczajne zmiany w niej.",
+          "wyjasnienie": "Maria, niegdyś cyniczna, okazuje się odmieniona przez pracę i opiekę."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.4,
+          "cytat": "Chciałbym przespać ten czas, dopóki znowu jej nie zobaczę",
+          "wyjasnienie": "Czas bez Izabeli wydaje się Wokulskiemu pusty."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 98,
+      "do_akapitu": 116,
+      "tytul": "Drzwi zamknięte przed dobroczyńcą",
+      "streszczenie": "Wokulski idzie do barona Krzeszowskiego, by mu podziękować i pomóc w długach, lecz lokaj Konstanty po długim zwlekaniu odprawia go, twierdząc, że baron jest ciężko chory. Ślady karcianej zabawy budzą w Wokulskim podejrzenie, że baron po prostu nie chce go przyjąć.",
+      "miejsce": "przedpokój mieszkania barona Krzeszowskiego",
+      "powod_podzialu": "Wokulski wychodzi z domu i udaje się do kamienicy barona Krzeszowskiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "dobrej woli, zniecierpliwiony, urażony",
+          "cytat": "Może baron — myślał — po prostu nie chce mojej wizyty?",
+          "wyjasnienie": "Wokulski przychodzi z zamiarem pomocy i zostaje odprawiony z niczym."
+        },
+        {
+          "nazwa": "Konstanty",
+          "waznosc": 0.5,
+          "nastroj": -0.1,
+          "emocje": "nieufny, potem łagodniejszy",
+          "cytat": "Bo pan jest chory z postrzału i doktorzy kazali mu dziś — jutro jechać do ciepłych krajów albo na wieś.",
+          "wyjasnienie": "Lokaj barona zbywa gościa wymówką o chorobie pana."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje dobre intencje Wokulskiego zderzone z niechęcią barona.",
+      "motywy": [
+        {
+          "nazwa": "litość i dobroczynność",
+          "waznosc": 0.5,
+          "cytat": "Nie mogę być obojętnym dla człowieka, który przeprosił pannę Izabelę",
+          "wyjasnienie": "Wokulski chce spłacić długi barona tylko dlatego, że ten przeprosił Izabelę."
+        },
+        {
+          "nazwa": "pozory i kłamstwo",
+          "waznosc": 0.5,
+          "cytat": "Dwa stoliki do kart, z których jeden miał złamaną nogę, a drugi gęsto zapisane sukno",
+          "wyjasnienie": "Ślady hulanki przeczą opowieści lokaja o ciężkiej chorobie barona."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 117,
+      "do_akapitu": 153,
+      "tytul": "Oszczerstwo w ustach dłużnika",
+      "streszczenie": "Baron Krzeszowski, wcale nie tak chory, skarży się hrabiemu Licińskiemu na długi i choroby, a dowiedziawszy się o wizycie Wokulskiego, oczernia go jako kupca, który zarobił na klaczy kosztem histerycznej baronowej. Lokaj Konstanty broni Wokulskiego i zostaje przepędzony, a hrabia nabiera wątpliwości.",
+      "miejsce": "mieszkanie barona Krzeszowskiego",
+      "powod_podzialu": "Narrator przenosi akcję do wnętrza mieszkania barona, gdzie ten siedzi z hrabią Licińskim.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zgorzkniały, rozdrażniony, złośliwy",
+          "cytat": "Ale człowiek, który dla pokazania się wyrzuca tysiące rubli, a gdzieś w kącie zarabia na histeryczkach po dwadzieścia pięć procent, taki człowiek nie jest smaczny",
+          "wyjasnienie": "Baron, podjudzony przez Maruszewicza, szkaluje Wokulskiego przed wpływowym hrabią."
+        },
+        {
+          "nazwa": "hrabia Liciński",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "zdziwiony, sceptyczny, zamyślony",
+          "cytat": "Nie spodziewałem się usłyszeć takiego zdania o tym panu",
+          "wyjasnienie": "Hrabia początkowo broni Wokulskiego, ale przyjmuje plotkę za prawdopodobną."
+        },
+        {
+          "nazwa": "Konstanty",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zniecierpliwiony, szczery, zuchwały",
+          "cytat": "Ja jestem tylko lokaj, ale przecie wolałbym wierzyć takiemu, co mi daje dwa ruble za wizytę, aniżeli takiemu, co ode mnie po trzy ruble pożycza",
+          "wyjasnienie": "Lokaj staje w obronie Wokulskiego i demaskuje Maruszewicza, za co zostaje wyrzucony."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron rozsiewa oszczerstwo, które podkopuje pozycję Wokulskiego wśród arystokratów.",
+      "motywy": [
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.8,
+          "cytat": "Układy między panią Krzeszowska i tym panem prowadził mój Maruszewicz i wiem to od niego.",
+          "wyjasnienie": "Zmyślona przez Maruszewicza historia o klaczy staje się bronią przeciw Wokulskiemu."
+        },
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.6,
+          "cytat": "takie małe świństewko, które może uchodzić w handlu, ale nie w towarzystwie",
+          "wyjasnienie": "Baron mierzy kupca miarą dżentelmeńskiego honoru, sam będąc zadłużonym hulaką."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.4,
+          "cytat": "pieniądze rozeszły się, ale choroby zostały",
+          "wyjasnienie": "Zrujnowany, schorowany baron uosabia rozkład swojej warstwy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 154,
+      "do_akapitu": 155,
+      "tytul": "Zasiane ziarno nieufności",
+      "streszczenie": "Wracając do domu, hrabia Liciński rozważa słowa barona i uznaje Wokulskiego za zbogaconego parweniusza, któremu spółkę można powierzyć tylko pod pełną kontrolą arystokratów.",
+      "miejsce": "ulica, droga hrabiego do domu",
+      "powod_podzialu": "Hrabia Liciński opuszcza mieszkanie barona i idzie do domu.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "hrabia Liciński",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "zniesmaczony, nieufny, rozczarowany",
+          "cytat": "Zwyczajnie, zbogacony parweniusz! — mruknął hrabia. — Przedwcześnie zachwycaliśmy się nim",
+          "wyjasnienie": "Hrabia zmienia zdanie o Wokulskim pod wpływem oszczerstwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Hrabia jest jedyną postacią sceny, a jego zmiana opinii będzie miała skutki dla spółki.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.6,
+          "cytat": "całkiem miał za złe Wokulskiemu, że wdaje się z Maruszewiczem, figurą co najmniej podejrzaną",
+          "wyjasnienie": "Arystokrata łatwo przyjmuje gorszą opinię o kupcu."
+        },
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.6,
+          "cytat": "Idąc do domu hrabia Liciński kilka razy powracał myślą do Wokulskiego.",
+          "wyjasnienie": "Oszczerstwo barona zaczyna działać na opinię hrabiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 156,
+      "do_akapitu": 157,
+      "tytul": "Wezwanie miłości i interesu",
+      "streszczenie": "Wokulski otrzymuje od pani Meliton wiadomość o spotkaniu w Łazienkach oraz zaproszenie od adwokata księcia na rozmowę o kupnie kamienicy Łęckich. Z ulgą stwierdza, że zdąży na oba spotkania.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Po kilku dniach akcja wraca do mieszkania Wokulskiego, który odbiera listy.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "niecierpliwy i podekscytowany",
+          "cytat": "Przeczytał go parę razy, po czym z niechęcią wziął się do listu adwokata",
+          "wyjasnienie": "Wokulski przedkłada wiadomość o Izabeli nad sprawy majątkowe."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny i to jego wybory łączą wątek miłosny z interesami.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Dziś w Łazienkach o zwykłej godzinie.",
+          "wyjasnienie": "Wokulski korzysta z płatnej pośredniczki, by spotykać Izabelę niby przypadkiem."
+        },
+        {
+          "nazwa": "pieniądz w służbie miłości",
+          "waznosc": 0.5,
+          "cytat": "zapraszał go również dzisiaj na godzinę jedynastą rano na konferencję w sprawie kupna domu Łęckich",
+          "wyjasnienie": "Interesy Wokulskiego coraz bardziej służą rodzinie Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 158,
+      "do_akapitu": 184,
+      "tytul": "Potajemny zakup kamienicy Łęckich",
+      "streszczenie": "U adwokata Wokulski ustala ze starym Szlangbaumem, że ten jako podstawiony nabywca kupi kamienicę Łęckich przez licytację za dziewięćdziesiąt tysięcy rubli, by Łęccy dostali jak najwięcej. Adwokat wspomina też, że hrabiowie, zwłaszcza Liciński, nagle stali się ostrożni wobec spółki.",
+      "miejsce": "gabinet adwokata",
+      "powod_podzialu": "Wokulski przychodzi do gabinetu mecenasa na umówioną konferencję.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "zdecydowany, niedbały, spokojny",
+          "cytat": "Ale za dziewięćdziesiąt tysięcy rubli, nie taniej — wtrącił Wokulski — i przez li-cy-ta-cję",
+          "wyjasnienie": "Wokulski celowo przepłaca za kamienicę, by wzbogacić Łęckich."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "rzeczowy, zadowolony, ironiczny",
+          "cytat": "Czemu nie? To nie moje pieniądze! Chce pan płacić, będzie pan miał konkurentów do licytacji",
+          "wyjasnienie": "Stary Żyd zgadza się być podstawionym nabywcą i zarabia na koniunkturze."
+        },
+        {
+          "nazwa": "mecenas",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "rozbawiony, sprytny, podejrzliwy",
+          "cytat": "W tym coś jest i ja to wyśledzę",
+          "wyjasnienie": "Adwokat księcia przygotowuje transakcję i wyczuwa intrygę przeciw Wokulskiemu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski decyduje o kształcie transakcji, która ma potajemnie wesprzeć rodzinę Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz w służbie miłości",
+          "waznosc": 0.8,
+          "cytat": "pan S. Szlangbaum zaciąga od wielmożnego S. Wokulskiego dług w kwocie dziewięćdziesięciu tysięcy rubli",
+          "wyjasnienie": "Skomplikowana konstrukcja prawna ukrywa, że to Wokulski ratuje majątek Łęckich."
+        },
+        {
+          "nazwa": "spekulacja i interesy",
+          "waznosc": 0.5,
+          "cytat": "Ledwie panu zachciało się kupić dom, a już domy idą w górę.",
+          "wyjasnienie": "Rynek kamienic rośnie, a Szlangbaum zarabia na każdym ruchu."
+        },
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.4,
+          "cytat": "Nasi hrabiowie tworzą spółkę, tylko nieco zmniejszają udziały i żądają bardzo szczegółowej kontroli interesu.",
+          "wyjasnienie": "Skutki oszczerstwa barona widać już w ostrożności hrabiów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 185,
+      "do_akapitu": 202,
+      "tytul": "Wyczekane spotkanie nad sadzawką",
+      "streszczenie": "Po interesach Wokulski biegnie do Łazienek i nad sadzawką zastaje Izabelę z ciotką i ojcem; Łęcki chwali się wysoką ofertą za kamienicę, a hrabina żartobliwie wyprasza perkal dla sierot. Izabela zabiera Wokulskiego na spacer ku Pomarańczarni, mówiąc, że przy nim nic złego jej nie spotka.",
+      "miejsce": "sadzawka w Łazienkach",
+      "powod_podzialu": "Wokulski po wizycie w sklepie przybywa do Łazienek.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "niecierpliwy, potem uszczęśliwiony",
+          "cytat": "Wtedy zwalniał kroku i czuł, że niecierpliwość piersi mu rozsadza.",
+          "wyjasnienie": "Wokulski spieszy na upragnione spotkanie i zostaje wyróżniony przez Izabelę."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "zarumieniona, figlarna, ośmielona",
+          "cytat": "Chyba ciocia nie wątpi, że w towarzystwie pana nie spotka mnie nic złego",
+          "wyjasnienie": "Izabela sama inicjuje spacer we dwoje, czym rozpala nadzieje Wokulskiego."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "żartobliwa i wyrachowana",
+          "cytat": "Widzi pan, jak nauczyłam się przymawiać o jałmużnę?",
+          "wyjasnienie": "Hrabina wykorzystuje spotkanie, by uzyskać dary dla swojej ochrony."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "uroczysty i chełpliwy",
+          "cytat": "wyobraź pan sobie, że za moją kamienicę już baronowa Krzeszowska chce dać siedemdziesiąt tysięcy rubli",
+          "wyjasnienie": "Łęcki, nieświadomy roli Wokulskiego, cieszy się z rosnącej ceny kamienicy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest celem zabiegów wszystkich trojga Łęckich, a scena prowadzi do jego sam na sam z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Biegł tak szybko, że chwilami przychodziło mu na myśl: czy nie zwraca uwagi przechodniów?",
+          "wyjasnienie": "Wokulski traci panowanie nad sobą w drodze na spotkanie z Izabelą."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Z pewnością wezmę sto tysięcy, a może i sto dziesięć",
+          "wyjasnienie": "Łęcki snuje złudne rachuby, nie wiedząc, kto naprawdę kupuje jego dom."
+        },
+        {
+          "nazwa": "dobroczynność na pokaz",
+          "waznosc": 0.3,
+          "cytat": "Tylko w takim razie, jeżeli druga będzie sztuką grubego płótna",
+          "wyjasnienie": "Hrabina zamienia rozmowę towarzyską w kwestę na rzecz swojej ochrony."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 203,
+      "do_akapitu": 229,
+      "tytul": "Hołdy dla Rossiego jako zlecenie",
+      "streszczenie": "W idyllicznej ciszy parku Wokulskiemu zdaje się, że czas się zatrzymał, a zakłopotana Izabela opowiada o zachwycie dla włoskiego tragika Rossiego i żali się na skąpe oklaski Warszawy. Wokulski gwarantuje, że Rossi dostanie owacje, a rozmowa o szczęściu wartym krótszego życia kończy się milczeniem.",
+      "miejsce": "aleja w Łazienkach ku Pomarańczarni",
+      "powod_podzialu": "Izabela i Wokulski odchodzą od sadzawki w stronę Pomarańczarni.",
+      "konflikt": 0.2,
+      "waznosc": 0.7,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "rozmarzona, egzaltowana, zalotna",
+          "cytat": "Ja gdybym była publicznością (ale publicznością rodzaju męskiego!), zasypałabym go wieńcami, a ręce spuchłyby mi od oklasków",
+          "wyjasnienie": "Izabela zachwyca się Rossim i pośrednio skłania Wokulskiego do zorganizowania mu owacji."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.85,
+          "nastroj": 0.7,
+          "emocje": "szczęśliwy, uległy, zamyślony",
+          "cytat": "I nieszczęścia, których warto uniknąć w ten sposób — odpowiedział Wokulski.",
+          "wyjasnienie": "Wokulski przeżywa chwilę szczęścia i przyjmuje na siebie spełnienie życzenia Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela kieruje rozmową i to jej zachwyt dla Rossiego wyznacza Wokulskiemu kolejne zadanie.",
+      "motywy": [
+        {
+          "nazwa": "złudzenie szczęścia",
+          "waznosc": 0.8,
+          "cytat": "Wokulskiemu zdawało się, że w tej chwili odjechał z ziemi bystry prąd czasu zostawiając tylko parę białych smug na niebie",
+          "wyjasnienie": "Wokulski przeżywa chwilę pełni, którą chciałby zatrzymać na zawsze."
+        },
+        {
+          "nazwa": "artysta i sława",
+          "waznosc": 0.6,
+          "cytat": "Artyści, nie wyłączając największych, są to szczególni ludzie: bez sławy i hołdów nie mogą żyć, jak my bez pokarmu i powietrza.",
+          "wyjasnienie": "Izabela idealizuje artystę żyjącego dla poklasku, zapowiadając swoją słabość do Rossiego."
+        },
+        {
+          "nazwa": "przemijanie i śmierć",
+          "waznosc": 0.4,
+          "cytat": "Pan sądzi, że są szczęścia, które warto opłacić krótszym życiem?",
+          "wyjasnienie": "Rozmowa o cenie szczęścia zapowiada późniejsze myśli Wokulskiego o śmierci."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 230,
+      "do_akapitu": 250,
+      "tytul": "Rachuby wokół zakochanego kupca",
+      "streszczenie": "Nad sadzawką hrabina zauważa, że Wokulski jest zajęty Belą, i przyjmuje to spokojnie, bo zyskuje na tym jej ochrona, a Łęcki z goryczą patrzy na biały cylinder parweniusza. Wokulski odprowadza towarzystwo do powozu, zniesmaczony przechwałkami Łęckiego o zysku z kamienicy, a po odjeździe ogarnia go żal.",
+      "miejsce": "sadzawka w Łazienkach i szosa przy powozie",
+      "powod_podzialu": "Akcja wraca do hrabiny i Łęckiego, którzy zostali nad sadzawką.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.65,
+          "nastroj": 0.4,
+          "emocje": "przenikliwa, wyrachowana, słodka",
+          "cytat": "Moja ochrona będzie niedługo pierwszą w mieście, i tylko dlatego, że ten pan ma słabość do Belci",
+          "wyjasnienie": "Hrabina dostrzega uczucie Wokulskiego i traktuje je jako źródło korzyści."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "zirytowany, zgorzkniały, wyniosły",
+          "cytat": "Nad myślami pana Wokulskiego nie panuję, a o Belcię jestem spokojny.",
+          "wyjasnienie": "Łęcki lekceważy zamiary kupca, ale z goryczą widzi, jak dobrze pasuje do córki."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "zniesmaczony, potem tęskniący",
+          "cytat": "w Wokulskim znikło uczucie niesmaku, a ocknął się żal po pannie Izabeli",
+          "wyjasnienie": "Wokulski odprowadza Łęckich i przeżywa rozstanie z Izabelą."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "ożywiona, potem chłodniejsza",
+          "cytat": "Łazienki tylko wtedy są przyjemne, kiedy można chodzić po nich szybko i daleko.",
+          "wyjasnienie": "Izabela chwali spacer, lecz marszczy brwi na sugestię ciotki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Hrabina jako pierwsza nazywa uczucie Wokulskiego i ujawnia, jak rodzina zamierza je wykorzystać.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo jako transakcja",
+          "waznosc": 0.6,
+          "cytat": "Nawet bardzo; dzisiejsi kupcy umieją robić śmiałe projekta.",
+          "wyjasnienie": "Rodzina Izabeli rozważa uczucie Wokulskiego w kategoriach korzyści i ryzyka."
+        },
+        {
+          "nazwa": "arystokracja i jej pogarda",
+          "waznosc": 0.6,
+          "cytat": "Wokulski jest to parweniusz, który za prawo noszenia białego cylindra powinien by mu płacić przynajmniej pięćdziesiąt procent od wypożyczonego kapitału",
+          "wyjasnienie": "Łęcki gardzi kupcem, od którego pieniędzy sam zależy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 251,
+      "do_akapitu": 252,
+      "tytul": "Park opustoszały bez niej",
+      "streszczenie": "Wokulski wraca samotnie ścieżką, którą szedł z Izabelą, szukając śladów jej bucików, ale park wydaje mu się zmieniony i nudny.",
+      "miejsce": "ścieżka ku Pomarańczarni",
+      "powod_podzialu": "Po odjeździe powozu Wokulski idzie sam w stronę Pomarańczarni.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "tęskniący i znudzony",
+          "cytat": "upatrując na miałkim piasku śladu bucików panny Izabeli",
+          "wyjasnienie": "Wokulski próbuje odtworzyć chwilę szczęścia, która już minęła."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena pokazuje jego zależność od obecności Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Poszedł jeszcze w stronę Pomarańczarni, tą samą ścieżką co pierwej",
+          "wyjasnienie": "Wokulski szuka śladów Izabeli w miejscu wspólnego spaceru."
+        },
+        {
+          "nazwa": "ulotność szczęścia",
+          "waznosc": 0.6,
+          "cytat": "Coś się tu zmieniło. Wiatr dął silniej, zmącił wodę w sadzawce, porozganiał motyle i ptaki",
+          "wyjasnienie": "Przyroda, przed chwilą idylliczna, odzwierciedla koniec szczęśliwej chwili."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 253,
+      "do_akapitu": 254,
+      "tytul": "Gorzki rachunek ambicji",
+      "streszczenie": "W powozie Wokulski rozkoszuje się kołysaniem, ale zaraz śmieje się, że kosztuje go ono tysiąc rubli rocznie, i wyrzuca sobie, że pnie się między ludzi, którzy nie rozumieją jego ofiar.",
+      "miejsce": "powóz Wokulskiego",
+      "powod_podzialu": "Wokulski wsiada do swojego powozu i odjeżdża z Łazienek.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "autoironiczny, zgorzkniały, rozczarowany",
+          "cytat": "Po co ja się pnę między ludzi, którzy albo nie rozumieją moich ofiar, albo śmieją się z niezgrabnych wysiłków.",
+          "wyjasnienie": "Wokulski chwilowo przejrzał, ile kosztuje go udawanie członka wyższej sfery."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest samooceną Wokulskiego, jedynej obecnej postaci.",
+      "motywy": [
+        {
+          "nazwa": "awans społeczny",
+          "waznosc": 0.7,
+          "cytat": "to lekkie kołysanie kosztuje go około tysiąca rubli rocznie",
+          "wyjasnienie": "Powóz jest kosztownym atrybutem pozycji, o którą Wokulski zabiega dla Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 255,
+      "do_akapitu": 267,
+      "tytul": "Owacje kupione w tajemnicy",
+      "streszczenie": "Przypomniawszy sobie obietnicę daną Izabeli, Wokulski wzywa Obermana i daje mu paczkę pięciorublówek na zorganizowanie owacji dla Rossiego w Teatrze Wielkim. Podsłuchujący pod drzwiami służący niczego nie rozumie, a gdy Oberman zbywa go milczeniem, odgraża mu się.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca do domu i przypomina sobie obietnicę daną Izabeli.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "zdecydowany i oddany",
+          "cytat": "Naturalnie, że będzie miał owacje, ba! jeszcze jakie",
+          "wyjasnienie": "Wokulski za pieniądze spełnia życzenie Izabeli, kupując oklaski dla jej idola."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.6,
+          "nastroj": -0.4,
+          "emocje": "wścibski, urażony, mściwy",
+          "cytat": "Ukradł czterysta rubli i już nie chcze gadać z człowiekiem!",
+          "wyjasnienie": "Służący podsłuchuje pana i obraża się na milczącego Obermana."
+        },
+        {
+          "nazwa": "Oberman",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "lojalny, dyskretny, nieufny",
+          "cytat": "Ale Oberman spojrzał na niego wilczym okiem i wyszedł milcząc.",
+          "wyjasnienie": "Wdzięczny inkasent dyskretnie przyjmuje tajne zlecenie pryncypała."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski zleca organizację owacji, czym realizuje obietnicę daną Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz w służbie miłości",
+          "waznosc": 0.7,
+          "cytat": "Widział, że Wokulski daje Obermanowi całą paczkę pięciorublówek",
+          "wyjasnienie": "Wokulski płaci za hołdy dla rywala w uczuciach Izabeli, by sprawić jej przyjemność."
+        },
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.4,
+          "cytat": "Co ta besztyja, stary, już zaczyna handlować biletami do teatru czy co?",
+          "wyjasnienie": "Służba podgląda pana i tworzy własne, krzywdzące domysły."
+        }
+      ]
+    }
+  ]
+}

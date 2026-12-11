@@ -1,0 +1,666 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 3,
+      "tytul": "Gorączka kupca przed wyścigiem",
+      "streszczenie": "W dniu wyścigów Wokulski o świcie odwiedza swoją klacz, a dyrektor maneżu Miller żartuje z jego sportowej gorączki. Wokulski myśli tylko o tym, czy klacz wygra i czy panna Izabela go pokocha.",
+      "miejsce": "stajnia maneżu Millera",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "niespokojny i pełen nadziei",
+          "cytat": "czy go panna Izabela kiedy pokocha? czy się coś nie stanie?",
+          "wyjasnienie": "Wokulski traktuje wyścig jako sprawdzian swoich szans u Izabeli."
+        },
+        {
+          "nazwa": "Miller",
+          "waznosc": 0.4,
+          "nastroj": 0.7,
+          "emocje": "rozochocony i pewny wygranej",
+          "cytat": "My, panie, przez cały czas wyścigów jesteśmy w gorączce.",
+          "wyjasnienie": "Dyrektor maneżu dodaje otuchy i podsyca w Wokulskim sportowy zapał."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, że dla Wokulskiego wyścig jest w istocie walką o uczucie Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.7,
+          "cytat": "czy go panna Izabela kiedy pokocha? czy się coś nie stanie?",
+          "wyjasnienie": "Los klaczy splata się w myślach Wokulskiego z losem jego miłości."
+        },
+        {
+          "nazwa": "ryzyko i hazard",
+          "waznosc": 0.4,
+          "cytat": "Nasz zakładzik o pięćdziesiąt rubli stoi, co?",
+          "wyjasnienie": "Wyścigi wciągają Wokulskiego w świat zakładów i ryzyka."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 4,
+      "do_akapitu": 35,
+      "tytul": "Kupiec obcy w wielkim świecie",
+      "streszczenie": "Po udręce oczekiwania Wokulski przedziera się przez zator na Pola Mokotowskie, poznaje dżokeja Yunga i obiecuje mu premię. Nie mogąc znaleźć Izabeli, słyszy przytyki sportsmena Wrzesińskiego, wstydzi się swojej obecności na torze i z galerii widzi wyścigi jako widmo zbankrutowanych próżniaków.",
+      "miejsce": "tor wyścigowy na Polach Mokotowskich",
+      "powod_podzialu": "Akcja opuszcza stajnię i podąża za Wokulskim przez miasto na tor wyścigowy.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "zniecierpliwiony, zawstydzony i zgorzkniały",
+          "cytat": "Miał też po co wyrzucać tyle pieniędzy, jeżeli jej tu nie będzie!",
+          "wyjasnienie": "Wokulski czuje się na wyścigach obco i bez Izabeli wszystko traci dla niego sens."
+        },
+        {
+          "nazwa": "Yung",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "flegmatyczny i protekcjonalny",
+          "cytat": "Pan jest czysty krew sportsmen, ale jeszcze pan trochu gorączkuje. Na przyszły rok będzie spokojniejszy.",
+          "wyjasnienie": "Dżokej z chłodnym rozbawieniem ocenia nowicjusza w sporcie."
+        },
+        {
+          "nazwa": "Miller",
+          "waznosc": 0.2,
+          "nastroj": 0.6,
+          "emocje": "pełen nadziei",
+          "cytat": "Tamte dwa konie są niezłe, ale nasza klacz znakomita — mówił dyrektor.",
+          "wyjasnienie": "Dyrektor maneżu przedstawia dżokeja i wierzy w zwycięstwo."
+        },
+        {
+          "nazwa": "Wrzesiński",
+          "waznosc": 0.3,
+          "nastroj": -0.1,
+          "emocje": "ironiczny, potem uprzejmy",
+          "cytat": "Tymczasem widzę, że człowiek, który wczoraj dorobił się majątku, dziś puszcza konia na wyścigach",
+          "wyjasnienie": "Sportsmen wyraża drwinę arystokracji z kupca naśladującego jej zbytki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena oddaje stan ducha Wokulskiego, który przeżywa wyścig wyłącznie jako drogę do Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "wszyscy mówią tylko o jego klaczy i drwią z kupca, który bawi się w wyścigi",
+          "wyjasnienie": "Kupiec na wyścigach narusza granice stanowe i budzi kpiny."
+        },
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.6,
+          "cytat": "Miał też po co wyrzucać tyle pieniędzy, jeżeli jej tu nie będzie!",
+          "wyjasnienie": "Cały kosztowny udział w wyścigach ma sens tylko jako gest wobec Izabeli."
+        },
+        {
+          "nazwa": "próżność i pozory",
+          "waznosc": 0.5,
+          "cytat": "wszyscy zmarli bankruci, pokutujące kokoty, wszelkiego stanu próżniacy i utracjusze, których wypędzono nawet z piekła",
+          "wyjasnienie": "Wizja upiornej galerii obnaża pustkę rozrywek wielkiego świata."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 36,
+      "do_akapitu": 110,
+      "tytul": "Triumf na torze i obraza",
+      "streszczenie": "Wokulski dołącza do powozu hrabiny, gdzie Izabela łaskawie zachęca go do zwycięstwa, a jego klacz Sułtanka wygrywa wśród entuzjazmu tłumu. Wokulski składa nagrodę na ręce Izabeli na ochronę, lecz baron Krzeszowski obraża kuzynkę, więc Wokulski wyzywa go na pojedynek, a odjeżdżająca Izabela szepcze mu „Merci”.",
+      "miejsce": "powóz hrabiny przy torze wyścigowym",
+      "powod_podzialu": "Wokulski dostrzega z galerii powóz hrabiny i zbiega do niego, więc akcja przenosi się do powozu hrabiny.",
+      "konflikt": 0.7,
+      "waznosc": 0.8,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "zachwycony, triumfujący i gniewny",
+          "cytat": "Jeżeli pani zechce, wygram — odparł Wokulski patrząc na nią ze zdumieniem",
+          "wyjasnienie": "Wokulski wygrywa wyścig dla Izabeli i staje w jej obronie wobec barona."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "podekscytowana, potem upokorzona",
+          "cytat": "Założyłam się z ciocią — rzekła — że baron nie utrzyma swojej klaczy do wyścigów, i wygrałam",
+          "wyjasnienie": "Izabela po raz pierwszy okazuje Wokulskiemu życzliwość, a obraza barona ją zawstydza."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "rozpromieniony, potem zakłopotany",
+          "cytat": "No, wiesz co, żeś mu spłatał figla, a mojej córce zrobiłeś miłą niespodziankę",
+          "wyjasnienie": "Łęcki cieszy się z zakupu klaczy, a po scenie z baronem martwi się awanturą."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.6,
+          "nastroj": -0.5,
+          "emocje": "rozzłoszczony i impertynencki",
+          "cytat": "Miło mi będzie — dodał kłaniając się Wokulskiemu — dokończyć rachunku za moją Sułtankę",
+          "wyjasnienie": "Baron mści się za utratę klaczy, obrażając Izabelę, i przyjmuje wyzwanie."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "uśmiechnięta, potem zirytowana",
+          "cytat": "Zirytowana hrabina kazała jechać do domu nie czekając końca wyścigów.",
+          "wyjasnienie": "Ciotka Izabeli winszuje Wokulskiemu, a po awanturze przerywa pobyt na torze."
+        },
+        {
+          "nazwa": "prezesowa",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "życzliwa i wesoła",
+          "cytat": "Wokulski przywitał się z paniami, przy czym prezesowa znacząco ścisnęła go za rękę",
+          "wyjasnienie": "Prezesowa okazuje Wokulskiemu sympatię i próbuje mitygować barona."
+        },
+        {
+          "nazwa": "Yung",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "obojętny i chłodny",
+          "cytat": "jęknął dżokej przypatrując mu się z odcieniem chłodnego podziwu",
+          "wyjasnienie": "Dżokej z flegmą prowadzi klacz do zwycięstwa."
+        },
+        {
+          "nazwa": "tłum widzów",
+          "waznosc": 0.2,
+          "nastroj": 0.7,
+          "emocje": "rozentuzjazmowany",
+          "cytat": "cieszono się, że warszawski kupiec pobił dwu hrabiów",
+          "wyjasnienie": "Tłum wiwatuje na cześć kupca, który pokonał arystokratów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski zdobywa w tej scenie pierwszy znak łaski Izabeli i wikła się w pojedynek w jej obronie.",
+      "motywy": [
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.8,
+          "cytat": "Nigdy nie wydała mu się tak piękną jak teraz w wybuchu niecierpliwości.",
+          "wyjasnienie": "Życzliwość Izabeli rozpala nadzieje Wokulskiego."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "cieszono się, że warszawski kupiec pobił dwu hrabiów",
+          "wyjasnienie": "Zwycięstwo Wokulskiego jest triumfem kupca nad arystokracją."
+        },
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.6,
+          "cytat": "Czyżby pan chciał satysfakcji? — spytał baron.",
+          "wyjasnienie": "Wokulski przyjmuje arystokratyczny kodeks honoru, by bronić Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 111,
+      "do_akapitu": 135,
+      "tytul": "Uczony cynik zostaje sekundantem",
+      "streszczenie": "Wokulski jedzie z wyścigów do doktora Szumana, zajętego korektą rozprawy o włosach, i prosi go na sekundanta. Szuman najpierw wyśmiewa pojedynki, a gdy domyśla się, że chodzi o kobietę, zgadza się, po czym Wokulski wraca do domu i śpi spokojnie.",
+      "miejsce": "mieszkanie doktora Szumana",
+      "powod_podzialu": "Wokulski opuszcza tor wyścigowy i jedzie prosto do Szumana.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": 0,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.7,
+          "nastroj": -0.1,
+          "emocje": "zirytowany, przenikliwy i lojalny",
+          "cytat": "Dobrze. Będę twoim sekundantem. Masz rozbić łeb, rozbij go przy mnie; może ci co pomogę",
+          "wyjasnienie": "Szuman gardzi pojedynkami, ale z przyjaźni zgadza się towarzyszyć Wokulskiemu."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "zdeterminowany i drażliwy",
+          "cytat": "Zupełnie serio. Nie chcę absolutnie żadnych układów i proszę o ostre warunki.",
+          "wyjasnienie": "Wokulski nie dopuszcza ugody i ostro reaguje na aluzję do kobiety."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman odgaduje prawdziwą przyczynę pojedynku i decyzją o udziale nadaje sprawie bieg.",
+      "motywy": [
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.6,
+          "cytat": "Będę patrzył, jak dwu dudków strzela sobie we łby",
+          "wyjasnienie": "Pozytywista Szuman uważa pojedynek za błazeństwo."
+        },
+        {
+          "nazwa": "namiętność",
+          "waznosc": 0.5,
+          "cytat": "Dla jego lwiej natury potrzebne były silne wzruszenia; przy nich dopiero dusza szarpana namiętnością odzyskiwała równowagę.",
+          "wyjasnienie": "Miłość do Izabeli pcha Wokulskiego ku gwałtownym czynom."
+        },
+        {
+          "nazwa": "nauka i pasja",
+          "waznosc": 0.3,
+          "cytat": "Pokaż mi twoje włosy, a powiem ci, kim jesteś.",
+          "wyjasnienie": "Szuman jest naukowcem pochłoniętym swoją dziwaczną specjalnością."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 136,
+      "do_akapitu": 163,
+      "tytul": "Ceremoniał honoru bez pojednania",
+      "streszczenie": "Rzecki i Szuman jadą do hrabiego-Anglika, sekundanta barona, który proponuje przeprosiny. Rzecki, w którym budzi się dawny oficer, odrzuca ugodę i ustala ostre warunki pojedynku, a na ulicy Szuman przeklina arystokratyczne przesądy.",
+      "miejsce": "gabinet hrabiego-Anglika",
+      "powod_podzialu": "Sekundanci Wokulskiego jadą do mieszkania hrabiego-Anglika, by ustalić warunki pojedynku.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "sztywny, honorowy i przejęty",
+          "cytat": "Nie mamy upoważnienia do żadnych kroków pojednawczych — odparł Rzecki, w którym ocknął się były oficer węgierski.",
+          "wyjasnienie": "Rzecki z wojskową powagą prowadzi pertraktacje i wyznacza warunki."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.6,
+          "nastroj": -0.6,
+          "emocje": "sceptyczny i rozwścieczony",
+          "cytat": "Zbliżamy się do piątego aktu. Jest to albo koniec dzielnego człowieka, albo początek całego szeregu głupstw",
+          "wyjasnienie": "Szuman widzi w pojedynku zapowiedź katastrofy i gardzi całą ceremonią."
+        },
+        {
+          "nazwa": "hrabia Liciński",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "flegmatyczny i zdziwiony",
+          "cytat": "baron Krzeszowski przyznaje, że mógł potrącić pana Wokulskiego, ponieważ jest roztargniony, tek.",
+          "wyjasnienie": "Sekundant barona proponuje ugodę, a po odmowie przyjmuje warunki."
+        },
+        {
+          "nazwa": "egiptolog",
+          "waznosc": 0.2,
+          "nastroj": 0,
+          "emocje": "nieobecny i zdumiony",
+          "cytat": "Uczony egiptolog szeroko otworzył oczy i przełknął dwa razy, raz po raz.",
+          "wyjasnienie": "Drugi sekundant barona jest komicznym, milczącym świadkiem rozmowy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki odrzuca przeprosiny i ustala warunki, przez co pojedynek staje się nieunikniony.",
+      "motywy": [
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.7,
+          "cytat": "Przeciwnicy stają o dwadzieścia pięć kroków, idą naprzód po pięć kroków",
+          "wyjasnienie": "Rytuał honorowy przebiega według sztywnych reguł."
+        },
+        {
+          "nazwa": "zapowiedź klęski",
+          "waznosc": 0.5,
+          "cytat": "Zbliżamy się do piątego aktu. Jest to albo koniec dzielnego człowieka, albo początek całego szeregu głupstw",
+          "wyjasnienie": "Szuman przeczuwa, że Wokulski zmierza ku tragedii."
+        },
+        {
+          "nazwa": "satyra na arystokrację",
+          "waznosc": 0.4,
+          "cytat": "kałamarz tak wielkich rozmiarów, jakby był przeznaczony do sitzbadów",
+          "wyjasnienie": "Narrator ośmiesza pompatyczność arystokratycznego ceremoniału."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 164,
+      "do_akapitu": 176,
+      "tytul": "Wieczór gniewu przed pojedynkiem",
+      "streszczenie": "Rzecki przynosi pistolety i ostrożnie namawia Wokulskiego do przyjęcia przeprosin oraz uporządkowania interesów, lecz ten odmawia. Sam przy biurku Wokulski pisze list do Rzeckiego, słyszy w pamięci słowa barona i czuje, że śmierć nie ima się odważnych.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wieczorem Rzecki przychodzi z pistoletami do mieszkania Wokulskiego.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "zawzięty i wściekły",
+          "cytat": "Nie spotka mnie żaden wypadek — odparł z gniewem Wokulski.",
+          "wyjasnienie": "Wokulski odrzuca wszelkie ustępstwa i w gniewie szykuje się do walki."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.5,
+          "emocje": "zatroskany i bezradny",
+          "cytat": "Uważasz, Stachu, to są ludzie wysoce honorowi. Baron, który jak wiesz, jest bardzo roztargniony, gotów cię przeprosić",
+          "wyjasnienie": "Rzecki w trosce o przyjaciela próbuje go jeszcze odwieść od pojedynku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena odsłania wewnętrzny stan Wokulskiego, którego gniew wynika z obrazy Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.6,
+          "cytat": "Wiedział, że śmierć nie rzuca się na odważnych; staje tylko naprzeciw nich jak zły pies i patrzy zielonymi oczyma: czy nie zmrużą powieki?",
+          "wyjasnienie": "Wokulski stawia czoło śmierci z pewnością człowieka odważnego."
+        },
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.6,
+          "cytat": "A gdziekolwiek spojrzał, widział piękną twarz panny Izabeli oblaną rumieńcem wstydu.",
+          "wyjasnienie": "Pojedynek jest dla Wokulskiego obroną czci ukochanej."
+        },
+        {
+          "nazwa": "przyjaźń męska",
+          "waznosc": 0.4,
+          "cytat": "Herbata nie smakowała mu, głowa go bolała.",
+          "wyjasnienie": "Rzecki przeżywa niepokój o los przyjaciela."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 177,
+      "do_akapitu": 190,
+      "tytul": "Zbankrutowany arystokrata przed pojedynkiem",
+      "streszczenie": "Baron gra w karty w klubie do trzeciej, w domu kłóci się z kamerdynerem Konstantym, który wypomina mu długi, i ubolewa, że musi się pojedynkować z kupczykiem. Zasypia z marzeniem o własnym pogrzebie opłaconym przez żonę, a rano po ciężkim przebudzeniu postanawia jedynie zranić Wokulskiego.",
+      "miejsce": "klub i mieszkanie barona Krzeszowskiego",
+      "powod_podzialu": "Akcja przenosi się do barona Krzeszowskiego, który spędza noc przed pojedynkiem w klubie i w domu.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": 0,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "roztargniony, urażony i lekkomyślny",
+          "cytat": "Trzeba szczęścia — wzdychał — ażeby mieć pojedynek z kupczykiem.",
+          "wyjasnienie": "Baron odsłania swoją pogardę dla kupca i finansową ruinę."
+        },
+        {
+          "nazwa": "Konstanty",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "zrzędliwy, ale przywiązany",
+          "cytat": "Tylkom ciekawy, kto weksle jaśnie pana zapłaci?",
+          "wyjasnienie": "Kamerdyner bez ogródek wytyka panu długi i lekkomyślność."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.2,
+          "nastroj": 0,
+          "emocje": "usłużny",
+          "cytat": "Maruszewicz, który również był w klubie, przypominał mu o dwunastej, o pierwszej i o drugiej, ażeby szedł spać",
+          "wyjasnienie": "Maruszewicz pilnuje barona i budzi go rano na pojedynek."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest satyrycznym portretem barona, drugiego uczestnika pojedynku.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "Mój ojciec kazałby takiego zucha oćwiczyć swoim psiarczykom, a ja muszę dawać mu satysfakcję, jak gdybym sam sprzedawał cynamon",
+          "wyjasnienie": "Baron nie może pogodzić się z tym, że kupiec traktuje go jak równego."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Dlatego, że jaśnie pan co kwartał ma ciekawość na Powązki, to gospodarz nasyła nam rejentów",
+          "wyjasnienie": "Za fasadą barona kryją się długi i bieda."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.4,
+          "cytat": "Błogi uśmiech zaigrał na zniszczonej twarzy barona i — zasnął jak dziecię.",
+          "wyjasnienie": "Pojedynek widziany od strony barona staje się groteską."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 191,
+      "do_akapitu": 226,
+      "tytul": "Pojedynek kończy się groteską",
+      "streszczenie": "W lasku bielańskim baron chybia, a Wokulski trafia w jego pistolet, którego zamek rani barona w szczękę. Przeciwnicy podają sobie ręce, a gdy baron pyta, za co naprawdę oberwał, Wokulski odpowiada, że obraził kobietę, i baron obiecuje przeprosić.",
+      "miejsce": "lasek bielański nad Wisłą",
+      "powod_podzialu": "Uczestnicy pojedynku przyjeżdżają powozami do lasku bielańskiego.",
+      "konflikt": 0.9,
+      "waznosc": 0.6,
+      "nastroj": 0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "zawzięty, potem zamyślony",
+          "cytat": "W Wokulskim obudziło się drapieżne zwierzę; cały świat zniknął mu sprzed oczu, a został tylko jeden człowiek, baron",
+          "wyjasnienie": "Wokulski walczy z dziką zawziętością, a potem wyjawia baronowi prawdziwy powód pojedynku."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.7,
+          "nastroj": 0,
+          "emocje": "niezdecydowany, potem pojednawczy",
+          "cytat": "Więc powiedz mi pan: za co właściwie zostałem kaleką?",
+          "wyjasnienie": "Baron zostaje lekko ranny, z humorem przyjmuje porażkę i obiecuje naprawić winę."
+        },
+        {
+          "nazwa": "hrabia Liciński",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "zdumiony i uroczysty",
+          "cytat": "Tu chyba nie chodzi ani o klacz, ani o potrącenie na wyścigach!",
+          "wyjasnienie": "Sekundant barona dostrzega, że pojedynek ma głębszą przyczynę."
+        },
+        {
+          "nazwa": "egiptolog",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zaciekawiony",
+          "cytat": "Kula w pistolet, a zamek w szczękę",
+          "wyjasnienie": "Egiptolog komenderuje strzałami i wyjaśnia przyczynę rany barona."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.3,
+          "nastroj": -0.6,
+          "emocje": "zirytowany i pogardliwy",
+          "cytat": "I że ja na takich błaznów nie sprowadziłem policji",
+          "wyjasnienie": "Szuman jako jedyny pozostaje oburzony bezsensem pojedynku."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "zachwycony i sztywny",
+          "cytat": "Rzecki zachwycony odwagą i uprzejmością barona",
+          "wyjasnienie": "Rzecki podziwia rycerski przebieg pojedynku."
+        },
+        {
+          "nazwa": "Konstanty",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "wystraszony i zrzędliwy",
+          "cytat": "Przepowiadałem, że się jaśnie pan doigra.",
+          "wyjasnienie": "Kamerdyner przybiega do rannego pana z wyrzutami."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski rozstrzyga pojedynek i ujawnia, że walczył w obronie czci Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "honor i pojedynek",
+          "waznosc": 0.8,
+          "cytat": "Proszę — rzekł uroczyście hrabia–Anglik — ażeby przeciwnicy podali sobie ręce.",
+          "wyjasnienie": "Krwawy rytuał kończy się dworną ceremonią pojednania."
+        },
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.6,
+          "cytat": "baron, którego trupa miał zawlec do nóg obrażonej panny Izabeli",
+          "wyjasnienie": "Za pojedynkiem stoi chęć pomszczenia obrazy Izabeli."
+        },
+        {
+          "nazwa": "komizm obyczajowy",
+          "waznosc": 0.5,
+          "cytat": "Nie uwierzysz pan, panie Wokulski, jak mam popsute zęby",
+          "wyjasnienie": "Dramatyczny pojedynek zamienia się w groteskę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 227,
+      "do_akapitu": 251,
+      "tytul": "Spojrzenie demaskuje szpiega",
+      "streszczenie": "Podczas tajemniczej lekcji z Colinsem, podsłuchiwanej przez ciekawskiego służącego, przychodzi Maruszewicz i zdradza, że wie o licytacji domu Łęckich od Szlangbauma. Wokulski przenikliwym wzrokiem zmusza go do zmieszania i odprawia, a Maruszewicz uchodzi, przeklinając w duchu kupca.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się trzy dni później do mieszkania Wokulskiego, gdzie odbywa lekcję z Colinsem.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0,
+          "emocje": "czujny, chłodny i władczy",
+          "cytat": "Niech się pan nie fatyguje, panie Maruszewicz. Ja już wiem, co potrzebuję wiedzieć.",
+          "wyjasnienie": "Wokulski przejrzał intrygi Maruszewicza i zmusza go do odwrotu samym spojrzeniem."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "przestraszony, upokorzony i zawistny",
+          "cytat": "Ale, słowo honoru, on musiał kogoś zamordować, bo takiego spojrzenia nie może mieć człowiek przyzwoity.",
+          "wyjasnienie": "Zubożały szlachcic-szpieg zostaje zdemaskowany i odchodzi z nienawiścią do kupca."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.3,
+          "nastroj": 0,
+          "emocje": "ciekawski i niezdarny",
+          "cytat": "Musi stary wymyślać teraz fajn spekulację, kiedy gada tak, że go sam diabeł nie zrozumie",
+          "wyjasnienie": "Podsłuchujący lokaj komicznie komentuje tajemnicze lekcje pana."
+        },
+        {
+          "nazwa": "Wiliam Colins",
+          "waznosc": 0.2,
+          "nastroj": 0,
+          "emocje": "rzeczowy",
+          "cytat": "",
+          "wyjasnienie": "Nauczyciel angielskiego prowadzi z Wokulskim lekcję w obcym języku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski demaskuje Maruszewicza i pokazuje swoją siłę wobec intrygantów.",
+      "motywy": [
+        {
+          "nazwa": "intryga i szpiegostwo",
+          "waznosc": 0.7,
+          "cytat": "Służy od razu dwom bogom: baronowi i jego małżonce",
+          "wyjasnienie": "Maruszewicz śledzi Wokulskiego i donosi na niego innym."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Podli lichwiarze nasyłają mi komornika, za parę dni muszę spłacić dług honorowy",
+          "wyjasnienie": "Zadłużony szlachcic żyje z intryg i pożyczek."
+        },
+        {
+          "nazwa": "zagadka Wokulskiego",
+          "waznosc": 0.4,
+          "cytat": "Musi stary wymyślać teraz fajn spekulację, kiedy gada tak, że go sam diabeł nie zrozumie",
+          "wyjasnienie": "Otoczenie nie rozumie tajemniczych zajęć Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 252,
+      "do_akapitu": 333,
+      "tytul": "Nie cofnie się od krynicy",
+      "streszczenie": "Maruszewicz wyłudza od Wokulskiego czterysta rubli na sfałszowany kwit barona, a Wokulski świadomie mu na to pozwala i popada w czarne myśli o swojej miłości. Mecenas ostrzega, że wyścigi i pojedynek zrażają arystokratów do spółki, a Rzecki relacjonuje plotki o jego szaleństwie i bankructwie, lecz Wokulski odmawia wycofania się, a list Łęckiego z zaproszeniem na obiad przepełnia go szczęściem.",
+      "miejsce": "gabinet za sklepem Wokulskiego",
+      "powod_podzialu": "Maruszewicz nazajutrz przychodzi do sklepu i rozmawia z Wokulskim w gabinecie za sklepem.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "przygnębiony, buntowniczy, potem uszczęśliwiony",
+          "cytat": "Człowiek spragniony nie cofa się od krynicy. Mam zginąć, niech zginę pijąc",
+          "wyjasnienie": "Wokulski broni swego prawa do namiętności wbrew ostrzeżeniom i dostaje upragnione zaproszenie."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.5,
+          "nastroj": -0.4,
+          "emocje": "zmieszany, zachłanny i upokorzony",
+          "cytat": "Ośmielił się dać mi czterysta rubli zamiast tysiąca",
+          "wyjasnienie": "Maruszewicz wyłudza pieniądze pod pozorem pożyczki dla barona."
+        },
+        {
+          "nazwa": "mecenas",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "zaniepokojony i perswadujący",
+          "cytat": "Ani zaś ja, ani książę, ani ci hrabiowie nie po to zbliżyli się do pana, ażebyś odgrzewał dawne potrawy, tylko — ażebyś wskazał nam nowe drogi.",
+          "wyjasnienie": "Adwokat ostrzega Wokulskiego przed utratą zaufania wspólników i radzi kupić kamienicę przez podstawioną osobę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.4,
+          "emocje": "zmartwiony i szczery",
+          "cytat": "Ja myślę — odparł bez wahania — że wklepałeś się w jakąś grubą awanturę",
+          "wyjasnienie": "Rzecki przekazuje plotki i szczerze ostrzega przyjaciela."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0,
+          "emocje": "służbisty",
+          "cytat": "Ukazał się Mikołaj, służący Łęckiego, z listem.",
+          "wyjasnienie": "Lokaj Łęckich przynosi zaproszenie na obiad."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje tu decyzję, by mimo ostrzeżeń brnąć dalej dla Izabeli, i dostaje zaproszenie do jej domu.",
+      "motywy": [
+        {
+          "nazwa": "miłość i ambicja",
+          "waznosc": 0.9,
+          "cytat": "Odrobina węgla porusza okręt dźwigający dolę kilkuset ludzi, a miłość porusza mnie.",
+          "wyjasnienie": "Wokulski uświadamia sobie, że wszystkie jego czyny napędza miłość."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.6,
+          "cytat": "Ludzie mnie sądzą i nawet wyrokują: ale że robią to poza moimi plecami, więc nie wiem o niczym.",
+          "wyjasnienie": "Otoczenie osądza Wokulskiego jako szaleńca lub oszusta."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.5,
+          "cytat": "Hrabiowie i książęta nie mają monopolu na fantazję",
+          "wyjasnienie": "Wokulski buntuje się przeciw oczekiwaniom arystokratycznych wspólników."
+        }
+      ]
+    }
+  ]
+}

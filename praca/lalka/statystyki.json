@@ -1,0 +1,88 @@
+{
+ "rozdzialy": 38,
+ "sceny": 434,
+ "akapity_na_scene": {
+  "n": 434,
+  "srednia": 24.6,
+  "mediana": 17.0,
+  "min": 1,
+  "max": 325
+ },
+ "akapity_na_scene_pamietnik": {
+  "n": 111,
+  "srednia": 22.7,
+  "mediana": 16,
+  "min": 2,
+  "max": 177
+ },
+ "akapity_na_scene_narrator": {
+  "n": 323,
+  "srednia": 25.2,
+  "mediana": 17,
+  "min": 1,
+  "max": 325
+ },
+ "cytaty_postaci": {
+  "scena": 1290,
+  "pusty": 27,
+  "podane": 1290,
+  "prawdziwe": 1290,
+  "trafnosc": 1.0
+ },
+ "cytaty_motywow": {
+  "scena": 1034,
+  "podane": 1034,
+  "prawdziwe": 1034,
+  "trafnosc": 1.0
+ },
+ "granice": {
+  "zmiana miejsca": 295,
+  "zmiana postaci": 18,
+  "zmiana czasu": 53,
+  "przesunięcie uwagi": 21,
+  "działanie postaci": 9
+ },
+ "granice_udzial": {
+  "zmiana miejsca": 0.745,
+  "zmiana postaci": 0.045,
+  "zmiana czasu": 0.134,
+  "przesunięcie uwagi": 0.053,
+  "działanie postaci": 0.023
+ },
+ "granice_pamietnik": {
+  "zmiana miejsca": 61,
+  "zmiana postaci": 4,
+  "zmiana czasu": 19,
+  "przesunięcie uwagi": 14,
+  "działanie postaci": 4
+ },
+ "pokrycie": {
+  "scen_przed": 434,
+  "scen_po": 434,
+  "zmienione_granice": 0,
+  "usuniete": 0,
+  "rozdzialy_z_poprawka": 0
+ },
+ "duplikaty": {
+  "postacie": {
+   "nazw_przed": 267,
+   "nazw_po": 223
+  },
+  "miejsca": {
+   "nazw_przed": 260,
+   "nazw_po": 28
+  },
+  "motywy": {
+   "nazw_przed": 343,
+   "nazw_po": 38
+  }
+ },
+ "grupy": {
+  "grup_przed": 9,
+  "grup_po": 9
+ },
+ "scalenia_w_scenach": {
+  "scalone motywy w scenie": 26,
+  "scalone postacie w scenie": 2
+ }
+}

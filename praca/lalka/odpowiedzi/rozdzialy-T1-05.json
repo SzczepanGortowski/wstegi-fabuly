@@ -1,0 +1,186 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T1-05",
+      "streszczenie": "Narrator przedstawia zubożałego, dumnego pana Tomasza i jego córkę Izabelę, wychowaną w zaczarowanym świecie salonów, która lęka się robotników, traktuje małżeństwo jako targ nazwisk i majątków, a w marzeniach kocha marmurowego Apollina. Hrabina Karolowa ujawnia jej ruinę ojca i namawia do małżeństwa ze starym konkurentem, więc Izabela postanawia sprzedać srebra. Rozdział buduje portret ukochanej Wokulskiego, jej klasy i położenia, z którego wyrasta główny konflikt powieści.",
+      "waznosc": 0.8,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Izabela polega na dumnym ojcu, który w fabryce milcząco ją uspokaja, a własną ruinę i pozowanie na demokratę ukrywa przed nią, przez co córka dowiaduje się o upadku domu dopiero od ciotki."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "wielbiciele panny Izabeli",
+          "opis": "Izabela grą fizjonomii zwodzi wielbicieli, a potem chłodem ich odpycha, aż po wieściach o ruinie ojca zostają przy niej tylko dwaj odrażający starzy kandydaci."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "wielbiciele panny Izabeli",
+          "opis": "Ruina pana Tomasza odstrasza wyrachowanych konkurentów córki, którzy wycofują się, gdy majątek Łęckich przestaje być pewny."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "robotnicy fabryki",
+          "opis": "Ponurzy robotnicy francuskiej fabryki budzą w Izabeli pierwszy lęk przed ludem, który każe jej mocniej przylgnąć do arystokratycznego świata."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "robotnicy fabryki",
+          "opis": "Pan Tomasz w milczeniu i ze sceptycyzmem patrzy na groźnych robotników, uspokajając córkę, choć sam czuje dystans do ich świata."
+        },
+        {
+          "postac_a": "Apollo",
+          "postac_b": "Izabela Łęcka",
+          "opis": "Marmurowy Apollo staje się dla Izabeli wymarzonym kochankiem, który w nocnych marzeniach zstępuje do niej i przybiera rysy podziwianych mężczyzn."
+        },
+        {
+          "postac_a": "Apollo",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski i posąg Apollina nie spotykają się bezpośrednio, ale to rozmarzenie Izabeli wywołane boskim kochankiem zobaczył Wokulski i od tej pory stracił spokój, stając się nieświadomym rywalem idealnego bóstwa."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela, nieświadoma niczego, swoją rozmarzoną postacią oczarowuje Wokulskiego, który od roku nie może zaznać spokoju."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-06",
+      "streszczenie": "Izabela dowiaduje się, że dom żyje z długów, a ojciec chwali się wygrywaniem w karty od kupca Wokulskiego, który okazuje się milionerem i fundatorem grobu przy kweście. Wstrząśnięta, przeżywa koszmarny sen, a gdy Florentyna wyjawia, że srebra kupił Wokulski, Izabela uznaje go za zdobywcę, który ją osacza. Rozdział po raz pierwszy łączy dwa światy i pokazuje Wokulskiego oczami Izabeli jako groźnego intruza.",
+      "waznosc": 0.8,
+      "konflikt": 0.55,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "panna Florentyna",
+          "opis": "Lojalna Florentyna odczytuje Izabeli listy ciotki i zdradza niewygodne prawdy o długach i srebrach, za co wzburzona kuzynka oskarża ją o spisek, a ta zmieszana i wystraszona próbuje ją uspokoić."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Pan Tomasz pociesza córkę zapowiedzią współpracy z Wokulskim i nieświadomie upokarza ją chwaleniem się karcianymi wygranymi, co wyprowadza Izabelę od stołu."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna rzeczowo dzieli się przy obiedzie wiadomościami o Wokulskim, a beztroski pan Tomasz traktuje ją jak domownika, przed którym chełpi się planami i wygranymi."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Mikołaj",
+          "opis": "Milczący Mikołaj usługuje Izabeli przy obiedzie, a świadomość, że dom żyje z długów u niego, pogłębia jej upokorzenie."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Wierny lokaj w milczeniu obsługuje pana Tomasza, którego dom utrzymuje się z pożyczek od służącego, czego pan zdaje się nie dostrzegać."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna zna sekret długów domu u Mikołaja i ujawnia go Izabeli, a lokaj w milczeniu pełni przy niej służbę przy stole."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-07",
+      "streszczenie": "Izabela, rozdarta między pogardą a pociągiem do Wokulskiego, jedzie powozem ciotki do jego sklepu, gdzie kokietuje Mraczewskiego, a od Wokulskiego dowiaduje się, że odsprzeda srebra za cenę zakupu. Wokulski przekonuje siebie, że wyleczył się z miłości, lecz przechwałki Mraczewskiego go przygniatają, a subiekci komentują jego przemianę i interesy. Rozdział przynosi pierwsze bezpośrednie starcie bohaterów i odsłania, jak głęboko Wokulski jest uwikłany.",
+      "waznosc": 0.8,
+      "konflikt": 0.6,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "panna Florentyna",
+          "opis": "Izabela sucho ucina pytania zaniepokojonej Florentyny o cel przejażdżki, a w drodze powrotnej odpiera jej wyrzuty i rady, bliska łez."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Klejn",
+          "opis": "Rzecki przyjmuje smutne i zgorzkniałe uwagi Klejna o zmianie pryncypała, zachowując wobec subiekta surową pozycję przełożonego."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Lisiecki",
+          "opis": "Lojalny Rzecki odpiera kpiące i podejrzliwe komentarze Lisieckiego o Wokulskim, jego spółce moskiewskiej i grożącej konkurencji."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Mraczewski",
+          "opis": "Rzecki z rozbawieniem patrzy na zalotnego Mraczewskiego przy Izabeli, a potem surowo hamuje jego chełpliwe przechwałki o rzekomym podboju."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki usłużnie towarzyszy pryncypałowi podczas wizyty Izabeli, a potem z troską patrzy, jak przygnieciony Wokulski wychodzi ze sklepu."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Lisiecki",
+          "opis": "Klejn i Lisiecki wspólnie komentują zmianę Wokulskiego, przy czym zgorzkniały smutek jednego dopełnia kpiącą podejrzliwość drugiego."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Mraczewski",
+          "opis": "Mizerny i cichy Klejn ze smutkiem słucha rozmarzonych przechwałek zarozumiałego Mraczewskiego o pannie Łęckiej."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Klejn cicho pracuje w sklepie podczas wizyty Izabeli, a potem zgorzkniale komentuje widoczną przemianę pryncypała."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-08",
+      "streszczenie": "Upokorzony Wokulski wędruje po Powiślu, rozmyśla o daremności pracy i nędzy kraju oraz wspomina swoje życie, narodziny miłości do Izabeli w teatrze, wyjazd na wojnę za namową Suzina i diagnozę Szumana. Spotkanie z furmanem Wysockim budzi w nim współczucie dla cudzego bólu, lecz postanawia nie rezygnować z Izabeli, a po powrocie do sklepu w przypływie zazdrosnego gniewu zwalnia Mraczewskiego. Rozdział wyjaśnia genezę bohatera i jego miłości oraz ukazuje jego rozdarcie między społecznikiem a romantykiem.",
+      "waznosc": 0.9,
+      "konflikt": 0.55,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Klejn",
+          "opis": "Rzecki i smutny Klejn są wspólnie świadkami zwolnienia Mraczewskiego i milkną przejęci dymisją, a nowe porządki przyjmują ostrożnie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Lisiecki",
+          "opis": "Złośliwy Lisiecki porozumiewawczo komentuje decyzje pryncypała, a zatroskany Rzecki przyjmuje jego uwagi, sam próbując ratować sytuację."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Zaniepokojony Rzecki biega szukać przyjaciela i wstawia się za Mraczewskim, lecz Wokulski odpowiada mu gniewnie i nieprzejednanie."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Rzecki rzeczowo obsługuje ekscentrycznego barona w sklepie, a potem bezradnie patrzy, jak ten na próżno prosi Wokulskiego za kuzynem."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Rzecki przygląda się awanturom zgorzkniałej baronowej w sklepie i jej speszonej prośbie za Mraczewskim, którą Wokulski odrzuca."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Lisiecki",
+          "opis": "Klejn i Lisiecki razem obserwują wybuch pryncypała, a po dymisji kolegi porozumiewawczo i ostrożnie milkną."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Klejn jest smutnym świadkiem tyrady Mraczewskiego przeciw socjalistom, która wywołuje gniew Wokulskiego, i milcząco przyjmuje jego surową decyzję."
+        },
+        {
+          "postac_a": "Klejn",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Klejn z boku obserwuje ekscentrycznego barona podczas kłótni małżonków i jego późniejszej daremnej prośby, nie wchodząc z nim w bezpośredni kontakt."
+        }
+      ]
+    }
+  ]
+}

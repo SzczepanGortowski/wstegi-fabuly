@@ -1,0 +1,320 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 22,
+      "tytul": "Narzeczony w ekstazie",
+      "streszczenie": "Wieść o łagodnym potraktowaniu Maruszewicza krąży po Warszawie, a książę i arystokraci uznają, że Wokulski traci energię. Tymczasem przyjęty przez Izabelę Wokulski żyje w ekstazie: rozdaje pieniądze, marzy o nadaniu jej imienia folwarkowi i planetoidzie i nie jedzie nawet na pogrzeb prezesowej, by nie rozstawać się z ukochaną.",
+      "miejsce": "Warszawa",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.7,
+          "emocje": "uniesiony, hojny i zaślepiony",
+          "cytat": "Taką ma naturę — myślał — nie umie ani śmiać się, ani patrzeć inaczej. Jest jak kwiat albo jak słońce, które mimo woli uszczęśliwia wszystkich, dla wszystkich jest piękne.",
+          "wyjasnienie": "Całkowicie podporządkowuje życie Izabeli i usprawiedliwia jej kokieterię."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "obłudny i użalający się nad sobą",
+          "cytat": "O, gdyby istniał jakiś trybunał, który umie czytać w duszy człowieka, zobaczylibyśmy, kto z nas lepszy: ja czy ci, co mnie sądzą i potępiają!",
+          "wyjasnienie": "Darowany przez Wokulskiego oszust pozuje przed baronem na skrzywdzonego przez świat."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "pobłażliwy i rozbawiony",
+          "cytat": "No, daj spokój, Maruszewicz — uspokajał go baron. — Kocham cię, ale przecie wszyscy wiedzą, że jesteś hultaj.",
+          "wyjasnienie": "Z pobłażaniem przyjmuje wynurzenia Maruszewicza."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "zawiedziony i zatroskany",
+          "cytat": "On mi wyglądał na jednego z tych ludzi, którzy w społeczeństwie stanowią siłę tworzącą rzeczy dobre, a karcącą łotrów.",
+          "wyjasnienie": "Wyraża opinię salonów, że zakochany Wokulski traci dawną siłę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena opisuje stan ducha Wokulskiego tuż przed katastrofą, ukazując rozmiar jego zaślepienia.",
+      "motywy": [
+        {
+          "nazwa": "idealizacja kobiety",
+          "waznosc": 0.9,
+          "cytat": "Gdyby ona umarła, nie potrzebowałby się zabijać; jego dusza sama odleciałaby za nią jak ptak, który tylko chwilę odpoczywa na gałęzi.",
+          "wyjasnienie": "Uczucie Wokulskiego przybiera formę religijnej ekstazy, w której Izabela staje się całym światem."
+        },
+        {
+          "nazwa": "dobroczynność i pomoc",
+          "waznosc": 0.5,
+          "cytat": "Natomiast czuł niepokonaną potrzebę robienia dobrze innym.",
+          "wyjasnienie": "Szczęście w miłości przelewa się na hojność wobec podwładnych i potrzebujących."
+        },
+        {
+          "nazwa": "kompleks pochodzenia",
+          "waznosc": 0.5,
+          "cytat": "Sklepem na przykład nie zajmował się, nawet czuł do niego wstręt, ponieważ tytuł kupca galanteryjnego szkodził mu w oczach panny Izabeli.",
+          "wyjasnienie": "Wokulski wstydzi się kupieckiego zajęcia, które obniża go w oczach ukochanej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 23,
+      "do_akapitu": 31,
+      "tytul": "Zaproszenie do fatalnej podróży",
+      "streszczenie": "Pan Łęcki prosi Wokulskiego, by towarzyszył mu z Izabelą w podróży do chorej siostry w Krakowie. Izabela ze śmiechem opowiada o skromnym spadku Starskiego i zaprasza kuzyna do wspólnej jazdy, a wieczorem po herbacie wszyscy wyruszają na kolej.",
+      "miejsce": "mieszkanie Łęckich",
+      "powod_podzialu": "Akcja przenosi się do mieszkania pana Łęckiego, który wzywa Wokulskiego.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "zaaferowany i rachujący",
+          "cytat": "Hortensja jest chora, chce widzieć Belę (zdaje się, że chodzi o zapis), no, a zapewne rada by poznać ciebie",
+          "wyjasnienie": "Inicjuje podróż do Krakowa i włącza w nią przyszłego zięcia."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "wesoła i beztroska",
+          "cytat": "Biedny chłopak! — mówiła śmiejąc się. — Dostał po prezesowej tylko dwa tysiące rubli rocznie i dziesięć tysięcy ciepłą ręką.",
+          "wyjasnienie": "Zaprasza Starskiego do wspólnej podróży, co stanie się przyczyną katastrofy."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "uległy i ufny",
+          "cytat": "Zapewne — odparł Wokulski — tym bardziej że weźmiemy osobny wagon.",
+          "wyjasnienie": "Bez wahania zgadza się na podróż i obecność Starskiego, niczego nie podejrzewając."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela, zapraszając Starskiego, nieświadomie przygotowuje dramat w wagonie.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.5,
+          "cytat": "Radzę mu, ażeby ożenił się bogato, ale on woli jechać do Wiednia, a stamtąd zapewne do Monte Carlo",
+          "wyjasnienie": "W świecie Izabeli bogaty ożenek jest naturalnym ratunkiem dla zubożałego szlachcica."
+        },
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.4,
+          "cytat": "Mówiłam, ażeby jechał z nami. Będzie weselej, nieprawdaż?",
+          "wyjasnienie": "Niewinne z pozoru zaproszenie zapowiada zdradę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 32,
+      "do_akapitu": 90,
+      "tytul": "Zdrada odbita w szybie",
+      "streszczenie": "W salonce do Krakowa Starski flirtuje z Izabelą po angielsku, przekonany, że Wokulski ich nie rozumie. Wokulski widzi w szybie ich odbicie i słyszy, że jest dla niej sentymentalny i nudny, że zgubili jego blaszkę od Geista, szukając medalionu, i że Starski ją obejmuje, po czym przeżywa atak panicznego lęku aż do stacji w Skierniewicach.",
+      "miejsce": "wagon salonowy pociągu do Krakowa",
+      "powod_podzialu": "Akcja przenosi się na kolej i do salonki, w której podróżni czekają na Starskiego.",
+      "konflikt": 0.9,
+      "waznosc": 1.0,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.9,
+          "emocje": "zdruzgotany, upokorzony i przerażony",
+          "cytat": "Zdawało mu się, że każde słowo Starskiego i panny Izabeli pada mu na twarz, na głowę, na piersi jak krople ołowianego deszczu",
+          "wyjasnienie": "Jako niemy świadek odkrywa fałsz Izabeli i przeżywa załamanie nerwowe."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "zuchwały, cyniczny i pewny siebie",
+          "cytat": "Takiej jak ty kobiecie nie wystarczy powszedni chleb szacunku ani pierniczki uwielbień",
+          "wyjasnienie": "Uwodzi kuzynkę, drwiąc z jej narzeczonego i przepowiadając, że wkrótce się nim znudzi."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "zarumieniona, uległa i niespokojna",
+          "cytat": "Wszystko możesz mu zarzucić — mówiła panna Izabela po angielsku. — Nie jest młody ani dystyngowany; jest zanadto sentymentalny i czasami nudny, ale chciwy?",
+          "wyjasnienie": "Broni Wokulskiego słabo i protekcjonalnie, a zarazem pozwala Starskiemu na poufałość."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "zmęczony i gadatliwy",
+          "cytat": "Kazał pozamykać wszystkie okna w wagonie i przyćmić latarnie, które go raziły.",
+          "wyjasnienie": "Zajmuje Wokulskiego wspomnieniami, a potem zasypia, nieświadomy dramatu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To w Wokulskim dokonuje się w tej scenie przełom: pierwszy raz widzi Izabelę bez złudzeń.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 1.0,
+          "cytat": "Czy o tym, że zgubiliśmy jego blaszkę, czy że szukaliśmy medalionu? — szepnął Starski przytulając się do jej ramienia.",
+          "wyjasnienie": "Zgubiona blaszka Geista staje się symbolem zdradzonego zaufania i zmarnowanego ideału."
+        },
+        {
+          "nazwa": "pozory i maski społeczne",
+          "waznosc": 0.7,
+          "cytat": "Siedzieli bardzo blisko siebie, oboje zarumienieni, choć rozmawiali tonem tak lekkim, jakby chodziło o rzeczy obojętne.",
+          "wyjasnienie": "Swobodny ton salonowej rozmowy maskuje intymną zdradę."
+        },
+        {
+          "nazwa": "romantyczna wizja miłości",
+          "waznosc": 0.6,
+          "cytat": "Zapytaj tego pana, czy on wpadłby kiedy na myśl, że jego miłosne modlitwy są mniej warte od moich bluźnierstw?",
+          "wyjasnienie": "Cynizm Starskiego okazuje się skuteczniejszy niż romantyczne uwielbienie Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 91,
+      "do_akapitu": 165,
+      "tytul": "Godne pożegnanie i nocne widziadła",
+      "streszczenie": "W Skierniewicach Wokulski ucieka do bufetu, każe nadkonduktorowi przynieść fikcyjny telegram i zostaje, a przed odjazdem ironicznie poucza oszołomionego Starskiego i żegna Izabelę po angielsku. Sam na pustej nocnej stacji rozlicza się z ułudą ukochanej, doznaje halucynacji walącej się wieży i cmentarza i postanawia o niej zapomnieć.",
+      "miejsce": "stacja kolejowa w Skierniewicach",
+      "powod_podzialu": "Pociąg zatrzymuje się w Skierniewicach i Wokulski wybiega z wagonu na stację.",
+      "konflikt": 0.7,
+      "waznosc": 0.9,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "dumny, gorzki i bliski obłędu",
+          "cytat": "Gdybym czuł potrzebę satysfakcji od pana, już byś nie żył, bez dodatkowych formalności.",
+          "wyjasnienie": "Odzyskuje panowanie nad sobą na tyle, by z godnością zerwać z Izabelą, po czym zostaje sam z bólem i halucynacjami."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "zaniepokojona, zaintrygowana i przestraszona",
+          "cytat": "Ale po cóż ma pan tu zostawać? — zawołała panna Izabela. — Musi pan czekać na pociąg, a w takim razie lepiej niech pan jedzie z nami naprzeciw niego.",
+          "wyjasnienie": "Przeczuwa, że Wokulski coś wie, i po raz pierwszy widzi w nim kogoś imponującego."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "oszołomiony i zmieszany",
+          "cytat": "Jeżeli pana czym obraziłem — rzekł — gotów jestem dać satysfakcję",
+          "wyjasnienie": "Nie rozumie, za co Wokulski go piętnuje, i proponuje pojedynek."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "zdziwiony i interesowny",
+          "cytat": "Cóż to, nie żegnasz się, panie Stanisławie?",
+          "wyjasnienie": "Bierze fikcyjny telegram za wiadomość o zysku i pochwala powrót Wokulskiego."
+        },
+        {
+          "nazwa": "nadkonduktor",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "zdziwiony i posłuszny",
+          "cytat": "Nadkonduktor mocno się zdziwił, ale poszedł do telegrafu.",
+          "wyjasnienie": "Pomaga Wokulskiemu upozorować telegram, dzięki któremu ten może zostać na stacji."
+        },
+        {
+          "nazwa": "dróżnik Wysocki",
+          "waznosc": 0.1,
+          "nastroj": 0.2,
+          "emocje": "uniżony i życzliwy",
+          "cytat": "O piątej, wielmożny panie — odparł człowiek robiąc ruch, jakby chciał pocałować go w rękę.",
+          "wyjasnienie": "Nierozpoznany przez Wokulskiego udziela mu informacji o pociągach i patrzy za nim w ciemność."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski kieruje całą sceną: wymyśla telegram, rozprawia się ze Starskim i sam zostaje z konsekwencjami odkrycia.",
+      "motywy": [
+        {
+          "nazwa": "romantyczna wizja miłości",
+          "waznosc": 0.8,
+          "cytat": "Trzeba było poznawać kobiety nie przez okulary Mickiewiczów, Krasińskich albo Słowackich, ale ze statystyki",
+          "wyjasnienie": "Wokulski obwinia romantyczną poezję o swoje złudzenia co do Izabeli."
+        },
+        {
+          "nazwa": "obłęd i halucynacje",
+          "waznosc": 0.7,
+          "cytat": "Zdawało mu się, że stoi we wnętrzu ogromnej wieży, która zawaliła się nie wydawszy łoskotu.",
+          "wyjasnienie": "Rozpad wiary w Izabelę objawia się w widzeniach ruiny bez wyjścia."
+        },
+        {
+          "nazwa": "zazdrość i zdrada",
+          "waznosc": 0.7,
+          "cytat": "Jedyną rzeczą, za pomocą której mogła zdobyć sobie byt materialny, była jej miłość, fałszywy towar!",
+          "wyjasnienie": "Zdradzony bohater ocenia miłość Izabeli jako towar na sprzedaż."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 166,
+      "do_akapitu": 236,
+      "tytul": "Rzucony pod pociąg, ocalony przez lud",
+      "streszczenie": "Wokulski idzie nocą wzdłuż toru ku Warszawie, nękany widzeniami i medytacją o kamieniu, który zgodził się stać człowiekiem i cierpieć. Owładnięty żądzą śmierci kładzie się na szynach, lecz w ostatniej chwili ratuje go dróżnik Wysocki, a wypłakawszy się na ziemi, Wokulski odnajduje spokój i prosi wybawcę o milczenie.",
+      "miejsce": "tor kolejowy pod Skierniewicami",
+      "powod_podzialu": "Wokulski odchodzi od stacji i rusza wzdłuż plantu kolejowego w stronę Warszawy.",
+      "konflikt": 0.9,
+      "waznosc": 1.0,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "zrozpaczony, wyczerpany, potem ukojony",
+          "cytat": "Kiedy kto chce dobrowolnie stanąć ze swoją krzywdą przed boskim sądem, nie zatrzymuj go",
+          "wyjasnienie": "Przeżywa próbę samobójczą, a po ocaleniu wychodzi z niej złamany, ale uspokojony."
+        },
+        {
+          "nazwa": "dróżnik Wysocki",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "przestraszony, oddany i pobożny",
+          "cytat": "Płacz, wielmożny panie, i wzywaj boskiego imienia",
+          "wyjasnienie": "Wdzięczny za dawną pomoc prosty człowiek ratuje Wokulskiemu życie i pociesza go słowami psalmu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest punktem kulminacyjnym losu Wokulskiego, który staje na granicy życia i śmierci.",
+      "motywy": [
+        {
+          "nazwa": "myśl o samobójstwie",
+          "waznosc": 1.0,
+          "cytat": "I nagle uczuł już nie pragnienie, ale głód i żądzę śmierci.",
+          "wyjasnienie": "Rozpacz po zdradzie prowadzi bohatera do próby samobójczej pod kołami pociągu."
+        },
+        {
+          "nazwa": "wiara i ocalenie",
+          "waznosc": 0.8,
+          "cytat": "jeszcze pozostała mu wierną — ziemia, prosty człowiek i Bóg",
+          "wyjasnienie": "Ocalenie przychodzi od prostego człowieka, któremu Wokulski kiedyś pomógł, i od modlitwy."
+        },
+        {
+          "nazwa": "egzystencja i cierpienie",
+          "waznosc": 0.7,
+          "cytat": "Goniąc za jednym pragnieniem znajdował tysiące innych, uciekając przed jednym cierpieniem wpadł w morze cierpień",
+          "wyjasnienie": "Przypowieść o kamieniu ukazuje ludzkie istnienie jako krótki wybuch pragnień i bólu wobec wieczności."
+        }
+      ]
+    }
+  ]
+}

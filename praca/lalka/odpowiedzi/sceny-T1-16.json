@@ -1,0 +1,332 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 16,
+      "tytul": "Rossi przesłania kupca",
+      "streszczenie": "Panna Izabela wraca rozdrażniona od hrabiny, gdzie na próżno czekała na włoskiego tragika Rossiego, w którym kiedyś się kochała. W domu czyta dedykowany jej egzemplarz „Romea i Julii”, marzy o beznadziejnej miłości do aktora i z litościwą wyższością myśli o Wokulskim jako o możliwym powierniku tych uczuć.",
+      "miejsce": "pokój panny Izabeli",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "rozgniewana, rozmarzona i wyniosła",
+          "cytat": "Galanteryjny kupiec po Rossim, którego podziwiał cały świat, wydał jej się tak śmiesznym, że po prostu ogarnęła ją litość.",
+          "wyjasnienie": "Jedyna postać sceny, której marzenia o Rossim i pogarda dla kupca odsłaniają jej romantyczne złudzenia i przesądy stanowe."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena jest zapisem myśli panny Izabeli, które ustawiają jej stosunek do Wokulskiego przed obiadem.",
+      "motywy": [
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.8,
+          "cytat": "Przed paroma laty, właśnie w Paryżu, Rossi był ideałem panny Izabeli; kochała się w nim, i nawet nie kryła swych uczuć",
+          "wyjasnienie": "Izabela karmi się literacką wizją tragicznej miłości do aktora, którą sama sobie dopowiada."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Zresztą nawet księżniczka krwi mogłaby wyjść za Rossiego i świat tylko podziwiałby jej poświęcenie",
+          "wyjasnienie": "Izabela mierzy każdego mężczyznę jego stanem i sławą, a kupiec wypada w tym rachunku najniżej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 17,
+      "do_akapitu": 39,
+      "tytul": "Kamienica w rękach wspólnika",
+      "streszczenie": "Pan Tomasz w swoim gabinecie liczy w myślach przyszłe zyski, a potem przyjmuje Wokulskiego i oznajmia, że powierzy mu pieniądze ze sprzedaży kamienicy. Wokulski obiecuje dwadzieścia procent, choć w duchu wie, że to on zapłaci za dom i że innym dałby mniej.",
+      "miejsce": "gabinet pana Tomasza",
+      "powod_podzialu": "Akcja przenosi się z pokoju panny Izabeli do gabinetu jej ojca.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "chciwy, pewny siebie, serdeczny",
+          "cytat": "Dobrze, kochany panie Stanisławie. Przyjmuję dwadzieścia procent, bylebyś mi mógł wypłacić z góry.",
+          "wyjasnienie": "Zubożały arystokrata, który uważa się za sprytnego finansistę i oddaje majątek w ręce Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "opanowany i przezorny",
+          "cytat": "Gwarantuję dwudziesty, a jeżeli interesa pójdą lepiej, to i wyższy — odparł Wokulski dodając w duchu, że więcej nad piętnaście procent nie mógłby dać komu innemu.",
+          "wyjasnienie": "Po cichu dopłaca do interesu z Łęckim, by zbliżyć się do jego córki."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "służbowy i obojętny",
+          "cytat": "Panie proszą — rzekł w tej chwili Mikołaj ukazując się we drzwiach gabinetu.",
+          "wyjasnienie": "Służący wprowadza gościa i wzywa panów do salonu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pan Tomasz prowadzi rozmowę i jego złudzenia co do zysków napędzają całą scenę.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "W tych dniach sprzedaję, to jest dopuszczam do sprzedaży mego domu.",
+          "wyjasnienie": "Zrujnowany arystokrata ratuje się pieniędzmi kupca, udając, że to on robi mu łaskę."
+        },
+        {
+          "nazwa": "ukryte poświęcenie Wokulskiego",
+          "waznosc": 0.7,
+          "cytat": "Wokulski pochylił głowę na znak zgody i pomyślał, że jednak pan Tomasz za swoją kamienicę nie dostanie więcej nad dziewięćdziesiąt tysięcy rubli.",
+          "wyjasnienie": "Wokulski potajemnie steruje losem majątku Łęckich, płacąc za dostęp do ich domu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 40,
+      "do_akapitu": 59,
+      "tytul": "Oszołomienie w salonie Łęckich",
+      "streszczenie": "Pan Tomasz wprowadza Wokulskiego do salonu, gdzie oszołomiony gość wita pannę Izabelę i pannę Florentynę. Rozmowa toczy się wokół interesów i wyjazdu na wystawę do Paryża, a Izabela uprzejmie zabiega o względy wspólnika ojca.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Pan Tomasz przeprowadza gościa z gabinetu do salonu, gdzie czekają panie.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.4,
+          "emocje": "oszołomiony, onieśmielony, czujny",
+          "cytat": "Zdawało mu się, że powiedział coś bardzo głupiego, i zarumienił się.",
+          "wyjasnienie": "Zakochany gość, który po raz pierwszy siedzi w salonie ukochanej i z trudem panuje nad sobą."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "uprzejma, kokieteryjna, wyrachowana",
+          "cytat": "Ojciec mój, jako pański wspólnik, będzie musiał odbyć długą praktykę, zanim potrafi zadowolnić pana. W jego imieniu proszę o pobłażliwość.",
+          "wyjasnienie": "Gospodyni salonu, która wdziękiem zjednuje sobie przydatnego kupca."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "ceremonialny i zadowolony",
+          "cytat": "Nasz wyjazd całkowicie zależy od pana Wokulskiego — odpowiedział ojciec. — Radzę ci więc jak najczęściej zapraszać go na obiad i podawać smaczny, ażeby miał dobry humor.",
+          "wyjasnienie": "Otwarcie wiąże domowe plany z hojnością wspólnika."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "przestraszona i sztywna",
+          "cytat": "Czy to można w każdym razie spuścić się na obcych! — westchnęła panna Florentyna.",
+          "wyjasnienie": "Kuzynka i rezydentka domu, która nieporadnie podtrzymuje konwersację."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest pokazana oczami Wokulskiego, dla którego wejście do salonu Izabeli to spełnienie marzeń.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "potem owionęła go jakaś miła woń, skutkiem czego ukłonił się damie w kremowej sukni z pąsową różą przy ramieniu",
+          "wyjasnienie": "Bliskość Izabeli odbiera Wokulskiemu przytomność, choć ona widzi w nim tylko przydatnego gościa."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Od dwu miesięcy marzę tylko o wystawie paryskiej, ale papa jakoś nie okazuje skłonności do wyjazdu",
+          "wyjasnienie": "Uprzejmość Łęckich wobec kupca wynika z tego, że od jego pieniędzy zależą ich plany."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 60,
+      "do_akapitu": 79,
+      "tytul": "Lekcja jedzenia ryby nożem",
+      "streszczenie": "Przy obiedzie Wokulski nagle trzeźwieje, wycenia w myślach strój Izabeli i celowo łamie zasady etykiety, jedząc sandacza nożem. Gdy panna Florentyna broni form, on wygłasza śmiałą tezę o wygodzie ponad konwenansem, czym budzi podziw i sympatię Izabeli.",
+      "miejsce": "jadalnia Łęckich",
+      "powod_podzialu": "Towarzystwo przechodzi z salonu do jadalnego pokoju na obiad.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "spokojny, przekorny, lekko pogardliwy",
+          "cytat": "Sam zresztą widywałem bardzo dystyngowanych lordów, którzy baraninę z ryżem jedli palcami, a rosół pili prosto z garnka.",
+          "wyjasnienie": "Świadomie łamie etykietę i daje arystokratom lekcję, odzyskując na chwilę przewagę."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "pobłażliwa, potem zaciekawiona",
+          "cytat": "Musi mnie papa kiedy nauczyć, jak się jada ryby nożem.",
+          "wyjasnienie": "Z litości przechodzi do podziwu i zaczyna widzieć w Wokulskim powiernika."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "taktowny i ugodowy",
+          "cytat": "Moja droga — odpowiedział pan Tomasz córce — niejadanie ryb nożem to doprawdy przesąd",
+          "wyjasnienie": "Ratuje sytuację, naśladując gościa i broniąc go przed córką."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.4,
+          "nastroj": -0.6,
+          "emocje": "zgorszona i upokorzona",
+          "cytat": "O, Anglicy nigdy nie łamią form — broniła się panna Florentyna.",
+          "wyjasnienie": "Strażniczka etykiety, która przegrywa spór z kupcem."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "milczący i służbowy",
+          "cytat": "",
+          "wyjasnienie": "Służący podaje potrawy do stołu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski swoją prowokacją i wywodem o etykiecie zmienia obraz siebie w oczach Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "konwenans i etykieta",
+          "waznosc": 0.8,
+          "cytat": "Ten kupiec, który jadał baraninę z lordami i wygłaszał tak śmiało teorię posługiwania się nożem przy rybach, urósł w jej wyobraźni.",
+          "wyjasnienie": "Spór o nóż przy rybie obnaża pustkę salonowych form i zarazem ich władzę nad Izabelą."
+        },
+        {
+          "nazwa": "trzeźwienie z miłości",
+          "waznosc": 0.6,
+          "cytat": "Opuścił go szał miłości i nawet pytał sam siebie: czy ona jest kobietą, którą kochał?",
+          "wyjasnienie": "Przy stole Wokulski na chwilę widzi Izabelę i jej świat chłodnym okiem kupca."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 80,
+      "do_akapitu": 85,
+      "tytul": "Pretekst do drzemki",
+      "streszczenie": "Przy kawie w gabinecie służący przynosi panu Tomaszowi rzekomy list od hrabiny. Izabela, wiedząc, że ojciec sam go wysłał, by się zdrzemnąć, proponuje Wokulskiemu przejście do salonu.",
+      "miejsce": "gabinet pana Tomasza",
+      "powod_podzialu": "Po lodach towarzystwo bez panny Florentyny przechodzi na kawę do gabinetu pana.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "wygodny i obłudnie uprzejmy",
+          "cytat": "Nie obrazi się pan? — spytał pan Tomasz ściskając Wokulskiego za rękę.",
+          "wyjasnienie": "Udaje pilną korespondencję, by odejść na poobiednią drzemkę."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "uśmiechnięta i zręczna",
+          "cytat": "Jeżeli pan nie ma nic przeciw temu — przerwała panna Izabela uśmiechając się do Wokulskiego — to przejdziemy do salonu, a ojciec tymczasem odpisze",
+          "wyjasnienie": "Wykorzystuje fortel ojca, by zostać z Wokulskim sam na sam."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "uległy i nieświadomy",
+          "cytat": "Właśnie Wokulski skończył swoją filiżankę, kiedy Mikołaj przyniósł panu Tomaszowi na tacy list mówiąc",
+          "wyjasnienie": "Bierny uczestnik domowej komedii, której nie przenika."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "służbowy",
+          "cytat": "Czeka na odpowiedź, jaśnie panie.",
+          "wyjasnienie": "Przynosi list, który staje się pretekstem do rozstania towarzystwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przejmuje inicjatywę i to ona prowadzi do rozmowy w cztery oczy.",
+      "motywy": [
+        {
+          "nazwa": "pozory i gra towarzyska",
+          "waznosc": 0.6,
+          "cytat": "Wiedziała, że list ten napisał pan Tomasz sam do siebie; koniecznie bowiem potrzebował choć pół godziny przedrzemać się po obiedzie.",
+          "wyjasnienie": "Życie Łęckich składa się z drobnych mistyfikacji, które ukrywają lenistwo i słabość."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 86,
+      "do_akapitu": 116,
+      "tytul": "Powiernik czy sługa",
+      "streszczenie": "Sam na sam w salonie Izabela, rozdarta między pogardą a podziwem, dziękuje Wokulskiemu za sprawę z baronem Krzeszowskim i proponuje mu odwzajemnienie przysługi. Wokulski prosi tylko o prawo służenia jej zawsze i we wszystkim, a ona, choć traktuje to jako uprzejmość, przyjmuje jego oddanie; po powrocie pana Tomasza gość wychodzi uszczęśliwiony.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Izabela i Wokulski opuszczają gabinet i przechodzą sami do salonu.",
+      "konflikt": 0.4,
+      "waznosc": 0.9,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.8,
+          "emocje": "odurzony, rozgorączkowany, szczęśliwy",
+          "cytat": "Jeżeli jest jakie niebo — mówił sobie — błogosławieni nie doznają wyższego szczęścia aniżeli ja w tej chwili.",
+          "wyjasnienie": "Zakochany prosi o prawo służby u Izabeli i nie dostrzega chłodu w jej słowach."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "zakłopotana, kokieteryjna, wdzięczna",
+          "cytat": "ależ to jest podstęp. Ja chcę spłacić jeden dług, a pan chce mnie zmusić do zaciągania nowych.",
+          "wyjasnienie": "Szuka w Wokulskim powiernika i spłaca dług wdzięczności, nie oferując uczucia."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.3,
+          "nastroj": 0.7,
+          "emocje": "wyspany i serdeczny",
+          "cytat": "wszedł pan Tomasz wyspany, promieniejący. Jego piękna twarz miała tak serdeczny wyraz",
+          "wyjasnienie": "Wraca pod koniec rozmowy i swoją serdecznością umacnia postanowienie Wokulskiego, by pomnażać jego pieniądze."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa w tej scenie szczyt szczęścia i zawiera z Izabelą swoisty pakt służby, który ukierunkuje jego dalsze działania.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Był tak odurzony, że nie zwrócił uwagi na ten mały wyraz „uprzejmość”.",
+          "wyjasnienie": "Wokulski bierze grzeczność za obietnicę, a Izabela widzi w nim tylko uprzejmego usługodawcę."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.7,
+          "cytat": "Boże miłosierny! jeżeli furmani i lokaje mogą nosić barwy pani, z jakiej racji ja nie miałbym zasługiwać na ten zaszczyt?",
+          "wyjasnienie": "Służba Izabeli ma być dla kupca rodzajem nobilitacji w zamkniętym świecie arystokracji."
+        },
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.5,
+          "cytat": "Patrząc na grę jej fizjognomii Wokulskiemu przypomniały się cudowne falowania zorzy północnej",
+          "wyjasnienie": "Oboje widzą w tej chwili coś innego: on objawienie, ona przyszłego powiernika miłości do Rossiego."
+        }
+      ]
+    }
+  ]
+}

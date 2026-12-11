@@ -1,0 +1,968 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 5,
+      "tytul": "Wyrzuty sumienia starego subiekta",
+      "streszczenie": "Rzecki w upalne południe wraca do sklepu zawstydzony, że zmarnował poranek. Widok nieodnowionej wystawy utwierdza go w poczuciu, że zaniedbał obowiązki.",
+      "miejsce": "ulica przed sklepem",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "zawstydzony, niespokojny i zirytowany",
+          "cytat": "Ależ ja jestem podły człowiek! — mruknął do siebie. — Onegdaj spiłem się, dziś włóczę się",
+          "wyjasnienie": "Rzecki obwinia się o zaniedbanie sklepu, któremu poświęcił życie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, a jego niepokój otwiera rozdział.",
+      "motywy": [
+        {
+          "nazwa": "dawny etos kupiecki",
+          "waznosc": 0.6,
+          "cytat": "Wystawa już drugi tydzień nie odnowiona",
+          "wyjasnienie": "Dla Rzeckiego zaniedbana wystawa jest moralnym zgorszeniem."
+        },
+        {
+          "nazwa": "wyrzuty sumienia",
+          "waznosc": 0.5,
+          "cytat": "Była pierwsza w południe, kiedy pan Ignacy zbliżał się do sklepu, zawstydzony i niespokojny.",
+          "wyjasnienie": "Poczucie winy Rzeckiego zapowiada jego dalszy niepokój o Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 6,
+      "do_akapitu": 27,
+      "tytul": "Interes przegrywa z listem Belci",
+      "streszczenie": "Mraczewski zaciąga Rzeckiego do gabinetu i z oburzeniem opowiada, że Wokulski nie chce jechać z Suzinem do Paryża, choć może zarobić pięćdziesiąt tysięcy rubli. Klejn przynosi list od Łęckich, a Rzecki zaczyna wierzyć plotkom, że pryncypał trwoni majątek dla panny Izabeli.",
+      "miejsce": "gabinet z kasą w sklepie",
+      "powod_podzialu": "Rzecki wchodzi do sklepu, a Mraczewski wciąga go do gabinetu z kasą.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "wzburzony, zuchwały i oburzony",
+          "cytat": "I ten osioł nie tylko że nie chce dziś jechać, ale jeszcze mówi, że — nie wie, kiedy pojedzie.",
+          "wyjasnienie": "Mraczewski przynosi wieść o zmarnowanej okazji i otwarcie krytykuje Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "zmieszany, zaniepokojony i podejrzliwy",
+          "cytat": "Więc on dla niej wydaje na kupno kamienicy dziewięćdziesiąt tysięcy i traci na Suzinie pięćdziesiąt?",
+          "wyjasnienie": "Rzecki zaczyna łączyć fakty i postanawia pomówić z Wokulskim bez ceremonii."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "ostrożny i niechętny",
+          "cytat": "Przyniósł lokaj Łęckich do starego — rzekł. Może pan mu odda, bo dziś, bestia, czegoś taki zły",
+          "wyjasnienie": "Klejn przekazuje list od Łęckich, który staje się osią dalszej rozmowy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Mraczewski i Rzecki dzielą rolę, ale to Rzecki wyciąga wnioski, które prowadzą do rozmowy z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "miłość kontra interes",
+          "waznosc": 0.8,
+          "cytat": "Pięćdziesiąt tysięcy rubli zysku i darmo podróż.",
+          "wyjasnienie": "Wokulski poświęca wielki zysk, by nie oddalać się od Izabeli."
+        },
+        {
+          "nazwa": "plotka i opinia otoczenia",
+          "waznosc": 0.5,
+          "cytat": "Do diabła! — mruknął pan Ignacy — czyżby te wszystkie plotki miały być prawdą?",
+          "wyjasnienie": "Otoczenie sklepu zna już tajemnicę uczuć pryncypała."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 28,
+      "do_akapitu": 113,
+      "tytul": "Ostrzeżenie Rzeckiego, wdzięczność Łęckiego",
+      "streszczenie": "Wokulski pokazuje Rzeckiemu list Izabeli i wybucha, że chce wreszcie żyć dla własnego szczęścia, a Rzecki ostrzega go przed kobietami. Potem zjawia się wyczerpany atakiem Tomasz Łęcki, którego Wokulski troskliwie cuci i obiecuje mu wysoki procent, a syn lichwiarza, Henryk Szlangbaum, publicznie odpiera zarzuty wobec ojca.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki zanosi list do swojego mieszkania, gdzie pracuje Wokulski.",
+      "konflikt": 0.7,
+      "waznosc": 0.9,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "rozgorączkowany, buntowniczy i troskliwy",
+          "cytat": "A gdyby mi się podobało rzucić dla niej cały majątek w błoto, to co?",
+          "wyjasnienie": "Wokulski broni prawa do szczęścia i w tajemnicy ratuje finanse Łęckich."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "zatroskany, rozczarowany i szczery",
+          "cytat": "Ażeby nad kobietami odnosić wielkie zwycięstwa, trzeba być w miarę impertynentem i w miarę bezczelnym: dwie zalety, których ty nie posiadasz.",
+          "wyjasnienie": "Rzecki pierwszy raz otwarcie ostrzega przyjaciela przed miłością do Izabeli."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "rozżalony, osłabiony i wdzięczny",
+          "cytat": "Dzięki tobie przekonałem się, że wyraz kupiec jest dziś synonimem wielkoduszności, delikatności, bohaterstwa",
+          "wyjasnienie": "Łęcki skarży się na licytację kamienicy i w Wokulskim widzi swojego zbawcę."
+        },
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "blady, urażony i dumny",
+          "cytat": "Panie — ja jestem Szlangbaum, właśnie syn tego „podłego” lichwiarza, na którego pan tyle wymyślał w sklepie przy moich kolegach i gościach",
+          "wyjasnienie": "Szlangbaum broni honoru ojca i niemal zdradza, kto naprawdę kupił kamienicę."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "służbowy i obojętny",
+          "cytat": "Pan Łęcki chce się z panem widzieć. Może tu wejść? — zapytał subiekt.",
+          "wyjasnienie": "Lisiecki zapowiada przybycie Łęckiego i przerywa rozmowę przyjaciół."
+        },
+        {
+          "nazwa": "woźny sklepowy",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "zakłopotany i usłużny",
+          "cytat": "Woźny stał w progu z zakłopotaną miną i przebierając palcami po metalowych guzikach swojej liberii czekał na rozkazy.",
+          "wyjasnienie": "Woźny przynosi wodę i sprowadza powóz dla Łęckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest osią obu rozmów: odsłania Rzeckiemu swoje uczucie i decyduje o losie finansów Łęckich.",
+      "motywy": [
+        {
+          "nazwa": "miłość kontra interes",
+          "waznosc": 0.9,
+          "cytat": "A gdybym miał do spełnienia ważniejszy obowiązek aniżeli zyskanie pięćdziesięciu tysięcy?",
+          "wyjasnienie": "Miłość do Izabeli staje się dla Wokulskiego ważniejsza niż zysk i dawne ideały."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.6,
+          "cytat": "Chcę nareszcie raz coś zrobić dla samego siebie",
+          "wyjasnienie": "Wokulski buntuje się przeciw wymaganiom ogółu, który nic mu nie dał."
+        },
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.5,
+          "cytat": "Ale cóż — zapragnął kupić ją Żyd, podły lichwiarz, ten Szlangbaum",
+          "wyjasnienie": "Łęcki zrzuca winę na Żyda, a Szlangbaum ostro odpowiada na tę obelgę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 114,
+      "do_akapitu": 119,
+      "tytul": "Łęcki uzależnia się od dobroczyńcy",
+      "streszczenie": "Wokulski odprowadza Łęckiego do powozu, który wiezie go w stronę Alei Ujazdowskich. W drodze osłabiony pan Tomasz w każdej myśli o ratunku widzi już tylko Wokulskiego.",
+      "miejsce": "powóz Wokulskiego",
+      "powod_podzialu": "Wokulski wyprowadza Łęckiego przez podwórze do bramy, gdzie czeka powóz.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "odurzony, osłabiony i rozmarzony",
+          "cytat": "Czasem wyobrażał sobie, że jest otoczony siecią intryg, z której wydobyć go może tylko Wokulski.",
+          "wyjasnienie": "Łęcki w malignie zaczyna traktować Wokulskiego jako jedyną podporę rodziny."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "opiekuńczy i powściągliwy",
+          "cytat": "Wokulski wyprowadził go przez podwórze do bramy, gdzie już czekał powóz.",
+          "wyjasnienie": "Wokulski odprowadza gościa i użycza mu własnego powozu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje wnętrze Łęckiego i jego rosnącą zależność od Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.6,
+          "cytat": "że gdyby poprosił Wokulskiego, on zrobiłby mu z niego prezent",
+          "wyjasnienie": "Zubożały arystokrata bez skrępowania liczy na hojność kupca."
+        },
+        {
+          "nazwa": "choroba i starość",
+          "waznosc": 0.4,
+          "cytat": "Oparł się w rogu powozu chwiejąc się za każdym silniejszym ruchem jak pijany.",
+          "wyjasnienie": "Atak z gorąca i irytacji zapowiada słabnące zdrowie pana Tomasza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 120,
+      "do_akapitu": 150,
+      "tytul": "Kupiec w roli opiekuna córki",
+      "streszczenie": "Wyczerpany Łęcki opowiada córce o stracie na licytacji i wysławia szlachetność Wokulskiego, a nawet płacze, że tylko jemu mógłby powierzyć jej los. Izabela przyjmuje to chłodno i nie rozumie dziwnego rachunku procentów.",
+      "miejsce": "gabinet pana Tomasza",
+      "powod_podzialu": "Łęcki wraca do domu w Alejach i siada w swoim gabinecie.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.9,
+          "nastroj": -0.1,
+          "emocje": "wzruszony, płaczliwy i naiwny",
+          "cytat": "Pomyślałem tylko, że gdybym umarł, Wokulski jest jedynym człowiekiem, któremu mogłabyś zaufać",
+          "wyjasnienie": "Ojciec przekonuje córkę, że Wokulski jest jedynym oparciem rodziny."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zaniepokojona, chłodna i nieufna",
+          "cytat": "Zatem, ojcze, jakąż rolę przeznaczasz temu panu? — spytała chłodno.",
+          "wyjasnienie": "Izabela broni dystansu wobec kupca, choć niepokoi ją los majątku."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0.2,
+          "emocje": "zatroskany i domyślny",
+          "cytat": "Musiał dobrze pójść interes — rzekł do panny Izabeli — bo jaśnie pan coś",
+          "wyjasnienie": "Stary służący przywołuje Izabelę do zaniemogłego pana."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Łęcki wysuwa myśl o Wokulskim jako opiekunie córki, co uruchamia jej wewnętrzny opór.",
+      "motywy": [
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.7,
+          "cytat": "Dziwi cię to, że twój los mógłbym powierzyć kupcowi?",
+          "wyjasnienie": "Nawet wdzięczny Łęcki widzi w Wokulskim przede wszystkim kupca."
+        },
+        {
+          "nazwa": "duma arystokratyczna",
+          "waznosc": 0.5,
+          "cytat": "Zawsze bowiem pamiętała, że pannie z jej nazwiskiem nie wolno zdradzać żywszych uczuć, nawet wobec bankructwa.",
+          "wyjasnienie": "Izabela ukrywa lęk o przyszłość za wyuczonym chłodem."
+        },
+        {
+          "nazwa": "naiwność finansowa",
+          "waznosc": 0.5,
+          "cytat": "Ale gdzież znowu! Dziesięć od trzydziestu to znaczy trzydzieści trzy procent.",
+          "wyjasnienie": "Łęccy nie rozumieją, że Wokulski płaci im nierealnie wysoki procent."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 151,
+      "do_akapitu": 156,
+      "tytul": "Izabela broni się przed wdzięcznością",
+      "streszczenie": "W buduarze Izabela układa plany podróży i małżeństwa z bogatym epuzerem, a pomysł ojca, by Wokulski był jej opiekunem, uznaje za niedorzeczny. Dziwi ją jednak, jak ten człowiek zdobył już nawet jej ojca.",
+      "miejsce": "buduar Izabeli",
+      "powod_podzialu": "Izabela opuszcza gabinet ojca i przechodzi do swojego buduaru.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "zadumana, wyniosła i zaniepokojona",
+          "cytat": "Ale tytuł opiekuna może nosić tylko książę, zresztą nasz kuzyn i dawny przyjaciel rodziny!",
+          "wyjasnienie": "Izabela wyznacza Wokulskiemu rolę plenipotenta, ale nie opiekuna."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest jedyną postacią sceny, która odsłania jej rachuby i uprzedzenia.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.7,
+          "cytat": "I jeżeli znajdzie się jaki majętny człowiek, niestary i niebrzydki",
+          "wyjasnienie": "Izabela widzi swoją przyszłość w małżeństwie z zamożnym człowiekiem z towarzystwa."
+        },
+        {
+          "nazwa": "zabiegi Wokulskiego o Izabelę",
+          "waznosc": 0.6,
+          "cytat": "Jaką czarodziejską siłą ten człowiek pozyskawszy całe jej otoczenie obecnie zdobył już ostatnią pozycję, ojca!",
+          "wyjasnienie": "Izabela dostrzega, że Wokulski krok po kroku zdobywa jej otoczenie."
+        },
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.5,
+          "cytat": "Wyborny jest papa z tym Wokulskim!",
+          "wyjasnienie": "Myśl o kupcu jako opiekunie wydaje się Izabeli śmieszna."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 157,
+      "do_akapitu": 191,
+      "tytul": "Lichwiarz obnaża iluzję dochodu",
+      "streszczenie": "Wieczorem do Łęckich przychodzi lichwiarz Szpigelman po zwrot długu; Izabela wbrew Florentynie przyjmuje go w gabinecie ojca. Szpigelman drwi z obiecanych dziesięciu tysięcy procentu, a urażona Izabela daje słowo, że jutro wszyscy wierzyciele zostaną spłaceni.",
+      "miejsce": "gabinet pana Tomasza",
+      "powod_podzialu": "Akcja przenosi się wieczorem z buduaru do salonu i przedpokoju, a potem do gabinetu, gdzie Izabela przyjmuje Szpigelmana.",
+      "konflikt": 0.7,
+      "waznosc": 0.6,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.6,
+          "emocje": "upokorzona, gniewna i dumna",
+          "cytat": "Więc ja pana zapewniam, że jutro dostaniesz pieniądze! — zawołała patrząc na niego z pogardą.",
+          "wyjasnienie": "Izabela pierwszy raz sama zderza się z długami ojca i ratuje honor obietnicą."
+        },
+        {
+          "nazwa": "Dawid Szpigelman",
+          "waznosc": 0.7,
+          "nastroj": 0.0,
+          "emocje": "natarczywy, ironiczny i nieufny",
+          "cytat": "Przepraszam pannę hrabiankę, ale ja już od pół roku co tydzień dostaję same tylko jutro, a nie widzę ani procentu, ani kapitału.",
+          "wyjasnienie": "Lichwiarz upomina się o dług i podważa wiarę Izabeli w dochód od Wokulskiego."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.3,
+          "nastroj": -0.4,
+          "emocje": "przestraszona i zakłopotana",
+          "cytat": "Przecież pan Szpigelman wie, że są pieniądze",
+          "wyjasnienie": "Florentyna próbuje uciszyć wierzyciela i uchronić Izabelę przed rozmową."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.2,
+          "nastroj": -0.3,
+          "emocje": "zniecierpliwiony i opryskliwy",
+          "cytat": "Mówiłem: jutro przyjść, bo dziś pan chory.",
+          "wyjasnienie": "Służący odprawia wierzyciela, broniąc spokoju pana."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela podejmuje zobowiązanie, które uzależni rodzinę od pomocy Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "długi i lichwa",
+          "waznosc": 0.8,
+          "cytat": "Od trzydziestu tysięcy pan hrabia może mieć trzy tysiące, i jeszcze na bardzo niepewnej hipotece.",
+          "wyjasnienie": "Szpigelman ujawnia, że obiecany dochód Łęckich jest nierealny bez dopłaty Wokulskiego."
+        },
+        {
+          "nazwa": "duma arystokratyczna",
+          "waznosc": 0.6,
+          "cytat": "Chcę raz dowiedzieć się prawdy — rzekła panna Izabela.",
+          "wyjasnienie": "Izabela woli zaciągnąć zobowiązanie, niż znosić upokorzenie przed lichwiarzem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 192,
+      "do_akapitu": 237,
+      "tytul": "Prawda o długach i konkurentach",
+      "streszczenie": "Izabela wypytuje ojca o długi i dowiaduje się, że jest ich więcej, niż sądziła, a bogactwo barona i marszałka ma brudne źródła. Łęcki zapewnia, że Wokulski wszystko załatwi, i płacze, że opuścili ich wszyscy prócz niego.",
+      "miejsce": "sypialnia pana Tomasza",
+      "powod_podzialu": "Izabela biegnie z przedpokoju do sypialni ojca.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zmęczony, beztroski i rozżalony",
+          "cytat": "Ja obawiam się Joasi, Hortensji, nawet naszego księcia i zresztą ich wszystkich razem, ale nie Wokulskiego.",
+          "wyjasnienie": "Łęcki bagatelizuje długi i całkowicie ufa Wokulskiemu."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "zdumiona, przestraszona i podejrzliwa",
+          "cytat": "Czy ty, ojcze — rzekła po namyśle — nie obawiasz się Wokulskiego?",
+          "wyjasnienie": "Izabela odkrywa rozmiar długów i niepokoi się rosnącą zależnością od Wokulskiego."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "błagalna i troskliwa",
+          "cytat": "Dajże spokój, Belciu — mówiła składając ręce — ojciec taki chory",
+          "wyjasnienie": "Florentyna próbuje powstrzymać Izabelę przed rozmową z chorym ojcem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela prowadzi rozmowę i dowiaduje się prawdy o finansach rodziny i swoich konkurentach.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.7,
+          "cytat": "Baron, widzisz, utrzymuje jakąś spółkę z lichwiarzami, a fortuna marszałka urosła głównie ze szczęśliwych pogorzeli",
+          "wyjasnienie": "Bogaci konkurenci Izabeli okazują się dorobkiewiczami o wątpliwej przeszłości."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Mają pieniądze i duży kredyt, a to główna rzecz — uspakajał ją pan Tomasz.",
+          "wyjasnienie": "Łęcki otwarcie uznaje pieniądz za miarę wartości w towarzystwie."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Nikt, bo myślą, żeśmy już wszystko stracili",
+          "wyjasnienie": "Zubożałych Łęckich opuszcza nawet najbliższa rodzina."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 238,
+      "do_akapitu": 261,
+      "tytul": "Ciotka swata Starskiego",
+      "streszczenie": "Hrabina przyjeżdża z wieścią, że Kazio Starski wrócił z podróży i chce odwiedzić Izabelę. Namawia siostrzenicę, by spędziła lato w jej majątku i usidliła go jako wyborną partię.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Izabela wychodzi z sypialni ojca do salonu, gdzie czeka hrabina.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "hrabina Joanna",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "rzutka, wyrachowana i serdeczna",
+          "cytat": "Panna w twoim wieku już powinna wyjść za mąż, a nade wszystko nie powtarzać dawnych błędów.",
+          "wyjasnienie": "Ciotka aranżuje małżeństwo Izabeli ze Starskim jak interes rodzinny."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "zarumieniona, uradowana i zmieszana",
+          "cytat": "Silny rumieniec wystąpił na twarz panny Izabeli.",
+          "wyjasnienie": "Wieść o powrocie Starskiego budzi w Izabeli dawne uczucia i nadzieje."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Hrabina wprowadza do gry Starskiego i nadaje kierunek planom Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.9,
+          "cytat": "Dla ciebie jest to wyborna partia, którą tym łatwiej będzie zrobić, że Tomasz ma kapitalik, który powinien mu wystarczyć",
+          "wyjasnienie": "Małżeństwo jest dla hrabiny rachunkiem majątków i koligacji."
+        },
+        {
+          "nazwa": "uroda jako kapitał",
+          "waznosc": 0.6,
+          "cytat": "No, proszę cię, tylko mi jutro tak wyglądaj, a przekonasz się, że w sercu Kazia odnowią się zabliźnione rany",
+          "wyjasnienie": "Ciotka znów traktuje piękność Izabeli jako narzędzie zdobycia partii."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 262,
+      "do_akapitu": 299,
+      "tytul": "Lekceważenie groźnego wielbiciela",
+      "streszczenie": "Wieczorem Izabela zwierza się Florentynie z powrotu Starskiego i bagatelizuje Wokulskiego jako cichego wielbiciela, choć kuzynka ostrzega, że tacy ludzie umieją czekać i usidlać. Rano, gdy przychodzą Żydzi, Izabela każe Florentynie wezwać listownie Wokulskiego i modli się, by Starski ich nie zastał.",
+      "miejsce": "pokój Izabeli",
+      "powod_podzialu": "Wieczorem Izabela wzywa Florentynę do swojego pokoju.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "pewna siebie, drażliwa i zaniepokojona",
+          "cytat": "Dziś jednak, kiedym go poznała trochę lepiej, widzę, że nie należy do tej kategorii ludzi, których można się lękać.",
+          "wyjasnienie": "Izabela lekceważy uczucie Wokulskiego, choć zarazem potrzebuje jego pomocy."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "przenikliwa, ostrożna i powściągliwa",
+          "cytat": "Tyś to powiedziała, że ci ludzie umieją cierpliwie czekać, usidlać, nawet wszystko ryzykować i łamać",
+          "wyjasnienie": "Florentyna ostrzega kuzynkę przed Wokulskim i pisze do niego list w imieniu ojca."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela ujawnia swoje rachuby wobec Starskiego i Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.7,
+          "cytat": "Gwałtem chcesz zrobić demona z kupczyka",
+          "wyjasnienie": "Izabela nie bierze poważnie uczucia człowieka niższego stanu."
+        },
+        {
+          "nazwa": "zabiegi Wokulskiego o Izabelę",
+          "waznosc": 0.6,
+          "cytat": "że ten człowiek od roku ścigał cię spojrzeniami, że osacza cię ze wszystkich stron",
+          "wyjasnienie": "Florentyna przypomina, że Izabela sama wyczuwała osaczanie."
+        },
+        {
+          "nazwa": "marzenia Izabeli",
+          "waznosc": 0.5,
+          "cytat": "Przez całą noc śnił się pannie Izabeli Starski jako mąż, Rossi jako pierwszy platoniczny kochanek, Ochocki jako drugi, a Wokulski jako plenipotent ich majątku.",
+          "wyjasnienie": "Sen ujawnia, że Izabela przydziela Wokulskiemu wyłącznie rolę zarządcy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 300,
+      "do_akapitu": 320,
+      "tytul": "List Krzeszowskiej zdradza tajemnicę",
+      "streszczenie": "Przy śniadaniu Izabela dostaje trzy listy: od ciotki ze wskazówkami, jak usidlić Starskiego, od Wokulskiego z zapowiedzią wizyty i od baronowej Krzeszowskiej. Krzeszowska jadowicie ujawnia, że kamienicę kupił Wokulski przez podstawionego Szlangbauma i nadpłacił dwadzieścia tysięcy, co wstrząsa Izabelą.",
+      "miejsce": "jadalnia Łęckich",
+      "powod_podzialu": "Akcja przenosi się do stołu śniadaniowego, przy którym Mikołaj doręcza listy.",
+      "konflikt": 0.6,
+      "waznosc": 0.8,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "urażona, wstrząśnięta i przestraszona",
+          "cytat": "Podniosła się od stołu, zwinęła list i podniosła rękę, jakby z zamiarem rzucenia go komuś w oczy.",
+          "wyjasnienie": "Izabela dowiaduje się, że Wokulski potajemnie wspiera jej rodzinę."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "ciekawa, zdziwiona i zmieszana",
+          "cytat": "Nie wypada mi tego czytać — szepnęła oddając list pannie Izabeli.",
+          "wyjasnienie": "Florentyna pierwsza czyta list Krzeszowskiej i oddaje go kuzynce."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przeżywa odkrycie, które zmienia jej stosunek do Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "ukryta pomoc Wokulskiego",
+          "waznosc": 0.9,
+          "cytat": "Nie tylko, zamiast sam kupić kamienicę (jak uczciwy człowiek), podstawił lichwiarza Szlangbauma, ale jeszcze, ażeby nadpłacić dwadzieścia tysięcy rubli nad moją sumę, sprowadził do sądu fałszywych licytantów.",
+          "wyjasnienie": "List ujawnia, że to Wokulski stoi za korzystną dla Łęckich licytacją."
+        },
+        {
+          "nazwa": "plotka i opinia otoczenia",
+          "waznosc": 0.6,
+          "cytat": "Bo czy nie jest dowód łaski Nieba nad Wami, choćby w zesłaniu Wam tego Wokulskiego?",
+          "wyjasnienie": "Krzeszowska zamienia sekret Wokulskiego w złośliwą insynuację."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.4,
+          "cytat": "Ja już urządziłam się w ten sposób, że ani w Warszawie nie widział żadnej panny, ani na wsi nie spotka",
+          "wyjasnienie": "Ciotka organizuje swaty ze Starskim jak operację handlową."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 321,
+      "do_akapitu": 343,
+      "tytul": "Wygodne tłumaczenie cudzej hojności",
+      "streszczenie": "Izabela mówi ojcu o liście Krzeszowskiej, a Łęcki zamiast wdzięczności uznaje, że Wokulski po prostu zrobił interes na ich stracie. Córka z ulgą przyjmuje tę wersję, bo pozwala jej widzieć w nim tylko kupca.",
+      "miejsce": "sypialnia pana Tomasza",
+      "powod_podzialu": "Izabela z listem idzie do sypialni ojca.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "rozbawiony, wyniosły i beztroski",
+          "cytat": "Od tego on kupiec, żeby wiedział, ile i za co płaci.",
+          "wyjasnienie": "Łęcki odwraca dobrodziejstwo Wokulskiego w zwykłą spekulację kupiecką."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.1,
+          "emocje": "przestraszona, potem uspokojona",
+          "cytat": "Takie podstawianie Żydów przy kupnie najjaśniej dowodzi, że ten pan bawiąc się w przyjaźń robi interesa",
+          "wyjasnienie": "Izabela z ulgą przyjmuje wygodną interpretację ojca, by nie czuć się zobowiązaną."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przynosi wiadomość i rozstrzyga, jak będzie odtąd patrzeć na Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "ukryta pomoc Wokulskiego",
+          "waznosc": 0.8,
+          "cytat": "Pisze, że nasz dom kupił nie Szlangbaum, ale Wokulski, i że za pomocą podstawionych licytantów dał za niego o dwadzieścia tysięcy rubli więcej aniżeli wart.",
+          "wyjasnienie": "Tajemnica pomocy wychodzi na jaw, ale zostaje źle odczytana."
+        },
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.8,
+          "cytat": "Niezły to może człowiek, ale zawsze kupiec",
+          "wyjasnienie": "Stanowe uprzedzenie pozwala Łęckim zbyć wdzięczność wobec Wokulskiego."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.4,
+          "cytat": "Prawda, że chłopak trochę zbałamucony ciągłym lataniem po świecie, trochę zadłużony, ale — młody, przystojny, no i szalał za tobą.",
+          "wyjasnienie": "Ojciec zachęca córkę do starań o Starskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 344,
+      "do_akapitu": 363,
+      "tytul": "Wokulski ucisza wierzycieli",
+      "streszczenie": "W przedpokoju trzech Żydów domaga się zapłaty i kłóci z Florentyną, a Izabela, ukryta w sali, zmaga się z nienawiścią do Wokulskiego. Wokulski wchodzi, jednym zdaniem ucisza wierzycieli i jako pełnomocnik Łęckiego wyznacza im spotkanie w kantorze.",
+      "miejsce": "przedpokój Łęckich",
+      "powod_podzialu": "Izabela wychodzi z sypialni ojca do przedpokoju, gdzie czekają wierzyciele.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "stanowczy, spokojny i władczy",
+          "cytat": "Będziecie — przerwał Wokulski. — Jestem pełnomocnikiem pana Łęckiego i dziś, o szóstej, załatwię z wami rachunki w moim kantorze.",
+          "wyjasnienie": "Wokulski bierze na siebie długi Łęckich i chroni dom przed skandalem."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": -0.7,
+          "emocje": "wzburzona, upokorzona i nienawistna",
+          "cytat": "Panna Izabela potakując zdaniom ojca rozumiała jednak, że to nieprawda, co on mówi, że Wokulski nie zrobił na kamienicy interesu, ale stracił",
+          "wyjasnienie": "Izabela rozumie poświęcenie Wokulskiego i właśnie dlatego go nienawidzi."
+        },
+        {
+          "nazwa": "Dawid Szpigelman",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "hałaśliwy, potem uniżony",
+          "cytat": "Padam do nóg wielmożnego pana",
+          "wyjasnienie": "Szpigelman zmienia ton na widok Wokulskiego."
+        },
+        {
+          "nazwa": "żydowscy wierzyciele",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "rozgniewani i natarczywi",
+          "cytat": "Pieniądze państwo umieją brać i wtedy umieją gadać: mój kochany panie Dawid!",
+          "wyjasnienie": "Wierzyciele jako grupa wszczynają awanturę w przedpokoju."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.2,
+          "nastroj": -0.4,
+          "emocje": "bezradna i zdenerwowana",
+          "cytat": "Tymczasem w przedpokoju Żydzi rozpoczęli formalną kłótnię z panną Florentyną.",
+          "wyjasnienie": "Florentyna bezskutecznie próbuje odprawić wierzycieli."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "opryskliwy i służbisty",
+          "cytat": "A nasz pan czeka w pokoju sypialnym — odparł Mikołaj.",
+          "wyjasnienie": "Służący prowadzi Wokulskiego do pana i wypycha Żydów za drzwi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jednym wejściem rozwiązuje kryzys, który przerastał domowników.",
+      "motywy": [
+        {
+          "nazwa": "długi i lichwa",
+          "waznosc": 0.7,
+          "cytat": "Właśnie panna hrabianka wczoraj dała słowo, że będziemy dziś spłaceni wszyscy, i co do grosza",
+          "wyjasnienie": "Długi Łęckich wychodzą na jaw w kompromitującej awanturze."
+        },
+        {
+          "nazwa": "fascynacja i odraza",
+          "waznosc": 0.6,
+          "cytat": "Lecz przyznając to, czuła nienawiść",
+          "wyjasnienie": "Wdzięczność wobec Wokulskiego zamienia się w Izabeli w urażoną nienawiść."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 364,
+      "do_akapitu": 386,
+      "tytul": "Dobroczyńca za cenę nadziei",
+      "streszczenie": "Wokulski obiecuje spłacić żydowskie długi Łęckiego i udzielić mu pożyczki na symboliczny procent, by rodzina mogła jechać do Paryża. Wzruszony pan Tomasz nazywa go zesłanym przez Boga, a przy przyjściu lekarzy odsyła go do Izabeli.",
+      "miejsce": "sypialnia pana Tomasza",
+      "powod_podzialu": "Wokulski przechodzi z przedpokoju do sypialni pana Tomasza.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.6,
+          "emocje": "wspaniałomyślny, rozbawiony i pełen nadziei",
+          "cytat": "Ja pokryję należność, a pan nie potrzebuje naruszać swego procentu. Śmiało możecie państwo jechać do Paryża.",
+          "wyjasnienie": "Wokulski hojnie pokrywa długi, licząc na wspólną podróż z Izabelą."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "wzruszony, naiwny i wdzięczny",
+          "cytat": "Pan Tomasz, po raz już nie wiadomo który, zaczął mrugać powiekami i znowu ukazały się łzy.",
+          "wyjasnienie": "Łęcki przyjmuje pomoc, nie rozumiejąc jej prawdziwej ceny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski decyduje o finansowym ratunku Łęckich i ujawnia, że robi to dla Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "ukryta pomoc Wokulskiego",
+          "waznosc": 0.8,
+          "cytat": "pan będzie płacił sto osiemdziesiąt rubli procentu, a kapitał zostanie nie naruszony",
+          "wyjasnienie": "Wokulski pod pozorem interesu faktycznie utrzymuje Łęckich."
+        },
+        {
+          "nazwa": "naiwność finansowa",
+          "waznosc": 0.6,
+          "cytat": "Wokulski uśmiechnął się z finansowej naiwności pana Tomasza.",
+          "wyjasnienie": "Łęcki nie rozumie najprostszych rachunków, które za niego robi kupiec."
+        },
+        {
+          "nazwa": "poświęcenie z miłości",
+          "waznosc": 0.6,
+          "cytat": "Sądzi pan, że mogę robić inaczej?",
+          "wyjasnienie": "Hojność Wokulskiego wynika z miłości do córki pana Tomasza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 387,
+      "do_akapitu": 440,
+      "tytul": "Oskarżenie i rywal po angielsku",
+      "streszczenie": "Izabela chłodno zarzuca Wokulskiemu kupno kamienicy przez podstawionego Żyda i pyta, dlaczego ich prześladuje, a on wybucha wyznaniem psiej wierności. Wchodzi Starski i flirtuje z Izabelą po angielsku, demonstracyjnie pomijając Wokulskiego, który w milczeniu cierpi nad albumem.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Wokulski przechodzi do salonu, gdzie czeka na niego Izabela.",
+      "konflikt": 0.8,
+      "waznosc": 0.9,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.7,
+          "emocje": "zaskoczony, zraniony i upokorzony",
+          "cytat": "Od dwu lat o jednym tylko myślę, ażeby usunąć wam z drogi każdą przeszkodę",
+          "wyjasnienie": "Wokulski zdradza swoje oddanie, a potem zostaje zepchnięty do roli milczącego świadka."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "chłodna, oskarżycielska, potem rozmarzona",
+          "cytat": "Więc dlaczego pan to zrobił? — spytała cicho.",
+          "wyjasnienie": "Izabela najpierw rozlicza Wokulskiego z pomocy, a potem flirtuje ze Starskim w jego obecności."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "pewny siebie, drwiący i zalotny",
+          "cytat": "Podróżnicy nie mówią komplimentów, gdyż wiedzą, że pod każdą szerokością jeograficzną komplimenta dyskredytują mężczyznę w oczach kobiet.",
+          "wyjasnienie": "Starski wraca jako rywal i podejmuje z Izabelą grę dawnych uczuć."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "służbowy i obojętny",
+          "cytat": "Jaśnie pan prosi pana! — rzekł Mikołaj stając we drzwiach salonu.",
+          "wyjasnienie": "Służący zapowiada Starskiego i odwołuje Wokulskiego do pana Tomasza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski i Izabela przeżywają przełom: jego wyznanie zostaje przerwane i zastąpione upokarzającym flirtem z rywalem.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Wokulski z taką uwagą przeglądał album, że żyły nabrzmiały mu na czole.",
+          "wyjasnienie": "Wokulski tłumi cierpienie, patrząc, jak Izabela flirtuje ze Starskim."
+        },
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.8,
+          "cytat": "Nazwisko Wokulskiego było zaakcentowane w taki sposób, że Starski kiwnąwszy mu głową usiadł o kilka kroków, zwrócony bokiem.",
+          "wyjasnienie": "Izabela i Starski wykluczają kupca z rozmowy samym tonem i językiem."
+        },
+        {
+          "nazwa": "flirt i salonowa gra",
+          "waznosc": 0.6,
+          "cytat": "To będzie zależało od metody odwetu — odpowiedziała panna Izabela i znowu zarumieniła się.",
+          "wyjasnienie": "Rozmowa ze Starskim jest wyrafinowaną grą dawnych zalotów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 441,
+      "do_akapitu": 474,
+      "tytul": "Wokulski chłodno rozlicza Łęckiego",
+      "streszczenie": "Zraniony Wokulski wypłaca Łęckiemu procent, ale odmawia pożyczania kapitału, zastrzega, że przyjął go tylko na rok, i przyznaje się do kupna domu, który odda za dziewięćdziesiąt tysięcy. Urażony pan Tomasz płacze, że pieniądze psują przyjaźń, a Wokulski tłumaczy się upałem.",
+      "miejsce": "sypialnia pana Tomasza",
+      "powod_podzialu": "Wokulski opuszcza salon i przez sąsiedni pokój wraca do pokoju pana Tomasza.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.6,
+          "emocje": "zraniony, oschły i rozdrażniony",
+          "cytat": "Dlatego, że nie wiem, co będzie od dziś za rok. Nie co roku zdarzają się wyjątkowo dobre interesa.",
+          "wyjasnienie": "Po upokorzeniu w salonie Wokulski zamienia opiekę nad Łęckimi w chłodny interes."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zdumiony, urażony i płaczliwy",
+          "cytat": "Ty zaś przemawiasz do mnie tak, jakbyś się obraził.",
+          "wyjasnienie": "Łęcki wyczuwa zmianę tonu dobroczyńcy i próbuje ratować dobre stosunki."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "dyskretny i spostrzegawczy",
+          "cytat": "W przedpokoju usłyszał, że Wokulski oburącz ściskając głowę szepnął",
+          "wyjasnienie": "Służący jest mimowolnym świadkiem rozpaczy Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski zmienia postawę wobec Łęckich pod wpływem tego, co zobaczył w salonie.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Przepraszam pana — przerwał Wokulski. — Ale istotnie jestem trochę rozdrażniony",
+          "wyjasnienie": "Rozdrażnienie Wokulskiego jest skutkiem zazdrości i zranionego uczucia."
+        },
+        {
+          "nazwa": "ukryta pomoc Wokulskiego",
+          "waznosc": 0.6,
+          "cytat": "Nic. Oddam go panu za dziewięćdziesiąt tysięcy, a nawet",
+          "wyjasnienie": "Wokulski przyznaje się do kupna domu i proponuje jego zwrot bez zysku."
+        },
+        {
+          "nazwa": "naiwność finansowa",
+          "waznosc": 0.4,
+          "cytat": "Pański kapitał przynosi trzydzieści trzy procent rocznie, więc nie mogę go pożyczać na siedem",
+          "wyjasnienie": "Łęcki chce jednocześnie mieć wysoki dochód i swobodnie sięgać po kapitał."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 475,
+      "do_akapitu": 482,
+      "tytul": "Chłodne pożegnanie i ucieczka",
+      "streszczenie": "Wokulski żegna się z Izabelą, która jest już pogodniejsza i przypomina mu o wieńcu dla Rossiego. Oschle oznajmia, że wieniec odda ktoś inny, bo sam jeszcze tej nocy wyjeżdża do Paryża.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Wokulski wychodzi od pana Tomasza i wstępuje do salonu, by pożegnać Izabelę.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.6,
+          "emocje": "zimny, zdeterminowany i zraniony",
+          "cytat": "O nie. Poproszę, ażeby mu oddano wieniec.",
+          "wyjasnienie": "Wokulski zrywa z rolą usłużnego wielbiciela i decyduje się na wyjazd."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "pogodna, potem zdumiona",
+          "cytat": "A o Rossim nie zapomni pan? — rzekła ze słabym uśmiechem.",
+          "wyjasnienie": "Izabela nadal traktuje Wokulskiego jako wykonawcę swoich zachcianek."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Decyzja Wokulskiego o wyjeździe do Paryża jest punktem zwrotnym rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "zraniona duma",
+          "waznosc": 0.8,
+          "cytat": "Dziś w nocy jadę do Paryża — odpowiedział Wokulski.",
+          "wyjasnienie": "Wokulski odpowiada na upokorzenie nagłym dystansem i wyjazdem."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.6,
+          "cytat": "Starskiego już tam nie było, panna Izabela siedziała sama. Zobaczywszy go podniosła się; twarz jej była pogodniejsza.",
+          "wyjasnienie": "Pogoda Izabeli po wizycie Starskiego boleśnie kontrastuje z nastrojem Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 483,
+      "do_akapitu": 487,
+      "tytul": "Łęccy tracą dobroczyńcę",
+      "streszczenie": "Zdumiona Izabela biegnie do ojca z wieścią o wyjeździe Wokulskiego. Pan Tomasz w panice uznaje, że kupiec się obraził przez wzmiankę o kamienicy, i dziwi się drażliwości zwykłego kupca.",
+      "miejsce": "sypialnia pana Tomasza",
+      "powod_podzialu": "Izabela biegnie z salonu do pokoju ojca.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "zdumiona, zaniepokojona i skruszona",
+          "cytat": "Co to znaczy, papo? Wokulski pożegnał się ze mną bardzo chłodno i powiedział, że — dziś w nocy wyjeżdża do Paryża.",
+          "wyjasnienie": "Izabela po raz pierwszy odczuwa skutek własnego chłodu wobec Wokulskiego."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.9,
+          "nastroj": -0.7,
+          "emocje": "przerażony, zrozpaczony i wyniosły",
+          "cytat": "zawołał pan Tomasz chwytając się oburącz za głowę. — On z pewnością obraził się",
+          "wyjasnienie": "Łęcki rozumie, że może stracić jedyną podporę finansową rodziny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Reakcja Łęckiego pokazuje, jak bardzo rodzina zależy już od Wokulskiego, choć nadal nim gardzi.",
+      "motywy": [
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.7,
+          "cytat": "No — dodał po chwili — ale kto mógł przypuścić, że jest tak obraźliwy?",
+          "wyjasnienie": "Nawet w panice Łęcki odmawia kupcowi prawa do urażonej godności."
+        },
+        {
+          "nazwa": "zraniona duma",
+          "waznosc": 0.5,
+          "cytat": "Wspomniałam mu o kupnie naszej kamienicy",
+          "wyjasnienie": "Izabela rozpoznaje, że jej zarzut zranił dumę Wokulskiego."
+        }
+      ]
+    }
+  ]
+}

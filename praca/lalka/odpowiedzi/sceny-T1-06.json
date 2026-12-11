@@ -1,0 +1,264 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 90,
+      "tytul": "Ruina za fasadą salonowej nudy",
+      "streszczenie": "Znudzona panna Izabela czeka na zaproszenie do kwesty i myśli o toaletach, gdy Florentyna odczytuje jej cierpki list ciotki proponującej pożyczkę pod zastaw sreber i wyjawia, że dom żyje z długów u Mikołaja. Następnie pan Tomasz pociesza córkę i z dumą oznajmia, że zamierza działać z mieszczaństwem przy pomocy kupca Wokulskiego, którego Izabela pamięta jako gbura.",
+      "miejsce": "gabinet panny Izabeli",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.8,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "znudzona, upokorzona i zaniepokojona",
+          "cytat": "Ja boję się, że ona ma rację i że nasze srebra mogą naprawdę znaleźć się na jakim bankierskim stole.",
+          "wyjasnienie": "Izabela przeżywa upokorzenie listem ciotki i po raz pierwszy słyszy od ojca o Wokulskim jako jego wspólniku."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "nieśmiała, ostrożna i lojalna",
+          "cytat": "Ciotka lubi być cierpką, ale umie oszczędzać nieszczęście. Gdyby wam groziła ruina, znaleźlibyście w niej tkliwą i delikatną pocieszycielkę.",
+          "wyjasnienie": "Uboga kuzynka czyta list, łagodzi obawy Izabeli, a zarazem potwierdza, że dom zadłuża się u lokaja."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "zadowolony z siebie i pewny",
+          "cytat": "My dopiero zaczniemy triumfować i bodaj czy nie tego boi się moja siostra i jej koteria.",
+          "wyjasnienie": "Ojciec bagatelizuje ruinę i przedstawia Wokulskiego jako wykonawcę swoich wielkich planów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje świat i lęki Izabeli, a wszystkie wieści o ruinie i o Wokulskim docierają właśnie do niej.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.8,
+          "cytat": "O ile cię znam, byłabyś boleśnie dotkniętą usłyszawszy kiedyś, że nasze rodzinne pamiątki zdobią stół jakiego bankiera albo należą do wyprawy jego córki.",
+          "wyjasnienie": "Sprzedaż rodowych sreber i długi u służącego odsłaniają finansowy upadek Łęckich."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "Zyskałem u tych ludzi powagę, która zaczyna trwożyć nasze sfery.",
+          "wyjasnienie": "Pan Tomasz łudzi się, że sojusz z kupcami przywróci mu znaczenie w arystokratycznym świecie."
+        },
+        {
+          "nazwa": "próżność i pozory",
+          "waznosc": 0.5,
+          "cytat": "Zobaczył tam swoją piękną twarz, siwe wąsy, swój ciemny żakiet bez zarzutu, gładkie spodnie, jakby dopiero co wyszły od krawca, i uznał, że wszystko jest dobrze.",
+          "wyjasnienie": "Troska o toalety i własny wygląd zastępuje Łęckim trzeźwe spojrzenie na położenie rodziny."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 91,
+      "do_akapitu": 132,
+      "tytul": "Karciana wygrana odsłania upadek",
+      "streszczenie": "Przy obiedzie Łęccy i Florentyna wymieniają opinie o Wokulskim, który okazuje się bohaterem i milionerem, a drugi list ciotki odwołuje sprawę sreber i zaprasza Izabelę do kwesty przy grobie urządzonym przez Wokulskiego. Gdy pan Tomasz chwali się, że wygrywa od Wokulskiego w pikietę, Izabela blednie i pod pozorem migreny wychodzi od stołu.",
+      "miejsce": "pokój jadalny Łęckich",
+      "powod_podzialu": "Bohaterowie przechodzą z gabinetu Izabeli do jadalnego pokoju na obiad.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.8,
+          "nastroj": 0.6,
+          "emocje": "rozbawiony i nieświadomy",
+          "cytat": "Ja z nim dosyć często grywam w pikietę, gdzie koniecznie trzeba kombinować.",
+          "wyjasnienie": "Ojciec beztrosko zdradza, że utrzymuje się z wygranych w karty od kupca, nie widząc w tym nic upokarzającego."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "drwiąca, potem wstrząśnięta",
+          "cytat": "Pannie Izabeli wypadł z ręki widelec. Pobladła i chwyciwszy się za czoło szepnęła",
+          "wyjasnienie": "Izabela najpierw kpi z Wokulskiego i cieszy się z listu ciotki, a potem przeżywa wstrząs na wieść o karcianych wygranych ojca."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "zaciekawiona i rzeczowa",
+          "cytat": "Pamiętasz Belu, we Florencji, tego z podniesionym mieczem? Twarz surowa, nawet dzika, ale piękna.",
+          "wyjasnienie": "Florentyna dopowiada fakty o Wokulskim i romantyzuje jego postać, porównując go do gladiatora."
+        },
+        {
+          "nazwa": "Mikołaj",
+          "waznosc": 0.1,
+          "nastroj": 0,
+          "emocje": "milczący i usłużny",
+          "cytat": "Stary służący wyszedł i po chwili wrócił z listem na srebrnej, a może platerowanej tacy.",
+          "wyjasnienie": "Stary lokaj podaje do stołu i wnosi drugi list od hrabiny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pan Tomasz prowadzi rozmowę o Wokulskim i to jego chełpliwe wyznanie o wygranych w pikietę wywołuje punkt zwrotny sceny.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.7,
+          "cytat": "Kto ma siłę w rękach, ma świat u nóg.",
+          "wyjasnienie": "Majątek i energia Wokulskiego zjednują mu nawet dumną hrabinę i otwierają drogę do arystokratycznych domów."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.7,
+          "cytat": "Rezultat jest taki, że przegrałem osiem do dziesięciu rubli, a wygrałem około siedemdziesięciu",
+          "wyjasnienie": "Wygrane w karty od kupca pokazują, że pan Tomasz żyje z drobnych sum, czego sam nie dostrzega."
+        },
+        {
+          "nazwa": "romantyczny mit bohatera",
+          "waznosc": 0.4,
+          "cytat": "Pokutował za uniesienia młodości — rzekł pan Tomasz. — Można mu to przebaczyć.",
+          "wyjasnienie": "Syberyjska przeszłość i porównania do gladiatora tworzą wokół Wokulskiego romantyczną legendę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 133,
+      "do_akapitu": 158,
+      "tytul": "Senna wizja groźnego zdobywcy",
+      "streszczenie": "Samotna w ciemnym gabinecie Izabela przeżywa wstyd z powodu długów i karcianych wygranych ojca, a potem składa w całość wszystkie wieści o Wokulskim i przypomina sobie jego natarczywe spojrzenie. Zasypiając, widzi sen o powozie zawieszonym nad doliną dymów i o człowieku z czerwonymi rękoma, który trzyma nad głową kartę.",
+      "miejsce": "gabinet panny Izabeli",
+      "powod_podzialu": "Akcja wraca do gabinetu, gdzie Izabela jest znowu sama po wyjściu od stołu.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "zawstydzona, zalękniona i podejrzliwa",
+          "cytat": "Któż to jest ten Wokulski, który dziś tak nagle ukazał się jej od razu z kilku stron, pod rozmaitymi postaciami.",
+          "wyjasnienie": "Izabela w samotności przetwarza upokorzenia dnia i zaczyna widzieć w Wokulskim zagrażającą siłę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest jedyną postacią sceny, a cała scena rozgrywa się w jej myślach i śnie.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.6,
+          "cytat": "Już miesiąc zadłużają się u swego lokaja, a od dziesięciu dni jej ojciec na swoje drobne wydatki wygrywa pieniądze w karty",
+          "wyjasnienie": "Izabela po raz pierwszy w pełni uświadamia sobie poniżające położenie rodziny."
+        },
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.6,
+          "cytat": "Wygrać można; panowie wygrywają tysiące, ale — nie na opędzenie pierwszych potrzeb, i przecież — nie od kupców.",
+          "wyjasnienie": "Najbardziej boli Izabelę to, że ojciec bierze pieniądze od kupca, czyli od kogoś spoza jej sfery."
+        },
+        {
+          "nazwa": "sen i przeczucie",
+          "waznosc": 0.7,
+          "cytat": "Ale choć powóz drży i słońce odbite w skrzydle posuwa się ku tyłowi, ciągle u stopni widać jezioro dymu, a w nim zanurzonego człowieka, jego rękę nad głową i — kartę.",
+          "wyjasnienie": "Sen przekłada lęk Izabeli na obraz Wokulskiego jako człowieka z przemysłowego świata, który trzyma w ręku los Łęckich."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 159,
+      "do_akapitu": 166,
+      "tytul": "Ucieczka z koszmaru ku światłu",
+      "streszczenie": "Przerażona snem Izabela zrywa się, dzwoni i wybiega do przedpokoju, gdzie spotyka Florentynę. W świetle uspokaja się, dowiaduje się, że ojciec wyjechał, i zbywa niepokój kuzynki uśmiechem.",
+      "miejsce": "przedpokój mieszkania Łęckich",
+      "powod_podzialu": "Izabela wybiega z ciemnego gabinetu do przedpokoju, gdzie spotyka kuzynkę.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "roztrzęsiona, potem opanowana",
+          "cytat": "Nie — śmieje się panna Izabela — tylko zdrzemnęłam się i tak mi się coś majaczyło.",
+          "wyjasnienie": "Izabela otrząsa się z koszmaru i ukrywa przed kuzynką swój lęk."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.5,
+          "nastroj": 0,
+          "emocje": "zdziwiona i troskliwa",
+          "cytat": "Zaraz wróci, poszedł oddać list posłańcowi. Czy gorzej boli cię głowa?",
+          "wyjasnienie": "Florentyna zatrzymuje wzburzoną kuzynkę i z troską dopytuje o jej zdrowie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje przejście Izabeli od sennego przerażenia do odzyskanej kontroli nad sobą.",
+      "motywy": [
+        {
+          "nazwa": "sen i przeczucie",
+          "waznosc": 0.5,
+          "cytat": "Światło w przedpokoju nieco oprzytomnia pannę Izabelę. Uśmiecha się.",
+          "wyjasnienie": "Powrót do światła i rzeczywistości przerywa koszmar, ale nie usuwa niepokoju."
+        },
+        {
+          "nazwa": "pozory i maskowanie uczuć",
+          "waznosc": 0.4,
+          "cytat": "tylko zdrzemnęłam się i tak mi się coś majaczyło",
+          "wyjasnienie": "Izabela ukrywa swój strach pod lekkim tonem i uśmiechem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 167,
+      "do_akapitu": 226,
+      "tytul": "Wokulski rozpoznany jako zdobywca",
+      "streszczenie": "Izabela postanawia przyjąć propozycję ciotki, ale Florentyna wyjawia, że srebra i serwis kupił już Wokulski. Wzburzona Izabela oskarża kuzynkę o spisek, wykłada swoją wiedzę o męskich zalotach i dochodzi do przekonania, że Wokulski osacza ją, by ją zdobyć, po czym wybucha płaczem nad upadkiem rodziny.",
+      "miejsce": "gabinet panny Izabeli",
+      "powod_podzialu": "Kuzynki wracają z lampą z przedpokoju do gabinetu Izabeli.",
+      "konflikt": 0.7,
+      "waznosc": 0.85,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "gniewna, dumna i przerażona",
+          "cytat": "On nie wzdycha, ale zakrada się do łask ciotki, ręce i nogi oplątuje ojcu, a mnie chce porwać gwałtem, jeżeli nie zmusić do tego, ażebym mu się sama oddała",
+          "wyjasnienie": "Izabela odgaduje zamiary Wokulskiego, ale odczytuje je jako upokarzające polowanie i postanawia mu się nie dać."
+        },
+        {
+          "nazwa": "Florentyna",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "zmieszana, zdumiona i wystraszona",
+          "cytat": "Nic o nim nie sądzę, wyjąwszy chyba to, że szuka rozgłosu i stosunków.",
+          "wyjasnienie": "Florentyna wyjawia tajemnicę zakupu sreber i bezskutecznie próbuje studzić podejrzenia kuzynki."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To Izabela formułuje w tej scenie swój stosunek do Wokulskiego, który zaważy na całej dalszej fabule.",
+      "motywy": [
+        {
+          "nazwa": "miłość i pieniądz",
+          "waznosc": 0.9,
+          "cytat": "Chce mnie kupić? dobrze, niech kupuje!",
+          "wyjasnienie": "Izabela traktuje zabiegi Wokulskiego jako próbę kupienia jej i zapowiada, że drogo się sprzeda."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.7,
+          "cytat": "Od roku już straciliśmy stanowisko w świecie. Nie zaprzeczaj, bo tak jest, wszyscy o tym wiemy. Dziś jesteśmy zrujnowani.",
+          "wyjasnienie": "Izabela otwarcie przyznaje, że rodzina jest zrujnowana, a zbliżenie z kupcem uważa za hańbę."
+        },
+        {
+          "nazwa": "salonowa gra uczuć",
+          "waznosc": 0.5,
+          "cytat": "Znam całą tę maskaradę i zapewniam cię, że dobrze się nią bawię.",
+          "wyjasnienie": "Izabela traktuje męskie uwielbienie jako zabawną salonową grę, w której czuje się pewnie."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 31,
+      "tytul": "Okno jako teatr ubogich",
+      "streszczenie": "Rzecki odwiedza wieczorem panie Stawską i Misiewiczową; staruszka tłumaczy, że siedzą w oknach, bo to ich jedyna rozrywka i nadzieja na wieść od zaginionego Ludwika. Pani Stawska opowiada, że baronowa Krzeszowska rozpłakała się na widok Heluni i zatrudniła ją do porządkowania garderoby, a Rzecki przeczuwa w tym podstęp i żałuje, że Stach nie ożeni się ze Stawską.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "zmęczona, smutna i ufna",
+          "cytat": "Jest to wprawdzie chwilowe zajęcie, ale bardzo przyszło mi w porę",
+          "wyjasnienie": "Stawska, uboga i samotna, przyjmuje pracę u baronowej, nie przeczuwając zagrożenia."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "zakochany, wzruszony i zaniepokojony",
+          "cytat": "jakby domyślała się, że jej słodki uśmiech na cały tydzień rozświetla mi ciemności życia.",
+          "wyjasnienie": "Rzecki jako narrator i cichy wielbiciel Stawskiej obserwuje zagrożenie ze strony baronowej."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.7,
+          "nastroj": -0.4,
+          "emocje": "rozżalona i sentymentalna",
+          "cytat": "wierz mi, że dla takich jak my nieraz okno starczy za teatr, koncert i znajomości.",
+          "wyjasnienie": "Matka Stawskiej odsłania samotność i ubóstwo rodziny po wyjeździe Ludwika."
+        },
+        {
+          "nazwa": "Helunia",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "ciekawa i pogodna",
+          "cytat": "Jest, babciu, i nawet dwie. Jest H i jest T.",
+          "wyjasnienie": "Dziewczynka bawi się układaniem liter z oświetlonych okien."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Stawska jest w centrum troski Rzeckiego, a jej związek z baronową rozpoczyna wątek rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "samotność i odrzucenie",
+          "waznosc": 0.6,
+          "cytat": "Dla jednych jesteśmy za ubogie, dla innych podejrzane",
+          "wyjasnienie": "Ubogie i podejrzewane kobiety zostały odcięte od ludzi."
+        },
+        {
+          "nazwa": "manipulacja i intryga",
+          "waznosc": 0.6,
+          "cytat": "Westchnąłem domyślając się, że powodem utraty lekcji mógł być jaki list anonimowy, w pisaniu których pani Krzeszowska odznacza się wielką biegłością.",
+          "wyjasnienie": "Rzecki podejrzewa, że życzliwość baronowej kryje intrygę."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.4,
+          "cytat": "dlaczego byś ty się z nią nie miał ożenić?",
+          "wyjasnienie": "Rzecki żałuje, że Wokulski woli pannę Łęcką od dobrej i pięknej Stawskiej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 32,
+      "do_akapitu": 48,
+      "tytul": "Żałoba i obsesja baronowej",
+      "streszczenie": "Pani Stawska relacjonuje swoje wizyty u baronowej: pusty, zaniedbany apartament, pokoik zmarłej córeczki z półką lalek, skargi na męża i jego rodzinę. Baronowa próbuje wykorzystać Stawską, by wymóc na Wokulskim niższą cenę kamienicy, a gdy ta odmawia, histerycznie ją przeprasza.",
+      "miejsce": "mieszkanie baronowej Krzeszowskiej",
+      "powod_podzialu": "Rzecki przytacza opowieści pani Stawskiej o tym, co działo się w mieszkaniu baronowej.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "histeryczna, skąpa i rozżalona",
+          "cytat": "Ja chcę kupić tę kamienicę i daję mu już dziewięćdziesiąt pięć tysięcy rubli, a on przez upór, bo przez nic innego, żąda stu tysięcy.",
+          "wyjasnienie": "Baronowa żyje żałobą po córce i nienawiścią do męża, a Stawską chce wykorzystać jako pośredniczkę."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "zmieszana i współczująca",
+          "cytat": "Zresztą, czy wypada mi wtrącać się do podobnych rzeczy?",
+          "wyjasnienie": "Stawska pracuje u baronowej za marne pieniądze i odmawia wstawiennictwa u Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baronowa dominuje w relacjonowanych zdarzeniach, a jej dziwactwa zapowiadają późniejszy konflikt.",
+      "motywy": [
+        {
+          "nazwa": "żałoba i strata",
+          "waznosc": 0.7,
+          "cytat": "Jedyny pokój (mówi pani Stawska), w którym baronowa cały dzień spędza, jest pokoik jej zmarłej córeczki.",
+          "wyjasnienie": "Baronowa zamknęła się w kulcie zmarłego dziecka i jego lalek."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Familia zaś mego męża wypiera się mnie, gdyż nie pochodzę ze szlachty; co im zresztą nie przeszkadzało wytumanić ode mnie ze dwieście tysięcy rubli.",
+          "wyjasnienie": "Mieszczańskie pochodzenie baronowej czyni ją w rodzinie męża tylko źródłem pieniędzy."
+        },
+        {
+          "nazwa": "manipulacja i intryga",
+          "waznosc": 0.5,
+          "cytat": "O, pani wszystko mogłaby z nim zrobić — odparła baronowa.",
+          "wyjasnienie": "Baronowa próbuje użyć Stawskiej do nacisku na Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 49,
+      "do_akapitu": 64,
+      "tytul": "Zazdrosny Rzecki zdradza sekret Stawskiej",
+      "streszczenie": "Stawska nieśmiało pyta, czy Wokulski nie sprzeda kamienicy, a rozdrażniony Rzecki z okrutną przyjemnością mówi, że Stach chce się żenić, podobno z panną Łęcką. Pani Helena wychodzi wstrząśnięta, Misiewiczowa wychwala urodę Wokulskiego, a Rzecki gorzko myśli, że Stach ugania się za Łęcką, podczas gdy taka kobieta za nim szaleje.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Po relacji o baronowej opowieść wraca do rozmowy w mieszkaniu pani Stawskiej.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "zawstydzona i zraniona",
+          "cytat": "Nagle przycisnęła ręką piersi, jakby jej tchu zabrakło, i wyszła do drugiego pokoju.",
+          "wyjasnienie": "Reakcja Stawskiej na wieść o ożenku Wokulskiego zdradza jej uczucie."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "rozdrażniony, zazdrosny i zgorzkniały",
+          "cytat": "rzekłem czując tę okrutną przyjemność, jaką sprawia dręczenie bliźnich",
+          "wyjasnienie": "Rzecki, sam zakochany w Stawskiej, rani ją wieścią o planach Wokulskiego."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "zachwycona i oburzona",
+          "cytat": "Cóż to za budowa, jaka szlachetna fizjognomia, a co za oczy!",
+          "wyjasnienie": "Staruszka z zachwytem broni urody Wokulskiego przed sceptycznym Rzeckim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "W tej scenie wychodzi na jaw uczucie Stawskiej do Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Taka kobieta szaleje za nim od jednego spojrzenia, a on, wariat, ugania się za panną Łęcką.",
+          "wyjasnienie": "Uczucia bohaterów mijają się: Stawska kocha Wokulskiego, on pannę Izabelę, a Rzecki Stawską."
+        },
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.5,
+          "cytat": "Widziała go raz i już mdleje",
+          "wyjasnienie": "Rzecki z zazdrością i ironią przyjmuje zakochanie Stawskiej w przyjacielu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 65,
+      "do_akapitu": 75,
+      "tytul": "Dobroczynność z cudzej kieszeni",
+      "streszczenie": "Książę po rozmowie o kanalizacji Warszawy namawia Wokulskiego, by ze współczucia ustąpił baronowej w cenie kamienicy, lecz Stach twardo odmawia i rozstają się chłodno. Rzecki oburza się na arystokratów, którzy chcą hojności Wokulskiego jego kosztem, i odnotowuje, że baronowa nasłała nawet księdza.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do sklepu, gdzie Wokulskiego odwiedza książę.",
+      "konflikt": 0.5,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "stanowczy i urażony",
+          "cytat": "Mnie bodaj czy kto pomaga, a wielu przeszkadza — odparł Stach.",
+          "wyjasnienie": "Wokulski odmawia ustępstw, nie godząc się na dobroczynność wymuszaną przez arystokrację."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.7,
+          "nastroj": 0.0,
+          "emocje": "protekcjonalny i niekontent",
+          "cytat": "Wszyscy przecież żyjemy z ludźmi; oni nam pomagają do naszych celów, więc i my mamy niejakie obowiązki.",
+          "wyjasnienie": "Książę wstawia się za baronową i oczekuje od Wokulskiego ofiary."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "oburzony i lojalny",
+          "cytat": "Wyznaję, że choć jestem tylko subiektem, zadziwiła mnie ta dobroczynność z cudzej kieszeni.",
+          "wyjasnienie": "Rzecki jest świadkiem rozmowy i staje po stronie Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję, która przesądzi o warunkach sprzedaży kamienicy.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.7,
+          "cytat": "Nie dość, że Wokulski, stworzywszy spółkę do handlu z cesarstwem, dał im okazję zarabiania piętnastu procent od ich kapitałów, oni jeszcze chcą, ażeby na ich słowo darowywał baronowej kilka tysięcy rubli",
+          "wyjasnienie": "Arystokraci traktują kupca jako źródło korzyści, nie jako równego partnera."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Więc dlatego, że baron trwoni pieniądze, a jego żonie podoba się mieć mój dom, ja mam tracić kilka tysięcy rubli.",
+          "wyjasnienie": "Wokulski broni swojego prawa do uczciwej ceny."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 76,
+      "do_akapitu": 104,
+      "tytul": "Lalka Mimi jako przynęta",
+      "streszczenie": "Pani Stawska z zachwytem opowiada, że baronowa pozwala Heluni oglądać lalki po zmarłej córce, zwłaszcza mówiącą lalkę Mimi, i marzy o kupnie podobnej dla dziecka. Rzecki obiecuje taką lalkę w sklepie, a Helunia zdradza, że baronowa wypytywała ją o Wokulskiego i nazwała Rzeckiego rozpsotnikiem.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki znów przychodzi wieczorem do pani Stawskiej.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 1.0,
+          "nastroj": 0.6,
+          "emocje": "ożywiona i macierzyńska",
+          "cytat": "Kto wie, czy kiedykolwiek będę mogła sprawić jej tyle szczęścia, ile dziś jedną lalką",
+          "wyjasnienie": "Stawska pragnie kupić córce lalkę, co stanie się przyczyną oskarżenia."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "czuły i przezorny",
+          "cytat": "Mój Boże, dlaczego ja nie jestem jej ojcem?",
+          "wyjasnienie": "Rzecki obiecuje lalkę i z czułością odnosi się do Heluni."
+        },
+        {
+          "nazwa": "Helunia",
+          "waznosc": 0.6,
+          "nastroj": 0.6,
+          "emocje": "zachwycona i szczebiotliwa",
+          "cytat": "Niewiele. Raz tylko wypytywała się, czy mnie bardzo pieści pan Wokulski.",
+          "wyjasnienie": "Dziewczynka niechcący ujawnia, że baronowa szpieguje dom Stawskich."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "rozsądna i troskliwa",
+          "cytat": "Z pewnością musi to być bardzo droga zabawka",
+          "wyjasnienie": "Staruszka przypomina o ubóstwie rodziny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Marzenie Stawskiej o lalce dla córki uruchamia zdarzenia prowadzące do procesu.",
+      "motywy": [
+        {
+          "nazwa": "lalka jako symbol",
+          "waznosc": 0.8,
+          "cytat": "gotowa przez cały czas wpatrywać się w lalkę złożywszy ręce jak do pacierza.",
+          "wyjasnienie": "Lalka staje się dla dziecka przedmiotem niemal religijnego zachwytu."
+        },
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.5,
+          "cytat": "Spojrzałem na panią Stawską. Była tak zdziwiona, że nawet zapomniała upomnieć Helunię.",
+          "wyjasnienie": "Pytania baronowej o Wokulskiego zdradzają, że zbiera materiał do plotek."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 105,
+      "do_akapitu": 147,
+      "tytul": "Kamienica sprzedana, lalka kupiona",
+      "streszczenie": "Baronowa kupuje kamienicę za sto tysięcy rubli, podnosi komorne i wymawia mieszkania, więc do sklepu zgłaszają się z pretensjami szewc, właścicielka pralni, student i Wirski. W grudniu pani Stawska kupuje w sklepie lalkę za trzy ruble, a Wokulski okazuje jej wyraźną życzliwość; niedługo potem Rzecki dostaje od niej wzburzony list.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do sklepu, dokąd po sprzedaży kamienicy baronowej zgłaszają się jej lokatorzy.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "zakłopotany, czuły i zazdrosny",
+          "cytat": "Śmieszny jest Klejn ze swoimi minami; on gotów myśleć, że ja kocham się w pani Stawskiej.",
+          "wyjasnienie": "Rzecki przyjmuje skargi lokatorów i z przejęciem obsługuje panią Stawską."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "nieśmiała i skrupulatna",
+          "cytat": "Wezmę tę — odpowiedziała biorąc szatynkę — ponieważ jest zupełnie taka jak baronowej.",
+          "wyjasnienie": "Stawska kupuje lalkę podobną do lalki baronowej, co stanie się podstawą oskarżenia."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "życzliwy i ożywiony",
+          "cytat": "rzucił rachunki i wbiegł do sklepu w doskonałym humorze",
+          "wyjasnienie": "Wokulski pomaga sprzedać lalkę tanio i okazuje Stawskiej sympatię."
+        },
+        {
+          "nazwa": "właścicielka paryskiej pralni",
+          "waznosc": 0.3,
+          "nastroj": -0.7,
+          "emocje": "oburzona i hałaśliwa",
+          "cytat": "Dziś ta flądra przysyła do mnie jakiegoś draba z wymówieniem komornego.",
+          "wyjasnienie": "Lokatorka robi w sklepie awanturę o wymówienie lokalu przez baronową."
+        },
+        {
+          "nazwa": "szewc",
+          "waznosc": 0.2,
+          "nastroj": -0.6,
+          "emocje": "rozżalony i obrażony",
+          "cytat": "Pan Wokulski to widać nie ma Boga w sercu, żeby sprzedać dom takiemu, co krzywdzi ludzi!",
+          "wyjasnienie": "Szewc obwinia Wokulskiego za podwyżkę komornego."
+        },
+        {
+          "nazwa": "student brodacz",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zuchwały i wojowniczy",
+          "cytat": "Ale zjedzą diabła, czy nas ruszą bez procesu",
+          "wyjasnienie": "Student zapowiada walkę z baronową."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.2,
+          "nastroj": -0.4,
+          "emocje": "wzburzony i zaniepokojony",
+          "cytat": "wymówiła mi baba rządcostwo i każe wynosić się od Nowego Roku.",
+          "wyjasnienie": "Rządca kamienicy traci posadę przez nową właścicielkę."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.15,
+          "nastroj": 0.3,
+          "emocje": "szarmancki i rozmarzony",
+          "cytat": "Gdy zaś wychodziła, Klejn otworzył jej drzwi tak szarmancko, że jedno z dwojga: albo już ją uważa za naszą pryncypałową, albo — sam kocha się w niej.",
+          "wyjasnienie": "Subiekt Klejn także ulega urokowi Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest narratorem i uczestnikiem wszystkich rozmów, które przygotowują dramat z lalką.",
+      "motywy": [
+        {
+          "nazwa": "zemsta i rywalizacja",
+          "waznosc": 0.6,
+          "cytat": "Zrozumiałem również, że baronowa sroży się między lokatorami jak Tamerlan",
+          "wyjasnienie": "Baronowa mści się na lokatorach, z którymi wcześniej wojowała."
+        },
+        {
+          "nazwa": "lalka jako symbol",
+          "waznosc": 0.6,
+          "cytat": "wytłomaczyliśmy pani Helenie, że lalkę, jako towar wybrakowany i nie znajdujący nabywców, możemy oddać za trzy ruble",
+          "wyjasnienie": "Tania lalka, kupiona z życzliwości, stanie się źródłem dramatu."
+        },
+        {
+          "nazwa": "małżeństwo i swatanie",
+          "waznosc": 0.4,
+          "cytat": "Spostrzegłem nawet, że przypatruje się pani Stawskiej tak życzliwie, jakby na nim zrobiła silne wrażenie.",
+          "wyjasnienie": "Rzecki z nadzieją dostrzega zainteresowanie Wokulskiego Stawską."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 148,
+      "do_akapitu": 165,
+      "tytul": "Oszczerstwo spada na niewinną",
+      "streszczenie": "Wirski przybiega do Rzeckiego z wieścią, że baronowa, podglądając przez lornetkę z mieszkania Maruszewicza, oskarżyła panią Stawską o kradzież lalki i z rewirowym zabrała ją do cyrkułu. Choć sprawa jest jasna, skandal pozbawia Stawską uczennic i pogrąża obie panie w rozpaczy.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Wirski wciąga Rzeckiego ze sklepu do jego mieszkania, by przekazać złe wieści.",
+      "konflikt": 0.8,
+      "waznosc": 0.7,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Wirski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "wzburzony i zatroskany",
+          "cytat": "Wiem, wiem, ale co to wszystko znaczy, kiedy już jest skandal",
+          "wyjasnienie": "Wirski przynosi relację o oskarżeniu i jego skutkach dla pani Stawskiej."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.8,
+          "emocje": "przerażony i wściekły",
+          "cytat": "Śmiej się pan z tego — rzekłem — lalka u nas kupiona",
+          "wyjasnienie": "Rzecki z oburzeniem przyjmuje wieść o oszczerstwie wobec kobiety, którą kocha."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wirski jest źródłem wiadomości, które zawiązują dramat oskarżenia.",
+      "motywy": [
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.9,
+          "cytat": "kazała zabrać lalkę i spisać protokół. Już poszła skarga do sądu.",
+          "wyjasnienie": "Baronowa zamienia swoje podejrzenia w publiczne oskarżenie."
+        },
+        {
+          "nazwa": "zemsta i rywalizacja",
+          "waznosc": 0.6,
+          "cytat": "Hultaj Maruszewicz wypatrzył ze swych okien, że pani Stawska ubiera lalkę, a baronowa poszła do niego z lornetką, ażeby to sprawdzić",
+          "wyjasnienie": "Śledzenie sąsiadki wynika z zawiści i chęci odwetu."
+        },
+        {
+          "nazwa": "honor i dobre imię",
+          "waznosc": 0.7,
+          "cytat": "Biedna kobieta zgubiona; już nawet dziś poodprawiała uczennice i sama nie poszła na lekcje.",
+          "wyjasnienie": "Nawet niesłuszne oskarżenie niszczy reputację i byt ubogiej kobiety."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 166,
+      "do_akapitu": 175,
+      "tytul": "Cudze nieszczęście budzi Wokulskiego",
+      "streszczenie": "W drodze do pani Stawskiej Rzecki wstępuje do Wokulskiego, który, rozstrojony konkurami, ożywia się na wieść o oszczerstwie. Uświadomiwszy sobie, że Stawska straciła źródło utrzymania, postanawia pomóc jej przez sklep zależnej od niego wdowy Milerowej.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Rzecki w drodze do pani Stawskiej wstępuje do mieszkania Wokulskiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "rozstrojony, potem ożywiony",
+          "cytat": "pani Stawska może spać spokojnie; sprawę ma jasną jak słońce. Czy to wreszcie na nią jedną rzuca się ludzka podłość!",
+          "wyjasnienie": "Wokulski szybko obmyśla, jak zapewnić Stawskiej utrzymanie."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "przejęty i pełen uwielbienia",
+          "cytat": "Dobrze ci tak mówić — odparłem — bo jesteś mężczyzna, a nade wszystko masz pieniądze",
+          "wyjasnienie": "Rzecki uświadamia Wokulskiemu materialne skutki skandalu dla Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Decyzja Wokulskiego o pomocy zmienia los pani Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "dobroczynność i pomoc",
+          "waznosc": 0.7,
+          "cytat": "Więc już prawie zgadywałem, co Stach zrobi dla pani Stawskiej",
+          "wyjasnienie": "Wokulski używa swoich wpływów, by ratować pokrzywdzoną kobietę."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.4,
+          "cytat": "Wokulski był u siebie, ale jakiś rozstrojony; konkury oczywiście nie wychodziły mu na zdrowie.",
+          "wyjasnienie": "Zabiegi o pannę Izabelę wyniszczają Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 176,
+      "do_akapitu": 221,
+      "tytul": "Wokulski wybawia zhańbione kobiety",
+      "streszczenie": "Rzecki zastaje u pani Stawskiej atmosferę żałoby: pobitą służącą, zrozpaczoną Misiewiczową, sąsiadki i bladą panią Helenę, która wolałaby nie żyć. Przybyły Wokulski z tkliwością całuje jej rękę, spokojnie zapowiada proces o oszczerstwo i proponuje jej posadę kasjerki w sklepie Milerowej, co przywraca domowi nadzieję.",
+      "miejsce": "mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki przyjeżdża dorożką do mieszkania pani Stawskiej.",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "spokojny, stanowczy i tkliwy",
+          "cytat": "Położenie pań jest niewątpliwie przykre, ale nie widzę powodu do desperacji.",
+          "wyjasnienie": "Wokulski przywraca kobietom spokój i daje Stawskiej pracę."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "upokorzona, wzruszona i wdzięczna",
+          "cytat": "Więc powierzyłby pan swoją kasę mnie, której wytoczono",
+          "wyjasnienie": "Stawska, zhańbiona oskarżeniem, otrzymuje od Wokulskiego dowód zaufania."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.5,
+          "nastroj": -0.4,
+          "emocje": "lamentująca, potem ożywiona",
+          "cytat": "Bóg cię zesłał, panie Wokulski!",
+          "wyjasnienie": "Staruszka przechodzi od rozpaczy do entuzjazmu dzięki Wokulskiemu."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "przygnębiony, potem zachwycony",
+          "cytat": "byłem pewny, że sprawa o lalkę skończy się aktem jakiegoś ogólnego samobójstwa",
+          "wyjasnienie": "Rzecki ulega ponuremu nastrojowi, dopóki nie zjawia się Wokulski."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "energiczny i praktyczny",
+          "cytat": "No, moje panie — odezwał się nagle Wirski — wynośmy się stąd, bo pan Rzecki musi pogadać z panią Stawską.",
+          "wyjasnienie": "Wirski wyprasza ciekawskie sąsiadki."
+        },
+        {
+          "nazwa": "odwiedzające damy",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "współczujące i ciekawskie",
+          "cytat": "Kiedy sekret, to sekret — rzekła najrezolutniejsza z nich.",
+          "wyjasnienie": "Sąsiadki podsycają atmosferę żałoby i niechętnie wychodzą."
+        },
+        {
+          "nazwa": "Helunia",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "spokojna i troskliwa",
+          "cytat": "Nie graj, bo babcię głowa boli.",
+          "wyjasnienie": "Dziewczynka jako jedyna zachowuje spokój wśród dorosłych."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski odmienia nastrój sceny i los pani Stawskiej swoją decyzją.",
+      "motywy": [
+        {
+          "nazwa": "dobroczynność i pomoc",
+          "waznosc": 0.8,
+          "cytat": "Czy więc przyjmie pani miejsce kasjerki z płacą",
+          "wyjasnienie": "Wokulski daje Stawskiej pracę i niezależność zamiast jałmużny."
+        },
+        {
+          "nazwa": "honor i dobre imię",
+          "waznosc": 0.6,
+          "cytat": "nie wstydzisz się biednych kobiet okrytych hańbą?",
+          "wyjasnienie": "Kobiety czują się zhańbione, choć są niewinne."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "O, dlaczegóż ja nie jestem Wokulskim",
+          "wyjasnienie": "Rzecki boleśnie widzi, że Stawska kocha jego przyjaciela."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 222,
+      "do_akapitu": 225,
+      "tytul": "Nowe życie pani Stawskiej",
+      "streszczenie": "Po Bożym Narodzeniu Rzecki wprowadza panią Stawską do sklepu Milerowej, która wylewnie chwali Wokulskiego i, jak podejrzewa Rzecki, sama chętnie wyszłaby za niego. Pani Helena zachwyca się posadą i nowym mieszkaniem z maleńkim ogródkiem, które znalazł jej Wirski.",
+      "miejsce": "sklep Milerowej",
+      "powod_podzialu": "Rzecki wprowadza panią Stawską do sklepu Milerowej.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 1.0,
+          "nastroj": 0.8,
+          "emocje": "wdzięczna i pełna nadziei",
+          "cytat": "ale pani Stawska wyobraża sobie, że w ciągu lata zrobi z tego raj.",
+          "wyjasnienie": "Stawska rozpoczyna nowe, samodzielne życie dzięki pomocy Wokulskiego."
+        },
+        {
+          "nazwa": "pani Milerowa",
+          "waznosc": 0.6,
+          "nastroj": 0.6,
+          "emocje": "wylewna i figlarna",
+          "cytat": "jak by to było dobrze, gdyby się taki człowiek ożenił.",
+          "wyjasnienie": "Wdowa przyjmuje kasjerkę serdecznie i zdradza zainteresowanie Wokulskim."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "zadowolony i ironiczny",
+          "cytat": "Raj, który można by nakryć chustką od nosa!",
+          "wyjasnienie": "Rzecki opiekuje się Stawską i z przymrużeniem oka komentuje jej entuzjazm."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje odmianę losu Stawskiej po skandalu.",
+      "motywy": [
+        {
+          "nazwa": "praca i niezależność kobiety",
+          "waznosc": 0.6,
+          "cytat": "i posadą, która przynosi jej pensję, jakiej nie miała nigdy",
+          "wyjasnienie": "Praca w handlu daje Stawskiej bezpieczeństwo, jakiego nie dawały lekcje."
+        },
+        {
+          "nazwa": "małżeństwo i swatanie",
+          "waznosc": 0.5,
+          "cytat": "Nie zliczyłbym, dalibóg, ile tych bab ugania się za Wokulskim (czy też za jego krociami?).",
+          "wyjasnienie": "Rzecki widzi, że majątek czyni Wokulskiego pożądaną partią."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 226,
+      "do_akapitu": 229,
+      "tytul": "Wokulski osamotniony wśród wspólników",
+      "streszczenie": "Rzecki komentuje w pamiętniku zwycięstwo Anglików w Afganistanie, a następnie spory Wokulskiego z udziałowcami spółki do handlu z cesarstwem. Ubolewa, że wspólnicy przypisują sobie zasługi, a dobrze opłacani pracownicy nazywają Stacha wyzyskiwaczem i snują intrygi.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Narrator przerywa opowieść o pani Stawskiej komentarzem w pamiętniku o polityce i spółce Wokulskiego.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "zgorszony i zatroskany",
+          "cytat": "Ze smutkiem widzę, że od pewnego czasu między naszymi ludźmi zaczynają kwitnąć nie znane przedtem obyczaje",
+          "wyjasnienie": "Rzecki jako kronikarz ocenia politykę i stosunki w otoczeniu Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedynym głosem tego fragmentu pamiętnika.",
+      "motywy": [
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.4,
+          "cytat": "lecz zobaczyłbym ja cię, panie Roberts, jak byś ty sobie poczynał mając sprawę z węgierską piechotą!",
+          "wyjasnienie": "Rzecki ocenia wydarzenia polityczne przez pryzmat własnej wojskowej przeszłości."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.6,
+          "cytat": "On im stworzył spółkę, a oni uważają go za wroga tej spółki i sobie tylko przypisują zasługę.",
+          "wyjasnienie": "Otoczenie odpłaca Wokulskiemu niewdzięcznością za jego inicjatywę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 230,
+      "do_akapitu": 244,
+      "tytul": "Lęk przed wyrokiem i dżumą",
+      "streszczenie": "Wieczorem przed rozprawą Rzecki, przestraszony widokiem prowadzonych aresztantów, zastaje w nowym mieszkaniu pani Stawskiej rozpacz i lamenty Misiewiczowej, którą wzmianka o dżumie w Wietlance wpędza w jeszcze większą panikę. Nazajutrz panie idą do spowiedzi, a Rzecki na mrozie czeka przed bramą, bojąc się spóźnienia do sądu.",
+      "miejsce": "nowe mieszkanie pani Stawskiej",
+      "powod_podzialu": "Rzecki idzie wieczorem przed rozprawą do nowego mieszkania pań.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "niespokojny, przesądny i zniecierpliwiony",
+          "cytat": "Tak! Ja muszę żyć. Ale jakie to będzie życie!",
+          "wyjasnienie": "Rzecki zamartwia się o los Stawskiej i daje się porwać czarnym myślom."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.8,
+          "nastroj": -0.8,
+          "emocje": "spanikowana i lamentująca",
+          "cytat": "co będzie, jeżeli się sąd omyli i tę nieszczęśliwą kobietę skaże do rot aresztanckich?",
+          "wyjasnienie": "Staruszka swoimi lamentami potęguje atmosferę strachu."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.4,
+          "nastroj": -0.5,
+          "emocje": "blada i milcząca",
+          "cytat": "Pani Stawska siedzi blada na stołeczku",
+          "wyjasnienie": "Oskarżona w milczeniu czeka na rozprawę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Przez lęki Rzeckiego scena buduje napięcie przed procesem.",
+      "motywy": [
+        {
+          "nazwa": "zabobon i wróżby",
+          "waznosc": 0.5,
+          "cytat": "O rany boskie, ależ to aresztantów prowadzą!",
+          "wyjasnienie": "Rzecki odczytuje przypadkowy widok jako złą wróżbę."
+        },
+        {
+          "nazwa": "strach i niepewność",
+          "waznosc": 0.6,
+          "cytat": "ostatni ten wieczór upłynął nam pomiędzy dżumą i śmiercią a hańbą i kryminałem",
+          "wyjasnienie": "Bohaterowie żyją w lęku przed wyrokiem i zarazą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 245,
+      "do_akapitu": 421,
+      "tytul": "Sąd obnaża kłamstwo baronowej",
+      "streszczenie": "W sądzie pokoju najpierw toczy się spór baronowej ze studentami Maleskim i Patkiewiczem, którzy ośmieszają ją błazeństwami i udawaniem trupa, choć zostają skazani na eksmisję. W sprawie o lalkę Maruszewicz przyznaje, że nie ma pewności, Wokulski dowodzi, że lalka pochodzi z jego sklepu, bo w głowie ma firmę Mincla i Wokulskiego, a służąca wyznaje, że lalka baronowej się stłukła; pani Stawska zostaje uniewinniona.",
+      "miejsce": "sala sądu pokoju",
+      "powod_podzialu": "Wszyscy jadą dorożkami na rozprawę i wchodzą do biura sędziego pokoju.",
+      "konflikt": 0.9,
+      "waznosc": 0.9,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "spokojny, stanowczy i wzruszony",
+          "cytat": "Niech więc pan sędzia odpruje głowę, a wewnątrz znajdzie moją firmę.",
+          "wyjasnienie": "Wokulski przedstawia rozstrzygający dowód niewinności pani Stawskiej."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.9,
+          "nastroj": -0.8,
+          "emocje": "zawzięta, histeryczna i upokorzona",
+          "cytat": "W dniu, w którym tę panią oddaliłam od siebie — mówiła baronowa — zginęła mi lalka.",
+          "wyjasnienie": "Baronowa jako oskarżycielka zostaje ośmieszona i skompromitowana."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "spokojna i godna",
+          "cytat": "ale już po spowiedzi lżej odetchnęłam, a od chwili kiedy tu jestem, czuję się zupełnie spokojną.",
+          "wyjasnienie": "Oskarżona zachowuje godność i zostaje uniewinniona."
+        },
+        {
+          "nazwa": "Maleski",
+          "waznosc": 0.5,
+          "nastroj": 0.6,
+          "emocje": "bezczelny i elokwentny",
+          "cytat": "Kto słyszał o tej porze wymawiać przyzwoitym ludziom komorne?",
+          "wyjasnienie": "Student kpi z baronowej i zamienia rozprawę w przedstawienie."
+        },
+        {
+          "nazwa": "Patkiewicz",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "ponury i błazeński",
+          "cytat": "Cóż ty, świnio, Maleski, kpisz sobie ze mnie w publicznym miejscu?",
+          "wyjasnienie": "Student straszy baronową udawaniem trupa i bawi salę."
+        },
+        {
+          "nazwa": "sędzia",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "rzeczowy i życzliwy",
+          "cytat": "Bardzo mi przykro, żem panią sądził, i bardzo mi przyjemnie, że mogę powinszować.",
+          "wyjasnienie": "Sędzia rzetelnie bada sprawę i uniewinnia Stawską."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.4,
+          "nastroj": -0.6,
+          "emocje": "zmieszany i tchórzliwy",
+          "cytat": "Maruszewicz zaczął mienić się, potnieć i nawet przestępować z nogi na nogę",
+          "wyjasnienie": "Świadek baronowej wycofuje się z oskarżenia, które sam podsunął."
+        },
+        {
+          "nazwa": "Helunia",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "niewinna i przestraszona",
+          "cytat": "Ach, mamo, po co on ją kraje?",
+          "wyjasnienie": "Dziewczynka swoim świadectwem i płaczem nad lalką wzrusza salę."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "przejęty, zakochany i zagubiony",
+          "cytat": "Nagle tak mi zaschło w ustach, że już nie mogłem słowa przemówić.",
+          "wyjasnienie": "Rzecki chce bronić Stawskiej, ale z wrażenia traci mowę."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.3,
+          "nastroj": -0.4,
+          "emocje": "przerażona i modląca się",
+          "cytat": "Ależ my ustąpimy! — zawołała staruszka.",
+          "wyjasnienie": "Matka Stawskiej drży o wyrok i gotowa jest do ustępstw."
+        },
+        {
+          "nazwa": "służąca baronowej",
+          "waznosc": 0.3,
+          "nastroj": -0.6,
+          "emocje": "wystraszona i winna",
+          "cytat": "Oj, co ja będę miała!",
+          "wyjasnienie": "Służąca wyznaje, że lalka baronowej się stłukła."
+        },
+        {
+          "nazwa": "publiczność w sądzie",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "plotkarska i kłótliwa",
+          "cytat": "Jak kobieta jest ładna, to się i z kryminału wygrzebie",
+          "wyjasnienie": "Kumoszki i maglarz komentują sprawę, tworząc obraz ulicznej opinii."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski swoim dowodem rozstrzyga proces i ratuje dobre imię pani Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "sprawiedliwość i prawda",
+          "waznosc": 0.8,
+          "cytat": "Kazano nam wstać i usłyszeliśmy wyrok najzupełniej uniewinniający panią Stawską.",
+          "wyjasnienie": "Sąd przywraca niewinnej kobiecie dobre imię."
+        },
+        {
+          "nazwa": "lalka jako symbol",
+          "waznosc": 0.7,
+          "cytat": "Sędzia wziął do rąk lalkę, która tyle narobiła zgryzoty, i urzędowym scyzorykiem rozciął jej naprzód stanik",
+          "wyjasnienie": "Rozcięcie lalki odsłania prawdę ukrytą we wnętrzu przedmiotu."
+        },
+        {
+          "nazwa": "plotka i oszczerstwo",
+          "waznosc": 0.6,
+          "cytat": "Przybiegłeś do mnie, śmiejąc się, powiedziałeś, że Stawska ukradła lalkę i że to do niej podobne",
+          "wyjasnienie": "Okazuje się, że oskarżenie zrodziło się z plotki Maruszewicza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 422,
+      "do_akapitu": 431,
+      "tytul": "Komiczny epilog przed sądem",
+      "streszczenie": "Wokulski wyprowadza panią Stawską, a Rzecki sprowadza ze schodów Misiewiczową, która twierdzi, że zawsze wierzyła w wygraną. Przed bramą Patkiewicz, czekając na baronową, przez pomyłkę udaje trupa przed Misiewiczową i Wirskim, po czym studenci rozchodzą się pokłóceni, by po chwili znów iść razem.",
+      "miejsce": "schody i brama sądu",
+      "powod_podzialu": "Po ogłoszeniu wyroku wszyscy wychodzą z sali na schody i przed bramę sądu.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Patkiewicz",
+          "waznosc": 0.8,
+          "nastroj": 0.0,
+          "emocje": "zawstydzony i zirytowany",
+          "cytat": "wybuchnął pan Patkiewicz. — Ty zawsze musisz mnie skompromitować.",
+          "wyjasnienie": "Student myli osoby i udaje trupa nie przed tą, przed którą zamierzał."
+        },
+        {
+          "nazwa": "pani Misiewiczowa",
+          "waznosc": 0.7,
+          "nastroj": 0.7,
+          "emocje": "triumfująca i zaskoczona",
+          "cytat": "Mówiłam, że się tak skończy — upewniała mnie staruszka — ale pan to nie miałeś wiary",
+          "wyjasnienie": "Staruszka po wyroku przypisuje sobie niezachwianą wiarę w zwycięstwo."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.6,
+          "emocje": "ulżony i rozbawiony",
+          "cytat": "ja zaś ostrożnie zacząłem sprowadzać panią Misiewiczowę z brudnych schodów.",
+          "wyjasnienie": "Rzecki opiekuje się staruszką i z humorem obserwuje studentów."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "opiekuńczy i spokojny",
+          "cytat": "Wokulski podał rękę pani Stawskiej, z którą wysunął się naprzód",
+          "wyjasnienie": "Wokulski wyprowadza uniewinnioną Stawską z sądu."
+        },
+        {
+          "nazwa": "Maleski",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "rozbawiony i niecierpliwy",
+          "cytat": "",
+          "wyjasnienie": "Maleski przywołuje kolegę i wraz z nim komicznie się kłóci i godzi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pomyłka Patkiewicza jest komiczną puentą, która rozładowuje napięcie rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.6,
+          "cytat": "To już młodych ludzi ostatecznie zdetonowało; więc poszli do domu bardzo rozgniewani na siebie i każdy inną stroną ulicy.",
+          "wyjasnienie": "Błazeństwa studentów dają satyryczny kontrapunkt dla dramatu procesu."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.3,
+          "cytat": "już znowu szli razem i ukłonili się nam z wielką galanterią.",
+          "wyjasnienie": "Kłótnia studentów szybko ustępuje ich koleżeńskiej solidarności."
+        }
+      ]
+    }
+  ]
+}

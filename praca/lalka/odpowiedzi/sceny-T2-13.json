@@ -1,0 +1,414 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 3,
+      "tytul": "Domowa tyrania baronowej",
+      "streszczenie": "Narrator przypomina, jak dotąd wyglądały dni baronowej Krzeszowskiej: łajała służącą, pisała skargi do lokatorów i dręczyła stróża poleceniami. Kacprowi każe pilnować, by do mieszkania na trzecim piętrze nie wprowadził się żaden student.",
+      "miejsce": "mieszkanie baronowej Krzeszowskiej",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.2,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zgryźliwa, podejrzliwa i despotyczna",
+          "cytat": "Uważaj, Kacprze, co ci mówię — kończyła — bo stracisz miejsce, jeżeli mi tu zakradnie się jaki student.",
+          "wyjasnienie": "Właścicielka kamienicy, która terroryzuje służbę i lokatorów."
+        },
+        {
+          "nazwa": "Kacper",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "zastraszony i umęczony",
+          "cytat": "na wypytywaniu stróża: czy nie zdarł kto karty wynajmu mieszkań?",
+          "wyjasnienie": "Stróż, na którego spadają niekończące się polecenia baronowej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena służy pokazaniu dawnego trybu życia baronowej, by podkreślić późniejszą przemianę.",
+      "motywy": [
+        {
+          "nazwa": "tyrania domowa",
+          "waznosc": 0.7,
+          "cytat": "Do tej pory dzień schodził jej na wymyślaniu Mariannie, na pisywaniu listów do lokatorów o to, że schody są zaśmiecone",
+          "wyjasnienie": "Samotna baronowa wyładowuje gorycz na służbie i sąsiadach."
+        },
+        {
+          "nazwa": "podejrzliwość i uprzedzenia",
+          "waznosc": 0.5,
+          "cytat": "Mam już dosyć tych nihilistów, rozpustników, ateuszów, którzy znoszą trupie główki.",
+          "wyjasnienie": "Baronowa widzi w studentach uosobienie zepsucia i zagrożenia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 4,
+      "do_akapitu": 5,
+      "tytul": "Bunt w komórce stróża",
+      "streszczenie": "Po każdej rozmowie z baronową Kacper wraca do swojej komórki, rzuca czapkę na stół i wyrzeka na nadmiar posług, zapowiadając, że odejdzie ze służby.",
+      "miejsce": "komórka stróża",
+      "powod_podzialu": "Stróż wraca od baronowej do swojej komórki.",
+      "konflikt": 0.4,
+      "waznosc": 0.1,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Kacper",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "zirytowany, zmęczony i zbuntowany",
+          "cytat": "Albo się, psiamać, powieszę, albo dłużej nie wytrzymam z taką panią!",
+          "wyjasnienie": "Stróż daje upust złości na baronową, ukazując jej tyranię z perspektywy służby."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Kacper jest jedyną postacią sceny i jej komicznym głosem.",
+      "motywy": [
+        {
+          "nazwa": "tyrania domowa",
+          "waznosc": 0.6,
+          "cytat": "W piątek na targ — idź, stróżu, do apteki po dwa razy na dzień lataj, do magla drałuj i choroba wie, gdzie nie chodź.",
+          "wyjasnienie": "Wyliczanka obowiązków pokazuje, jak baronowa wykorzystuje służbę."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.4,
+          "cytat": "stróż wróciwszy do swej komórki rzucał czapkę na stół i wykrzykiwał",
+          "wyjasnienie": "Rytualny wybuch stróża nadaje opowieści o baronowej komiczny ton."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 6,
+      "do_akapitu": 56,
+      "tytul": "Lokaj wyprzedza powrót barona",
+      "streszczenie": "Po wizytach adwokata i księcia baronowa łagodnieje, każe kupić szlafrok dla męża i gorączkowo czeka na jego powrót, aż ze zdenerwowania kładzie się do łóżka. Wtedy zjawia się lokaj Leon z bagażami, bezczelnie zajmuje mieszkanie po studentach, zaleca się do Marianny, a wreszcie przybywa sam baron.",
+      "miejsce": "mieszkanie baronowej Krzeszowskiej",
+      "powod_podzialu": "Akcja wraca z komórki stróża do mieszkania baronowej, gdzie zaczyna się jej przemiana.",
+      "konflikt": 0.5,
+      "waznosc": 0.5,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.9,
+          "nastroj": 0.0,
+          "emocje": "pełna nadziei, rozdrażniona, upokorzona",
+          "cytat": "Trzeba by, moja Marysiu, założyć świeże firanki, bo mam przeczucie, że nieszczęśliwy nasz pan nawróci się",
+          "wyjasnienie": "Czeka na powrót męża, a gdy wreszcie następuje, musi ustąpić przed jego lokajem."
+        },
+        {
+          "nazwa": "Leon",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "zuchwały, pewny siebie, zalotny",
+          "cytat": "Chyba jaśnie pani żartuje. Według umowy z panem mam mieć swój pokój",
+          "wyjasnienie": "Lokaj barona, który przejmuje władzę w domu i upokarza baronową."
+        },
+        {
+          "nazwa": "Marianna",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "zalękniona i zakłopotana",
+          "cytat": "Kiedy boję się, bo strasznie zła — szepnęła Marianna wydzierając mu się z rąk.",
+          "wyjasnienie": "Służąca rozdarta między despotyczną panią a natarczywym Leonem."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "wyrachowany i zręczny",
+          "cytat": "Pan Maruszewicz ruszył brwiami, ale wziął pieniądze i zrobił sprawunek.",
+          "wyjasnienie": "Załatwia sprawunki baronowej, zawyżając ceny na własną korzyść."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.4,
+          "nastroj": -0.1,
+          "emocje": "zdenerwowany pod maską spokoju",
+          "cytat": "Zamelduj mnie pani baronowej — rzekł pan Krzeszowski nieco przytłumionym głosem.",
+          "wyjasnienie": "Przybywa do żony wymuszony przez wierzycieli i księcia."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "dyskretny i stanowczy",
+          "cytat": "W parę dni później był u baronowej książę w swojej własnej osobie.",
+          "wyjasnienie": "Arystokrata, który w tajnej rozmowie aranżuje pojednanie małżonków."
+        },
+        {
+          "nazwa": "nieznany adwokat",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "poufały i ostrożny",
+          "cytat": "Przede wszystkim któregoś dnia odwiedził ją nieznany adwokat z poufnym zapytaniem, czy pani baronowa nie wie czego o funduszach pana barona",
+          "wyjasnienie": "Jego wizyta zdradza baronowej, że mąż jest w finansowej matni."
+        },
+        {
+          "nazwa": "Kacper",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "posłuszny",
+          "cytat": "",
+          "wyjasnienie": "Stróż otrzymuje polecenie, by przygotować schody na przyjazd barona."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena pokazuje przemianę baronowej i jej oczekiwanie na męża, które kończy się upokorzeniem.",
+      "motywy": [
+        {
+          "nazwa": "samotność i oczekiwanie",
+          "waznosc": 0.7,
+          "cytat": "Na turkot dorożki, zatrzymującej się przed domem, biegła do okna; na odgłos dzwonka rzucała się do progu",
+          "wyjasnienie": "Pod maską zgryźliwości baronowa skrywa tęsknotę za mężem."
+        },
+        {
+          "nazwa": "pan i służący",
+          "waznosc": 0.6,
+          "cytat": "pan Leon ubrał się we frak, biały krawat, świeżą koszulę (trochę ciasną na niego), wrócił do pani baronowej i poważnie zasiadł w przedpokoju.",
+          "wyjasnienie": "Lokaj zachowuje się jak pan domu, odwracając porządek hierarchii."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Wierzyciele jego bowiem gotowi są chwycić się ostatecznych środków.",
+          "wyjasnienie": "Pojednanie małżonków wymuszają długi barona, a nie uczucie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 57,
+      "do_akapitu": 79,
+      "tytul": "Pojednanie dla ratowania nazwiska",
+      "streszczenie": "Baron ceremonialnie oznajmia żonie, że wraca do domu, by bronić nazwiska zszarganego jej procesami i oszczerstwami wobec pani Stawskiej. Małżonkowie wymieniają wyrzuty o długi i procesy, a baronowa przyjmuje jego opiekę, przypominając, że nie był nawet na grobie ich córki.",
+      "miejsce": "salon baronowej",
+      "powod_podzialu": "Baron przechodzi z przedpokoju do salonu, gdzie czeka na niego żona.",
+      "konflikt": 0.7,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "ceremonialny, dumny i chłodny",
+          "cytat": "Jeżeli pan Wokulski, zwyczajny szlachcic, mógł w ciągu paru lat zrobić miliony, człowiek z moim nazwiskiem potrafi spłacić czterdzieści tysięcy długów.",
+          "wyjasnienie": "Dyktuje warunki powrotu, ukrywając zależność od pieniędzy żony pod frazesami o honorze."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "wzruszona, urażona, gorzka",
+          "cytat": "Przecie wiesz, że pochodzę z rodziny, która zrobiła swój majątek, i dlatego mówię ci, że ty nie potrafisz zapracować nawet na własne utrzymanie",
+          "wyjasnienie": "Przyjmuje męża z mieszaniną czułości i wyrzutów, wiedząc, że to ona zapłaci za pojednanie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron przejmuje inicjatywę i jego warunki określają nowy porządek w domu Krzeszowskich.",
+      "motywy": [
+        {
+          "nazwa": "honor i nazwisko",
+          "waznosc": 0.8,
+          "cytat": "Na nieszczęście, raczyła pani wprowadzić w grę moje nazwisko, które lubo w historii świata nie odznaczyło się żadną niezwykłością, zasługuje przecież na to, aby je oszczędzano.",
+          "wyjasnienie": "Arystokratyczny honor służy baronowi za uzasadnienie powrotu i władzy nad żoną."
+        },
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.6,
+          "cytat": "Między moimi grzechami nie ma ani jednego anonimu, który by spotwarzał niewinną",
+          "wyjasnienie": "Baron rozlicza żonę z kampanii oszczerstw wobec pani Stawskiej."
+        },
+        {
+          "nazwa": "małżeństwo bez miłości",
+          "waznosc": 0.6,
+          "cytat": "Gdy baron złożył jej głęboki ukłon, chciała odkłonić się, ale znowu upadła na kanapę.",
+          "wyjasnienie": "Pojednanie ma charakter umowy, w której ceremonia zastępuje uczucie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 80,
+      "do_akapitu": 86,
+      "tytul": "Salony zmuszone do rewizyt",
+      "streszczenie": "Baron przerywa procesy żony, przeprasza Stawską i groźbą pojedynku zmusza towarzystwo do rewizyt, a baronowa po cichu spłaca jego długi. Gdy Rzecki, likwidując rachunki sprzedawanego Szlangbaumowi sklepu, przysyła baronowi rachunek, baronowa odpowiada mu obraźliwym listem o szachrajstwie przy kupnie klaczy.",
+      "miejsce": "salony warszawskie",
+      "powod_podzialu": "Narracja wychodzi z salonu baronowej i streszcza wizyty Krzeszowskich w towarzystwie oraz ich dalsze sprawy.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.8,
+          "nastroj": 0.4,
+          "emocje": "zuchwały i pewny siebie",
+          "cytat": "byłemu adwokatowi baronowej oświadczył, że każe mu dać baty, jeżeli kiedykolwiek wyrazi się bez szacunku o swej klientce",
+          "wyjasnienie": "Odbudowuje pozycję rodziny siłą arystokratycznych pretensji."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "zirytowana, ofiarna, wyniosła",
+          "cytat": "Niektórym z wierzycieli robiła impertynencje, wobec innych płakała, prawie wszystkim odtrącała jakieś sumy na rachunek lichwiarskich procentów, irytowała się, ale — płaciła.",
+          "wyjasnienie": "Po cichu spłaca długi męża i zarazem nie przestaje obrażać innych."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "pospieszny i rzeczowy",
+          "cytat": "Między innymi posłał notatkę na paręset rubli baronowi Krzeszowskiemu, z prośbą o rychłą odpowiedź.",
+          "wyjasnienie": "Likwidując sprawy sklepu, mimowolnie wywołuje nowy konflikt z baronową."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron i baronowa razem kształtują nową pozycję rodziny, ale to baron narzuca ją towarzystwu.",
+      "motywy": [
+        {
+          "nazwa": "konwenans i etykieta",
+          "waznosc": 0.6,
+          "cytat": "W salonach zgorszono się dzikimi pretensjami barona; rewizyty jednak złożyli państwu Krzeszowskim wszyscy i prawie wszyscy zawarli z nimi bliższe stosunki.",
+          "wyjasnienie": "Salony gorszą się, ale ulegają, bo forma jest dla nich ważniejsza niż treść."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Już w osobnej szufladzie jej biurka leżało kilka funtów mężowskich weksli",
+          "wyjasnienie": "Arystokratyczne nazwisko barona utrzymują pieniądze żony z rodziny dorobkiewiczów."
+        },
+        {
+          "nazwa": "zawiść i oszczerstwo",
+          "waznosc": 0.5,
+          "cytat": "odpisała Rzeckiemu list impertynencki, gdzie nie brakło wzmianki o szachrajstwie, o nieuczciwym kupnie klaczy",
+          "wyjasnienie": "Baronowa wraca do pomówień, tym razem pod adresem Wokulskiego i jego firmy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 87,
+      "do_akapitu": 117,
+      "tytul": "Kupiecki honor demaskuje fałszerza",
+      "streszczenie": "Rzecki przychodzi do barona z rachunkiem i obraźliwym listem baronowej, a baron przyznaje, że wierzył w nieuczciwość Wokulskiego przy kupnie klaczy. Dokumenty Rzeckiego dowodzą, że kwit sfałszował Maruszewicz, więc baron uroczyście przeprasza i obiecuje oczyścić Wokulskiego w towarzystwie, a potem spiera się z Leonem o honor kupców.",
+      "miejsce": "mieszkanie barona Krzeszowskiego",
+      "powod_podzialu": "Rzecki przychodzi do lokalu Krzeszowskich, by rozmówić się z baronem.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.9,
+          "nastroj": 0.1,
+          "emocje": "zaskoczony, skruszony, dumny",
+          "cytat": "Teraz wszystko rozumiem — rzekł. — Ten kwit jest sfałszowany, a sfałszowany przez Maruszewicza.",
+          "wyjasnienie": "Odkrywa, że padł ofiarą Maruszewicza, i honorowo przeprasza za żonę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "rozdrażniony, stanowczy, nieprzejednany",
+          "cytat": "Przychodzę do pana z pretensją — zaczął stary subiekt.",
+          "wyjasnienie": "Z dowodami w ręku broni dobrego imienia Wokulskiego i odrzuca dalsze usprawiedliwienia."
+        },
+        {
+          "nazwa": "Leon",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "trzeźwy i przekorny",
+          "cytat": "Mają gotówkę, jaśnie panie, mają kredyt — odparł Leon.",
+          "wyjasnienie": "Lokaj sprowadza rozważania barona o honorze do prozy pieniądza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron przechodzi w tej scenie od podejrzeń do skruchy i obiecuje rehabilitację Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "oszustwo i intryga",
+          "waznosc": 0.8,
+          "cytat": "Złożę wizyty wszystkim moim przyjaciołom i oświadczę im, że pan Wokulski jest dżentelmenem, że zapłacił za klacz osiemset rubli i że obaj staliśmy się ofiarami intryg tego łotra Maruszewicza.",
+          "wyjasnienie": "Wychodzi na jaw fałszerstwo, które przez długi czas psuło opinię Wokulskiego."
+        },
+        {
+          "nazwa": "honor i nazwisko",
+          "waznosc": 0.6,
+          "cytat": "więc my już nie mamy honoru dlatego, że nie mamy kredytu?",
+          "wyjasnienie": "Baron broni arystokratycznej koncepcji honoru przed kupiecką rzeczywistością."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Ci kupcy to jednak honorowi ludzie.",
+          "wyjasnienie": "Arystokrata z zaskoczeniem przyznaje mieszczanom cnotę, którą uważał za swoją."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 118,
+      "do_akapitu": 167,
+      "tytul": "Miłosierdzie z miłości",
+      "streszczenie": "Wokulski, pochłonięty myślami o Izabeli, obojętnie słucha relacji Rzeckiego o fałszerstwie, a potem przyjmuje przeprosiny barona, który żali się na brak szczęścia i prosi o uwięzienie Maruszewicza. Gdy Maruszewicz przychodzi grozić samobójstwem, Wokulski drze fałszywe weksle i wypuszcza go, tłumacząc sobie, że robi to dla ukochanej.",
+      "miejsce": "gabinet Wokulskiego",
+      "powod_podzialu": "Rzecki prosto od barona udaje się do Wokulskiego.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "rozmarzony, wielkoduszny, ironiczny",
+          "cytat": "To dla ciebie, dla ciebie, ty ukochana, ubył dziś jeden więzień.",
+          "wyjasnienie": "Zakochany w Izabeli, przyjmuje gości z dystansem i z miłości okazuje fałszerzowi łaskę."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "rzeczowy i zawiedziony",
+          "cytat": "Widzę, że jesteś diabelnie zajęty, więc najlepiej zrobisz, jeżeli od razu oddasz sprawę adwokatowi.",
+          "wyjasnienie": "Przynosi dowody fałszerstwa, ale napotyka nieuwagę przyjaciela."
+        },
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "gadatliwy, pogodny, bezradny",
+          "cytat": "A ja, mój kuzynie, ani za grosz nie mam szczęścia.",
+          "wyjasnienie": "Przeprasza Wokulskiego, nazywa go kuzynem i obnaża swoją lekkomyślność."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "teatralny, przestraszony, obrażony",
+          "cytat": "O, pan jesteś nielitościwy! — odparł Maruszewicz, machinalnie otrzepując spodnie.",
+          "wyjasnienie": "Fałszerz odgrywa komedię samobójstwa, by wyprosić zniszczenie dowodów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski rozstrzyga sprawę fałszerstwa, a jego decyzja pokazuje, jak miłość do Izabeli kieruje jego czynami.",
+      "motywy": [
+        {
+          "nazwa": "romantyczne złudzenia",
+          "waznosc": 0.8,
+          "cytat": "Umrę patrząc na nią i może przez całą wieczność będę ją widział.",
+          "wyjasnienie": "Wokulski żyje w egzaltowanym kulcie Izabeli, który odsuwa na bok wszystkie inne sprawy."
+        },
+        {
+          "nazwa": "miłosierdzie i sprawiedliwość",
+          "waznosc": 0.7,
+          "cytat": "Kto zresztą wie, czy miłosierdzie nie jest najlepszą sprawiedliwością?",
+          "wyjasnienie": "Wokulski waha się między ukaraniem oszusta a łaską płynącą z własnego szczęścia."
+        },
+        {
+          "nazwa": "los i przypadek",
+          "waznosc": 0.5,
+          "cytat": "Ale to majątek nie wypracowany, tylko wygrany. Wygrałem, kilkanaście razy z rzędu dublując stawkę jak szuler, a cała moja zasługa polega na tym, że grałem niefałszowanymi kartami.",
+          "wyjasnienie": "Wokulski sam przypisuje swój majątek szczęściu, a nie pracy."
+        }
+      ]
+    }
+  ]
+}

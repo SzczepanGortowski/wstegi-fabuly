@@ -1,0 +1,406 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 60,
+      "tytul": "Miłość przeliczona na ruble",
+      "streszczenie": "Wokulski czyta list pani Meliton o rychłej sprzedaży kamienicy Łęckich i o klaczy barona Krzeszowskiego, po czym oblicza, ile kosztuje ocalenie posagu panny Izabeli, i zasypia uspokojony. Rano zgadza się zostać kumem dziecka stróża, a potem kupuje od zmieszanego Maruszewicza klacz za osiemset rubli, nie wiedząc, że pośrednik w duchu przyznaje się do nieuczciwości.",
+      "miejsce": "gabinet Wokulskiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.7,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "zdeterminowany i pełen energii",
+          "cytat": "Czuł w sobie taką siłę, iż gdyby w tej chwili sufit z dwoma piętrami spadł mu na głowę, chyba utrzymałby go.",
+          "wyjasnienie": "Wokulski przyjmuje wiadomości z listu jako wezwanie do działania i planuje poświęcić część majątku dla panny Izabeli."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "zmieszany i pełen wyrzutów",
+          "cytat": "Ale ostatecznie za kilka dni zwrócę babie dwieście rubli i powiem, że dołożył je Wokulski poznawszy bliżej zalety konia.",
+          "wyjasnienie": "Maruszewicz sprzedaje Wokulskiemu klacz baronowej i przy okazji nieuczciwie na tym zarabia."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "sprytny i urażony",
+          "cytat": "Czałkiem beż potrzeby gniewa się pan, bo przecie to dla pańszkiego honoru, nie dla mego",
+          "wyjasnienie": "Służący wykorzystuje dobry humor pana, by wyprosić surdut na chrzciny dziecka stróża."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje w tej scenie decyzję o kupnie kamienicy i klaczy, która uruchamia całą intrygę rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "Wtedy szedł po majątek, a dziś ma okazję rzucić jego część dla panny Izabeli.",
+          "wyjasnienie": "Majątek zdobyty pracą ma teraz posłużyć do zdobycia kobiety z arystokracji."
+        },
+        {
+          "nazwa": "manipulacja i intryga",
+          "waznosc": 0.6,
+          "cytat": "Pamiętaj Pan: kobiety tak lubią być ściskane, że dla spotęgowania efektu trzeba je niekiedy przydeptać nogą.",
+          "wyjasnienie": "Pani Meliton podsuwa Wokulskiemu cyniczną strategię zdobycia panny Izabeli przez jej ubóstwo."
+        },
+        {
+          "nazwa": "oszustwo i nieuczciwość",
+          "waznosc": 0.4,
+          "cytat": "Wokulski zauważył, że młodzieńcowi trochę drżały ręce i twarz mu się mieniła.",
+          "wyjasnienie": "Zdenerwowanie Maruszewicza zdradza, że transakcja nie jest czysta."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 61,
+      "do_akapitu": 65,
+      "tytul": "Zła wróżba i roztargnienie",
+      "streszczenie": "Gdy Wokulski wychodzi do adwokata, trzej dorożkarze rzucają się ku niemu i wszczynają bójkę, co bierze za złą wróżbę. Uświadamia sobie, że nie wie nawet, gdzie stoi dom Łęckich, więc wraca do mieszkania szukać adresu w kalendarzu.",
+      "miejsce": "ulica przed domem Wokulskiego",
+      "powod_podzialu": "Wokulski wychodzi z mieszkania na ulicę, aby udać się do adwokata.",
+      "konflikt": 0.3,
+      "waznosc": 0.2,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "roztargniony i zawstydzony",
+          "cytat": "idę do adwokata, ażeby mi kupił dom a nie wiem, ani jak dom wygląda, ani nawet gdzie leży.",
+          "wyjasnienie": "Wokulski spostrzega, że zakochanie każe mu działać pochopnie wbrew kupieckiej rozwadze."
+        },
+        {
+          "nazwa": "dorożkarze",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "zachłanni i porywczy",
+          "cytat": "Jeden wjechał drugiemu dyszlem w otwarty powóz, trzeci zaś chcąc ich wyminąć o mało nie rozbił tragarza niosącego ciężką szafę.",
+          "wyjasnienie": "Dorożkarze walczący o eleganckiego klienta wywołują uliczną awanturę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest powodem zamieszania i to jego refleksja nadaje scenie sens.",
+      "motywy": [
+        {
+          "nazwa": "zabobon i wróżby",
+          "waznosc": 0.5,
+          "cytat": "Zła wróżba — pomyślał Wokulski i nagle uderzył się w czoło.",
+          "wyjasnienie": "Racjonalny kupiec zaczyna odczytywać przypadkowe zdarzenia jako znaki."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Jednego dnia namawiam ludzi, aby mi powierzyli kapitały, a drugiego kupuję kota w worku.",
+          "wyjasnienie": "Uczucie do panny Izabeli odbiera Wokulskiemu zwykłą przezorność."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 66,
+      "do_akapitu": 103,
+      "tytul": "Groteskowy dom przyszłego właściciela",
+      "streszczenie": "Wokulski ogląda krzykliwie żółtą, zaniedbaną kamienicę Łęckich, spotyka w bramie piękną Helenę Stawską z córeczką i ze spisu lokatorów dowiaduje się, że mieszkają tu baronowa Krzeszowska i Maruszewicz. Na podwórzu jest świadkiem, jak studenci z trzeciego piętra oblewają wodą baronową, która wybucha płaczem i oskarża męża.",
+      "miejsce": "kamienica Łęckich",
+      "powod_podzialu": "Wokulski jedzie dorożką w okolice Alei Jerozolimskiej, by obejrzeć kamienicę Łęckich.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "zaciekawiony i ironiczny",
+          "cytat": "widziałem ją w kwietniu na grobach, a później w sklepie. Nawet Rzecki zwracał mi na nią uwagę i mówił, że ma śliczne nogi.",
+          "wyjasnienie": "Wokulski poznaje dom, który zamierza kupić, i jego mieszkańców, z którymi zwiąże go dalsza fabuła."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "łagodna i speszona",
+          "cytat": "Nie, kochanie. Teraz pójdziemy do sklepu, a do ogrodu po obiedzie",
+          "wyjasnienie": "Stawska pojawia się jako piękna, skromna lokatorka, która zwraca uwagę Wokulskiego."
+        },
+        {
+          "nazwa": "córeczka Heleny Stawskiej",
+          "waznosc": 0.1,
+          "nastroj": 0.5,
+          "emocje": "ufna i pogodna",
+          "cytat": "Teraz, proszę mamy, pójdziemy do ogrodu?",
+          "wyjasnienie": "Dziewczynka towarzyszy matce i podkreśla jej rodzinne, ciche życie."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.5,
+          "nastroj": -0.9,
+          "emocje": "rozwścieczona i rozżalona",
+          "cytat": "Przysięgnę, że to on, nikczemnik, nasadził na mnie tych bandytów",
+          "wyjasnienie": "Baronowa, ośmieszona przez studentów, ujawnia swój kłótliwy charakter i nienawiść do męża."
+        },
+        {
+          "nazwa": "student z czarnym zarostem",
+          "waznosc": 0.3,
+          "nastroj": 0.6,
+          "emocje": "złośliwy i rozbawiony",
+          "cytat": "Zarazem wychylił się stamtąd młody człowiek z czarnym zarostem i zobaczywszy cofającą się fizjognomię pani Krzeszowskiej zawołał pięknym basem",
+          "wyjasnienie": "Student z trzeciego piętra drwi z baronowej i oblewa ją wodą pod pozorem przypadku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest obserwatorem, przez którego oczy czytelnik poznaje kamienicę i jej lokatorów.",
+      "motywy": [
+        {
+          "nazwa": "obraz Warszawy",
+          "waznosc": 0.6,
+          "cytat": "Warszawa posiada bardzo wiele żółtych domów; jest to chyba najżółciejsze miasto pod słońcem.",
+          "wyjasnienie": "Satyryczny opis kamienicy i ulicy pokazuje codzienność i mieszczański gust Warszawy."
+        },
+        {
+          "nazwa": "spór sąsiedzki",
+          "waznosc": 0.5,
+          "cytat": "Nowy strumień wody lunął z trzeciego piętra i zatamował jej mowę.",
+          "wyjasnienie": "Wojna baronowej ze studentami zapowiada konflikty, które Wokulski odziedziczy jako właściciel."
+        },
+        {
+          "nazwa": "kobieca uroda i zauroczenie",
+          "waznosc": 0.4,
+          "cytat": "Spojrzeli na siebie oboje z Wokulskim i — dama zarumieniła się.",
+          "wyjasnienie": "Spotkanie ze Stawską otwiera wątek kobiety, która mogłaby być dla Wokulskiego alternatywą wobec panny Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 104,
+      "do_akapitu": 158,
+      "tytul": "Adwokat demaskuje romantyka",
+      "streszczenie": "Wokulski zleca adwokatowi kupno kamienicy Łęckich nawet za dziewięćdziesiąt tysięcy rubli. Mecenas odgaduje, że chodzi o ukryte ocalenie posagu panny Izabeli, przestrzega przed karmieniem zbankrutowanej arystokracji i nazywa Wokulskiego romantykiem; ten odjeżdża zirytowany, że jego tajemnica wyszła na jaw.",
+      "miejsce": "kancelaria adwokata",
+      "powod_podzialu": "Wokulski przyjeżdża do adwokata i wchodzi do jego przedpokoju.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "skryty i zirytowany",
+          "cytat": "Nie chcę obdzierać mego przyszłego wspólnika.",
+          "wyjasnienie": "Wokulski upiera się przy przepłaceniu za dom, ukrywając prawdziwy motyw."
+        },
+        {
+          "nazwa": "adwokat",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "przenikliwy i protekcjonalny",
+          "cytat": "kto chce zdobyć, musi zwyciężyć, zdusić przeciwnika, nie zaś karmić go z własnej spiżarni.",
+          "wyjasnienie": "Mecenas rozszyfrowuje zamiar Wokulskiego i ostro krytykuje jego metodę zdobywania panny Izabeli."
+        },
+        {
+          "nazwa": "lokaj adwokata",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "podejrzliwy i markotny",
+          "cytat": "Wielmożny pan na dłuższy interes?",
+          "wyjasnienie": "Lokaj wprowadza Wokulskiego do kancelarii i pilnuje, by nikt nie przeszkadzał rozmowie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję o przepłaceniu za kamienicę i to jego tajemnica jest stawką rozmowy.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.7,
+          "cytat": "Jest to parę tysięcy ludzi, którzy wysysają cały kraj, topią pieniądze za granicą, przywożą stamtąd najgorsze nałogi",
+          "wyjasnienie": "Adwokat przedstawia arystokrację jako warstwę pasożytniczą i zgubną dla kraju."
+        },
+        {
+          "nazwa": "romantyzm i pozytywizm",
+          "waznosc": 0.6,
+          "cytat": "Naturalnie, że kto chce zdobyć, musi zdusić przeciwnika; ależ tu zdobyczą miała być panna Izabela!",
+          "wyjasnienie": "Wokulski odrzuca trzeźwą radę, bo w sprawie miłości działa jak romantyk, nie jak kupiec."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Kamienica dla kupca jest jak strzemię dla jeźdźca; pewniej siedzi na interesach.",
+          "wyjasnienie": "Dom jest dla kupca nie tylko lokatą, ale i oznaką społecznej powagi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 159,
+      "do_akapitu": 207,
+      "tytul": "Sojusz z mądrością Szlangbauma",
+      "streszczenie": "W kantorze starego Szlangbauma Wokulski słucha skarg na prześladowanie Żydów i opowieści o rodzinnych szaradach. Podniesiony na duchu słowami o zdobywaniu świata mądrością i cierpliwością, prosi o podstawionych licytantów, którzy podbiją cenę domu Łęckich; Szlangbaum odgaduje cel i obiecuje dochować tajemnicy.",
+      "miejsce": "kantor Szlangbauma na Elektoralnej",
+      "powod_podzialu": "Wokulski przyjeżdża do kantoru wekslu i loterii Szlangbauma w okolicy ulicy Elektoralnej.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "zawstydzony, potem zdecydowany",
+          "cytat": "Chcę, żeby poszedł za dziewięćdziesiąt tysięcy, i potrzebuję kogoś, kto by licytował do tej sumy.",
+          "wyjasnienie": "Wokulski szuka u Szlangbauma ludzi, którzy pomogą mu sztucznie podbić cenę kamienicy."
+        },
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "rozżalony, chytry i lojalny",
+          "cytat": "U państwa wszystko się robi przez te sercowe gorączke i przez wojne, a u nas tylko przez mądrość i cierpliwość.",
+          "wyjasnienie": "Stary lichwiarz z wdzięczności za obronę syna staje się dyskretnym sojusznikiem Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przychodzi z prośbą, która przesądza o przebiegu licytacji domu Łęckich.",
+      "motywy": [
+        {
+          "nazwa": "sytuacja Żydów",
+          "waznosc": 0.6,
+          "cytat": "Na Żydów zaczyna się prześladowanie. Może to i dobrze.",
+          "wyjasnienie": "Szlangbaum odnotowuje narastający antysemityzm i spór pokoleń w żydowskiej rodzinie."
+        },
+        {
+          "nazwa": "manipulacja i intryga",
+          "waznosc": 0.6,
+          "cytat": "Zrobi się taka licytacja, co pan może zapłacić za ten dom choćby sto pięćdziesiąt tysięcy i nikt nie zmiarkuje, jaki jest interes",
+          "wyjasnienie": "Licytacja ma zostać ustawiona tak, by nikt nie odgadł, że Wokulski ratuje posag panny Izabeli."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.4,
+          "cytat": "On przecież zdobywał pannę Izabelę mądrością i cierpliwością",
+          "wyjasnienie": "Wokulski odnosi każdą cudzą myśl do swojej miłości i szuka w niej otuchy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 208,
+      "do_akapitu": 258,
+      "tytul": "Klacz jako wyrocznia miłości",
+      "streszczenie": "Wokulski z Maruszewiczem ogląda w rajtszuli Millera kupioną klacz, płaci długi barona, zakłada się z dyrektorem o jej zwycięstwo i prosi o bezimienny start. Uznawszy, że wygrana klaczy będzie znakiem miłości panny Izabeli, wraca do stajni, nagradza stajennych i odtąd codziennie odwiedza konia, popadając w przesądy, z którymi daremnie walczy rozsądek.",
+      "miejsce": "rajtszula Millera",
+      "powod_podzialu": "Wokulski jedzie z Maruszewiczem do rajtszuli obejrzeć kupioną klacz.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "zabobonny, czuły i udręczony",
+          "cytat": "Jeżeli klacz wygra na wyścigach, będzie to znakiem, że mnie panna Izabela pokocha",
+          "wyjasnienie": "Wokulski przenosi na klacz swoje nadzieje i obserwuje w sobie rodzące się opętanie."
+        },
+        {
+          "nazwa": "Miller",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "porywczy i urażony",
+          "cytat": "niech pan Wokulski osądzi, czy mogę nadal utrzymywać stosunki z człowiekiem, który opowiadał, że ja sprzedałem w Lubelskie konia, co miał koler!",
+          "wyjasnienie": "Dyrektor rajtszuli z urazy do barona gorliwie obiecuje, że klacz wygra pod nowym właścicielem."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "przymilny i fałszywy",
+          "cytat": "Dyrektor jeszcze nie może uspokoić się — wtrącił ze słodkim uśmiechem Maruszewicz.",
+          "wyjasnienie": "Maruszewicz towarzyszy Wokulskiemu i zapewnia o dyskrecji, której nie można mu ufać."
+        },
+        {
+          "nazwa": "Szulc",
+          "waznosc": 0.15,
+          "nastroj": 0.1,
+          "emocje": "flegmatyczny i surowy",
+          "cytat": "Wytrzyma — odparł flegmatycznie pan Szulc trzaskając batem w kierunku drugiego pana.",
+          "wyjasnienie": "Pomocnik dyrektora prowadzi lekcję jazdy batem i dopełnia komiczny obraz maneżu."
+        },
+        {
+          "nazwa": "Wojciech",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "uniżony i zadowolony",
+          "cytat": "Będę jej, panie, doglądał lepiej niż własnej żony",
+          "wyjasnienie": "Furman przyjmuje napiwek i obiecuje troskliwą opiekę nad klaczą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest w centrum sceny, bo to w nim dokonuje się przemiana z racjonalisty w człowieka szukającego wróżb.",
+      "motywy": [
+        {
+          "nazwa": "zabobon i wróżby",
+          "waznosc": 0.8,
+          "cytat": "Czuł, że w jego realnym umyśle zaczyna kiełkować coś jakby przesąd.",
+          "wyjasnienie": "Los klaczy staje się dla Wokulskiego wyrocznią jego miłości."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.8,
+          "cytat": "Ale zamiast ocknąć się, coraz głębiej zapadał w opętanie.",
+          "wyjasnienie": "Wokulski widzi, że uczucie odbiera mu wolę, a mimo to nie umie się z niego wyrwać."
+        },
+        {
+          "nazwa": "przemoc i hierarchia",
+          "waznosc": 0.4,
+          "cytat": "Jako przyrodnik, podziwiał Wokulski tę nową formę prawa zachowania siły, gdzie gniew dyrektora w tak szczególny sposób zawędrował aż do istoty znajdującej się poza rajtszulą.",
+          "wyjasnienie": "Gniew przełożonych spływa kolejnymi szczeblami w dół aż do najsłabszych."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 259,
+      "do_akapitu": 279,
+      "tytul": "Hrabia widzi w kupcu szlachcica",
+      "streszczenie": "Hrabia-Anglik w imieniu barona Krzeszowskiego proponuje odkupienie klaczy za tysiąc dwieście rubli, lecz Wokulski odmawia, bojąc się wzgardy panny Izabeli. Hrabia przystępuje do spółki i chwali w nim szlachcica, a Wokulski po jego wyjściu waha się między podziwem a krytyką arystokracji i zaczyna podejrzewać Maruszewicza.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do mieszkania Wokulskiego, gdzie na kilka dni przed wyścigami odwiedza go hrabia-Anglik.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "nieustępliwy i podejrzliwy",
+          "cytat": "Wokulskiemu zrobiło się zimno; gdyby sprzedał klacz, panna Izabela mogłaby nim pogardzić.",
+          "wyjasnienie": "Wokulski odmawia sprzedaży klaczy i rozważa, czym arystokracja różni się od kupców."
+        },
+        {
+          "nazwa": "hrabia-Anglik",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "sztywny, uprzejmy i życzliwy",
+          "cytat": "Szlachcic, choćby się odział w skórę przemysłowca, musi wyleźć z niej przy lada okazji.",
+          "wyjasnienie": "Hrabia pośredniczy w sprawie barona, a przy okazji deklaruje udział w spółce i uznanie dla Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję o zatrzymaniu klaczy, a jego refleksje zamykają rozdział.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja a mieszczaństwo",
+          "waznosc": 0.7,
+          "cytat": "z tymi panami przyjemniej żyć aniżeli z kupcami. Oni są naprawdę ulepieni z innej gliny",
+          "wyjasnienie": "Wokulski ulega urokowi arystokratycznych manier, choć widzi przepaść między warstwami."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Szanują ludzi, którzy mogą dać piętnasty procent od ich kapitałów",
+          "wyjasnienie": "Szacunek arystokratów okazuje się zależny od zysku, który kupiec może im zapewnić."
+        }
+      ]
+    }
+  ]
+}

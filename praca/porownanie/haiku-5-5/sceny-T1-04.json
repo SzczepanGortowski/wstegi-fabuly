@@ -1,0 +1,119 @@
+{
+ "sceny": [
+  {
+   "od_akapitu": 1,
+   "do_akapitu": 1,
+   "tytul": "Puste miasto w niedzielny dzień",
+   "streszczenie": "Marcowa niedziela, południe, a ulice Warszawy są prawie puste. Deszcz i śnieg zmuszają ludzi do ukrycia się, a dorożki stoją pod budami.",
+   "miejsce": "ulice Warszawy",
+   "powod_podzialu": "początek rozdziału",
+   "konflikt": 0.0,
+   "waznosc": 0.2,
+   "nastroj": -0.6,
+   "postacie": [],
+   "najwazniejsza_dlaczego": "Scena nie ma postaci i służy jako ponury tło, na którym wyróżnia się wesoły pokój pana Ignacego.",
+   "motywy": [
+    {
+     "nazwa": "pogoda jako tło nastroju",
+     "waznosc": 0.4,
+     "cytat": "Jest niedziela, szkaradny dzień marcowy; zbliża się południe, lecz ulice Warszawy są prawie puste.",
+     "wyjasnienie": "Brzydka pogoda i pustka miasta zapowiadają ponury klimat rozdziału."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 2,
+   "do_akapitu": 159,
+   "tytul": "Powrót Wokulskiego i gorzkie wyznania",
+   "streszczenie": "Pan Ignacy w swoim zakratowanym pokoju śpiewa romantyczną pieśń, gdy niespodziewanie przychodzi Wokulski. Przy winie i wieściach z polityki Wokulski zwierza się z tęsknoty i pyta o dawnych znajomych, a Ignacy domyśla się, że pieniądze przywiózł nie tylko dla siebie.",
+   "miejsce": "pokój pana Ignacego",
+   "powod_podzialu": "zmienia się miejsce: z ulic Warszawy do wnętrza pokoju pana Ignacego",
+   "konflikt": 0.6,
+   "waznosc": 0.9,
+   "nastroj": 0.1,
+   "postacie": [
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.8,
+     "nastroj": 0.6,
+     "emocje": "wesoły, potem zdziwiony i zaniepokojony",
+     "cytat": "Cóż to, dopiero teraz przypomniałeś sobie, że masz sklep i przyjaciół?",
+     "wyjasnienie": "Stary subiekt przyjmuje przyjaciela z radością i wytyka mu zaniedbanie sklepu oraz przyjaciół."
+    },
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 1.0,
+     "nastroj": -0.2,
+     "emocje": "rozdrażniony i tęskniący",
+     "cytat": "Nie masz pojęcia, co ja wycierpiałem, oddalony od wszystkich, niepewny, czy już kogo zobaczę, tak strasznie samotny.",
+     "wyjasnienie": "Powracający podróżnik, który pod wpływem wina wyznaje samotność i tęsknotę za krajem."
+    }
+   ],
+   "najwazniejsza_dlaczego": "Wokulski jest głównym bohaterem sceny, a jego wyznania ujawniają ukrytą tęsknotę, która kieruje jego powrotem i dalszymi decyzjami.",
+   "motywy": [
+    {
+     "nazwa": "tęsknota za krajem",
+     "waznosc": 0.9,
+     "cytat": "Szukałem ustroni tak pustej, gdzie bym mógł upaść na ziemię i nie podsłuchany przez nikogo, wyć z bólu jak pies.",
+     "wyjasnienie": "Wokulski cierpi na chroniczną tęsknotę, która w samotnych chwilach zamienia się w rozpacz."
+    },
+    {
+     "nazwa": "pieniądz i pozycja społeczna",
+     "waznosc": 0.7,
+     "cytat": "Grosz ten zarobiłem uczciwie, nawet ciężko, bardzo ciężko.",
+     "wyjasnienie": "Wokulski broni swojego majątku jako źródła dawnej i przyszłej pozycji wobec innych."
+    },
+    {
+     "nazwa": "prawo silniejszego",
+     "waznosc": 0.6,
+     "cytat": "Sprawiedliwym jest to, że silni mnożą się i rosną, a słabi giną.",
+     "wyjasnienie": "Wokulski wygłasza cyniczną tezę o polityce i o własnej drodze życiowej."
+    }
+   ]
+  },
+  {
+   "od_akapitu": 160,
+   "do_akapitu": 193,
+   "tytul": "Księga dłużników i ostatnie zakupy",
+   "streszczenie": "Ignacy prowadzi Wokulskiego do sklepu, gdzie ten przegląda księgę dłużników i szuka nazwiska Łęckich. Potem kupuje krawat i parasol, płacąc gotówką jako jedyny gość.",
+   "miejsce": "sklep Wokulskiego",
+   "powod_podzialu": "zmienia się miejsce: obaj wychodzą z pokoju przez sień do sklepu",
+   "konflikt": 0.3,
+   "waznosc": 0.7,
+   "nastroj": 0.3,
+   "postacie": [
+    {
+     "nazwa": "Staś Wokulski",
+     "waznosc": 0.8,
+     "nastroj": 0.0,
+     "emocje": "ironiczny i skupiony",
+     "cytat": "Wszystko jedno. Pokaż inne towary, może jeszcze co mi się przyda.",
+     "wyjasnienie": "Wokulski przegląda dłużników i kupuje drobiazgi, starając się ukryć zainteresowanie panną Łęcką."
+    },
+    {
+     "nazwa": "Ignacy Rzecki",
+     "waznosc": 0.5,
+     "nastroj": 0.5,
+     "emocje": "chytry, rozbawiony i ożywiony handlowo",
+     "cytat": "Portmonetka doskonała, sam ją wybierałem.",
+     "wyjasnienie": "Handlowy opiekun sklepu poleca towar i pilnuje interesu."
+    }
+   ],
+   "najwazniejsza_dlaczego": "To Wokulski decyduje o przeglądzie księgi i zakupach, więc jego zainteresowanie panną Łęcką wychodzi na jaw.",
+   "motywy": [
+    {
+     "nazwa": "pieniądz i pozycja społeczna",
+     "waznosc": 0.6,
+     "cytat": "— Po strąceniu rabatu — dodał — jako handlujący, zapłacisz siedem rubli.",
+     "wyjasnienie": "Rozliczanie długów i gotówka pokazują, jak pieniądz porządkuje relacje w sklepie."
+    },
+    {
+     "nazwa": "praca w sklepie i handel",
+     "waznosc": 0.4,
+     "cytat": "— Co za towary! — zawołał Wokulski. — Chyba wszystko nowe?",
+     "wyjasnienie": "Sklep jest codziennym światem pracy i interesów, do którego Wokulski wraca."
+    }
+   ]
+  }
+ ]
+}

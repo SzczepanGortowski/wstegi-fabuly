@@ -1,0 +1,196 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T1-17",
+      "streszczenie": "Upojony nadzieją wzajemności Wokulski rozdaje dobro: ratuje inkasenta Obermana, urządza nowe życie Marii, próbuje pomóc baronowi Krzeszowskiemu, który go oczernia przed hrabią Licińskim, i potajemnie kupuje kamienicę Łęckich przez Szlangbauma. W Łazienkach przeżywa idylliczny spacer z Izabelą, która prosi go o owacje dla Rossiego, a on po cichu je opłaca. Rozdział pokazuje szczyt złudzeń bohatera i jednocześnie kiełkowanie nieufności arystokracji, która zagrozi jego spółce.",
+      "waznosc": 0.75,
+      "konflikt": 0.35,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela zabiera Wokulskiego na spacer, mówiąc, że przy nim nic złego jej nie spotka, i zwierza mu się z zachwytu dla Rossiego, a uszczęśliwiony i uległy Wokulski obiecuje aktorowi owacje i potajemnie je opłaca."
+        },
+        {
+          "postac_a": "Oberman",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski publicznie każe zrozpaczonemu Obermanowi pokryć zgubę, lecz potajemnie obiecuje mu zwrot pieniędzy, a lojalny inkasent dyskretnie organizuje dla niego owacje dla Rossiego."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "służący Wokulskiego",
+          "opis": "Gadatliwy i zrzędliwy służący obsługuje pana podczas jego dobroczynnych zabiegów, a wścibsko podsłuchuje jego tajne polecenia dla Obermana, niczego z nich nie rozumiejąc."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Izabela spaceruje z ojcem i ciotką w Łazienkach, a gdy odchodzi z Wokulskim, pan Tomasz z goryczą patrzy na parweniusza zabiegającego o jego córkę."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina spokojnie przyzwala, by siostrzenica zajmowała Wokulskiego, licząc na korzyść dla swej ochrony, a Izabela korzysta z tej swobody."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Łęcki chełpi się przed Wokulskim wysoką ofertą za kamienicę, nie wiedząc, że to on za nią płaci, a Wokulski, zniesmaczony przechwałkami, odprowadza go do powozu, podczas gdy pan Tomasz z wyniosłą goryczą patrzy na jego biały cylinder."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina żartobliwie wyprasza u Wokulskiego perkal dla sierot i z wyrachowaniem dostrzega jego zauroczenie Izabelą, przyjmując je jako źródło korzyści."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Hrabina i pan Tomasz razem obserwują Izabelę z Wokulskim, przy czym ona przyjmuje to wyrachowanie spokojnie, a on z goryczą i wyniosłością."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-18",
+      "streszczenie": "Rzecki ze zdumieniem patrzy, jak Wokulski zaniedbuje interesy dla teatru i Rossiego, w teatrze dostrzega jego zapatrzenie w lożę Łęckich, a niespokojne sny i plotki o kamienicy pogłębiają jego obawy. Śledząc licytację, odkrywa, że stary Szlangbaum z podstawionymi licytantami kupuje dom Łęckich za dziewięćdziesiąt tysięcy, a zrozpaczona baronowa i zawiedziony Łęcki przegrywają. Rozdział pokazuje z perspektywy Rzeckiego, jak miłość Wokulskiego zaczyna rujnować jego rozsądek i interesy.",
+      "waznosc": 0.65,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "stary Szlangbaum",
+          "opis": "Stary Szlangbaum żali się Rzeckiemu na zaniedbania Wokulskiego, potem podejrzliwie zaczepia go pod sądem, a Rzecki podsłuchuje go, jak wynajmuje podstawionego licytanta."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Rzecki z ironią obserwuje naiwnie optymistycznego Łęckiego pod sądem, w kościele i na licytacji, gdzie pan Tomasz bezradnie przegrywa, nie wiedząc o obecności subiekta."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Baronowa wysyła Rzeckiemu anonim, a on śledzi ją po mieście, ucieka przed jej lamentami w sądzie i patrzy, jak w spazmach przegrywa licytację."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki zdumiony i urażony patrzy, jak pochłonięty teatrem Wokulski porzuca interesy, chłodno przyjmuje jego dyspozycje, a w snach i na jawie lęka się, że Izabela doprowadzi przyjaciela do upadku."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "okazały jegomość",
+          "opis": "Rzecki z ukrycia podsłuchuje targ okazałego jegomościa ze Szlangbaumem, a potem omal nie zostaje przez niego zgnieciony w tłumie przed salą licytacyjną."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Ir",
+          "opis": "Senny Ir obojętnie towarzyszy skacowanemu Rzeckiemu, a gdy pan zrywa się o świcie na licytację, czuje się urażony zakłóconym snem."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Lisiecki",
+          "opis": "Lisiecki obojętnie przyjmuje spóźnienie Rzeckiego, a potem z drwiącym zdumieniem patrzy, jak stary dysponent porzuca kantorek i wychodzi na miasto."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "adwokat Łęckiego",
+          "opis": "Rzecki przysłuchuje się, jak znudzony adwokat sceptycznie wysłuchuje złudzeń Łęckiego, a potem przyjmuje jego oskarżenia po przegranej licytacji, nie wchodząc z nim w bezpośredni kontakt."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-19",
+      "streszczenie": "Wokulski rezygnuje z zyskownej podróży, odrzuca przestrogi Rzeckiego i staje się wybawcą Łęckich: cuci pana Tomasza, ucisza wierzycieli i obiecuje pożyczkę na wyjazd do Paryża. Izabela, z listu baronowej Krzeszowskiej wiedząc o kupnie kamienicy, chłodno go oskarża, a gdy w salonie zjawia się Starski i flirtuje z nią po angielsku, zraniony Wokulski chłodno rozlicza się z Łęckim i ogłasza wyjazd do Paryża. Rozdział jest pierwszym poważnym ostrzeżeniem dla bohatera i wprowadza rywala, Starskiego.",
+      "waznosc": 0.9,
+      "konflikt": 0.65,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna przestrzega Izabelę, że ciche wielbiciele jak Wokulski umieją czekać i usidlać, odradza przyjmowanie lichwiarza i bezradnie broni domu przed wierzycielami, a Izabela lekceważy jej ostrzeżenia."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Wokulski troskliwie cuci wyczerpanego Łęckiego, ucisza jego wierzycieli i obiecuje pomoc, a pan Tomasz nazywa go zesłanym przez Boga, lecz po spotkaniu ze Starskim zraniony Wokulski chłodno odmawia mu kapitału, czym go urąża."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Mikołaj",
+          "opis": "Zatroskany i opryskliwy Mikołaj stoi przy Izabeli podczas wizyty lichwiarza i najścia wierzycieli, a później obojętnie wprowadza Starskiego do salonu."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Ojciec wysławia Wokulskiego i chce mu powierzyć los córki, co Izabela przyjmuje chłodno, a gdy mówi mu o liście Krzeszowskiej, Łęcki daje jej wygodne tłumaczenie, że kupiec zrobił na nich interes."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela chłodno zarzuca Wokulskiemu kupno kamienicy przez podstawionego Żyda, on wybucha wyznaniem psiej wierności, a gdy ona flirtuje ze Starskim, zraniony oschle zapowiada wyjazd do Paryża."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Mikołaj służbowo obsługuje Wokulskiego w domu Łęckich i dyskretnie obserwuje jego chłodne rozliczenie z panem Tomaszem."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Zatroskany Mikołaj czuwa nad osłabionym panem Tomaszem i z domyślną dyskrecją przygląda się jego rozmowie z Wokulskim."
+        },
+        {
+          "postac_a": "Dawid Szpigelman",
+          "postac_b": "Izabela Łęcka",
+          "opis": "Szpigelman natarczywie domaga się zwrotu długu i drwi z obiecanego procentu, a upokorzona Izabela daje mu słowo, że wierzyciele zostaną spłaceni, by później, ukryta, patrzeć, jak Wokulski go ucisza."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-20",
+      "streszczenie": "Rzecki opisuje nagły wyjazd zranionego Wokulskiego do Paryża tym samym pociągiem co Starski, a Szuman wygłasza tyradę o cywilizacji, która z miłości zrobiła chorobę. Kiper Machalski budzi w Rzeckim wspomnienia młodości Stacha: nauki w piwnicy Hopfera, wpływu idealisty Leona, zesłania, małżeństwa z Małgorzatą Minclową i odrodzenia w teatrze na widok Izabeli. Rozdział uzupełnia biografię bohatera i tłumaczy jego miłość jako wybuch długo tłumionych uczuć.",
+      "waznosc": 0.75,
+      "konflikt": 0.4,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki bezradnie towarzyszy zranionemu Stachowi, który odmawia zwierzeń i wyjeżdża do Paryża, a we wspomnieniach przyjaźń sprzed lat ukazuje Rzeckiego jako troskliwego opiekuna, swata i powiernika młodego Wokulskiego."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Małgorzata Mincel",
+          "opis": "Małgorzata Minclowa wciąga Rzeckiego w swoje swaty i awantury, a po śmierci męża wzywa go, by pomógł jej zarzucić sieci na Wokulskiego, wybuchając gniewem, gdy ten sceptycznie ją studzi."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Jan Machalski",
+          "opis": "Jowialny kiper Machalski odwiedza Rzeckiego i rozmowami o dawnych czasach budzi w nim wspomnienia młodości Stacha, które obaj wspólnie odtwarzają."
+        },
+        {
+          "postac_a": "Małgorzata Mincel",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Małgorzata najpierw swata Wokulskiego, potem sama się w nim zakochuje, wychodzi za niego i zaborczą czułością osacza go, aż energiczny człowiek gnuśnieje, a po jej śmierci dziedziczy jej majątek."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Rzecki próbuje wybadać Szumana o polityczne cele wyjazdu Wokulskiego, a doktor wyśmiewa go i wykłada mu swoją gorzką teorię chorej miłości."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "ojciec Wokulskiego",
+          "opis": "Rzecki z irytacją patrzy, jak uparty ojciec Stacha zamiast na naukę syna żąda od niego pieniędzy na proces o dobra po dziadku."
+        },
+        {
+          "postac_a": "Jan Machalski",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Machalski życzliwie wspiera młodego subiekta w piwnicy Hopfera, podziwia jego zdolności mechaniczne i gości u siebie zebranie, na którym Wokulski jako jedyny zgłasza gotowość do czynu."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "ojciec Wokulskiego",
+          "opis": "Zdziwaczały ojciec wciąż domaga się od syna pieniędzy na proces zamiast wspierać jego naukę, a zawstydzony Stach znosi jego żale, uparcie idąc własną drogą."
+        }
+      ]
+    }
+  ]
+}

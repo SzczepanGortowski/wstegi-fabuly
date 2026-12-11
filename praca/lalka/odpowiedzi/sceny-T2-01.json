@@ -1,0 +1,520 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 12,
+      "tytul": "Pamiętnikarz porzuca kantorek dla kamienicy",
+      "streszczenie": "Rzecki rozważa w pamiętniku niepewną sytuację polityczną i wojnę w Bośni. Wyznaje, że na prośbę Wokulskiego zdał sklep innym, by zająć się kupioną od Łęckich kamienicą, i po krótkiej rozmowie z Klejnem rusza na zwiady w Aleje Jerozolimskie.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.95,
+          "nastroj": 0.1,
+          "emocje": "zatroskany, gadatliwy i ciekawy",
+          "cytat": "Kto by uwierzył, że już od tygodnia nie zajmuję się sklepem; tymczasowo, rozumie się, bo inaczej chyba oszalałbym z nudów.",
+          "wyjasnienie": "Narrator pamiętnika przedstawia swoje polityczne rozważania i nowe zadanie powierzone mu przez Wokulskiego."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "zakłopotany i niechętny",
+          "cytat": "Jest — mówi Klejn krzywiąc się. — Mieszka na trzecim piętrze od frontu.",
+          "wyjasnienie": "Subiekt mieszkający w kamienicy daje Rzeckiemu do zrozumienia, że sprawy domu wyglądają źle."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest narratorem pamiętnika i to jego refleksje oraz decyzja otwierają rozdział.",
+      "motywy": [
+        {
+          "nazwa": "polityka i wojna",
+          "waznosc": 0.5,
+          "cytat": "Szkoda mi węgierskiej piechoty, ale też i dzisiejsi Węgrzy diabła warci.",
+          "wyjasnienie": "Rzecki śledzi politykę europejską przez pryzmat swojej romantycznej przeszłości."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.5,
+          "cytat": "Pisze do mnie Stach z Paryża (prosił mnie o to samo przed wyjazdem), ażebym się zaopiekował kamienicą, którą kupił od Łęckich.",
+          "wyjasnienie": "Rzecki z oddania dla Wokulskiego podejmuje się niewdzięcznego zadania."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 13,
+      "do_akapitu": 22,
+      "tytul": "Pierwsze wrażenie zaniedbanego domu",
+      "streszczenie": "Rzecki ogląda żółtą kamienicę z tabliczką Wokulskiego, cuchnące podwórze i pralnię. Zasmolona baba informuje go, że stróż siedzi w areszcie, bo gospodarz nie płacił mu pensji.",
+      "miejsce": "podwórze kamienicy w Alejach Jerozolimskich",
+      "powod_podzialu": "Rzecki dociera do kamienicy Wokulskiego i wchodzi na jej podwórze.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "zdegustowany i zaskoczony",
+          "cytat": "Ładnych rzeczy dowiaduję się na wstępie!",
+          "wyjasnienie": "Rzecki poznaje stan kamienicy, którą ma się opiekować."
+        },
+        {
+          "nazwa": "zasmolona baba",
+          "waznosc": 0.4,
+          "nastroj": -0.4,
+          "emocje": "opryskliwa i nieufna",
+          "cytat": "Za to, że mu gospodarz pensji nie płaci.",
+          "wyjasnienie": "Kobieta z podwórza zdradza, w jakim nieładzie jest gospodarka domu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wszystko widzimy oczami Rzeckiego, który odkrywa opłakany stan kamienicy.",
+      "motywy": [
+        {
+          "nazwa": "bieda i zaniedbanie",
+          "waznosc": 0.7,
+          "cytat": "Śmietnik naładowany do wysokości pierwszego piętra, wszystkimi zaś rynsztokami płyną mydliny.",
+          "wyjasnienie": "Brud podwórza obrazuje upadek kamienicy za czasów Łęckich."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.4,
+          "cytat": "nareszcie pokazuje się baba tłusta i tak zasmolona, że nie mogę pojąć, jakim sposobem podobna ilość brudu mieści się w sąsiedztwie pralni, i do tego paryskiej.",
+          "wyjasnienie": "Rzecki z humorem opisuje kontrast między szyldem pralni a brudem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 23,
+      "do_akapitu": 88,
+      "tytul": "Zubożały szlachcic wspomina Magentę",
+      "streszczenie": "Rzecki odwiedza ubogie mieszkanie rządcy Wirskiego, byłego ziemianina, którego żona skarży się na nędzę. Wirski przedstawia fatalny bilans kamienicy, a potem ze łzami opowiada o wkroczeniu Francuzów do włoskiego miasteczka przed bitwą pod Magentą, co jednoczy obu weteranów.",
+      "miejsce": "mieszkanie rządcy Wirskiego",
+      "powod_podzialu": "Rzecki idzie na trzecie piętro do mieszkania rządcy.",
+      "konflikt": 0.2,
+      "waznosc": 0.35,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "wzruszony, życzliwy i sentymentalny",
+          "cytat": "Niech mnie diabli wezmą, panie Wirski! — zawołałem — jeżeli Stach nie odda panu darmo tego mieszkania.",
+          "wyjasnienie": "Rzecki odnajduje w rządcy bratnią, romantyczną duszę i obiecuje mu pomoc."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.8,
+          "nastroj": 0.2,
+          "emocje": "zubożały, nostalgiczny i wzruszony",
+          "cytat": "Niech mnie kaczki zdepczą — mówił ubogi eks-obywatel — że to są najpiękniejsze chwile w życiu.",
+          "wyjasnienie": "Rządca, były ziemianin, przedstawia stan kamienicy i wspomina swoją młodość we Włoszech."
+        },
+        {
+          "nazwa": "żona Wirskiego",
+          "waznosc": 0.3,
+          "nastroj": -0.5,
+          "emocje": "zmieszana i rozżalona",
+          "cytat": "Mój mąż służy niby to bogatym panom, a gdyby nie chodził do składu węgli i nie przepisywał u adwokatów, nie mielibyśmy co włożyć w usta.",
+          "wyjasnienie": "Żona rządcy skarży się na biedę rodziny."
+        },
+        {
+          "nazwa": "Wicek",
+          "waznosc": 0.15,
+          "nastroj": 0.2,
+          "emocje": "żywy i zuchwały",
+          "cytat": "Ja nie gospodarz, żeby się tatko ze mną rachował — odpowiedział mu dziecięcy głos.",
+          "wyjasnienie": "Psotny syn rządcy wnosi do sceny ruch i komizm."
+        },
+        {
+          "nazwa": "Kazia",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "podejrzliwa i smutna",
+          "cytat": "Usiadła na krześle przy drzwiach i wpatrywała się we mnie wzrokiem o tyle podejrzliwym, o ile smutnym.",
+          "wyjasnienie": "Córka rządcy pilnuje obcego gościa jak potencjalnego złodzieja."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wirski ze swoją historią upadku i wspomnieniem Magenty nadaje scenie jej główny sens.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm i przeszłość",
+          "waznosc": 0.75,
+          "cytat": "Schwycił za szyję jego konia, pocałował go i krzyknąwszy: Eviva Italia!, padł trupem na miejscu",
+          "wyjasnienie": "Wspomnienie wojny o wolność Włoch łączy dwóch starych romantyków."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.5,
+          "cytat": "Popatrzyliśmy sobie w oczy z tym eks-obywatelem, który nie mógł zdobyć się na wywabienie plam ze swego surduta.",
+          "wyjasnienie": "Wirski to ziemianin, który po uwłaszczeniu zszedł do roli ubogiego rządcy."
+        },
+        {
+          "nazwa": "bieda i zaniedbanie",
+          "waznosc": 0.4,
+          "cytat": "Mój mąż służy niby to bogatym panom, a gdyby nie chodził do składu węgli i nie przepisywał u adwokatów, nie mielibyśmy co włożyć w usta.",
+          "wyjasnienie": "Rodzina rządcy żyje w nędzy mimo jego pracy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 89,
+      "do_akapitu": 136,
+      "tytul": "Student odmawia płacenia z zasady",
+      "streszczenie": "W zaniedbanym pokoju studentów z trupimi czaszkami na stole czarnobrody młodzieniec oświadcza, że z zasady nie płaci komornego. Swoją odmowę uzasadnia niesprawiedliwością społeczeństwa i podważa uczciwość majątku właściciela, a Rzecki daremnie broni Wokulskiego.",
+      "miejsce": "pokój studentów na trzecim piętrze",
+      "powod_podzialu": "Rzecki i rządca przechodzą z mieszkania rządcy do pokoju studentów.",
+      "konflikt": 0.6,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "student z czarnym zarostem",
+          "waznosc": 0.85,
+          "nastroj": -0.2,
+          "emocje": "zuchwały, rozdrażniony i ideowy",
+          "cytat": "Społeczeństwo, jeżeli nie zabiło mnie przy urodzeniu, jeżeli każe mi się uczyć i zdawać kilkanaście egzaminów, zobowiązało się tym samym, że mi da pracę ubezpieczającą mój byt",
+          "wyjasnienie": "Młody lokator wygłasza radykalną teorię umowy społecznej, by usprawiedliwić niepłacenie czynszu."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zdumiony, zniecierpliwiony i zaintrygowany",
+          "cytat": "Pan Wokulski — rzekłem powstając z krzesła — nie okradł nikogo",
+          "wyjasnienie": "Rzecki broni uczciwości Wokulskiego, ale nie nadąża za wywodami studenta."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "zniecierpliwiony i bezradny",
+          "cytat": "Ależ nikt z panów nigdy nie płaci! — zawołał zniecierpliwiony rządca.",
+          "wyjasnienie": "Rządca bezskutecznie upomina się o zaległe komorne."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Student swoimi radykalnymi wywodami zdominował rozmowę i reprezentuje nowe pokolenie.",
+      "motywy": [
+        {
+          "nazwa": "nowe idee społeczne",
+          "waznosc": 0.7,
+          "cytat": "Przyszedł z pieniędzmi, może ukradzionymi, zapłacił innemu, który może także okradł kogo, i na tej zasadzie chce mnie zrobić swoim niewolnikiem.",
+          "wyjasnienie": "Student podważa prawo własności i ład społeczny."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "więc na kupienie jej za cenę uczciwej pracy mój ojciec musiałby żyć i zapisywać recepty przez trzysta lat",
+          "wyjasnienie": "Student zestawia majątek Wokulskiego z zarobkami ludzi pracy."
+        },
+        {
+          "nazwa": "konflikt pokoleń",
+          "waznosc": 0.4,
+          "cytat": "Na starość mózg więdnie i nie jest zdolny przyjmować nowych prawd",
+          "wyjasnienie": "Młodzieniec lekceważy starego subiekta jako przedstawiciela minionej epoki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 137,
+      "do_akapitu": 155,
+      "tytul": "Rządca obnaża finanse kamienicy",
+      "streszczenie": "Na schodach przy kolorowych szybach Wirski wyjaśnia Rzeckiemu, że w domu prawie nikt nie płaci regularnie. Wspomina baronową Krzeszowską jako punktualną lokatorkę, która uparła się kupić kamienicę, i Rzecki postanawia ją odwiedzić.",
+      "miejsce": "klatka schodowa kamienicy",
+      "powod_podzialu": "Rzecki i rządca wychodzą od studentów na schody.",
+      "konflikt": 0.2,
+      "waznosc": 0.25,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "zatroskany, potem odważny",
+          "cytat": "Pójdziemy do niej, panie — rzekłem schodząc na drugie piętro.",
+          "wyjasnienie": "Rzecki dowiaduje się o lokatorach i postanawia odwiedzić baronową."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.65,
+          "nastroj": 0.0,
+          "emocje": "rzeczowy i ironiczny",
+          "cytat": "W domu, z którego od tylu lat komorne pobierają wierzyciele, najuczciwszy lokator musi się znarowić.",
+          "wyjasnienie": "Rządca objaśnia przyczyny nieładu i ostrzega przed baronową."
+        },
+        {
+          "nazwa": "student z czarnym zarostem",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "zaczepny i przekorny",
+          "cytat": "A niechaj komornik przyprowadzi ze sobą dwu stójkowych, bo mnie będą musieli wynosić z mieszkania",
+          "wyjasnienie": "Student na pożegnanie wybiega na schody z ostatnią przekorną uwagą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wirski dostarcza Rzeckiemu wiedzy o domu i jego lokatorach, przygotowując wizytę u baronowej.",
+      "motywy": [
+        {
+          "nazwa": "bieda i zaniedbanie",
+          "waznosc": 0.5,
+          "cytat": "Więc tu nikt nie płaci, a przynajmniej nie płaci regularnie?",
+          "wyjasnienie": "Kamienica nie przynosi dochodu, bo lata zaniedbań zdemoralizowały lokatorów."
+        },
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.45,
+          "cytat": "Kupi go, choćby miała oddać cały swój majątek",
+          "wyjasnienie": "Baronowa jawi się jako zawzięta rywalka Wokulskiego w sprawie domu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 156,
+      "do_akapitu": 249,
+      "tytul": "Żałoba przemieniona w nienawiść",
+      "streszczenie": "W cmentarnym salonie baronowej Krzeszowskiej Rzecki podsłuchuje jej rozmowę z Maruszewiczem, a potem wysłuchuje płaczliwych skarg na zmarłą córeczkę, niemoralnych lokatorów i studentów. Baronowa z nienawiścią żąda wyrzucenia pani Stawskiej, a gdy Rzecki zostawia decyzję Wokulskiemu, oskarża ich o związek z nią.",
+      "miejsce": "salon baronowej Krzeszowskiej",
+      "powod_podzialu": "Rzecki i rządca stają pod drzwiami mieszkania baronowej na drugim piętrze.",
+      "konflikt": 0.75,
+      "waznosc": 0.55,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.9,
+          "nastroj": -0.8,
+          "emocje": "histeryczna, zrozpaczona i nienawistna",
+          "cytat": "Każdy cal podłogi wydeptałam kolanami, wycałowałam ślady mojej dzieciny, a oni mnie chcą wygnać!",
+          "wyjasnienie": "Baronowa łączy szczerą żałobę z manipulacją i nienawiścią do pani Stawskiej."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.55,
+          "nastroj": -0.4,
+          "emocje": "wzruszony, zmieszany i oburzony",
+          "cytat": "Pozwoli pani baronowa, że w tej sprawie zadecyduje sam gospodarz, pan Wokulski.",
+          "wyjasnienie": "Rzecki ulega najpierw łzom baronowej, potem chłodno odmawia jej żądaniom."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "zakłopotany i lojalny",
+          "cytat": "Pracuje kobiecisko jak wół — szepnął rządca.",
+          "wyjasnienie": "Rządca broni pani Stawskiej przed oskarżeniami baronowej."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.25,
+          "nastroj": 0.0,
+          "emocje": "przymilny i zmieszany",
+          "cytat": "Ja jestem zupełnie inny — odparł ciszej męski głos za drzwiami",
+          "wyjasnienie": "Maruszewicz przymila się baronowej i wymyka się, gdy zostaje zauważony."
+        },
+        {
+          "nazwa": "Marysia",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "żywa i zarumieniona",
+          "cytat": "Czego pani chce? — odparła nieco zarumieniona służąca.",
+          "wyjasnienie": "Służąca baronowej wprowadza gości i zostaje skarcona za kontakty ze studentami."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baronowa Krzeszowska dominuje scenę swoim płaczem, żądaniami i nienawiścią do Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "żałoba po dziecku",
+          "waznosc": 0.6,
+          "cytat": "A przecież ja stąd nie mogę wyprowadzić się, bo każda deska tej podłogi nosi ślady jej nóżek",
+          "wyjasnienie": "Pamięć o zmarłej córce jest dla baronowej zarazem bólem i argumentem w walce o lokal."
+        },
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.7,
+          "cytat": "Zdziwiłem się zobaczywszy płomień nienawiści, jaki błysnął w oczach pani baronowej przy wymówieniu nazwy: Stawska.",
+          "wyjasnienie": "Nienawiść baronowej do Stawskiej zapowiada przyszłe intrygi."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.4,
+          "cytat": "Rządca tego domu kocha się w niej i bierze od niej komorne z dołu co miesiąc",
+          "wyjasnienie": "Baronowa rozsiewa pomówienia o pani Stawskiej i jej rzekomych adoratorach."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 250,
+      "do_akapitu": 262,
+      "tytul": "Rzecki zaczyna swatać w myślach",
+      "streszczenie": "Na schodach i podwórzu Wirski zapewnia, że pani Stawska jest najuczciwszą, ciężko pracującą kobietą. Idąc do oficyny, Rzecki marzy o parze Stawska i Wokulski i rozmyśla nad tym, jak los zbliża ludzi.",
+      "miejsce": "schody i podwórze kamienicy",
+      "powod_podzialu": "Rzecki i rządca opuszczają mieszkanie baronowej i schodzą na podwórze.",
+      "konflikt": 0.1,
+      "waznosc": 0.35,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.85,
+          "nastroj": 0.3,
+          "emocje": "oszołomiony, marzycielski i zamyślony",
+          "cytat": "Gdybym jego znowu nie wyprawił do teatru, on może nie spotkałby się z panną Łęcką.",
+          "wyjasnienie": "Rzecki zaczyna obmyślać szczęście Wokulskiego u boku pani Stawskiej."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.45,
+          "nastroj": 0.4,
+          "emocje": "zapalony i życzliwy",
+          "cytat": "Ona nienawidzi Stawskiej, nie wiem nawet za co. Chyba za to, że jest piękna i ma córeczkę jak cherubinek",
+          "wyjasnienie": "Rządca przedstawia panią Stawską w jak najlepszym świetle."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rozmyślania Rzeckiego o losie i parze Stawska–Wokulski otwierają nowy wątek jego swatania.",
+      "motywy": [
+        {
+          "nazwa": "swatanie i plany małżeńskie",
+          "waznosc": 0.6,
+          "cytat": "Mój Boże! jaka by to była piękna para; ale i cóż z tego, kiedy ona ma męża.",
+          "wyjasnienie": "Rzecki widzi w Stawskiej lepszą partię dla Wokulskiego niż Izabela."
+        },
+        {
+          "nazwa": "los i przypadek",
+          "waznosc": 0.5,
+          "cytat": "Raz mimo woli nawarzyłem mu piwa i już nie chcę powtarzać tego po raz drugi.",
+          "wyjasnienie": "Rzecki obwinia się, że przypadkiem zbliżył Wokulskiego do Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 263,
+      "do_akapitu": 379,
+      "tytul": "Dobroczynny podstęp u Stawskich",
+      "streszczenie": "W skromnym saloniku Rzecki poznaje matkę pani Stawskiej, małą Helenkę i samą piękną Helenę Stawską, której mąż zaginął po fałszywym oskarżeniu o zabójstwo. Rzecki na własną rękę obniża im komorne w imieniu Wokulskiego i obiecuje odszukać męża, licząc w duchu, że uwolniona Stawska mogłaby zostać żoną Stacha.",
+      "miejsce": "mieszkanie pani Stawskiej w oficynie",
+      "powod_podzialu": "Rzecki i rządca stają pod drzwiami mieszkania pani Stawskiej w oficynie.",
+      "konflikt": 0.35,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.85,
+          "nastroj": 0.6,
+          "emocje": "zachwycony, opiekuńczy i przebiegły",
+          "cytat": "Gdybym był Wokulskim, już bym z nią wracał od ślubu.",
+          "wyjasnienie": "Rzecki obniża czynsz, obiecuje pomoc i snuje plan połączenia Stawskiej z Wokulskim."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.6,
+          "nastroj": -0.3,
+          "emocje": "zawstydzona, cierpiąca i godna",
+          "cytat": "Mamo droga, o moim szczęściu i obowiązkach ja tylko mam prawo",
+          "wyjasnienie": "Piękna, pracowita kobieta w zawieszeniu między małżeństwem a samotnością broni swej godności."
+        },
+        {
+          "nazwa": "matka pani Stawskiej",
+          "waznosc": 0.65,
+          "nastroj": -0.4,
+          "emocje": "rozgoryczona, troskliwa i stanowcza",
+          "cytat": "Nie mów mi o szczęściu — wybuchnęła matka. — Ono skończyło się w dniu, kiedy twój mąż uciekł przed sądem",
+          "wyjasnienie": "Staruszka otwarcie wyznaje, że bardziej boi się powrotu zięcia niż jego śmierci."
+        },
+        {
+          "nazwa": "Helenka Stawska",
+          "waznosc": 0.25,
+          "nastroj": 0.4,
+          "emocje": "niewinna i ufna",
+          "cytat": "Przecie ja, proszę babci, wycinam tylko koperty, bo piszę list do tatki, ażeby już wracał",
+          "wyjasnienie": "Mała córka Stawskiej swoją tęsknotą za ojcem uwidacznia dramat rodziny."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.35,
+          "nastroj": 0.5,
+          "emocje": "rozpromieniony i zmieszany",
+          "cytat": "To nie uprzejmość, pani, to uczciwość szlachetnego człowieka! — wtrącił rządca.",
+          "wyjasnienie": "Rządca adoruje panią Stawską i wspiera decyzję Rzeckiego."
+        },
+        {
+          "nazwa": "Franusia",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "podejrzliwa i rubaszna",
+          "cytat": "Mężczyzny wszystkie takie. Niech mu się co podoba, to zaraz będzie lazł jak ćma w ogień.",
+          "wyjasnienie": "Służąca Stawskich strzeże domu przed natrętnymi adoratorami."
+        },
+        {
+          "nazwa": "uczennica pani Stawskiej",
+          "waznosc": 0.05,
+          "nastroj": 0.1,
+          "emocje": "nieśmiała",
+          "cytat": "Pojutrze o której mogę przyjść?",
+          "wyjasnienie": "Dziewczynka z lekcji pokazuje, jak skromnie zarabia pani Stawska."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki swoimi decyzjami i ukrytym planem matrymonialnym kieruje przebiegiem wizyty.",
+      "motywy": [
+        {
+          "nazwa": "swatanie i plany małżeńskie",
+          "waznosc": 0.7,
+          "cytat": "Przysięgam, że gdybym był Wokulskim, oświadczyłbym się jej na poczekaniu.",
+          "wyjasnienie": "Rzecki widzi w Stawskiej idealną żonę dla Wokulskiego."
+        },
+        {
+          "nazwa": "ubóstwo i godność",
+          "waznosc": 0.5,
+          "cytat": "dziwna melancholia ogarnęła mnie na widok tych dwojga ludzi w poplamionym surducie i w pocerowanej sukni, którzy zachowywali się jak książęta",
+          "wyjasnienie": "Zubożali ludzie zachowują dawną kulturę i dumę."
+        },
+        {
+          "nazwa": "los kobiety",
+          "waznosc": 0.5,
+          "cytat": "Nie wdowa, nie rozwódka, słowem — nie wiadomo co i nie wiadomo za co",
+          "wyjasnienie": "Stawska żyje w społecznym zawieszeniu, niezawinionym przez siebie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 380,
+      "do_akapitu": 382,
+      "tytul": "Rachunek dobrego serca",
+      "streszczenie": "Wróciwszy do siebie, Rzecki uświadamia sobie, że zamiast uregulować finanse kamienicy zmniejszył jej dochód o trzysta rubli rocznie. Pociesza się, że Wokulski może tym prędzej sprzeda niepotrzebny dom, i wraca do zmartwień o Ira i politykę.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Rzecki rozstaje się z rządcą i wraca do swojego mieszkania.",
+      "konflikt": 0.1,
+      "waznosc": 0.2,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "zadowolony, potem zakłopotany",
+          "cytat": "Miałem uregulować finanse kamienicy i otóż uregulowałem je tak, że na pewno dochód zmniejszył się o trzysta rubli rocznie.",
+          "wyjasnienie": "Rzecki z autoironią podsumowuje skutki swojej dobroci."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny i podsumowuje w pamiętniku wynik całego dnia.",
+      "motywy": [
+        {
+          "nazwa": "handel i kupiectwo",
+          "waznosc": 0.4,
+          "cytat": "Ha! może tym rychlej Stach opatrzy się i sprzeda swój nabytek, który wcale nie był mu potrzebny.",
+          "wyjasnienie": "Kupiecki rozsądek Rzeckiego przegrywa z jego dobrym sercem."
+        },
+        {
+          "nazwa": "polityka i wojna",
+          "waznosc": 0.2,
+          "cytat": "Polityka stoi w jednej mierze: ciągła niepewność",
+          "wyjasnienie": "Pamiętnik wraca na koniec do stałej troski Rzeckiego o politykę."
+        }
+      ]
+    }
+  ]
+}

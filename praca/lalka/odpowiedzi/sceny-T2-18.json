@@ -1,0 +1,902 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 10,
+      "tytul": "Obcy w dawnym sklepie",
+      "streszczenie": "Chory na serce Rzecki bywa w sklepie, który przeszedł na Szlangbauma, ale subiekci traktują go lekceważąco. Ciągle myśli o Wokulskim, który nie daje znaku życia, a sprzedaż jego sprzętów kładzie go do łóżka jak zapowiedź śmierci.",
+      "miejsce": "sklep Szlangbauma",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.25,
+      "waznosc": 0.4,
+      "nastroj": -0.45,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "chory, osamotniony i tęskniący",
+          "cytat": "Nie bardzo rwał się on do pisania, kiedy był zdrów, więc cóż dopiero teraz, kiedy jest tak rozbity",
+          "wyjasnienie": "Stary subiekt traci miejsce w sklepie i żyje myślą o nieobecnym przyjacielu."
+        },
+        {
+          "nazwa": "subiekci Szlangbauma",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "lekceważący i obcy",
+          "cytat": "subiekci, dziś z wyjątkiem pana Zięby starozakonni, nie tylko nie okazywali mu szacunku, do którego przywykł",
+          "wyjasnienie": "Nowi subiekci dają Rzeckiemu odczuć, że nie jest już w sklepie potrzebny."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia stan zdrowia, samotność i myśli Rzeckiego po wyjeździe Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "przyjaźń i troska",
+          "waznosc": 0.65,
+          "cytat": "W południe przypominał sobie te czasy, kiedy prawie nie było dnia, ażeby Stach nie jadł z nim obiadu",
+          "wyjasnienie": "Rzecki tęskni za Wokulskim jak za najbliższą osobą."
+        },
+        {
+          "nazwa": "przemijanie",
+          "waznosc": 0.55,
+          "cytat": "zawsze myślał, że jednak za czasów Wokulskiego było tu inaczej",
+          "wyjasnienie": "Sklep pod nowym właścicielem przypomina Rzeckiemu, że jego epoka minęła."
+        },
+        {
+          "nazwa": "przeczucie śmierci",
+          "waznosc": 0.45,
+          "cytat": "że podobne sprawunki robią się tylko po ludziach już umarłych",
+          "wyjasnienie": "Wyprzedaż rzeczy Wokulskiego budzi w Rzeckim złe przeczucia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 11,
+      "do_akapitu": 86,
+      "tytul": "Plotki i diagnoza romantyka",
+      "streszczenie": "Radca Węgrowicz i ajent Szprot przychodzą do chorego Rzeckiego z piwem i powtarzają miejskie plotki, że Wokulski jest bankrutem i oszustem, aż wyrzuca ich doktor Szuman. Szuman nazywa Wokulskiego półgłówkiem i polskim romantykiem, a później przynosi wieść, że wyjechał z Moskwy do Odessy i Indii, co pogłębia niepokój i chorobę Rzeckiego.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja przenosi się do mieszkania Rzeckiego, do którego wieczorem wpadają goście.",
+      "konflikt": 0.55,
+      "waznosc": 0.6,
+      "nastroj": -0.45,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "oburzony, zatroskany i przygnębiony",
+          "cytat": "Już tam twoje gadanie więcej mi zaszkodzi aniżeli piwo",
+          "wyjasnienie": "Rzecki broni Wokulskiego przed oszczerstwami, ale w duszy coraz bardziej się o niego boi."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.75,
+          "nastroj": -0.1,
+          "emocje": "ironiczny, rozdrażniony i troskliwy",
+          "cytat": "Czystej krwi polski romantyk, co to wiecznie szuka czegoś poza rzeczywistością",
+          "wyjasnienie": "Lekarz leczy Rzeckiego i bezlitośnie diagnozuje Wokulskiego jako romantyka i szaleńca."
+        },
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "rubaszny, plotkarski i napastliwy",
+          "cytat": "Rozum tracisz, panie Ignacy, ujmując się za takim człowiekiem — odparł gwałtownie radca.",
+          "wyjasnienie": "Kompan od piwa przynosi miejskie oskarżenia przeciw Wokulskiemu."
+        },
+        {
+          "nazwa": "ajent Szprot",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "usłużny i bierny",
+          "cytat": "W ciągu tego wyjaśnienia pan Szprot ustawił na stole trzy kufle i odkorkował trzy butelki.",
+          "wyjasnienie": "Towarzysz radcy obsługuje piwną biesiadę przy łóżku chorego."
+        },
+        {
+          "nazwa": "Kazimierz",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "posłuszny i obojętny",
+          "cytat": "Służący, który już zabierał się do spania, otworzył drzwi.",
+          "wyjasnienie": "Służący Rzeckiego wpuszcza gości i wykonuje polecenia doktora."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wszystkie rozmowy dotyczą Rzeckiego i jego przyjaciela, a scena pokazuje jego słabnące zdrowie i nadzieję.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm i rozsądek",
+          "waznosc": 0.75,
+          "cytat": "on jest tylko półgłówkiem z tego typu, który ja nazywam polskimi romantykami",
+          "wyjasnienie": "Szuman przeciwstawia trzeźwy rozsądek romantycznym porywom Wokulskiego i Rzeckiego."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.6,
+          "cytat": "W całym mieście rozlega się tylko jeden głos oburzenia przeciw temu",
+          "wyjasnienie": "Miasto bezpodstawnie oskarża nieobecnego Wokulskiego o bankructwo i nieuczciwość."
+        },
+        {
+          "nazwa": "przeczucie śmierci",
+          "waznosc": 0.55,
+          "cytat": "Od pewnego bowiem czasu trapiły pana Rzeckiego niejasne, ale złowrogie przeczucia.",
+          "wyjasnienie": "Rzecki boi się, że Wokulski spełni swoje słowa o zniknięciu i śmierci."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 87,
+      "do_akapitu": 89,
+      "tytul": "Upór starego subiekta",
+      "streszczenie": "Wbrew zakazowi lekarza Rzecki wstaje i idzie do sklepu, gorszy Szlangbauma, a potem odleżawszy dobę znowu tam przychodzi. Jeden z nowych subiektów drwi, że chory traktuje sklep jak trupiarnię, a Zięba przyznaje mu rację.",
+      "miejsce": "sklep Szlangbauma",
+      "powod_podzialu": "Rzecki wstaje z łóżka i przechodzi z mieszkania do sklepu.",
+      "konflikt": 0.3,
+      "waznosc": 0.2,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "uparty, zamyślony i osłabiony",
+          "cytat": "Zadumał się, wstał z łóżka, ubrał się jak należy i poszedł do sklepu",
+          "wyjasnienie": "Rzecki mimo choroby nie potrafi rozstać się ze sklepem."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.25,
+          "nastroj": -0.2,
+          "emocje": "zgorszony i niezadowolony",
+          "cytat": "ku wielkiemu zgorszeniu Szlangbauma, który wiedział, że panu Ignacemu zabroniono podnosić się",
+          "wyjasnienie": "Nowy właściciel niechętnie widzi chorego Rzeckiego w sklepie."
+        },
+        {
+          "nazwa": "subiekt Szlangbauma",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "drwiący i bezduszny",
+          "cytat": "Cóż on sobie myśli, że sklep to trupiarnia?…",
+          "wyjasnienie": "Nowy subiekt wyśmiewa chorego starca."
+        },
+        {
+          "nazwa": "Zięba",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "przytakujący i nielojalny",
+          "cytat": "który z właściwą sobie szczerością znalazł, że ten koncept jest doskonały",
+          "wyjasnienie": "Dawny kolega z czasów Wokulskiego przyłącza się do drwin z Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki swoim uporem i chorobą wywołuje całą scenę, a drwiny dotyczą jego.",
+      "motywy": [
+        {
+          "nazwa": "przywiązanie do sklepu",
+          "waznosc": 0.55,
+          "cytat": "odleżał więc dobę i znowu na parę godzin zaszedł do sklepu",
+          "wyjasnienie": "Sklep jest dla Rzeckiego sensem życia, nawet gdy należy do obcego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 90,
+      "do_akapitu": 176,
+      "tytul": "Obrona człowieka szerokiej duszy",
+      "streszczenie": "Ochocki opowiada Rzeckiemu o śmierci Łęckiego po zerwaniu marszałka z Izabelą i tłumaczy ucieczkę Wokulskiego jego szeroką duszą, która dusiła się w kraju. Rozmowa przywraca Rzeckiemu siły, ale niepokój wraca, gdy Szuman z drwiną opowiada o pogłoskach, że Wokulskiego widziano w Zasławku i w Dąbrowie przy kupnie dynamitu.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja wraca ze sklepu do mieszkania Rzeckiego, którego odwiedza Ochocki.",
+      "konflikt": 0.35,
+      "waznosc": 0.7,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "wzruszony, oburzony i pełen nadziei",
+          "cytat": "Iluż ludzi ma zamiar zgubić ta kobieta?",
+          "wyjasnienie": "Rzecki z ulgą słucha obrony Wokulskiego i obwinia Izabelę o jego nieszczęście."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.85,
+          "nastroj": 0.0,
+          "emocje": "pochmurny, przenikliwy i serdeczny",
+          "cytat": "Jak żelazo bez namysłu rusza się za magnesem albo pszczoła lepi swoje komórki, tak ten gatunek ludzi rzuca się do wielkich idei i niezwykłych prac",
+          "wyjasnienie": "Ochocki wyjaśnia Rzeckiemu postać Wokulskiego i opowiada o losach Łęckich."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "sceptyczny i drwiący",
+          "cytat": "Gdzie Krym, gdzie Rzym, gdzie Indie, a gdzie Zasławek?",
+          "wyjasnienie": "Doktor racjonalnie odrzuca pogłoski o Wokulskim, ale tym samym budzi niepokój Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak zmienia się nastrój i stan zdrowia Rzeckiego pod wpływem wieści o Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm i rozsądek",
+          "waznosc": 0.7,
+          "cytat": "On nawet nie domyśla się, że cywilizacji nie stworzyli ani filistrowie, ani geszefciarze, lecz, właśnie tacy wariaci",
+          "wyjasnienie": "Ochocki broni romantycznych wizjonerów przeciw trzeźwemu racjonalizmowi Szumana."
+        },
+        {
+          "nazwa": "arystokracja i wielki świat",
+          "waznosc": 0.55,
+          "cytat": "Wyobraź pan sobie klasę ludzi majętnych lub zamożnych, którzy dobrze jedzą, a niewiele robią.",
+          "wyjasnienie": "Ochocki tłumaczy postępowanie Izabeli zepsuciem jej próżniaczej sfery."
+        },
+        {
+          "nazwa": "przyjaźń i troska",
+          "waznosc": 0.6,
+          "cytat": "Rzecki ściskał go za obie ręce i drżał ze wzruszenia.",
+          "wyjasnienie": "Rozmowa o Wokulskim sprawia Rzeckiemu radość jak rozmowa o ukochanej osobie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 177,
+      "do_akapitu": 179,
+      "tytul": "Testament jak od zmarłego",
+      "streszczenie": "Rejent wzywa Rzeckiego i pokazuje mu testament Wokulskiego, sporządzony przed wyjazdem do Moskwy. Wokulski zapisał majątek Ochockiemu, Rzeckiemu, Helence Stawskiej i biednym, którym pomagał, prosząc, by przyjęli dar jak od zmarłego.",
+      "miejsce": "kancelaria rejenta",
+      "powod_podzialu": "Rzecki zostaje wezwany do kancelarii rejenta.",
+      "konflikt": 0.2,
+      "waznosc": 0.75,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "przestraszony i wstrząśnięty",
+          "cytat": "Niepokój jednak zamienił się w istotną trwogę wobec faktu, nie ulegającego już żadnej wątpliwości.",
+          "wyjasnienie": "Rzecki odczytuje testament jako znak, że Wokulski myślał o śmierci."
+        },
+        {
+          "nazwa": "rejent",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "urzędowy i rzeczowy",
+          "cytat": "jeden z rejentów zawezwał do siebie pana Ignacego i pokazał mu akt",
+          "wyjasnienie": "Rejent ujawnia ostatnią wolę Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest odbiorcą wiadomości o testamencie i to jego trwogę pokazuje scena.",
+      "motywy": [
+        {
+          "nazwa": "testament i pożegnanie",
+          "waznosc": 0.8,
+          "cytat": "Wokulski rzewnymi słowami prosił obdarowanych, ażeby zapisy przyjęli jak od zmarłego",
+          "wyjasnienie": "Testament brzmi jak pożegnanie człowieka, który nie zamierza wrócić."
+        },
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.55,
+          "cytat": "Pozostałe zaś pięć tysięcy rs. podzielił między swoją dawną służbę albo biedaków, którzy mieli z nim stosunki.",
+          "wyjasnienie": "Wokulski pamięta o prostych ludziach, którym kiedyś pomógł."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 180,
+      "do_akapitu": 204,
+      "tytul": "Spadkobiercy i ich pośpiech",
+      "streszczenie": "Szuman komentuje zapisy i zastanawia się nad obecnością dróżnika Wysockiego wśród obdarowanych, a Ochocki z Petersburga żąda pieniędzy i zapowiada wyjazd za granicę, co budzi w Rzeckim nadzieję. Mraczewski, zazdrosny o Wokulskiego, cieszy się, że jego narzeczona może przyjąć zapis od zmarłego.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja wraca z kancelarii rejenta do mieszkania Rzeckiego, gdzie omawia się testament.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "zaniepokojony, dociekliwy i lojalny",
+          "cytat": "Wokulski zapisał jej czy Helci dwadzieścia tysięcy rubli, bo polubił kobietę; a polubił ją, bo w jej domu znajdował spokój w najcięższych czasach dla siebie",
+          "wyjasnienie": "Rzecki tłumaczy decyzje Wokulskiego i szuka w nich nadziei, że przyjaciel żyje."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "ironiczny i zaintrygowany",
+          "cytat": "Ochockiemu dał blisko milion złotych, ponieważ odkrył w nim wariata tego co sam gatunku",
+          "wyjasnienie": "Doktor analizuje testament i wpada na trop dróżnika Wysockiego."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.45,
+          "nastroj": 0.3,
+          "emocje": "zakłopotany, zazdrosny, potem zadowolony",
+          "cytat": "Pani Stawska może przyjąć zapis od zmarłego, a ja nie potrzebuję się obawiać wspomnień o nim",
+          "wyjasnienie": "Były subiekt boi się wspomnień o Wokulskim w sercu pani Stawskiej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wszystkie wizyty i listy trafiają do Rzeckiego, który próbuje zrozumieć zniknięcie Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.5,
+          "cytat": "I wyszedł bardzo kontent z tego, że Wokulski może już nie żyje.",
+          "wyjasnienie": "Zazdrość Mraczewskiego sprawia, że cieszy go prawdopodobna śmierć dobroczyńcy."
+        },
+        {
+          "nazwa": "nadzieja i oczekiwanie",
+          "waznosc": 0.55,
+          "cytat": "zdawało mu się, że w tym nagłym wyjeździe i niedomówieniach tkwi jakaś otucha",
+          "wyjasnienie": "Rzecki chwyta się każdej poszlaki, że Wokulski żyje i ma plany."
+        },
+        {
+          "nazwa": "nauka i wiedza",
+          "waznosc": 0.35,
+          "cytat": "No, ale Geist, niegdyś bardzo zdolny chemik, jest dziś skończonym wariatem",
+          "wyjasnienie": "Opinia o Geiście podważa nadzieję Rzeckiego na naukowy cel wyjazdu Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 205,
+      "do_akapitu": 210,
+      "tytul": "Upadek sklepu pod Szlangbaumem",
+      "streszczenie": "Rzecki, który bezpłatnie układa wystawy, zauważa, że w sklepie są liche towary, aroganccy subiekci i nadużycia. Szlangbaum zbywa jego uwagi, a Szuman drwi z jego kłopotów.",
+      "miejsce": "sklep Szlangbauma",
+      "powod_podzialu": "Akcja przenosi się do sklepu, w którym Rzecki od czasu do czasu układa wystawę.",
+      "konflikt": 0.35,
+      "waznosc": 0.35,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "zawiedziony i krytyczny",
+          "cytat": "Stary subiekt bardzo lubił to układanie",
+          "wyjasnienie": "Rzecki widzi, jak psuje się sklep, który przez lata prowadził."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.55,
+          "nastroj": -0.2,
+          "emocje": "pewny siebie i zatroskany",
+          "cytat": "Proszę pana, publiczność nie zna się na dobrym towarze, tylko na tanim",
+          "wyjasnienie": "Nowy właściciel stawia na tanizm i bagatelizuje nadużycia."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "złośliwy i drwiący",
+          "cytat": "Prawda, panie Szlangbaum — mówił doktór — że gdyby w kraju zostali sami Żydzi, wyszlibyśmy z torbami z interesu!",
+          "wyjasnienie": "Doktor bezlitośnie kpi z kłopotów Szlangbauma."
+        },
+        {
+          "nazwa": "subiekci Szlangbauma",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "aroganccy i nieuczciwi",
+          "cytat": "subiekci w arogancki sposób traktowali publiczność i dopuszczali się drobnych nadużyć",
+          "wyjasnienie": "Nowa załoga sklepu psuje jego dawną renomę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Zmiany w sklepie oglądamy oczami Rzeckiego, dla którego są osobistą stratą.",
+      "motywy": [
+        {
+          "nazwa": "handel i praca kupiecka",
+          "waznosc": 0.65,
+          "cytat": "Towary, lubo pokaźne na oko, były liche, choć zarazem zniżyła się trochę ich cena",
+          "wyjasnienie": "Rzetelny handel Wokulskiego zostaje zastąpiony handlem tandetą."
+        },
+        {
+          "nazwa": "stosunek do Żydów",
+          "waznosc": 0.4,
+          "cytat": "Pomimo tęgiej miny Szlangbaum jednak martwił się, a Szuman drwił z niego bez miłosierdzia.",
+          "wyjasnienie": "Przejęcie sklepu przez Szlangbauma ukazuje napięcia między Polakami a Żydami."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 211,
+      "do_akapitu": 237,
+      "tytul": "Rachunek zmarnowanych ludzi",
+      "streszczenie": "Rzecki rozmyśla, dlaczego kraj marnuje uczciwych ludzi i dlaczego sklep wpadł w ręce Szlangbauma, i postanawia otworzyć konkurencyjny sklep z panią Stawską i Mraczewskim. Szuman wstrząsa nim wiadomością, że Wokulski w maju rzucił się w Skierniewicach pod pociąg, a pod koniec października przychodzi list z Zasławia.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja wraca ze sklepu do mieszkania Rzeckiego, gdzie spędza on wolny czas na rozmyślaniach.",
+      "konflikt": 0.45,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "rozgoryczony, ożywiony planami i wstrząśnięty",
+          "cytat": "Wejdę — mówił — do spółki z panią Stawską i z Mraczewskim.",
+          "wyjasnienie": "Rzecki po raz pierwszy myśli o własnym interesie, ale cios wiadomości o samobójczej próbie przyjaciela podcina mu siły."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.55,
+          "nastroj": -0.4,
+          "emocje": "wzburzony, zirytowany i skruszony",
+          "cytat": "Z czego widzę, że kochany Stasieczek, obok romantyzmu, miał jeszcze manię samobójstwa",
+          "wyjasnienie": "Doktor odkrywa tajemnicę dróżnika Wysockiego i nieopatrznie szkodzi choremu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena prowadzi przez przemyślenia i plany Rzeckiego aż do ciosu, który pogarsza jego zdrowie.",
+      "motywy": [
+        {
+          "nazwa": "jednostka wobec społeczeństwa",
+          "waznosc": 0.6,
+          "cytat": "Strach, ile się u nas marnuje uczciwych ludzi — myślał.",
+          "wyjasnienie": "Rzecki dostrzega, że kraj wypycha ludzi zdolnych i uczciwych."
+        },
+        {
+          "nazwa": "rozczarowanie i utrata złudzeń",
+          "waznosc": 0.55,
+          "cytat": "Świat nie poprawił się, Napoleonidzi wyginęli, a właścicielem sklepu został Szlangbaum.",
+          "wyjasnienie": "Rzecki rozumie, że całe życie czekał na zmiany, które nie nadeszły."
+        },
+        {
+          "nazwa": "śmierć i samobójstwo",
+          "waznosc": 0.7,
+          "cytat": "kiedy jechał z Łęckimi do Krakowa, rzucił się w Skierniewicach pod pociąg!",
+          "wyjasnienie": "Wiadomość o próbie samobójczej Wokulskiego przesądza w oczach Szumana o jego losie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 238,
+      "do_akapitu": 245,
+      "tytul": "Wybuch w ruinach pamięci",
+      "streszczenie": "Stolarz Węgiełek w liście opisuje, jak we wrześniu, w dniu, gdy Wokulski szedł na zamek, w ruinach w Zasławiu nastąpił potężny wybuch, który zburzył mury i zasypał studnię. Nie znalazłszy śladów Wokulskiego, Węgiełek stawia na tym miejscu dębowy krzyż z napisem „Non omnis moriar”.",
+      "miejsce": "ruiny zamku w Zasławiu",
+      "powod_podzialu": "Treść listu Węgiełka przenosi akcję do Zasławia, gdzie we wrześniu wybuch zniszczył ruiny zamku.",
+      "konflikt": 0.4,
+      "waznosc": 0.9,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "wdzięczny, przestraszony i pobożny",
+          "cytat": "I dopiero, kiedym śladu nie znalazł, ucieszyłem się tak, że na tym miejscu święty krzyż stawiam",
+          "wyjasnienie": "Stolarz z Zasławia, narrator listu, szuka w gruzach Wokulskiego i upamiętnia jego ocalenie."
+        },
+        {
+          "nazwa": "matka Węgiełka",
+          "waznosc": 0.35,
+          "nastroj": -0.3,
+          "emocje": "przerażona i troskliwa",
+          "cytat": "Leć na zamek, bo tam może bawi się jeszcze pan Wokulski, więc żeby go nieszczęście nie spotkało.",
+          "wyjasnienie": "Matka po wybuchu od razu boi się o Wokulskiego, którego widziała w drodze na zamek."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.0,
+          "emocje": "tajemniczy i samotny",
+          "cytat": "tego samego dnia kiedy wielmożny pan idąc na zamek spotkał moją matkę przy kartoflach",
+          "wyjasnienie": "Wokulski widziany po raz ostatni w drodze do ruin, w których potem nastąpił wybuch."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Węgiełek jest autorem listu i świadkiem skutków wybuchu, a jego relacja jest jedynym śladem Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i nieśmiertelność",
+          "waznosc": 0.8,
+          "cytat": "Ażeby ludzie wiedzieli, że choć stary zamek, pamiątka z czasów dawnych, w gruzy się rozleciał, to przecie nie wszystek zginął",
+          "wyjasnienie": "Napis na krzyżu zapowiada, że po Wokulskim zostanie pamięć i dobre czyny."
+        },
+        {
+          "nazwa": "zniszczenie przeszłości",
+          "waznosc": 0.7,
+          "cytat": "Z czterech ścian zamku, co się jeszcze mocno trzymały, została tylko jedna, a trzy zmielone prawie na mąkę.",
+          "wyjasnienie": "Zburzenie ruin, z którymi wiązały się wspomnienia Izabeli, staje się zagadkowym końcem historii Wokulskiego."
+        },
+        {
+          "nazwa": "współczucie i filantropia",
+          "waznosc": 0.4,
+          "cytat": "Najpierwej dziękujemy wielmożnemu panu za pamięć o nas i za te pięćset rubli",
+          "wyjasnienie": "Wdzięczność prostych ludzi pokazuje trwały ślad dobroci Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 246,
+      "do_akapitu": 280,
+      "tytul": "Dwie interpretacje jednego wybuchu",
+      "streszczenie": "Rzecki triumfalnie pokazuje list Szumanowi, który uznaje, że Wokulski zabił się dynamitem w Zasławiu, podczas gdy Rzecki widzi w tym zniszczenie znienawidzonych wspomnień i pożegnanie z Izabelą. Po wyjściu doktora Rzecki z nową energią gra na gitarze i planuje spółkę przeciw Szlangbaumowi.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Akcja wraca z Zasławia do mieszkania Rzeckiego, gdzie Szuman czyta list.",
+      "konflikt": 0.45,
+      "waznosc": 0.75,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.6,
+          "emocje": "uradowany, pewny siebie i energiczny",
+          "cytat": "Jedni odsyłają pamiątki, a on swoją wysadził w powietrze",
+          "wyjasnienie": "Rzecki wierzy, że Wokulski żyje, i odzyskuje chęć do działania."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.7,
+          "nastroj": -0.4,
+          "emocje": "przejęty, zniecierpliwiony i fatalistyczny",
+          "cytat": "Romantycy muszą wyginąć, to darmo; dzisiejszy świat nie dla nich",
+          "wyjasnienie": "Doktor odczytuje wybuch jako samobójstwo romantyka i z trudem hamuje wzruszenie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki broni swojej wersji wydarzeń, a jego przypływ nadziei poprzedza tragiczny finał.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm i rozsądek",
+          "waznosc": 0.75,
+          "cytat": "Powszechna jawność sprawia to, że już nie wierzymy ani w anielskość kobiet, ani w możliwość ideałów.",
+          "wyjasnienie": "Szuman widzi w Wokulskim ostatniego przedstawiciela ginącego typu romantyka."
+        },
+        {
+          "nazwa": "śmierć i samobójstwo",
+          "waznosc": 0.65,
+          "cytat": "Przecież to jasne, że Stach zabił się w Zasławiu.",
+          "wyjasnienie": "Zagadka losu Wokulskiego zostaje otwarta między wersją samobójstwa a ucieczki."
+        },
+        {
+          "nazwa": "nadzieja i oczekiwanie",
+          "waznosc": 0.55,
+          "cytat": "Byle wrócił Ochocki, dowiemy się prawdy",
+          "wyjasnienie": "Rzecki z ufnością czeka na powrót Ochockiego i wiadomości o przyjacielu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 281,
+      "do_akapitu": 305,
+      "tytul": "Marionetki i podejrzenie kradzieży",
+      "streszczenie": "W sobotnią noc Rzecki układa wystawę, nakręca zabawki i rozmyśla, że ludzie są marionetkami poruszanymi ślepą sprężyną. Nagle spod kontuaru wychodzi subiekt Gutmorgen, którego Szlangbaum zostawił, by pilnował, czy nic nie zginie, a urażony Rzecki zamyka go na noc w sklepie.",
+      "miejsce": "sklep Szlangbauma nocą",
+      "powod_podzialu": "Rzecki bierze klucz i wchodzi wieczorem do sklepu, by ułożyć wystawę.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zadumany, przestraszony i rozgniewany",
+          "cytat": "Zdaje im się, że robią, co chcą, a robią tylko, co im każe sprężyna, taka ślepa jak one",
+          "wyjasnienie": "Rzecki zostaje upokorzony podejrzeniem o kradzież w sklepie, któremu poświęcił życie."
+        },
+        {
+          "nazwa": "Izydor Gutmorgen",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "zakłopotany i pokorny",
+          "cytat": "Przepraszam pana, panie Rzecki, ale pan może myśli, że ja co ukradłem?",
+          "wyjasnienie": "Subiekt ukryty w sklepie zdradza, że Szlangbaum kazał pilnować Rzeckiego i jego służącego."
+        },
+        {
+          "nazwa": "Kazimierz",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "pomocny i posłuszny",
+          "cytat": "z głównego okna wydobył przy pomocy Kazimierza żardynierkę i dwa wazony saskie",
+          "wyjasnienie": "Służący pomaga przy wystawie, a potem zostaje odesłany spać."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki przeżywa w tej scenie swój ostatni monolog o marionetkach i ostateczne upokorzenie.",
+      "motywy": [
+        {
+          "nazwa": "lalka i marionetka",
+          "waznosc": 0.8,
+          "cytat": "Dopomóc do szczęścia jeden drugiemu nie potrafi — myślał — ale zrujnować cudze życie umieją tak dobrze, jak gdyby byli ludźmi",
+          "wyjasnienie": "Mechaniczne zabawki znów stają się obrazem ludzi niszczących sobie nawzajem życie."
+        },
+        {
+          "nazwa": "nieufność i upokorzenie",
+          "waznosc": 0.65,
+          "cytat": "Więc pan Szlangbaum kazał mnie pilnować, ażeby on czego nie wyniósł",
+          "wyjasnienie": "Uczciwy Rzecki zostaje potraktowany jak potencjalny złodziej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 306,
+      "do_akapitu": 337,
+      "tytul": "Śmierć ostatniego romantyka",
+      "streszczenie": "Po bezsennej nocy Rzecki pisze listy w sprawie nowego sklepu, czuje ból w piersiach, kładzie się na szezlongu i umiera, oglądając w gasnącej świadomości panoramę swojego życia. W południe służący Kazimierz i Szlangbaum znajdują go martwego.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki wraca ze sklepu do swojego mieszkania po drugiej stronie sieni.",
+      "konflikt": 0.3,
+      "waznosc": 1.0,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "rozgoryczony, potem spokojny",
+          "cytat": "Czy ja to wszystko istotnie widziałem, czy mi się tylko śniło?",
+          "wyjasnienie": "Rzecki umiera, a w ostatnich chwilach przesuwa się przed nim całe jego życie."
+        },
+        {
+          "nazwa": "Kazimierz",
+          "waznosc": 0.3,
+          "nastroj": -0.6,
+          "emocje": "zaskoczony i przestraszony",
+          "cytat": "Hałaśliwie nakrył do stołu, a widząc, że pan nie budzi się, zawołał",
+          "wyjasnienie": "Służący jako pierwszy odkrywa śmierć swojego pana."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.2,
+          "nastroj": -0.4,
+          "emocje": "wystraszony i zdystansowany",
+          "cytat": "Szlangbaum ostrożnie wszedł do pokoju, spojrzał na szezlong i również cofnął się",
+          "wyjasnienie": "Nowy właściciel sklepu nie chce zbliżać się do zmarłego i posyła po doktora."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia śmierć Rzeckiego, jednego z głównych bohaterów powieści.",
+      "motywy": [
+        {
+          "nazwa": "śmierć i przemijanie",
+          "waznosc": 0.9,
+          "cytat": "Nareszcie i ta ostatnia gwiazda zgasła",
+          "wyjasnienie": "Gasnący blask dymnika z dzieciństwa jest obrazem odchodzenia Rzeckiego."
+        },
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.7,
+          "cytat": "zdawało mu się, że widzi całe swoje życie, od chwili obecnej aż do dzieciństwa, rozwinięte na kształt panoramy",
+          "wyjasnienie": "Przed śmiercią Rzecki przeżywa na nowo najważniejsze chwile swojego życia."
+        },
+        {
+          "nazwa": "rozczarowanie i utrata złudzeń",
+          "waznosc": 0.6,
+          "cytat": "troszczyłem się o Bonapartych i o całą Europę, a tymczasem wyrósł mi pod bokiem tandeciarz, który każe mnie pilnować jak złodzieja",
+          "wyjasnienie": "Rzecki w ostatnich godzinach rozumie, że jego marzenia przesłoniły mu rzeczywistość."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 338,
+      "do_akapitu": 346,
+      "tytul": "Izabela ucieka do klasztoru",
+      "streszczenie": "Ochocki opowiada Szumanowi, że odprowadził Izabelę na pociąg, bo wstępuje do klasztoru, a doktor drwi z kobiet. Gdy Ochocki zamierza coś powiedzieć o Wokulskim, nagle milknie, a wtedy wpada Kazimierz z wiadomością, że jego panu coś się stało.",
+      "miejsce": "mieszkanie doktora Szumana",
+      "powod_podzialu": "Akcja przenosi się do mieszkania doktora Szumana, u którego przebywa Ochocki.",
+      "konflikt": 0.35,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zirytowany, cyniczny i ciekawy",
+          "cytat": "One wszystkie wydają się nam dziwne — odparł zirytowanym głosem doktór — dopóki nie sprawdzimy, że są tylko głupie albo nędzne",
+          "wyjasnienie": "Doktor z pogardą komentuje decyzję Izabeli i dopytuje o Wokulskiego."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "zamyślony, powściągliwy i tajemniczy",
+          "cytat": "Wyobraź pan sobie — zakończył — że wstępuje do klasztoru!",
+          "wyjasnienie": "Ochocki przynosi wiadomość o losie Izabeli i ukrywa to, co wie o Wokulskim."
+        },
+        {
+          "nazwa": "Kazimierz",
+          "waznosc": 0.3,
+          "nastroj": -0.7,
+          "emocje": "przerażony i zdyszany",
+          "cytat": "Panie doktorze, coś się stało naszemu panu. Prędzej, panie!",
+          "wyjasnienie": "Służący wzywa doktora do zmarłego Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ochocki zna losy Izabeli i najpewniej tajemnicę Wokulskiego, ale jej nie zdradza.",
+      "motywy": [
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.55,
+          "cytat": "czy ma zamiar nawet Pana Boga kokietować, czy tylko chce po wzruszeniach odpocząć",
+          "wyjasnienie": "Szuman nie wierzy w szczerość religijnej przemiany Izabeli."
+        },
+        {
+          "nazwa": "tajemnica Wokulskiego",
+          "waznosc": 0.7,
+          "cytat": "Lecz nagle zatrzymał się i umilkł.",
+          "wyjasnienie": "Milczenie Ochockiego pozostawia los Wokulskiego nierozstrzygnięty."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 347,
+      "do_akapitu": 349,
+      "tytul": "Interes ważniejszy od śmierci",
+      "streszczenie": "Szuman i Ochocki pędzą dorożką do domu Rzeckiego. W bramie zatrzymuje ich Maruszewicz, który żali się, że zmarły przeszkodził mu w ważnym interesie.",
+      "miejsce": "brama domu Rzeckiego",
+      "powod_podzialu": "Szuman i Ochocki przyjeżdżają dorożką pod dom Rzeckiego.",
+      "konflikt": 0.25,
+      "waznosc": 0.3,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "zafrasowany i egoistyczny",
+          "cytat": "No, wyobraź pan sobie — zawołał do doktora — taki miałem do niego ważny interes",
+          "wyjasnienie": "Maruszewicz w śmierci Rzeckiego widzi tylko przeszkodę dla własnych spraw."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.5,
+          "nastroj": -0.5,
+          "emocje": "zaniepokojony i pośpieszny",
+          "cytat": "Szuman zerwał się, razem z nim Ochocki.",
+          "wyjasnienie": "Doktor śpieszy na ratunek pacjentowi."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.4,
+          "nastroj": -0.5,
+          "emocje": "zaniepokojony i milczący",
+          "cytat": "Siedli w dorożkę i pędem zajechali przed dom, w którym mieszkał Rzecki.",
+          "wyjasnienie": "Ochocki towarzyszy doktorowi w drodze do zmarłego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Słowa Maruszewicza nadają scenie sens, pokazując obojętność otoczenia wobec śmierci Rzeckiego.",
+      "motywy": [
+        {
+          "nazwa": "egoizm i obojętność",
+          "waznosc": 0.7,
+          "cytat": "a ten tymczasem umarł sobie!",
+          "wyjasnienie": "Śmierć uczciwego człowieka jest dla Maruszewicza jedynie kłopotem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 350,
+      "do_akapitu": 372,
+      "tytul": "Kto zostanie po romantykach",
+      "streszczenie": "Przy zwłokach Rzeckiego zbierają się Szlangbaum, Węgrowicz, Szprot i Maruszewicz, którzy myślą o pieniądzach i piwie, a Szuman wyrzuca ich z pokoju. Doktor nazywa zmarłego ostatnim romantykiem, a Ochocki dostrzega w jego kieszeni list Węgiełka ze słowami „Non omnis moriar” i przyznaje mu rację.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Szuman i Ochocki wchodzą z bramy do mieszkania, w którym leżą zwłoki Rzeckiego.",
+      "konflikt": 0.4,
+      "waznosc": 0.85,
+      "nastroj": -0.7,
+      "postacie": [
+        {
+          "nazwa": "Szuman",
+          "waznosc": 1.0,
+          "nastroj": -0.7,
+          "emocje": "poruszony, rozgoryczony i gniewny",
+          "cytat": "Straszna rzecz! — odezwał się doktór. — Ci giną, wy wyjeżdżacie",
+          "wyjasnienie": "Doktor, mimo cynizmu, przeżywa śmierć Rzeckiego jako koniec całego pokolenia."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "szorstki, milczący i zamyślony",
+          "cytat": "Może na zawsze — odparł szorstko i wszedł za doktorem do pokoju, gdzie leżały zwłoki.",
+          "wyjasnienie": "Ochocki odczytuje list Węgiełka i jako jedyny zdaje się znać prawdę o Wokulskim."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.4,
+          "nastroj": -0.1,
+          "emocje": "zaniepokojony i wyrachowany",
+          "cytat": "Pan nieodwołalnie chce odebrać pieniądze w tym tygodniu?",
+          "wyjasnienie": "Nawet przy zmarłym Szlangbaum myśli o pieniądzach Ochockiego."
+        },
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.25,
+          "nastroj": -0.1,
+          "emocje": "płytki i obojętny",
+          "cytat": "Gdyby pił radzika — mówił Węgrowicz — dosięgnąłby stu lat",
+          "wyjasnienie": "Kompan od piwa komentuje śmierć Rzeckiego banałem."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "pewny siebie i bezduszny",
+          "cytat": "odpowiedzieli jednogłośnie Maruszewicz i Szlangbaum",
+          "wyjasnienie": "Maruszewicz deklaruje, że to tacy jak on zostaną po odchodzących romantykach."
+        },
+        {
+          "nazwa": "ajent Szprot",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "bierny i obojętny",
+          "cytat": "W pierwszym pokoju był już Szlangbaum, radca Węgrowicz i ajent Szprot.",
+          "wyjasnienie": "Szprot należy do gromady gapiów zebranej przy zmarłym."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szuman wypowiada końcową ocenę Rzeckiego i całego pokolenia romantyków.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i nieśmiertelność",
+          "waznosc": 0.8,
+          "cytat": "Nagle w bocznej kieszeni zmarłego spostrzegł wysunięty do połowy list Węgiełka i machinalnie przeczytał nakreślone wielkimi literami wyrazy",
+          "wyjasnienie": "Słowa „Non omnis moriar” sugerują, że Wokulski żyje, a po zmarłych zostaje pamięć."
+        },
+        {
+          "nazwa": "egoizm i obojętność",
+          "waznosc": 0.6,
+          "cytat": "Szlangbaum spostrzegłszy Ochockiego schwycił go za rękę i zapytał",
+          "wyjasnienie": "Ludzie interesu zajmują się pieniędzmi nawet przy zwłokach."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 373,
+      "do_akapitu": 406,
+      "tytul": "Serce zamiast kieszeni",
+      "streszczenie": "W uzupełnieniu narrator cofa się do dnia licytacji kamienicy Łęckich, gdy w mieszkaniu Rzeckiego Suzin namawia Wokulskiego do wyjazdu do Paryża. Wokulski z przejęciem czyta list od Izabeli, a Suzin radzi mu kupić kobietę brylantami, ganiąc Polaków za to, że do wszystkiego podchodzą sercem, i swata mu bogatą Luboczkę.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Uzupełnienie przenosi akcję w przeszłość, do narady Wokulskiego z Suzinem w mieszkaniu Rzeckiego.",
+      "konflikt": 0.35,
+      "waznosc": 0.55,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "rubaszny, przyjazny i trzeźwy",
+          "cytat": "Ot, co was gubi wszystkich Polaków, u was na wszystko: i na handel, i na politykę, i na kobiety, u was na wszystko — serce i serce",
+          "wyjasnienie": "Moskiewski przyjaciel próbuje wyrwać Wokulskiego z zauroczenia i namawia go do wyjazdu."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "zakochany, wzburzony i bezradny",
+          "cytat": "Wokulski szybko chwycił list, pobladł, zarumienił się, rzucił na stół rozerwaną kopertę i począł czytać",
+          "wyjasnienie": "Wokulski całkowicie zależy od słów Izabeli i odrzuca rady przyjaciela."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "cichy i dyskretny",
+          "cytat": "Ma czekać na odpowiedź? — spytał cichym głosem Klejn.",
+          "wyjasnienie": "Subiekt przynosi list od Izabeli i zapowiada wizytę Łęckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje Wokulskiego w szczytowym momencie zauroczenia Izabelą, co dopowiada jego historię.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.8,
+          "cytat": "a Wokulski wciąż czytał list, drugi raz, trzeci i czwarty",
+          "wyjasnienie": "Krótki list Izabeli całkowicie pochłania Wokulskiego."
+        },
+        {
+          "nazwa": "miłość jako towar",
+          "waznosc": 0.6,
+          "cytat": "gdzie sam diabeł nie wynalazł na kobietę lepszego sposobu jak brylanty",
+          "wyjasnienie": "Suzin traktuje kobiety jak towar, który można kupić."
+        },
+        {
+          "nazwa": "przyjaźń i troska",
+          "waznosc": 0.5,
+          "cytat": "Rzuć wszystko, radzę tobie i jedź ze mną dziś do Paryża",
+          "wyjasnienie": "Suzin z przyjaźni próbuje ratować Wokulskiego przed nieszczęściem."
+        }
+      ]
+    }
+  ]
+}

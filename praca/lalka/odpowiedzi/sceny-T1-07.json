@@ -1,0 +1,388 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 3,
+      "tytul": "Łaska ciotki za cenę urody",
+      "streszczenie": "Po sprzedaży sreber Łęckich hrabina Karolowa otacza pannę Izabelę jeszcze większą czułością i na Wielką Środę pożycza jej swój powóz. W zamian oczekuje, że siostrzenica olśni wszystkich podczas kwesty.",
+      "miejsce": "salon hrabiny Karolowej",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.7,
+          "nastroj": 0.6,
+          "emocje": "czuła, opiekuńcza i wymagająca",
+          "cytat": "Przejedź się, aniołku, po mieście — mówiła hrabina całując siostrzenicę — i pozałatwiaj drobne sprawunki.",
+          "wyjasnienie": "Ciotka nagradza Izabelę powozem, traktując jej urodę jako ozdobę kwesty."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": 0.3,
+          "emocje": "milcząca, zarumieniona i gotowa",
+          "cytat": "Panna Izabela nie odpowiedziała nic, ale jej spojrzenie i rumieniec kazały domyślać się, że z całą gotowością spełni wolę ciotki.",
+          "wyjasnienie": "Izabela przyjmuje łaskę ciotki i obietnicę olśnienia towarzystwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Hrabina jest stroną działającą: obdarowuje siostrzenicę i stawia jej warunek.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.6,
+          "cytat": "Serwis i srebra familii Łęckich były już sprzedane i nawet jubiler odniósł panu Tomaszowi pieniądze",
+          "wyjasnienie": "Sprzedaż rodzinnych pamiątek pokazuje finansowy upadek Łęckich."
+        },
+        {
+          "nazwa": "uroda jako kapitał",
+          "waznosc": 0.5,
+          "cytat": "Tylko pamiętaj, żebyś mi za to w czasie kwesty wyglądała ślicznie",
+          "wyjasnienie": "Piękność Izabeli jest dla ciotki walutą towarzyską."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 4,
+      "do_akapitu": 12,
+      "tytul": "Uparty kurs na wroga",
+      "streszczenie": "W wiosenny dzień Izabela z panną Florentyną wyrusza powozem hrabiny i każe jechać do sklepu Wokulskiego. Zdziwionej towarzyszce sucho ucina pytania.",
+      "miejsce": "powóz w Alejach",
+      "powod_podzialu": "Akcja przenosi się do otwartego powozu, którym Izabela wyrusza w Wielką Środę.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.0,
+          "emocje": "nerwowa, uparta i rozdrażniona",
+          "cytat": "Do sklepu Wokulskiego — z nerwowym pośpiechem odpowiedziała panna Izabela.",
+          "wyjasnienie": "Izabela wbrew rozsądkowi kieruje powóz do sklepu znienawidzonego kupca."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "zdziwiona i zaniepokojona",
+          "cytat": "Dlaczego, Belciu, do Wokulskiego? — zapytała trochę zdziwiona panna Florentyna.",
+          "wyjasnienie": "Towarzyszka głośno wyraża zdziwienie, które podkreśla dziwność decyzji Izabeli."
+        },
+        {
+          "nazwa": "lokaj",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "usłużny i obojętny",
+          "cytat": "Gdzie jaśnie panienka rozkaże jechać? — spytał lokaj zatrzasnąwszy drzwiczki powozu.",
+          "wyjasnienie": "Lokaj pyta o cel jazdy i prowokuje decyzję Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela podejmuje decyzję, która prowadzi do jej pierwszej rozmowy z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "fascynacja i odraza",
+          "waznosc": 0.7,
+          "cytat": "Chcę tam — odpowiedziała sucho panna Izabela.",
+          "wyjasnienie": "Izabela ciągnie do Wokulskiego, choć nie umie i nie chce tego wytłumaczyć."
+        },
+        {
+          "nazwa": "wiosna i odrodzenie",
+          "waznosc": 0.3,
+          "cytat": "słońce grzało tak mocno, że panie otworzyły parasolki",
+          "wyjasnienie": "Wiosenna pogoda kontrastuje z nerwowym niepokojem bohaterki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 13,
+      "do_akapitu": 16,
+      "tytul": "Tygrys jako klucz pragnienia",
+      "streszczenie": "Izabela przypomina sobie, jak przed laty za granicą wbrew wstrętowi i strachowi musiała dotknąć ucha tygrysa w klatce. Wspomnienie tłumaczy jej obecny pociąg do Wokulskiego.",
+      "miejsce": "ogród aklimatyzacyjny za granicą",
+      "powod_podzialu": "Narracja przenosi się we wspomnienie Izabeli z ogrodu aklimatyzacyjnego za granicą.",
+      "konflikt": 0.4,
+      "waznosc": 0.5,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "przerażona, zafascynowana i zawstydzona",
+          "cytat": "Widząc to panna Izabela uczuła nieprzepartą chęć pochwycenia tygrysa za ucho.",
+          "wyjasnienie": "Młoda Izabela ulega niebezpiecznemu impulsowi, który zapowiada jej relację z Wokulskim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest jedyną postacią wspomnienia, a epizod odsłania jej ukryte popędy.",
+      "motywy": [
+        {
+          "nazwa": "fascynacja i odraza",
+          "waznosc": 0.9,
+          "cytat": "Zapach klatki napełniał ją wstrętem, potężne łapy zwierzęcia nieopisaną trwogą, lecz mimo to czuła, że — musi tygrysa przynajmniej dotknąć w ucho.",
+          "wyjasnienie": "Tygrys staje się metaforą Wokulskiego, który budzi w Izabeli jednocześnie wstręt i pociąg."
+        },
+        {
+          "nazwa": "instynkt silniejszy od rozsądku",
+          "waznosc": 0.6,
+          "cytat": "W chwilę później wstydziła się swego szaleństwa, lecz zarazem czuła to gorzkie zadowolenie znane ludziom, którzy usłuchają w ważnej sprawie głosu instynktu.",
+          "wyjasnienie": "Izabela działa wbrew wychowaniu, posłuszna niezrozumiałemu popędowi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 17,
+      "do_akapitu": 22,
+      "tytul": "Wstęp do jaskini tygrysa",
+      "streszczenie": "Wracając myślą do teraźniejszości, Izabela zmaga się z pogardą i pociągiem do Wokulskiego. Na Krakowskim Przedmieściu widzi nowy, okazały sklep, który według Florentyny buduje Wokulski, i bierze go za hołd dla siebie.",
+      "miejsce": "powóz na Krakowskim Przedmieściu",
+      "powod_podzialu": "Po wspomnieniu akcja wraca do powozu, który dojeżdża Krakowskim Przedmieściem pod sklep.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "pogardliwa, wystraszona i podniecona",
+          "cytat": "„Dla mnie ten sklep!” — pomyślała panna Izabela szarpiąc rękawiczki.",
+          "wyjasnienie": "Izabela zbiera odwagę i odczytuje rozmach Wokulskiego jako zabieg wymierzony w nią."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "rzeczowa i spokojna",
+          "cytat": "Chyba dla Wokulskiego, bo słyszałam, że wziął obszerniejszy lokal.",
+          "wyjasnienie": "Florentyna podsuwa informację o nowym sklepie Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wewnętrzna walka Izabeli przed spotkaniem nadaje scenie napięcie.",
+      "motywy": [
+        {
+          "nazwa": "fascynacja i odraza",
+          "waznosc": 0.8,
+          "cytat": "Strach ją zdejmował na myśl spotkania, lecz niewytłomaczony instynkt popychał.",
+          "wyjasnienie": "Pogarda i strach mieszają się w Izabeli z nieodpartym pociągiem."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "a o jeden dom bliżej nowy, jeszcze nie wykończony sklep o pięciu oknach frontu, z lustrzanymi szybami",
+          "wyjasnienie": "Nowy sklep jest widomym znakiem rosnącego bogactwa Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 23,
+      "do_akapitu": 68,
+      "tytul": "Pojedynek w sklepie Wokulskiego",
+      "streszczenie": "Izabela demonstracyjnie kokietuje subiekta Mraczewskiego, a Wokulski za kantorkiem udaje, że liczy, przekonując siebie, że już jej nie kocha. Potem Izabela wypytuje go o kupione srebra, a on chłodno odpowiada, że odsprzeda je za cenę zakupu z procentem, co przynosi jej ulgę.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Powóz staje i Izabela wchodzi do wnętrza sklepu Wokulskiego.",
+      "konflikt": 0.7,
+      "waznosc": 0.8,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "dumna, blada i ironiczna",
+          "cytat": "Czy i dlatego mój ojciec nie wie, że srebra te są w pańskim ręku? — rzekła ironicznie.",
+          "wyjasnienie": "Izabela upokarza Wokulskiego kokieterią wobec subiekta i wypytuje go o losy rodzinnych sreber."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "zraniony, opanowany i chłodny",
+          "cytat": "Przez rok cierpiałem na jakąś chorobę mózgową, a zdawało mi się, że jestem zakochany",
+          "wyjasnienie": "Wokulski ukrywa uczucie za oschłymi, kupieckimi odpowiedziami i wmawia sobie obojętność."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.5,
+          "nastroj": 0.7,
+          "emocje": "zachwycony, rozgorączkowany i zalotny",
+          "cytat": "Pani, są rzeczy, których się nigdy nie zapomina. Jeżeli jednak rozkazuje pani pięć i trzy czwarte, będę służył w nadziei, że niebawem znowu zaszczyci nas pani swoją obecnością.",
+          "wyjasnienie": "Przystojny subiekt staje się narzędziem demonstracji Izabeli wobec Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "usłużny i rozbawiony",
+          "cytat": "Geniusz! — cicho szepnął pan Ignacy mrugając na Lisieckiego, który pogardliwie ruszył ustami.",
+          "wyjasnienie": "Stary subiekt wita klientkę, podziwia Mraczewskiego i przyjmuje zapłatę."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "posłuszna i powściągliwa",
+          "cytat": "Wziął od niej pieniądze i oboje cofnęli się w głąb sklepu.",
+          "wyjasnienie": "Towarzyszka płaci za zakupy, zostawiając Izabelę sam na sam z Wokulskim."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "dostojny i pogardliwy",
+          "cytat": "W głębi pan Lisiecki, podczesując piękną brodę, okrągłymi i pełnymi godności ruchami prezentował brązowe kandelabry jakiejś damie, która siedziała na krześle.",
+          "wyjasnienie": "Subiekt obsługuje inną klientkę i pogardliwie przyjmuje popisy Mraczewskiego."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.1,
+          "nastroj": -0.1,
+          "emocje": "mizerny i cichy",
+          "cytat": "Mizerny Klejn wybierał laski młodzieńcowi, który na widok panny Izabeli szybko uzbroił się w binokle",
+          "wyjasnienie": "Subiekt jest tłem sklepowego życia w chwili wejścia Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela i Wokulski toczą pierwszą bezpośrednią rozmowę, ale to Izabela narzuca jej przebieg i ton.",
+      "motywy": [
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.8,
+          "cytat": "Floro, bądź łaskawa zapłacić temu panu. Wracamy do domu.",
+          "wyjasnienie": "Izabela traktuje Wokulskiego jak bezimiennego sprzedawcę, by podkreślić dzielący ich dystans."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "Nigdym nie przypuszczał, ażeby mogła mi być tak dalece obojętną",
+          "wyjasnienie": "Wokulski broni się przed cierpieniem, przekonując siebie, że uczucie wygasło."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Dlatego, proszę pani, że handel opiera się nie na zyskach spodziewanych, ale na ciągłym obrocie gotówki.",
+          "wyjasnienie": "Wokulski osłania swój gest wobec Łęckich językiem kupieckiego rachunku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 69,
+      "do_akapitu": 78,
+      "tytul": "Łzy w powozie hrabiny",
+      "streszczenie": "W drodze powrotnej Florentyna wyrzuca Izabeli rozmowę z kupcem, a ta przyznaje, że Wokulski skłamał, ale nie żałuje wizyty i jest bliska płaczu. Odsuwa radę, by pomówić z ojcem albo ciotką, i myśl o konkurentach.",
+      "miejsce": "powóz w drodze do domu",
+      "powod_podzialu": "Panie opuszczają sklep i rozmowa toczy się w powozie w drodze powrotnej.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "wzburzona, bliska łez i rozdrażniona",
+          "cytat": "Nic do mnie nie mów, jeżeli nie chcesz, ażebym rozpłakała się na ulicy",
+          "wyjasnienie": "Izabela przeżywa skutki spotkania i nie umie nazwać tego, co czuje."
+        },
+        {
+          "nazwa": "panna Florentyna",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zaniepokojona, pouczająca i sztywna",
+          "cytat": "Myślę, Belciu — rzekła, z powagą sznurując usta, jej towarzyszka — że należałoby pomówić o tym z ojcem albo z ciotką.",
+          "wyjasnienie": "Towarzyszka reprezentuje głos konwenansu i ostrożności."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela odsłania w tej scenie wewnętrzne zamieszanie, jakie wywołało w niej spotkanie z Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "fascynacja i odraza",
+          "waznosc": 0.7,
+          "cytat": "Tak i nie żałuję tego. On wszystko skłamał, ale",
+          "wyjasnienie": "Urwane „ale” zdradza, że pogarda Izabeli zaczyna się kruszyć."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.5,
+          "cytat": "Chcesz powiedzieć — przerwała panna Izabela — że muszę pomówić z marszałkiem albo z baronem? Na to zawsze będzie czas; dziś nie mam jeszcze odwagi.",
+          "wyjasnienie": "Ratunkiem dla Łęckich miałoby być małżeństwo z bogatym, starszym konkurentem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 79,
+      "do_akapitu": 112,
+      "tytul": "Pozorne wyleczenie z miłości",
+      "streszczenie": "Wokulski przekonuje siebie, że uwolnił się od rocznego obłędu, ale przechwałki Mraczewskiego o rzekomym podboju Izabeli przygniatają go i wychodzi ze sklepu. Subiekci komentują jego zmianę, plany spółki moskiewskiej i grożącą mu konkurencję.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Narracja wraca do sklepu, w którym Wokulski zostaje po wyjściu Izabeli.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "pusty, upokorzony i przygnieciony",
+          "cytat": "Przed godziną byłem pełen trucizny, a w tej chwili jestem tak spokojny i — jakiś pusty, jakby uciekła ze mnie dusza i wnętrzności, a została tylko skóra i odzież.",
+          "wyjasnienie": "Wokulski wmawia sobie obojętność, lecz plotki subiektów obnażają jego cierpienie."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.6,
+          "nastroj": 0.7,
+          "emocje": "zarozumiały, chełpliwy i rozmarzony",
+          "cytat": "Matyldy są na co dzień, damy na święta. Ale Iza będzie największym świętem.",
+          "wyjasnienie": "Subiekt nieświadomie rani pryncypała przechwałkami o względach Izabeli."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "lojalny, troskliwy i surowy",
+          "cytat": "Po to, żeby miał nam z czego pensje podwyższać — surowo odpowiedział pan Ignacy.",
+          "wyjasnienie": "Rzecki zagaduje Wokulskiego i broni jego interesów przed docinkami subiektów."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.4,
+          "nastroj": -0.1,
+          "emocje": "kpiący i podejrzliwy",
+          "cytat": "Co pan blagujesz! — przerwał mu Lisiecki. — Znamy przecież pańskie konkiety: nazywają się Matyldami, którym pan imponujesz porcją pieczeni i kuflem piwa.",
+          "wyjasnienie": "Lisiecki gasi Mraczewskiego i wróży Wokulskiemu kłopoty w nowych interesach."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.2,
+          "nastroj": -0.3,
+          "emocje": "smutny i zgorzkniały",
+          "cytat": "Kto wie, co gorsze: Żyd czy szlachcic — wtrącił mimochodem Klejn i podniósł brwi w sposób bardzo żałosny.",
+          "wyjasnienie": "Klejn wtrąca gorzkie uwagi o przeciwnikach Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, że wyleczenie Wokulskiego z miłości jest złudzeniem, które rozpada się przy pierwszej plotce.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Wokulski słuchał przechwałek Mraczewskiego bez ruchu. Doświadczał wrażenia, jakby mu na głowę i na piersi spadały ciężary.",
+          "wyjasnienie": "Zazdrość zdradza, że uczucie Wokulskiego wcale nie wygasło."
+        },
+        {
+          "nazwa": "pogarda arystokracji dla kupca",
+          "waznosc": 0.7,
+          "cytat": "Paradne są te wielkie damy; próżniak, szuler, nawet złodziej, byle miał nazwisko, stanowi dla nich dobre towarzystwo",
+          "wyjasnienie": "Wokulski gorzko rozpoznaje, że jako kupiec jest dla arystokracji pariasem."
+        },
+        {
+          "nazwa": "uprzedzenia wobec Żydów",
+          "waznosc": 0.4,
+          "cytat": "Wszystkich trzymają za łeb i nie pozwolą, ażeby im bruździł jakiś Wokulski, nie Żyd ani nawet meches.",
+          "wyjasnienie": "Rozmowa subiektów odsłania stereotypy, w których odbijają się społeczne napięcia epoki."
+        }
+      ]
+    }
+  ]
+}

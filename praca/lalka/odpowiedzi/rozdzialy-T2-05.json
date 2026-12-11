@@ -1,0 +1,196 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T2-05",
+      "streszczenie": "Wokulski przyjeżdża do Zasławka, majątku prezesowej, gdzie poznaje wiejskie towarzystwo: kokieteryjną Wąsowską, cynicznego Starskiego, zapalonego Ochockiego, zazdrosną Felicję oraz smutną Ewelinę, narzeczoną zakochanego barona Dalskiego. Spór o małżeństwo z rozsądku, obraz utopijnego gospodarstwa prezesowej i konna przejażdżka, podczas której Wąsowska bezskutecznie próbuje go uwieść, odsłaniają wartości bohatera. Rozdział przygotowuje grunt pod spotkanie z Izabelą i w losie barona zwodzonego przez Ewelinę zapowiada możliwy los samego Wokulskiego.",
+      "waznosc": 0.6,
+      "konflikt": 0.35,
+      "relacje": [
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "Julian Ochocki",
+          "opis": "Felicja i Ochocki przekomarzają się jak rodzeństwo w gromadzie młodzieży, a zajęty swoimi sprawami Ochocki zbywa jej obrażone humory podczas spaceru i wyprawy na ryby."
+        },
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Felicja od pierwszej chwili zachwyca się Wokulskim i zazdrośnie przeżywa jego względy dla Wąsowskiej, a on traktuje jej egzaltację z wyrozumiałym dystansem."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski ratuje Ochockiego, podpierając wywracający się brek, a ten w szczerej rozmowie w parku opowiada mu o długach Starskiego i dziełach prezesowej, uspokajając go co do rywali u Izabeli."
+        },
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wąsowska bierze Wokulskiego „do niewoli”, wypytuje go o pieniądze i szczęście i próbuje uwieść podczas konnej przejażdżki, a on nie ulega, piętnuje jej kolekcjonowanie wielbicieli i budzi w niej zarazem urazę i zaciekawienie."
+        },
+        {
+          "postac_a": "Ewelina Janocka",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "Wąsowska swobodnie rządzi towarzystwem, w którym smutna i zamknięta w sobie Ewelina pozostaje na uboczu, a kontrast wesołej wdowy i milczącej narzeczonej podkreśla dramat jej małżeństwa z rozsądku."
+        },
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "Wąsowska zabiera Wokulskiego na przejażdżkę, na którą Felicji nie pozwolono jechać, przez co zazdrosna dziewczyna wybiega ze łzami i wraca z miną przebaczającej męczennicy."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "Wąsowska droczy się z upartym i zaczepnym Ochockim podczas jazdy brekiem, a on reaguje zniecierpliwieniem na jej kaprysy i władczość."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "baron Dalski",
+          "opis": "Gadatliwy baron dzieli się z Wokulskim zachwytem nad narzeczoną i nocą zwierza się z jej ubóstwienia, a Wokulski przenikliwie widzi, że Ewelina wychodzi za niego dla pieniędzy, i we śnie rozpoznaje w chorym starcu samego siebie."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-06",
+      "streszczenie": "Do Zasławka przyjeżdża Izabela, która po utracie innych konkurentów i rozmowie z prezesową, broniącą Wokulskiego jako człowieka czynu, zaczyna widzieć w nim możliwego męża. W parku Wokulski odkrywa, że Ewelina zdradza barona ze Starskim, a w rozmowie z Izabelą spiera się z nią o arystokrację i pracę, po czym jej przeprosiny i podziękowania przywracają mu wiarę w nią jako anioła. Rozdział stanowi pierwsze bliskie zetknięcie pary pod jednym dachem i zasiewa w bohaterze podejrzenie, że uczucia Izabeli są wyuczoną rolą.",
+      "waznosc": 0.8,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Zazdrosna o Izabelę Wąsowska porywa Wokulskiego na przejażdżkę i urządza mu nieudaną scenę, a potem demonstracyjnie okazuje mu obojętność i z irytacją przyjmuje, że przy wyborze par przypadła mu Felicja."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Prezesowa sprowadza Izabelę do Zasławka i w szczerej rozmowie broni przed nią Wokulskiego jako uczciwego człowieka czynu, co skłania dumną pannę do spojrzenia na niego jako na możliwego kandydata na męża."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "baron Dalski",
+          "opis": "Wokulski z niesmakiem widzi, jak łatwowierny baron jest zdradzany przez narzeczoną, a gdy ten nocą wylewa żale na Starskiego, udając brak zazdrości, odpowiada mu cierpko o kobietach jako samicach."
+        },
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Prezesowa zwierza się Wąsowskiej z zamiaru ożenienia Wokulskiego, który może kochać Izabelę, czym nieświadomie rani jej próżność i pobudza do zazdrosnego działania."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Prezesowa życzliwie swata Wokulskiego z Izabelą, broniąc go przed pogardą arystokracji i taktownie zostawiając go sam na sam z ukochaną w parkowej alei."
+        },
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "baron Dalski",
+          "opis": "Baron i Felicja wspólnie witają Izabelę wieściami o Wokulskim, a podczas wyprawy na rydze baron skwapliwie wybiera Ewelinę, zostawiając przejętą Felicję innemu partnerowi."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Ochocki odprowadza Wokulskiego po kolacji i drwi, że Izabela powtarza wyuczone argumenty o arystokracji, czym sieje w nim podejrzenie, że jej wzruszenia były tylko lekcją."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "baron Dalski",
+          "opis": "Baron i Ochocki przekomarzają się przy obiedzie o lekcje meteorologii z Felicją, a w parku porywczy Ochocki zajęty jest kłótnią z kuzynką, gdy baron szepcze Ewelinie o upadku Starskiego."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-07",
+      "streszczenie": "W czasie wypraw na rydze i do ruin zamku w Zasławiu Wokulski zbliża się do Izabeli, wyznaje jej miłość, a po legendzie o śpiącej królewnie słyszy od niej niepewne „może”, lecz błysk zapałki w breku odsłania mu dwuznaczną bliskość Izabeli i Starskiego. Po nagłym wyjeździe Izabeli przestrogi prezesowej i kpiny Wąsowskiej każą mu wątpić, więc postanawia czekać na jej uczucie, a w razie porażki wrócić do Geista, i opuszcza Zasławek, zabierając do Warszawy Węgiełka. Rozdział jest kulminacją wiejskiego epizodu: daje bohaterowi chwilę szczęścia i jednocześnie pierwszy wyraźny dowód zdrady, którego on nie chce przyjąć.",
+      "waznosc": 0.9,
+      "konflikt": 0.6,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski wyznaje Izabeli miłość na polanie, w ruinach i przed jej wyjazdem, przeżywając dni mistycznego odurzenia, a ona zmieszana i wzruszona odpowiada wymijająco i niepewnym „może”, podsycając jego nadzieję, choć podejrzana scena ze Starskim zaczyna ją podważać."
+        },
+        {
+          "postac_a": "Kazimierz Starski",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Starski swobodnie obejmuje komendę nad wycieczką i wymienia z Izabelą porozumiewawcze spojrzenia, a Wokulski, wstydząc się zazdrości, wypiera podejrzenia, dopóki błysk zapałki nie odsłania mu sceny w breku."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Kazimierz Starski",
+          "opis": "Izabela publicznie odtrąca pomoc Starskiego, ale wymienia z nim porozumiewawcze spojrzenia, schodzi z ruin pod jego rękę i w breku pozwala mu na poufałość, a przy wyjeździe prosi Wąsowską, by przestała go dręczyć."
+        },
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wąsowska nerwowo odwraca uwagę Wokulskiego od sceny w breku, a potem odnajduje go w lesie, kpi z jego trubadurskiej miłości i życzliwie przestrzega przed rozczarowaniem i działaniem w uniesieniu."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Węgiełek",
+          "opis": "Rezolutny Węgiełek opowiada Wokulskiemu o swoim losie i legendę o śpiącej królewnie, a ujęty chłopakiem Wokulski zleca mu wyrycie napisu na kamieniu i zabiera go do Warszawy, by dać mu nowe życie."
+        },
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "Izabela Łęcka",
+          "opis": "Felicja przymila się do towarzystwa i przywołuje Izabelę na piknik, ale jest urażona tym, że Wokulski poświęca całą uwagę Izabeli, i zerka na niego z wyrzutem."
+        },
+        {
+          "postac_a": "Felicja Janocka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Zachwycona Felicja wyciąga od Wokulskiego, że leciał balonem w Paryżu, nieświadomie odciągając od Izabeli Ochockiego, a potem urażona i pełna wyrzutu patrzy na jego zapatrzenie w inną."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "Wąsowska z Izabelą prowadzą grę zalotów, zostawiając Wokulskiego z Izabelą na polanie, a na pożegnanie Izabela prosi ją, by przestała dręczyć Starskiego, co Wąsowska przyjmuje czujnie i powściągliwie."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-08",
+      "streszczenie": "W pamiętniku Rzecki opisuje wojnę baronowej Krzeszowskiej o kamienicę i przeciw pani Stawskiej, w którą sam jest skrycie zakochany, choć chce wyswatać ją z Wokulskim. Wokulski odwiedza Stawskie z wieścią o tropie jej męża, wzruszony pocałunkiem Heluni wyznaje, że mógłby się z nią ożenić, gdyby nie ktoś inny, przegania pełnomocnika baronowej i spokojnie potwierdza plotki o sprzedaży sklepu i staraniach o Izabelę. Rozdział zawiązuje wątek procesu Stawskiej i pokazuje z boku, jak namiętność do Izabeli przestawia całe życie bohatera.",
+      "waznosc": 0.6,
+      "konflikt": 0.5,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki lojalnie broni Wokulskiego przed plotkami i nakłania go do wizyty u Stawskiej, a gdy Stach wyznaje, że ożeni się z kimś innym, i potwierdza zamiar sprzedaży sklepu dla panny Łęckiej, stary subiekt czuje zawód, smutek i ulgę zarazem."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Baronowa szpieguje z lornetką mieszkanie Stawskiej i w anonimie oczernia Rzeckiego, a ten obwinia się o wywołanie jej procesu, z oburzeniem obserwuje jej wojnę ze studentami i przeczuwa, że użyje ona wszelkich środków."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Maruszewicz",
+          "opis": "Maruszewicz wpada do sklepu z ofertą kupna kamienicy przez baronową i niezgrabnie domaga się prowizji, a podejrzliwy Rzecki, obserwując jego tryb życia, nabiera pewności, że to frant."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Rzecki często bywa u serdecznej i strapionej Stawskiej, tłumacząc to obowiązkami opiekuna kamienicy, choć skrycie ją kocha, a podczas wizyty Wokulskiego zazdrośnie widzi jej wzruszenie wobec przyjaciela."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "baronowa Krzeszowska",
+          "opis": "Baronowa wytacza Stawskiej proces, szpieguje jej mieszkanie i oczernia ją w anonimach, a zawstydzona Stawska staje się bezbronnym celem jej nienawiści."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Matka i córka wspólnie gościnnie przyjmują Rzeckiego i Wokulskiego, a wzruszona i gadatliwa Misiewiczowa podtrzymuje rozmowę, gdy Stawska zawstydza się aluzjami do sąsiadów."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Gościnna i serdeczna Misiewiczowa chętnie przyjmuje częstego gościa, a Rzecki w jej salonie znajduje pretekst do bliskości ze Stawską i punkt obserwacyjny na kamienicę."
+        },
+        {
+          "postac_a": "baronowa Krzeszowska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Baronowa z wrogą czujnością śledzi mieszkanie, w którym Misiewiczowa mieszka z córką, a jej nienawiść do Stawskiej obejmuje cały dom starej matki."
+        }
+      ]
+    }
+  ]
+}

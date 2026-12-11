@@ -1,0 +1,122 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 46,
+      "tytul": "Mieszczański sąd nad Wokulskim",
+      "streszczenie": "W renomowanej jadłodajni na Krakowskim Przedmieściu kupcy przy piwie przepowiadają bankructwo Wokulskiemu, który z całą gotówką wyjechał na wojnę turecką. Radca Węgrowicz opowiada ajentowi Szprotowi życiorys Wokulskiego: od subiekta u Hopfera, przez naukę i zesłanie pod Irkuck, po małżeństwo z wdową Minclową i jej śmierć.",
+      "miejsce": "jadłodajnia na Krakowskim Przedmieściu",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.75,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "radca Węgrowicz",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "zgryźliwy, pobłażliwy i podchmielony",
+          "cytat": "Miał — poprawił radca — ale go nie uszanował. Inny na jego miejscu ożeniłby się z jaką uczciwą panienką i żyłby w dostatkach",
+          "wyjasnienie": "Opowiada przy piwie przeszłość Wokulskiego i uparcie nazywa go wariatem, wyrażając mieszczańską niechęć do ryzyka i ambicji."
+        },
+        {
+          "nazwa": "pan Szprot",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "ciekawski i przymilny",
+          "cytat": "Ja trochę znam Wokulskiego. Zawsze wydawał mi się człowiekiem skrytym i dumnym. W kupcu skrytość jest wielką zaletą, duma wadą.",
+          "wyjasnienie": "Ajent handlowy wypytuje radcę o Wokulskiego i jako jedyny dopuszcza, że wyprawa może się opłacić."
+        },
+        {
+          "nazwa": "pan Deklewski",
+          "waznosc": 0.5,
+          "nastroj": -0.3,
+          "emocje": "surowy i zadowolony z siebie",
+          "cytat": "Na ruinie bowiem i niewypłacalności — mówił pan Deklewski — musi skończyć człowiek, który nie pilnuje się jednego fachu i nie umie uszanować darów łaskawej fortuny.",
+          "wyjasnienie": "Fabrykant powozów wygłasza zasady kupieckiej ostrożności i przepowiada Wokulskiemu ruinę."
+        },
+        {
+          "nazwa": "Józio",
+          "waznosc": 0.2,
+          "nastroj": 0.4,
+          "emocje": "usłużny i pogodny",
+          "cytat": "Siódma buteleczka, panie radco. Służę piorunem.",
+          "wyjasnienie": "Chłopiec z jadłodajni podaje radcy kolejne butelki piwa, odmierzając upływ rozmowy."
+        },
+        {
+          "nazwa": "bywalcy jadłodajni",
+          "waznosc": 0.3,
+          "nastroj": -0.1,
+          "emocje": "plotkarscy i sceptyczni",
+          "cytat": "jedni zakładali się o wygranę lub przegranę Anglii, drudzy o bankructwo Wokulskiego",
+          "wyjasnienie": "Kupcy i kamienicznicy tworzą zbiorowy głos opinii, która z góry skazuje Wokulskiego na klęskę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Radca Węgrowicz prowadzi rozmowę i jego opowieść wprowadza czytelnika w całą przeszłość Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.8,
+          "cytat": "inni twierdzili, że Wokulski jest zdecydowanym wariatem, jeżeli nie czymś gorszym",
+          "wyjasnienie": "Bohater poznajemy najpierw przez cudze plotki i osądy, nie przez jego własne czyny."
+        },
+        {
+          "nazwa": "ambicja i awans społeczny",
+          "waznosc": 0.7,
+          "cytat": "Przerzucił się, ale nie do galanterii, tylko do Szkoły Przygotowawczej, a potem do Szkoły Głównej, rozumie pan?",
+          "wyjasnienie": "Droga Wokulskiego od subiekta do studenta i kupca pokazuje ambicję, której otoczenie nie rozumie."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Wokulski po czteroletniej katordze został wolny jak ptaszek, z zasobnym sklepem i trzydziestu tysiącami rubli w gotowiźnie",
+          "wyjasnienie": "Mieszczańska rozmowa mierzy wartość człowieka majątkiem, sklepem i korzystnym ożenkiem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 47,
+      "do_akapitu": 48,
+      "tytul": "Sklep wbrew złym wróżbom",
+      "streszczenie": "Wbrew przepowiedniom sklep J. Mincel i S. Wokulski nie upada, lecz kwitnie: przybywa klientów, zamówień i kredytu, a trzej subiekci ledwo nadążają. Firmę utrzymuje w porządku wierny zastępca Wokulskiego, Ignacy Rzecki.",
+      "miejsce": "sklep galanteryjny Wokulskiego",
+      "powod_podzialu": "Narrator opuszcza jadłodajnię i pokazuje wnętrze sklepu galanteryjnego, którego dotyczyły plotki.",
+      "konflikt": 0.1,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.3,
+          "emocje": "sumienny i wierny",
+          "cytat": "gdyby nie zawiadował nim czterdziestoletni pracownik firmy, przyjaciel i zastępca Wokulskiego, pan Ignacy Rzecki",
+          "wyjasnienie": "Stary subiekt i przyjaciel Wokulskiego jest prawdziwą podporą sklepu podczas nieobecności właściciela."
+        },
+        {
+          "nazwa": "subiekci",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "zapracowani i barwni",
+          "cytat": "jeden mizerny blondyn, wyglądający, jakby co godzinę umierał na suchoty, drugi szatyn z brodą filozofa, a ruchami księcia",
+          "wyjasnienie": "Trzej subiekci obsługują tłum klientów i zostają zapowiedziani jako przyszłe postacie powieści."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki zostaje przedstawiony jako ten, bez którego sklep by upadł, co przygotowuje jego rolę w kolejnych rozdziałach.",
+      "motywy": [
+        {
+          "nazwa": "handel i praca kupiecka",
+          "waznosc": 0.7,
+          "cytat": "Zamówienia mnożyły się, kredyt za granicą istniał, weksle były płacone regularnie, a sklep roił się gośćmi",
+          "wyjasnienie": "Rzetelnie prowadzony handel przeczy czarnym wróżbom mieszczańskich proroków."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.5,
+          "cytat": "Publiczność zaciekawiona pogłoskami o bankructwie coraz liczniej odwiedzała magazyn",
+          "wyjasnienie": "Ironicznie to właśnie plotki o upadku przyciągają do sklepu nowych klientów."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+# Konfiguracja książki dla potoku wstęg fabuły.
+# Nową książkę z Wolnych Lektur dodajesz, kopiując ten plik i zmieniając adresy tomów,
+# liczbę rozdziałów i wymiary.
+
+[ksiazka]
+id = "lalka"
+tytul = "Lalka"
+autor = "Bolesław Prus"
+rok = 1890
+zrodlo = "Wolne Lektury"
+zrodlo_url = "https://wolnelektury.pl/katalog/lektura/lalka/"
+licencja = "Tekst w domenie publicznej; opracowanie Wolnych Lektur na Licencji Wolnej Sztuki 1.3"
+
+# Krok 1 jest jedynym, w którym człowiek sprawdza wynik: liczba rozdziałów
+# znaleziona wzorcem musi się zgadzać z liczbą wpisaną tutaj ręcznie.
+[[tomy]]
+id = "T1"
+nazwa = "Tom I"
+url = "https://wolnelektury.pl/media/book/txt/lalka-tom-pierwszy.txt"
+rozdzialow = 20
+
+[[tomy]]
+id = "T2"
+nazwa = "Tom II"
+url = "https://wolnelektury.pl/media/book/txt/lalka-tom-drugi.txt"
+rozdzialow = 18
+
+[podzial]
+# Nagłówek rozdziału w plikach TXT Wolnych Lektur: „IV. Powrót”.
+naglowek_rozdzialu = '^([IVXLC]+)\. (.+)$'
+# Stopka z informacjami o licencji zaczyna się od pięciu kresek.
+koniec_tekstu = '^-----$'
+
+[llm]
+# Model główny (sceny, streszczenia, wymiary) i model pętli korekcyjnych (duplikaty).
+# Domyślnie oba to Claude Opus 5.5. Tańszy przebieg: claude-sonnet-5-5 albo claude-haiku-5-5.
+model = "claude-opus-5-5"
+model_korekt = "claude-opus-5-5"
+wysilek = "medium"
+rownolegle = 4
+
+# Wymiary w języku naturalnym policzone z góry dla wersji na stronę
+# (statyczny hosting nie ma serwera, który mógłby zapytać model na żywo).
+[[wymiary.cechy]]
+nazwa = "romantyczny idealizm"
+opis = "Na ile postać w tej scenie kieruje się marzeniem, uczuciem i ideałem, a nie rachunkiem: idealizuje ludzi, poświęca się, działa wbrew własnemu interesowi."
+
+[[wymiary.cechy]]
+nazwa = "pozytywistyczny praktycyzm"
+opis = "Na ile postać w tej scenie działa rzeczowo i rachunkowo: liczy, planuje, pracuje, ocenia ludzi i sprawy po skutkach."
+
+[[wymiary.kategorie]]
+nazwa = "pozycja społeczna"
+opis = "Warstwa społeczna, do której postać należy albo z którą się utożsamia w świecie powieści."
+
+[[wymiary.kategorie]]
+nazwa = "stosunek do Wokulskiego"
+opis = "Jak postać odnosi się do Stanisława Wokulskiego przez większą część powieści."
+
+# Przykładowe pytania do modelu („Zapytaj model”). Na stronie odpowiedzi są policzone z góry.
+[[pytania]]
+tresc = "Kiedy Wokulski pierwszy raz rozmawia z Izabelą Łęcką?"
+
+[[pytania]]
+tresc = "Gdzie Wokulski próbuje odebrać sobie życie?"
+
+[[pytania]]
+tresc = "Kiedy Wokulski przestaje wierzyć w Izabelę?"
+
+[[pytania]]
+tresc = "Jak umiera Ignacy Rzecki?"

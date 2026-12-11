@@ -1,0 +1,28 @@
+[project]
+name = "wstegi-fabuly"
+version = "0.1.0"
+description = "Wstęgi fabuły: wizualizacja powieści z danymi wyciągniętymi przez model językowy (na przykładzie „Lalki” Bolesława Prusa)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=1.0",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+wstegi = "wstegi.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wstegi"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

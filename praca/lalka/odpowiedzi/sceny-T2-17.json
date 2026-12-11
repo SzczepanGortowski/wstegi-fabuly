@@ -1,0 +1,148 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 12,
+      "tytul": "Zmierzch wiary starego bonapartysty",
+      "streszczenie": "Rzecki zapisuje pogłoskę o śmierci księcia Ludwika Napoleona w walce z Zulusami i nie chce w nią wierzyć, narzekając na gazety i politykę. Odnotowuje, że Klejna nie ma, a Lisiecki wyjechał do Astrachania, i skarży się na słabnące zdrowie oraz świat zmieniający się na złe.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1,
+          "nastroj": -0.4,
+          "emocje": "zgorzkniały, samotny i schorowany",
+          "cytat": "Tak się jakoś zmienia świat na złe, że niedługo nie będę mógł z nikim gadać i w nic wierzyć.",
+          "wyjasnienie": "Autor pamiętnika w samotności traci wiarę w politykę, ludzi i własne siły."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, a jej treścią są jego myśli i przeczucia.",
+      "motywy": [
+        {
+          "nazwa": "bonapartyzm i wiara w Napoleona",
+          "waznosc": 0.7,
+          "cytat": "Co zaś do księcia Ludwika Napoleona, to mógł on zginąć, ale może się też i ukrył gdzie przed ajentami Gambetty.",
+          "wyjasnienie": "Rzecki kurczowo trzyma się wiary w ród Napoleonów wbrew faktom."
+        },
+        {
+          "nazwa": "rozczarowanie światem",
+          "waznosc": 0.6,
+          "cytat": "Dziś zaś są telegramy, artykuły wstępne i ostatnie wiadomości, ale wszystko służy do bałamucenia w głowach.",
+          "wyjasnienie": "Nowoczesny świat prasy wydaje się Rzeckiemu źródłem zamętu."
+        },
+        {
+          "nazwa": "starość i choroba",
+          "waznosc": 0.5,
+          "cytat": "Męczę się tak łatwo, że już bez laski nie wychodzę na ulicę.",
+          "wyjasnienie": "Słabnące zdrowie zapowiada bliski kres życia starego subiekta."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 13,
+      "do_akapitu": 14,
+      "tytul": "Nowy pan, ci sami pochlebcy",
+      "streszczenie": "Rzecki wspomina urodziny Szlangbauma, nowego właściciela sklepu i szefa spółki. Zbiegli się na nie wszyscy przyjaciele i wrogowie Wokulskiego, by pić zdrowie nowego pana, co budzi gorzki komentarz pamiętnikarza.",
+      "miejsce": "przyjęcie urodzinowe u Szlangbauma",
+      "powod_podzialu": "Pamiętnik przywołuje przyjęcie urodzinowe wydane przez Szlangbauma, więc akcja przenosi się na tę uroczystość.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "zadowolony i ugruntowany",
+          "cytat": "Henryk Szlangbaum wyprawiał urodziny jako właściciel sklepu i naczelnik naszej spółki.",
+          "wyjasnienie": "Szlangbaum występuje jako następca Wokulskiego i nowy pan sklepu."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.5,
+          "emocje": "rozgoryczony i ironiczny",
+          "cytat": "Za pełnym talerzem i butelką wleźliby do kanału, a za rublem to już nawet nie wiem gdzie.",
+          "wyjasnienie": "Rzecki z goryczą komentuje interesowność gości."
+        },
+        {
+          "nazwa": "goście",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "hałaśliwi i interesowni",
+          "cytat": "zbiegli się wszyscy przyjaciele i nieprzyjaciele Wokulskiego i pili zdrowie Szlangbauma",
+          "wyjasnienie": "Goście jako grupa pokazują, że lojalność idzie za pieniędzmi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szlangbaum jako nowy właściciel sklepu jest powodem uroczystości i symbolem zmiany po Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Za pełnym talerzem i butelką wleźliby do kanału, a za rublem to już nawet nie wiem gdzie.",
+          "wyjasnienie": "Ludzie hołdują temu, kto ma pieniądze i władzę."
+        },
+        {
+          "nazwa": "obłuda i koniunkturalizm",
+          "waznosc": 0.5,
+          "cytat": "A choć i w połowie nie wystąpił tak jak Stach w roku zeszłym, jednakże zbiegli się wszyscy przyjaciele i nieprzyjaciele Wokulskiego",
+          "wyjasnienie": "Dawni przyjaciele i wrogowie Wokulskiego bez skrupułów przechodzą do nowego pana."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 15,
+      "do_akapitu": 38,
+      "tytul": "Samotność wobec świata bez sensu",
+      "streszczenie": "Rzecki notuje obłudne pochwały dla baronowej Krzeszowskiej, narastającą wrogość wobec Żydów i spiera się z Szumanem, który cieszy się z tego fermentu. Martwi się wyjazdem Wokulskiego do Moskwy, z żalem przyjmuje zaręczyny Mraczewskiego ze Stawską i zastanawia się, czy światem rządzi plan, czy przypadek, przypominając, że Stach chciał zginąć bez śladu.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Pamiętnik wraca od wspomnienia przyjęcia do bieżących zapisków i rozmyślań Rzeckiego.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "zatroskany, samotny i pełen złych przeczuć",
+          "cytat": "I mój Boże! niańczyłbym dzieci Mraczewskiego, choć myślałem, że podobny urząd mógłbym pełnić tylko przy dzieciach Stacha.",
+          "wyjasnienie": "Rzecki przeżywa rozpad swojego świata i niepokój o los Wokulskiego."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "cyniczny i drwiący",
+          "cytat": "To genialna rasa, ale takie szelmy, że nie ujeździsz ich bez bata i ostrogi",
+          "wyjasnienie": "Szuman z chłodnym cynizmem komentuje nagonkę na Żydów i lekceważy obawy Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest autorem pamiętnika i to jego niepokój o Wokulskiego oraz o świat spina całą scenę.",
+      "motywy": [
+        {
+          "nazwa": "antysemityzm",
+          "waznosc": 0.6,
+          "cytat": "Nie brak nawet pogłosek o tym, że Żydzi chwytają chrześcijańskie dzieci i zabijają na mace.",
+          "wyjasnienie": "Rzecki z przerażeniem obserwuje narastającą nienawiść wobec Żydów."
+        },
+        {
+          "nazwa": "ład świata czy przypadek",
+          "waznosc": 0.6,
+          "cytat": "czy naprawdę jest jaki plan, wedle którego cała ludzkość posuwa się ku lepszemu, czyli też wszystko jest dziełem przypadku",
+          "wyjasnienie": "Stary idealista traci pewność, że dzieje zmierzają ku dobremu."
+        },
+        {
+          "nazwa": "zapowiedź klęski",
+          "waznosc": 0.6,
+          "cytat": "Stachowi, który nieraz mówił, że chciałby jak najprędzej sam zginąć i zniszczyć wszelki ślad po sobie",
+          "wyjasnienie": "Wspomnienie słów Wokulskiego zapowiada jego tragiczny los."
+        }
+      ]
+    }
+  ]
+}

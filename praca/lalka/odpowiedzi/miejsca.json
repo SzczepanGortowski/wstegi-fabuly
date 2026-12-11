@@ -1,0 +1,144 @@
+{
+  "miejsca": [
+    {
+      "miejsce": "mieszkanie Rzeckiego",
+      "opis": "Skromny, niezmienny pokój starego subiekta, w którym Rzecki pisze pamiętnik, przyjmuje Wokulskiego po powrocie z fortuną, wróży mu tragedię i w końcu samotnie umiera jako ostatni romantyk.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "mieszkanie Łęckich",
+      "opis": "Wytworny, lecz zadłużony dom zrujnowanego arystokraty, w którym Izabela nudzi się, marzy i waha się, czy „sprzedać siebie”, a Wokulski z wolna zyskuje pozycję powiernika i narzeczonego.",
+      "cytat_nr": 2
+    },
+    {
+      "miejsce": "sklep Wokulskiego (później Szlangbauma)",
+      "opis": "Sklep galanteryjny, serce świata subiektów, gdzie Rzecki rządzi pod nieobecność pryncypała, toczą się spory, plotki i rozgrywki z klientami, a po odejściu Wokulskiego interes przejmuje Szlangbaum.",
+      "cytat_nr": 2
+    },
+    {
+      "miejsce": "mieszkanie Wokulskiego",
+      "opis": "Prywatne mieszkanie bohatera, w którym przelicza miłość na ruble, snuje plany zdobycia Izabeli i pomocy ubogim, a po klęsce w Skierniewicach zapada w letarg i zrywa z interesami.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "ulice Warszawy",
+      "opis": "Miejskie ulice, po których Wokulski samotnie się błąka, spiera się z Szumanem i z samym sobą, wystaje pod oknami balu, aż w końcu znika z miasta.",
+      "cytat_nr": 3
+    },
+    {
+      "miejsce": "salony arystokracji i przyjęcia",
+      "opis": "Salony, rauty i przyjęcia wyższych sfer, w których kupiec Wokulski budzi sensację wśród magnatów, Izabela błyszczy i plotkuje, a w końcu spada zasłona z jego złudzeń.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "dwór prezesowej w Zasławku",
+      "opis": "Wiejska rezydencja prezesowej Zasławskiej, gdzie Wokulski spędza lato wśród arystokracji, broniony przez gospodynię, a wystawiony na aluzje, plotki i nocne wątpliwości.",
+      "cytat_nr": 5
+    },
+    {
+      "miejsce": "mieszkanie i sklep pani Stawskiej",
+      "opis": "Skromny dom i sklepik pani Stawskiej, oaza domowego ciepła, gdzie Wokulski i Rzecki niosą dyskretną pomoc, a kupiona dla Heluni lalka staje się początkiem oskarżenia o kradzież.",
+      "cytat_nr": 3
+    },
+    {
+      "miejsce": "park i okolice Zasławka",
+      "opis": "Park, polany i lasy wokół Zasławka, gdzie podczas spacerów i wycieczek Wokulski spiera się o arystokrację, wyznaje Izabeli miłość i zostaje przejrzany przez Wąsowską.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "kamienica w Alejach Jerozolimskich",
+      "opis": "Zaniedbana kamienica Łęckich kupiona przez Wokulskiego, w której owładnięta żałobą i nienawiścią baronowa Krzeszowska tyranizuje służbę, wojuje ze studentami i czeka na powrót męża.",
+      "cytat_nr": 2
+    },
+    {
+      "miejsce": "Paryż: ulice, kawiarnie i domy",
+      "opis": "Paryż, w którym Wokulski próbuje zgubić siebie w tłumie, odkrywa ład wielkiego miasta, rachuje zmarnowane życie i odwiedza laboratorium ubogiego uczonego Geista.",
+      "cytat_nr": 2
+    },
+    {
+      "miejsce": "Grand Hotel w Paryżu",
+      "opis": "Paryski hotel, w którym Wokulski załatwia tajemnicze interesy Suzina, ucieka przed własnym odbiciem i wspomnieniem Izabeli, a wizyty Geista stawiają go przed wyborem między ukochaną a nauką.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "restauracje, teatr i inne lokale",
+      "opis": "Restauracje, piwiarnie i teatr, gdzie mieszczanie wydają sąd nad Wokulskim i rozsiewają oszczerstwa, odbywa się bankiet na jego cześć, a w teatrze rodzi się i zdradza jego zauroczenie Izabelą.",
+      "cytat_nr": 3
+    },
+    {
+      "miejsce": "wspomnienia: wojna na Węgrzech i tułaczka",
+      "opis": "Wspominana przez Rzeckiego wojna o wolność na Węgrzech: wymarsz, chrzest bojowy, klęska i kapitulacja, a potem emigrancka tułaczka zakończona samobójstwem Augusta Katza.",
+      "cytat_nr": 3
+    },
+    {
+      "miejsce": "sąd, kancelarie i biura",
+      "opis": "Sala sądowa, kancelarie i biura, gdzie odbywa się licytacja kamienicy Łęckich, zawiązuje się sojusz ze starym Szlangbaumem, proces o lalkę obnaża kłamstwo baronowej, a na końcu odczytuje się rozporządzenia Wokulskiego.",
+      "cytat_nr": 3
+    },
+    {
+      "miejsce": "Łazienki i Ogród Botaniczny",
+      "opis": "Warszawskie parki, w których Wokulski rozmawia z Ochockim o wielkiej idei, nocą robi bilans życia, a nad sadzawką wyczekuje spotkania z Izabelą.",
+      "cytat_nr": 5
+    },
+    {
+      "miejsce": "wspomnienia: dom i sklep Minclów",
+      "opis": "Dawny sklep i dom kupieckiej rodziny Minclów, w którym Rzecki terminował jako subiekt, a Wokulski poślubił wdowę Małgorzatę i przeżył lata dusznego małżeństwa.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "Zasław i ruiny zamku",
+      "opis": "Miasteczko Zasław i ruiny zamku, gdzie Wokulski odczytuje wyryty na kamieniu napis, poznaje Węgiełka i waha się między ludźmi a kobietą, a w finale ruiny wylatują w powietrze.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "przejażdżki powozem po Warszawie",
+      "opis": "Przejażdżki powozem, w czasie których Izabela jedzie do sklepu Wokulskiego, Łęcki i książę snują rachuby wobec kupca, a Wąsowska prowadzi Wokulskiego z powrotem ku Izabeli.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "pociągi i dworce",
+      "opis": "Wagony i stacje kolejowe, w których Wokulski ucieka w apatii do Paryża, słyszy flirt Izabeli ze Starskim, rzuca się pod pociąg i zostaje uratowany przez dróżnika.",
+      "cytat_nr": 2
+    },
+    {
+      "miejsce": "Powiśle i brzeg Wisły",
+      "opis": "Ubogie nadwiślańskie Powiśle, po którym Wokulski wędruje wśród nędzy, pomaga furmanowi Wysockiemu i w obrazie robaka i motyla dostrzega przepaść między sobą a Izabelą.",
+      "cytat_nr": 4
+    },
+    {
+      "miejsce": "wspomnienia: młodość Wokulskiego",
+      "opis": "Wspomnienia młodego Wokulskiego, który jako subiekt w piwnicy Hopfera uczył się po nocach, pod wpływem pana Leona rwał się do czynu i z trudem wydobywał się z upodlenia.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "mieszkanie doktora Szumana",
+      "opis": "Mieszkanie lekarza, gdzie Szuman diagnozuje chorą miłość Wokulskiego, bezlitośnie analizuje Izabelę, ogłasza swój nowy program pieniądza i przynosi wieść o jej wstąpieniu do klasztoru.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "wyścigi konne i pojedynek",
+      "opis": "Tor wyścigowy i miejsce pojedynku, gdzie klacz Wokulskiego wygrywa ku chwale Izabeli, baron Krzeszowski obraża kupca, a wynikły z tego pojedynek kończy się groteską.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "kościoły Warszawy",
+      "opis": "Warszawskie kościoły, w których Wokulski składa złoto na kweście u stóp Izabeli, podgląda ją z ukrycia i odruchowo pomaga ubogiej dziewczynie, a przed licytacją kamienicy padają sprzeczne modlitwy.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "wspomnienia: przeszłość Izabeli i pani Meliton",
+      "opis": "Retrospekcje z dawnego życia Izabeli, która w fabryce pierwszy raz poczuła trwogę przed światem pracy i zapragnęła dotknąć tygrysa, oraz dzieje swatki Meliton i spory o boskość rodów.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "mieszkanie barona Krzeszowskiego",
+      "opis": "Mieszkanie zbankrutowanego barona, gdzie przed pojedynkiem i po nim toczą się rozmowy o honorze, Maruszewicz oczernia Wokulskiego, a w końcu zostaje zdemaskowany jako fałszerz.",
+      "cytat_nr": 1
+    },
+    {
+      "miejsce": "wspomnienia Rzeckiego o pani Stawskiej",
+      "opis": "Zapiski Rzeckiego o pani Stawskiej, w których stary subiekt w tajemnicy swata ją z Wokulskim i obserwuje, jak rodzi się w niej ciche uczucie.",
+      "cytat_nr": 3
+    }
+  ]
+}

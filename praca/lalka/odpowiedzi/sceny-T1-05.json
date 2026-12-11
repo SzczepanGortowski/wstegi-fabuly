@@ -1,0 +1,350 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 17,
+      "tytul": "Dom zubożałego pana z panów",
+      "streszczenie": "Narrator opisuje wygodne mieszkanie Łęckich w Alejach Ujazdowskich, dumnego pana Tomasza, który roztrwonił majątek i zerwał z towarzystwem, oraz krążące o nim plotki. Przedstawia też niezwykłą urodę i grę fizjonomii panny Izabeli, która zwodzi i odpycha wielbicieli.",
+      "miejsce": "mieszkanie Łęckich w Alejach Ujazdowskich",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.25,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "dumny, spokojny i zraniony",
+          "cytat": "Na ulicy ustępowano mu z drogi — a ludzie prości mówili: oto musi być pan z panów.",
+          "wyjasnienie": "Zubożały arystokrata zachowuje dumną postawę, choć stracił majątek i odwrócili się od niego znajomi."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "chłodna, zmysłowa i nieuchwytna",
+          "cytat": "Jej oczy umiały tulić, pieścić, płakać bez łez, palić i mrozić.",
+          "wyjasnienie": "Piękna córka Łęckiego zostaje przedstawiona jako kobieta, która uwodzi spojrzeniem i nagle odpycha wielbicieli."
+        },
+        {
+          "nazwa": "wielbiciele panny Izabeli",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "niepewni i wyrachowani",
+          "cytat": "składali hołdy pannie Izabeli nie angażując się zbytecznie i po cichu rzucali w jej domu swoje karty",
+          "wyjasnienie": "Konkurenci ostrożnie adorują Izabelę, bo nie wiedzą, czy Łęcki jest bankrutem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela jest celem całej opowieści o domu Łęckich, a jej uroda i chłód zapowiadają jej rolę w powieści.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.75,
+          "cytat": "że pan Tomasz postradał nie tylko swój majątek, ale nawet posag panny Izabeli",
+          "wyjasnienie": "Pozycja Łęckich w towarzystwie zależy od plotek o ich majątku."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.6,
+          "cytat": "Pierwsi cofnęli się epuzerowie, za nimi damy mające brzydkie córki",
+          "wyjasnienie": "Odwrót towarzystwa od zubożałego Łęckiego pokazuje kruchość arystokratycznych więzi."
+        },
+        {
+          "nazwa": "kobieta niedostępna",
+          "waznosc": 0.5,
+          "cytat": "gdyż albo wymknie się, albo odepchnie, albo po prostu każe lokajowi wyprowadzić wielbiciela za drzwi",
+          "wyjasnienie": "Izabela przyciąga mężczyzn, ale nie pozwala się zdobyć."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 18,
+      "do_akapitu": 30,
+      "tytul": "Zaczarowany ogród arystokracji",
+      "streszczenie": "Narrator opisuje sztuczny, wiecznie świąteczny świat salonów, w którym od dzieciństwa żyje Izabela, wyższa nad ludzi i prawa natury. Świat zwyczajnych ludzi zna tylko z okna karety, widzi w nim malowniczy obraz i źródło usług, a ubogich traktuje jako okazję do dobrego uczynku.",
+      "miejsce": "salony wielkiego świata",
+      "powod_podzialu": "Opowieść przenosi się z mieszkania Łęckich do salonów Paryża, Wiednia i Rzymu, w których od dzieciństwa żyła Izabela.",
+      "konflikt": 0.15,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "beztroska, wyniosła i naiwna",
+          "cytat": "ze śmiechem przysłuchiwała się łoskotowi druzgotanych skał i trzeszczeniu okrętu, ani przypuszczając możliwości niebezpieczeństwa",
+          "wyjasnienie": "Izabela żyje w przekonaniu, że świat jest dla niej widowiskiem, a ludzie z niższych sfer istnieją, by jej służyć."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cały fragment opisuje świat widziany oczami Izabeli i jej wyobrażenia o życiu.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i wielki świat",
+          "waznosc": 0.85,
+          "cytat": "A potem — rozjeżdżano się, ażeby w śnie rzeczywistym nabrać sił do snu życia.",
+          "wyjasnienie": "Życie salonów przedstawione jest jako wieczne, puste święto oderwane od rzeczywistości."
+        },
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.7,
+          "cytat": "Widocznie popełnili oni jakiś ciężki grzech, skoro skazano ich na pracę",
+          "wyjasnienie": "Izabela uważa pracę ludzi z niższego świata za karę i nie widzi w nich równych sobie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 31,
+      "do_akapitu": 45,
+      "tytul": "Bogini w otchłani Wulkana",
+      "streszczenie": "Podczas zwiedzania fabryki żelaznej we Francji Izabela po raz pierwszy czuje lęk przed robotnikami i pyta ojca, czy nie zrobią im krzywdy. Odtąd marzy o Okopach Świętej Trójcy i zbuntowanych demokratach, a zarazem odkrywa, jak gorąco kocha swój arystokratyczny świat.",
+      "miejsce": "fabryka żelazna we Francji",
+      "powod_podzialu": "Akcja przenosi się we wspomnieniu do fabryki żelaznej we Francji, którą Izabela zwiedzała z ojcem.",
+      "konflikt": 0.5,
+      "waznosc": 0.65,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "przerażona, zawstydzona i zamyślona",
+          "cytat": "pierwszy raz w życiu ją, boginię, przed którą gięli się marszałkowie i senatorzy, zdjęła trwoga.",
+          "wyjasnienie": "Izabela po raz pierwszy styka się z potęgą świata pracy i boi się końca swojego świata."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.45,
+          "nastroj": -0.3,
+          "emocje": "milczący, zatroskany i sceptyczny",
+          "cytat": "Ale pan Tomasz uśmiechnął się i potrząsnął głową.",
+          "wyjasnienie": "Ojciec nie uspokaja córki, bo sam przeczuwa upadek starego świata i swoich finansów."
+        },
+        {
+          "nazwa": "robotnicy fabryki",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "ponurzy i groźni",
+          "cytat": "półnagich robotników, jak spiżowe posągi, o ponurych wejrzeniach",
+          "wyjasnienie": "Robotnicy przy piecach wydają się Izabeli cyklopami, którzy mogą zburzyć jej Olimp."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem przełomowego przeżycia Izabeli i zmiany w jej sposobie widzenia świata.",
+      "motywy": [
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.8,
+          "cytat": "było obozowisko zbuntowanych demokratów, gotowych lada chwila ruszyć do szturmu i zburzyć jej piękny świat",
+          "wyjasnienie": "Fabryka uświadamia Izabeli przepaść między arystokracją a światem pracy i grożący z jego strony bunt."
+        },
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.65,
+          "cytat": "W owym czasie dużo mówiono o zbliżającym się końcu starego świata",
+          "wyjasnienie": "Lęk Izabeli łączy się z przeczuciem końca epoki, które dzieli jej ojciec."
+        },
+        {
+          "nazwa": "arystokracja i wielki świat",
+          "waznosc": 0.5,
+          "cytat": "jak gorąco kocha tę swoją duchową ojczyznę, gdzie kryształowe pająki zastępują słońce, dywany — ziemię, posągi i kolumny — drzewa",
+          "wyjasnienie": "Zagrożenie sprawia, że Izabela odkrywa przywiązanie do sztucznego świata salonów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 46,
+      "do_akapitu": 55,
+      "tytul": "Targ nazwisk i majątków",
+      "streszczenie": "Izabela przyjmuje zasadę, że małżeństwo to dobór nazwisk i majątków, ale z opowieści mężatek wynosi wstręt do małżeństwa i chłodem odstrasza kolejnych konkurentów w Rzymie i Paryżu. Gdy rozchodzą się wieści o ruinie ojca, zostaje jej tylko dwóch starych kandydatów, baron i marszałek, którzy budzą w niej odrazę.",
+      "miejsce": "salony wielkiego świata",
+      "powod_podzialu": "Opowieść wraca z fabryki do salonów Rzymu i Paryża, gdzie rozgrywały się starania konkurentów o rękę Izabeli.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "chłodna, wybredna i zaniepokojona",
+          "cytat": "„I nie ma szczęścia w małżeństwach” — dodawała po cichu panna Izabela",
+          "wyjasnienie": "Izabela odrzuca kolejnych konkurentów, a po ruinie ojca staje przed wyborem między odrazą a utratą pozycji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Fragment przedstawia poglądy i decyzje Izabeli w sprawie małżeństwa, które napędzą dalszą fabułę.",
+      "motywy": [
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.85,
+          "cytat": "aby przyszły towarzysz — podobał się jej, miał piękne nazwisko i odpowiedni majątek",
+          "wyjasnienie": "Małżeństwo jest dla Izabeli sposobem utrzymania się w wielkim świecie, a nie sprawą uczucia."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.7,
+          "cytat": "Nagle rozeszły się wieści o złym stanie interesów pana Tomasza i — z całego legionu konkurentów — zostało pannie Izabeli tylko dwu poważnych",
+          "wyjasnienie": "Wartość Izabeli na rynku małżeńskim spada razem z majątkiem ojca."
+        },
+        {
+          "nazwa": "kobieta niedostępna",
+          "waznosc": 0.5,
+          "cytat": "Toteż mając lat osiemnaście, panna Izabela tyranizowała mężczyzn chłodem.",
+          "wyjasnienie": "Chłód Izabeli wobec mężczyzn tworzy wokół niej pustkę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 56,
+      "do_akapitu": 61,
+      "tytul": "Kochanka marmurowego Apollina",
+      "streszczenie": "Izabela, która nigdy nie była zakochana, ustawia w gabinecie kopię posągu Apollina, a w marzeniach bóg zstępuje do niej nocą i przybiera rysy mężczyzn, którzy ją zachwycili. W takiej chwili rozmarzenia zobaczył ją przed rokiem Wokulski i od tej pory nie zaznał spokoju.",
+      "miejsce": "gabinet panny Izabeli",
+      "powod_podzialu": "Akcja przenosi się z salonów do gabinetu i sypialni Izabeli, gdzie stoi posąg Apollina.",
+      "konflikt": 0.15,
+      "waznosc": 0.75,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": 0.5,
+          "emocje": "rozmarzona, zmysłowa i nieobecna",
+          "cytat": "Przypatrywała mu się całymi godzinami, myślała o nim i kto wie, ile pocałunków ogrzało ręce i nogi marmurowego bóstwa?",
+          "wyjasnienie": "Izabela kocha idealny posąg i ucieka w marzenia, zamiast kochać żywych ludzi."
+        },
+        {
+          "nazwa": "Apollo",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "boski, czuły i tajemniczy",
+          "cytat": "nieśmiertelny zstąpił ze swego piedestału i przyszedł do niej w laurowym wieńcu na głowie, jaśniejący mistycznym blaskiem",
+          "wyjasnienie": "Ożywiony w marzeniach posąg jest idealnym kochankiem Izabeli i przybiera twarze podziwianych przez nią mężczyzn."
+        },
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "oczarowany i niespokojny",
+          "cytat": "Przed rokiem w jednej z takich chwil zobaczył pannę Izabelę Wokulski. Odtąd serce jego nie zaznało spokoju.",
+          "wyjasnienie": "Wokulski zakochuje się w Izabeli, widząc ją w chwili nieziemskiego zamyślenia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena odsłania wewnętrzne życie Izabeli i jej idealną miłość, która tłumaczy jej chłód wobec mężczyzn.",
+      "motywy": [
+        {
+          "nazwa": "miłość idealna",
+          "waznosc": 0.85,
+          "cytat": "nareszcie miłość idealna, najdziwniejsza, o jakiej słyszano",
+          "wyjasnienie": "Izabela kocha marmurowy ideał, z którym żaden żywy mężczyzna nie może się równać."
+        },
+        {
+          "nazwa": "marzenie i iluzja",
+          "waznosc": 0.6,
+          "cytat": "szeptał on, bóg światła, tajemnice nieba i ziemi, jakich dotychczas nie wypowiedziano w śmiertelnym języku",
+          "wyjasnienie": "Półrzeczywiste wizje zastępują Izabeli prawdziwe uczucia."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Odtąd serce jego nie zaznało spokoju.",
+          "wyjasnienie": "Wokulski zakochuje się w wyobrażeniu anielskiej Izabeli, co zapowiada jego dramat."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 62,
+      "do_akapitu": 62,
+      "tytul": "Arystokrata wśród garbarzy",
+      "streszczenie": "Pan Tomasz na znak rzekomo postępowych przekonań gra w wista w Resursie Kupieckiej z garbarzami i szczotkarzami i głosi, że arystokracja powinna przodować mieszczaństwu. Mieszczanie chwalą go za spełnianie obowiązków wobec kraju, które ogranicza się do wieczornej gry w karty.",
+      "miejsce": "Resursa Kupiecka",
+      "powod_podzialu": "Akcja przenosi się do Resursy Kupieckiej, gdzie pan Tomasz spędza wieczory.",
+      "konflikt": 0.1,
+      "waznosc": 0.35,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "zadowolony z siebie i pozujący",
+          "cytat": "że arystokracja nie powinna zasklepiać się w wyłączności, ale przodować oświeconemu mieszczaństwu, a przez nie narodowi",
+          "wyjasnienie": "Łęcki udaje demokratę wśród kupców, choć jego patriotyzm sprowadza się do gry w wista."
+        },
+        {
+          "nazwa": "członkowie Resursy Kupieckiej",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "dumni i pochlebni",
+          "cytat": "dumni dziś garbarze, szczotkarze i dystylatorzy raczyli przyznawać, że pan Tomasz jest jedynym arystokratą",
+          "wyjasnienie": "Mieszczanie schlebiają arystokracie, który zniżył się do ich towarzystwa."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena w całości ośmiesza pozorną demokratyzację pana Tomasza.",
+      "motywy": [
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.6,
+          "cytat": "Tam z pomiatanymi niegdyś garbarzami, szczotkarzami i dystylatorami grywał w wista",
+          "wyjasnienie": "Zubożały arystokrata zbliża się do mieszczaństwa, którym dawniej gardził."
+        },
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.5,
+          "cytat": "Mogli byli dodać: spełnia co dzień od dziewiątej wieczór do północy.",
+          "wyjasnienie": "Narrator ironicznie pokazuje, że obywatelskie zasługi Łęckiego są tylko pozą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 63,
+      "do_akapitu": 95,
+      "tytul": "Samotność i groźba sprzedaży siebie",
+      "streszczenie": "Bezsenna Izabela chodzi nocą po pustym salonie i opłakuje utracony blask towarzystwa. Odwiedzająca ją hrabina Karolowa wyrzuca jej odrzucenie konkurentów, namawia do małżeństwa z marszałkiem lub baronem i ujawnia, że ojciec stracił wszystko, a ktoś wykupił jego weksle, więc Izabela postanawia sprzedać serwis i srebra.",
+      "miejsce": "salon Łęckich",
+      "powod_podzialu": "Akcja wraca do mieszkania Łęckich, do salonu, po którym Izabela chodzi nocą.",
+      "konflikt": 0.65,
+      "waznosc": 0.8,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "samotna, upokorzona i rozgorączkowana",
+          "cytat": "Więc mam wahać się pomiędzy sprzedaniem siebie i serwisu?…",
+          "wyjasnienie": "Izabela broni się przed małżeństwem z obrzydliwym starcem i postanawia ratować ojca sprzedażą rodowego serwisu."
+        },
+        {
+          "nazwa": "hrabina Karolowa",
+          "waznosc": 0.7,
+          "nastroj": -0.3,
+          "emocje": "zgryźliwa, pouczająca i sentymentalna",
+          "cytat": "Nie można przecie dla jakiejś idiosynkrazji poświęcić bytu ojca, a choćby Flory i waszej służby.",
+          "wyjasnienie": "Ciotka uświadamia Izabeli ruinę ojca i nakłania ją do małżeństwa z bogatym starcem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela przeżywa samotność i musi podjąć decyzję wobec grożącej rodzinie katastrofy finansowej.",
+      "motywy": [
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.65,
+          "cytat": "Jest tylko ona i niewidzialny pająk smutku, który zawsze zasnuwa szarą siecią te miejsca, gdzie byliśmy szczęśliwi i skąd szczęście uciekło.",
+          "wyjasnienie": "Pusty salon przypomina Izabeli utracone powodzenie i jej obecne opuszczenie."
+        },
+        {
+          "nazwa": "małżeństwo z rozsądku",
+          "waznosc": 0.75,
+          "cytat": "Na koniec, mogę cię zapewnić, że położenie pięknej kobiety, mającej starego męża, nie należy do najgorszych.",
+          "wyjasnienie": "Hrabina traktuje małżeństwo jako obowiązek ratowania rodziny, a nie sprawę serca."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.8,
+          "cytat": "Zapewne wiesz, że ojciec stracił wszystko, nawet resztę twego posagu?",
+          "wyjasnienie": "Ruina majątkowa Łęckich zagraża ich pozycji i zmusza Izabelę do trudnych wyborów."
+        }
+      ]
+    }
+  ]
+}

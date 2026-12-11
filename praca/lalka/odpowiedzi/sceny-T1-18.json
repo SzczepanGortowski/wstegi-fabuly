@@ -1,0 +1,1004 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 10,
+      "tytul": "Interesy ustępują teatralnej manii",
+      "streszczenie": "Rzecki dziwi się nowej manii Wokulskiego na punkcie włoskiego teatru. Stary Szlangbaum, mając pilny interes, na próżno goni Wokulskiego po mieście, od sklepu przez oranżerię Bardeta po teatr, targując się po drodze z dorożkarzem.",
+      "miejsce": "ulice Warszawy",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.3,
+      "waznosc": 0.35,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.8,
+          "nastroj": -0.5,
+          "emocje": "zdenerwowany, skąpy i rozżalony",
+          "cytat": "zgodził się na wszystkie warunki bezwstydnego dorożkarza i jęcząc pojechał do teatru",
+          "wyjasnienie": "Stary kupiec bezskutecznie ściga Wokulskiego, by załatwić z nim zyskowny interes."
+        },
+        {
+          "nazwa": "ogrodniczek",
+          "waznosc": 0.2,
+          "nastroj": -0.3,
+          "emocje": "niechętny i opryskliwy",
+          "cytat": "odparł ogrodniczek z taką miną, jakby owym krzywym nożem chciał gardło poderżnąć Szlangbaumowi",
+          "wyjasnienie": "Pracownik Bardeta zdradza, że Wokulski pojechał do teatru."
+        },
+        {
+          "nazwa": "dorożkarz",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "uparty i wyrachowany",
+          "cytat": "oświadczył, iż za żadne w świecie skarby nie pojedzie dalej, chyba że kupiec da mu czterdzieści groszy za kurs",
+          "wyjasnienie": "Woźnica wymusza na Szlangbaumie wyższą zapłatę za kurs."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Komiczna pogoń Szlangbauma pokazuje, jak bardzo nowa namiętność Wokulskiego odciąga go od interesów.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "ten sam Wokulski nabrał dziś nadzwyczajnego gustu do widowisk teatralnych",
+          "wyjasnienie": "Nagłe zamiłowanie Wokulskiego do teatru jest w istocie drogą do zbliżenia się do panny Izabeli."
+        },
+        {
+          "nazwa": "antysemityzm",
+          "waznosc": 0.4,
+          "cytat": "jaka teraz w świecie chrześcijańskim panuje złość i niesprawiedliwość, i zajadłość na Żydów",
+          "wyjasnienie": "Szlangbaum odczytuje drobne krzywdy jako przejaw powszechnej niechęci do Żydów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 11,
+      "do_akapitu": 33,
+      "tytul": "Sklep porzucony dla teatru",
+      "streszczenie": "Szlangbaum żali się Rzeckiemu, że Wokulski zaniedbuje interesy, a Wokulski odrzuca zaproszenie wpływowego mecenasa, bo musi być w teatrze. Subiekci Oberman i Zięba opuszczają sklep dla Rossiego, w końcu zaś Wokulski wręcza Rzeckiemu bilet i kosztowny album dla aktora.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Szlangbaum wraca do sklepu Wokulskiego, by poskarżyć się Rzeckiemu.",
+      "konflikt": 0.35,
+      "waznosc": 0.45,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.85,
+          "nastroj": -0.3,
+          "emocje": "zdumiony, zgorszony i urażony",
+          "cytat": "Powariowali z tym teatrem! — zawołał. — Może jeszcze i mnie tam wyciągną?…",
+          "wyjasnienie": "Stary subiekt z rosnącym niepokojem obserwuje, jak teatralna mania ogarnia cały sklep."
+        },
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.35,
+          "nastroj": -0.2,
+          "emocje": "lamentujący, potem rozczulony",
+          "cytat": "Ja miałem taki interes, żeby on za pięć dni mógł od swego kapitału zarobić trzysta rubli",
+          "wyjasnienie": "Szlangbaum skarży się na nieobecność Wokulskiego i dostaje od Rzeckiego pełnomocnictwo."
+        },
+        {
+          "nazwa": "mecenas",
+          "waznosc": 0.25,
+          "nastroj": -0.2,
+          "emocje": "uprzejmy, potem dotknięty",
+          "cytat": "co nawet trochę dotknęło mecenasa, który zaraz wyszedł i pożegnał ich obojętnie",
+          "wyjasnienie": "Doradca arystokracji zaprasza Wokulskiego na sesję i zostaje odprawiony."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.2,
+          "emocje": "pochłonięty i niecierpliwy",
+          "cytat": "Mój drogi, dziś Rossi gra Makbeta, siądź z łaski swej w pierwszym rzędzie krzeseł",
+          "wyjasnienie": "Wokulski przedkłada teatr nad interesy i wciąga Rzeckiego w obdarowywanie Rossiego."
+        },
+        {
+          "nazwa": "Oberman",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "zniecierpliwiony i niechętny",
+          "cytat": "A tak, że o wpół do ósmej muszę być z naszym panem w teatrze",
+          "wyjasnienie": "Inkasent odmawia rozliczenia, bo ma towarzyszyć Wokulskiemu w teatrze."
+        },
+        {
+          "nazwa": "Zięba",
+          "waznosc": 0.15,
+          "nastroj": 0.4,
+          "emocje": "uśmiechnięty i grzeczny",
+          "cytat": "Idę z wieńcami dla Rossiego — szepnął grzeczny pan Zięba z jeszcze milszym uśmiechem.",
+          "wyjasnienie": "Subiekt opuszcza sklep przed czasem, by zanieść wieńce aktorowi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest świadkiem i ofiarą wszystkich dziwactw Wokulskiego, a jego niepokój spina całą scenę.",
+      "motywy": [
+        {
+          "nazwa": "handel i kupiectwo",
+          "waznosc": 0.6,
+          "cytat": "głupia historia z tym teatrem, nade wszystko z tym, że Stach zaniedbuje interesa",
+          "wyjasnienie": "Dla Rzeckiego teatralna mania jest przede wszystkim zagrożeniem dla porządku sklepu."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.5,
+          "cytat": "No i naturalnie pan Ignacy musiał pójść do teatru, ażeby nie zrobić przykrości Stachowi.",
+          "wyjasnienie": "Mimo urazy Rzecki spełnia prośbę Wokulskiego z przywiązania do niego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 34,
+      "do_akapitu": 73,
+      "tytul": "Teatr odsłania zauroczenie Wokulskiego",
+      "streszczenie": "Rzecki w staroświeckim stroju staje się w teatrze pośmiewiskiem elegantów, więc oddaje miejsce i album Pifkemu. Z ósmego rzędu dostrzega Wokulskiego zapatrzonego w lożę Łęckich i pannę Izabelę zachwyconą Rossim, podejrzewa nawet, że Wokulski dyryguje klaką. Wychodząc, próbuje przekonać sam siebie, że to tylko przywidzenia.",
+      "miejsce": "teatr podczas przedstawienia Makbeta",
+      "powod_podzialu": "Rzecki przychodzi do teatru na przedstawienie z udziałem Rossiego.",
+      "konflikt": 0.4,
+      "waznosc": 0.7,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "zawstydzony, spostrzegawczy i zaniepokojony",
+          "cytat": "Wokulski ma przecież zbyt wiele rozumu, ażeby mógł przypuszczać, że coś z tego być może",
+          "wyjasnienie": "Stary subiekt, wyśmiany przez elegantów, staje się bystrym obserwatorem uczucia Wokulskiego."
+        },
+        {
+          "nazwa": "Pifke",
+          "waznosc": 0.3,
+          "nastroj": 0.7,
+          "emocje": "jowialny i chętny",
+          "cytat": "Ba, któż by Rossiego nie uwielbiał! — odpowiedział Pifke.",
+          "wyjasnienie": "Fabrykant pierników zastępuje Rzeckiego w pierwszym rzędzie i wręcza album aktorowi."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "zapatrzony i zamagnetyzowany",
+          "cytat": "Siedział bez ruchu, jak człowiek śpiący, z szeroko otwartymi oczyma.",
+          "wyjasnienie": "Wokulski zamiast na scenę patrzy na lożę panny Izabeli i dyskretnie kieruje oklaskami."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.5,
+          "nastroj": 0.6,
+          "emocje": "rozmarzona i zachwycona",
+          "cytat": "przysłaniała twarz do połowy wachlarzem i cudownymi, rozmarzonymi oczyma zdawała się pożerać aktora",
+          "wyjasnienie": "Panna Izabela obojętna na salę ożywia się tylko na widok Rossiego."
+        },
+        {
+          "nazwa": "Rossi",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "pewny siebie i wyniosły",
+          "cytat": "Wielki aktor nie kiwnął nawet głową Pifkemu; natomiast złożył głęboki ukłon w kierunku loży, gdzie siedziała panna Izabela",
+          "wyjasnienie": "Włoski aktor przyjmuje hołdy i kłania się w stronę loży Izabeli."
+        },
+        {
+          "nazwa": "eleganci",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "szydzący i wyniośli",
+          "cytat": "Pewnie jakiś szlachcic z Wołynia — mówili eleganci. — Ale co on ma pod pachą?…",
+          "wyjasnienie": "Bywalcy teatru wyśmiewają staroświecki strój Rzeckiego."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.05,
+          "nastroj": 0.0,
+          "emocje": "obojętny",
+          "cytat": "",
+          "wyjasnienie": "Ojciec Izabeli siedzi w loży, nie biorąc udziału w zdarzeniach."
+        },
+        {
+          "nazwa": "hrabina, ciotka Izabeli",
+          "waznosc": 0.05,
+          "nastroj": 0.0,
+          "emocje": "obojętna",
+          "cytat": "",
+          "wyjasnienie": "Ciotka towarzyszy Izabeli w loży i rozmawia z nią w przerwach."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Oczami Rzeckiego czytelnik widzi po raz pierwszy, że Wokulski jest zauroczony Izabelą, a ona Rossim.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.85,
+          "cytat": "Rzecki parę razy w życiu widział ludzi zamagnetyzowanych i zdawało mu się, że Wokulski ma taki wyraz fizjognomii, jak gdyby był zamagnetyzowany przez ową lożę.",
+          "wyjasnienie": "Wokulski wpatruje się w Izabelę, która zachwyca się kim innym."
+        },
+        {
+          "nazwa": "romantyzm i przeszłość",
+          "waznosc": 0.4,
+          "cytat": "Ja jestem człowiek innej epoki, nawet nazywają mnie bonapartystą i romantykiem",
+          "wyjasnienie": "Rzecki czuje się w nowoczesnym teatrze reliktem dawnych czasów."
+        },
+        {
+          "nazwa": "kompromitacja i wstyd",
+          "waznosc": 0.35,
+          "cytat": "Powszechnie brano go za cudzoziemca; lecz gdy spytał kogoś ze służby: którędy iść do krzeseł? — wybuchnął śmiech.",
+          "wyjasnienie": "Staroświecki subiekt zostaje wyśmiany przez warszawską publiczność."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 74,
+      "do_akapitu": 77,
+      "tytul": "Marsylianka budzi dawnego żołnierza",
+      "streszczenie": "Chcąc zagłuszyć podejrzenia, Rzecki idzie do restauracji, wypija siedem kufli piwa i rwie się do zatargu z czterema Niemcami. Gdy orkiestra gra Marsyliankę, wzruszony wspomnieniem Węgier ucieka z lokalu.",
+      "miejsce": "restauracja z muzyką",
+      "powod_podzialu": "Po wyjściu z teatru Rzecki idzie do restauracji.",
+      "konflikt": 0.2,
+      "waznosc": 0.2,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.95,
+          "nastroj": 0.2,
+          "emocje": "podchmielony, zadziorny i wzruszony",
+          "cytat": "Pan Ignacy przypomniał sobie Węgry, piechotę, Augusta Katza i czując, że mu łzy nabiegają do oczu, że się lada chwilę rozpłacze",
+          "wyjasnienie": "Rzecki topi niepokój w piwie, aż muzyka przywołuje jego żołnierską przeszłość."
+        },
+        {
+          "nazwa": "muzykanci",
+          "waznosc": 0.15,
+          "nastroj": 0.3,
+          "emocje": "obojętni",
+          "cytat": "gdy wtem muzyka złożona ze skrzypców, arfy i fortepianu zagrała",
+          "wyjasnienie": "Restauracyjna kapela gra Marsyliankę, która wzrusza Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena w całości pokazuje wewnętrzny stan Rzeckiego i jego przywiązanie do romantycznej przeszłości.",
+      "motywy": [
+        {
+          "nazwa": "romantyzm i przeszłość",
+          "waznosc": 0.7,
+          "cytat": "jako starszemu wiekiem tudzież byłemu oficerowi węgierskiej piechoty, która przecież porządnie biła Niemców",
+          "wyjasnienie": "Wspomnienie Węgier i Marsylianka ożywiają w Rzeckim dawnego żołnierza."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.3,
+          "cytat": "I znowu usiłował myśleć o czym innym.",
+          "wyjasnienie": "Rzecki próbuje zagłuszyć niepokój o przyjaciela."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 78,
+      "do_akapitu": 83,
+      "tytul": "Pijany powrót starego subiekta",
+      "streszczenie": "Na ulicy Rzecki odkrywa, że jest pijany, idzie zygzakiem i liczy gwiazdy. Pod bramą swojego domu dzwoni na stróża i wyrzuca Stachowi, że wysłał go do teatru.",
+      "miejsce": "ulica i brama domu Rzeckiego",
+      "powod_podzialu": "Rzecki wybiega z restauracji na ulicę.",
+      "konflikt": 0.1,
+      "waznosc": 0.1,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.0,
+          "emocje": "pijany, zdezorientowany i rozdrażniony",
+          "cytat": "Podły stróż! — mruknął. — Ja muszę wstać o szóstej, a on do wpół do drugiej trzyma mnie na ulicy",
+          "wyjasnienie": "Rzecki wraca do domu po raz pierwszy od lat podchmielony."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, a jego upojenie świadczy o tym, jak wytrąciły go z równowagi wieczorne obserwacje.",
+      "motywy": [
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.5,
+          "cytat": "teraz dopiero przekonał się, że warszawskie chodniki są nadzwyczaj nierówne",
+          "wyjasnienie": "Narrator z humorem opisuje pijacki powrót porządnego subiekta."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.3,
+          "cytat": "Po co ten Stach wysłał mnie do teatru!",
+          "wyjasnienie": "Nawet pijany Rzecki myśli o Wokulskim, który wytrącił go z rutyny."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 84,
+      "do_akapitu": 100,
+      "tytul": "Koszmar o upadku Wokulskiego",
+      "streszczenie": "W domu Rzecki śni, że Wokulski goni Izabelę na wieżę ratuszową i spada, a Pifke wręcza Rossiemu jego stare nankinowe spodnie ku uciesze całego teatru. Rano budzi się spóźniony, z bólem głowy, i szuka pretekstów, by nie iść do sklepu.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Rzecki wchodzi przez sień do swojego mieszkania.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.95,
+          "nastroj": -0.5,
+          "emocje": "przerażony, skacowany i zawstydzony",
+          "cytat": "Niepodobna! — mruknął. — Stach nie jest aż tak głupi",
+          "wyjasnienie": "Rzecki we śnie przeżywa lęk o Wokulskiego, którego na jawie nie chce dopuścić do świadomości."
+        },
+        {
+          "nazwa": "Ir",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "senny i obojętny",
+          "cytat": "jego jednooki pudel Ir, nie podnosząc się z pościeli, parę razy szczeknął",
+          "wyjasnienie": "Pies Rzeckiego komicznie odszczekuje swemu panu przez sen."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Sny Rzeckiego przekładają jego obserwacje z teatru na proroczy obraz klęski Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "sen i przeczucie",
+          "waznosc": 0.7,
+          "cytat": "a Wokulski, chcąc lecieć za nią, runął z wysokości dziesięciu pięter na ziemię",
+          "wyjasnienie": "Senny obraz zapowiada, że pogoń za Izabelą zakończy się upadkiem Wokulskiego."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "Rzeckiemu zdawało się, że Wokulski patrzy tak na pannę Izabelę.",
+          "wyjasnienie": "Podświadomość Rzeckiego odgaduje uczucie Wokulskiego do Izabeli."
+        },
+        {
+          "nazwa": "kompromitacja i wstyd",
+          "waznosc": 0.4,
+          "cytat": "Cały teatr wybucha śmiechem; wszystkie oczy i wszystkie wskazujące palce skierowują się na ósmy rząd krzeseł",
+          "wyjasnienie": "Drugi sen powtarza upokorzenie, którego Rzecki doznał w teatrze."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 101,
+      "do_akapitu": 183,
+      "tytul": "Kamienica Łęckich budzi podejrzenia",
+      "streszczenie": "Spóźniony Rzecki czyta anonim od baronowej Krzeszowskiej i dowiaduje się od Klejna, że Wokulski przez Szlangbauma kupuje kamienicę Łęckich; rozmowa z Henrykiem Szlangbaumem rodzi wzajemną nieufność, a chłodne przyjęcie zasmuca Wokulskiego. Wieczorem Mraczewski opowiada, że Wokulski odrzucił zyskowną podróż z Suzinem do Paryża, co pogłębia niepokój Rzeckiego.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Rzecki przychodzi spóźniony do sklepu.",
+      "konflikt": 0.45,
+      "waznosc": 0.65,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "podejrzliwy, zazdrosny i zatroskany",
+          "cytat": "To jest okropne, że Stach ma więcej zaufania do Żydów aniżeli do mnie",
+          "wyjasnienie": "Rzecki zbiera poszlaki o zakupie kamienicy i czuje się odsunięty przez przyjaciela."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.4,
+          "nastroj": 0.0,
+          "emocje": "lękliwy i plotkarski",
+          "cytat": "Bo to, uważa pan, nasz stary podobno kupuje dom Łęckiego, który właśnie jutro mają wierzyciele sprzedać przez licytację",
+          "wyjasnienie": "Subiekt przynosi anonim i zdradza plotkę o kupnie kamienicy Łęckich."
+        },
+        {
+          "nazwa": "Henryk Szlangbaum",
+          "waznosc": 0.35,
+          "nastroj": -0.5,
+          "emocje": "urażony, nieufny i gniewny",
+          "cytat": "Mój stary kupuje dom dla Wokulskiego, a oni myślą i pewnie mówią: ot, patrzajcie, znowu Żyd, lichwiarz zrujnował jednego katolika i pana z panów",
+          "wyjasnienie": "Szlangbaum milczy o interesie ojca i odbiera pytania Rzeckiego jako przejaw uprzedzeń."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.35,
+          "nastroj": -0.4,
+          "emocje": "zgorzkniały i samotny",
+          "cytat": "Wszyscy odwracają się ode mnie — mówił sobie — nawet Ignacy",
+          "wyjasnienie": "Wokulski, chłodno przyjęty przez Rzeckiego, czuje się opuszczony i szuka pociechy w myśli o Izabeli."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.45,
+          "nastroj": 0.4,
+          "emocje": "wesoły, gadatliwy i oburzony",
+          "cytat": "Ale słowo honoru, że zgłupiał. Bo przecież wiem, że jedzie na wystawę do Paryża, i to lada tydzień",
+          "wyjasnienie": "Powracający subiekt przynosi wieść o odrzuceniu przez Wokulskiego oferty Suzina."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.05,
+          "nastroj": 0.0,
+          "emocje": "obojętny",
+          "cytat": "",
+          "wyjasnienie": "Subiekt zgadza się zastąpić Rzeckiego następnego dnia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki skupia w sobie wszystkie docierające do sklepu wieści i to jego niepokój napędza scenę.",
+      "motywy": [
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.6,
+          "cytat": "Człowieku głupi czy nikczemny! Pomimo tylu życzliwych ostrzeżeń kupujesz jednak dom, który stanie się grobem twego w tak nieuczciwy sposób zdobytego majątku",
+          "wyjasnienie": "Anonim baronowej Krzeszowskiej rozpoczyna jej wrogą kampanię przeciw Wokulskiemu."
+        },
+        {
+          "nazwa": "antysemityzm",
+          "waznosc": 0.5,
+          "cytat": "Dziś wszyscy huzia! na Żydów. Niedługo już trzeba będzie zapuścić pejsy i włożyć jarmułkę",
+          "wyjasnienie": "Wzajemna podejrzliwość Rzeckiego i Henryka Szlangbauma ukazuje narastające uprzedzenia."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "bo taki człowiek jak on nie wariowałby dla kobiety, choćby nawet była nią sama — panna",
+          "wyjasnienie": "Rzecki zaczyna łączyć dziwactwa Wokulskiego z panną Izabelą, choć jeszcze się przed tym broni."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 184,
+      "do_akapitu": 193,
+      "tytul": "Sen o walącej się kamienicy",
+      "streszczenie": "Po spacerze Rzecki kładzie się wcześnie spać i śni, że Wokulski wbiega za Izabelą do walącego się domu. Rano zrywa się przed szóstą, gotów obejrzeć licytację, i swoim zgiełkiem budzi urażonego Ira.",
+      "miejsce": "mieszkanie Rzeckiego",
+      "powod_podzialu": "Po zamknięciu sklepu Rzecki wraca na noc do swojego mieszkania.",
+      "konflikt": 0.25,
+      "waznosc": 0.35,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.95,
+          "nastroj": -0.2,
+          "emocje": "niespokojny, zdeterminowany i ożywiony",
+          "cytat": "Jeżeli Szlangbaum kupi dom Łęckiego i da dziewięćdziesiąt tysięcy rubli, to znaczy, że go naprawdę Stach podstawił i już jest skończonym wariatem",
+          "wyjasnienie": "Rzecki postanawia sprawdzić na licytacji, czy jego obawy są uzasadnione."
+        },
+        {
+          "nazwa": "Ir",
+          "waznosc": 0.1,
+          "nastroj": -0.2,
+          "emocje": "rozespany i urażony",
+          "cytat": "Już ja tam wolę nie widzieć twojej chudości.",
+          "wyjasnienie": "Pudel obrażony fałszywym alarmem odwraca się do ściany."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Sen i decyzja Rzeckiego przygotowują scenę licytacji, w której ma się wyjaśnić tajemnica Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "sen i przeczucie",
+          "waznosc": 0.7,
+          "cytat": "Jakoż dom zawala się. Panna Izabela, uśmiechnięta, wylatuje z niego jak ptak, a Wokulskiego nie widać",
+          "wyjasnienie": "Senny obraz zapowiada, że kamienica i Izabela pogrążą Wokulskiego."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.5,
+          "cytat": "Na próżno zatrzymuje go pan Ignacy, aż pot oblewa mu całe ciało.",
+          "wyjasnienie": "Rzecki we śnie bezskutecznie próbuje ocalić przyjaciela."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 194,
+      "do_akapitu": 196,
+      "tytul": "Dysponent porzuca kantorek",
+      "streszczenie": "Rzecki biegnie do zamkniętego jeszcze sklepu i trzy godziny rachuje. O dziesiątej ku zdumieniu Lisieckiego wychodzi na miasto.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Rzecki przenosi się z mieszkania do sklepu.",
+      "konflikt": 0.1,
+      "waznosc": 0.1,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "pośpieszny i skupiony",
+          "cytat": "Potem biegnie do sklepu jeszcze zamkniętego, przez trzy godziny rachuje bez względu na ruch gości i rozmowy „panów”",
+          "wyjasnienie": "Rzecki odrabia obowiązki, by móc wyjść na licytację."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.4,
+          "nastroj": -0.1,
+          "emocje": "zdumiony i drwiący",
+          "cytat": "Koniec świata! — mruczy Lisiecki. — Musiało trafić się coś nadzwyczajnego",
+          "wyjasnienie": "Subiekt komentuje niezwykłe wyjście Rzeckiego w godzinach pracy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki łamie swój nienaruszalny porządek pracy, co pokazuje wagę jego niepokoju.",
+      "motywy": [
+        {
+          "nazwa": "handel i kupiectwo",
+          "waznosc": 0.5,
+          "cytat": "Musiało trafić się coś nadzwyczajnego, jeżeli ten safanduła wychodzi o takiej porze do miasta",
+          "wyjasnienie": "Wyjście Rzeckiego ze sklepu w godzinach handlu jest dla subiektów wydarzeniem bez precedensu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 197,
+      "do_akapitu": 208,
+      "tytul": "Sumienie kupca kontra ciekawość",
+      "streszczenie": "Przed sklepem Rzecki dręczony wyrzutami sumienia dostrzega w dorożce baronową Krzeszowską i idzie za nią na Miodową. Wstydzi się spotkania z Nowickim, a sumienie przybiera postać olbrzyma w żółtym kitlu, dopóki Rzecki nie stanie przed pałacem Paca.",
+      "miejsce": "Krakowskie Przedmieście i ulica Miodowa",
+      "powod_podzialu": "Rzecki wychodzi ze sklepu na ulicę.",
+      "konflikt": 0.3,
+      "waznosc": 0.25,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "rozdarty, zawstydzony i ciekawy",
+          "cytat": "Co mnie obchodzą licytacje choćby pałaców, nie tylko kamienic?",
+          "wyjasnienie": "Rzecki walczy z poczuciem obowiązku, idąc śladem baronowej do sądu."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.3,
+          "nastroj": -0.8,
+          "emocje": "nienawistna i zawzięta",
+          "cytat": "Rzecki w jej zapadłych oczach i lekko posiniałych ustach spostrzega wyraz głębokiej nienawiści",
+          "wyjasnienie": "Baronowa jedzie na licytację, patrząc z nienawiścią na sklep Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wewnętrzna walka Rzeckiego między obowiązkiem a troską o przyjaciela wypełnia całą scenę.",
+      "motywy": [
+        {
+          "nazwa": "sumienie i obowiązek",
+          "waznosc": 0.6,
+          "cytat": "Powiedz mi pan, panie Rzecki, jaki to porządny kupiec wałęsa się o tej porze po mieście?",
+          "wyjasnienie": "Sumienie Rzeckiego wyrzuca mu porzucenie sklepu."
+        },
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.4,
+          "cytat": "Rozumie się, że jedzie baba na Miodową. Taniej kosztowałaby ją podróż na miotle",
+          "wyjasnienie": "Baronowa jawi się Rzeckiemu jako złośliwa przeciwniczka Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 209,
+      "do_akapitu": 225,
+      "tytul": "Złudzenia bankruta przed licytacją",
+      "streszczenie": "Przed sądem Rzecki widzi gromady Żydów i przyjeżdżającego Łęckiego, który z miną milionera opowiada adwokatowi, że śnił o sprzedaży domu za sto dwadzieścia tysięcy. Stary Szlangbaum podejrzliwie zaczepia Rzeckiego.",
+      "miejsce": "przed gmachem sądu na Miodowej",
+      "powod_podzialu": "Rzecki dochodzi do gmachu sądu w dawnym pałacu Paca.",
+      "konflikt": 0.25,
+      "waznosc": 0.35,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "niepewny, pełen nadziei i zmieszany",
+          "cytat": "Jeżeli Łęcki weźmie sto dwadzieścia tysięcy za swój dom, to znaczy, że Stach nie zapłaci za niego dziewięćdziesięciu tysięcy rubli.",
+          "wyjasnienie": "Rzecki podsłuchuje Łęckiego i łudzi się, że plotki o Wokulskim są fałszywe."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.75,
+          "nastroj": 0.5,
+          "emocje": "pewny siebie i naiwnie optymistyczny",
+          "cytat": "a jednak dziś śniło mi się, że mój dom poszedł za sto dwadzieścia tysięcy",
+          "wyjasnienie": "Zrujnowany arystokrata przybywa na licytację przekonany, że zyska na sprzedaży domu."
+        },
+        {
+          "nazwa": "adwokat Łęckiego",
+          "waznosc": 0.2,
+          "nastroj": -0.1,
+          "emocje": "znudzony i sceptyczny",
+          "cytat": "przybiega do niego dżentelmen mający wszelakie pozory próżniaka, który jednakże jest adwokatem",
+          "wyjasnienie": "Adwokat zbywa nadzieje Łęckiego chrząknięciami."
+        },
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "czujny i podejrzliwy",
+          "cytat": "Czy może pan mnie szuka? — pyta sędziwy Żyd, bystro patrząc mu w oczy.",
+          "wyjasnienie": "Szlangbaum zauważa Rzeckiego i sprawdza, czy ten nie śledzi jego interesu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Łęcki ze swoimi złudzeniami ucieleśnia arystokrację, która nie dostrzega własnej ruiny.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.7,
+          "cytat": "Pan Łęcki bowiem nie wygląda tak jak bankrut, któremu licytują kamienicę, ale jak milioner",
+          "wyjasnienie": "Łęcki zachowuje pańską postawę mimo bankructwa."
+        },
+        {
+          "nazwa": "złudzenia i rzeczywistość",
+          "waznosc": 0.5,
+          "cytat": "Za parę godzin przekonasz się, że nie należy śmiać się ze snów",
+          "wyjasnienie": "Łęcki wierzy snom bardziej niż rachunkom, co zapowiada jego rozczarowanie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 226,
+      "do_akapitu": 238,
+      "tytul": "Sąd jako widowisko dla gawiedzi",
+      "streszczenie": "Rzecki trafia najpierw na rozprawę o oszustwo, potem na schodach słyszy, jak baronowa Krzeszowska błaga znudzonego adwokata, który woli bronić zabójcy. Ucieka przed jej lamentami pośród eleganckich dam ciekawych głośnego procesu.",
+      "miejsce": "sale i schody w gmachu sądu",
+      "powod_podzialu": "Rzecki wchodzi do wnętrza gmachu sądowego.",
+      "konflikt": 0.4,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zagubiony i speszony",
+          "cytat": "Ponieważ pan Ignacy nie chce być tym człowiekiem, więc spiesznie ucieka na dół",
+          "wyjasnienie": "Rzecki błądzi po sądzie i ucieka przed baronową."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.75,
+          "nastroj": -0.7,
+          "emocje": "histeryczna, roszczeniowa i rozżalona",
+          "cytat": "nędzny zabójca ma obrońcę, ale biedna, samotna kobieta na próżno szuka człowieka, który by ujął się za jej honorem",
+          "wyjasnienie": "Baronowa teatralnie domaga się od adwokata zaangażowania w licytację."
+        },
+        {
+          "nazwa": "adwokat baronowej",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "znudzony i zniecierpliwiony",
+          "cytat": "Nie sądzę, ażeby wizyta pani u Kapucynów wpłynęła na przebieg licytacji",
+          "wyjasnienie": "Adwokat zbywa baronową, bo bardziej zajmuje go efektowna sprawa o zabójstwo."
+        },
+        {
+          "nazwa": "eleganckie damy",
+          "waznosc": 0.15,
+          "nastroj": 0.5,
+          "emocje": "ciekawe i rozbawione",
+          "cytat": "potrącając młode, piękne i eleganckie kobiety, które przypędziła tu żądza wysłuchania sławnego procesu o zabójstwo",
+          "wyjasnienie": "Damy przychodzą na proces jak na przedstawienie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baronowa Krzeszowska swoim lamentem dominuje scenę i ujawnia swoje zaangażowanie w licytację.",
+      "motywy": [
+        {
+          "nazwa": "teatr i pozory",
+          "waznosc": 0.55,
+          "cytat": "To lepsze aniżeli teatr; aktorzy bowiem urzędowego widowiska grają jeżeli nie lepiej, to z pewnością realniej od dramatycznych.",
+          "wyjasnienie": "Sąd okazuje się dla wyższych sfer kolejną rozrywką, podobną do teatru."
+        },
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.4,
+          "cytat": "Gdyby jednak pan mecenas szczerze chciał, gdyby pobiegał",
+          "wyjasnienie": "Baronowa usiłuje wymusić na adwokacie działania, które pozwolą jej przejąć kamienicę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 239,
+      "do_akapitu": 249,
+      "tytul": "Podstawiony licytant za kilka rubli",
+      "streszczenie": "Ukryty w cukierni Rzecki podsłuchuje, jak zgarbiony Żyd namawia okazałego jegomościa, by udawał licytanta. Po targu o osiem rubli rozpoznaje w Żydzie starego Szlangbauma.",
+      "miejsce": "cukiernia na rogu Kapitulnej i Miodowej",
+      "powod_podzialu": "Rzecki ucieka z sądu na drugą stronę ulicy i chowa się w cukierni.",
+      "konflikt": 0.35,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.45,
+          "nastroj": -0.1,
+          "emocje": "ukryty i zaskoczony",
+          "cytat": "a pan Ignacy przez dziurkę gazety poznaje w nim starego Szlangbauma",
+          "wyjasnienie": "Rzecki przypadkiem odkrywa machinacje Szlangbauma przed licytacją."
+        },
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "przebiegły, oszczędny i uparty",
+          "cytat": "A jaką pan będzie miał reputację, kiedy się dowiedzą, że pan dobrodziej chciał kupić kamienicę za osiemdziesiąt tysięcy rubli?",
+          "wyjasnienie": "Szlangbaum werbuje podstawionego licytanta, by przeprowadzić zakup po myśli zleceniodawcy."
+        },
+        {
+          "nazwa": "okazały jegomość",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "wyniosły i chciwy",
+          "cytat": "Przecież, do diabła, muszę oddać za herbatę i ciastka!",
+          "wyjasnienie": "Zubożały jegomość o wyglądzie hrabiego sprzedaje swoją reputację za kilka rubli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szlangbaum prowadzi tu ukrytą grę, która przesądzi o wyniku licytacji.",
+      "motywy": [
+        {
+          "nazwa": "chciwość i targ",
+          "waznosc": 0.6,
+          "cytat": "Po kilkuminutowym targu strony godzą się na osiem rubli, z których siedem będą wypłacone po licytacji, a rubel natychmiast.",
+          "wyjasnienie": "Drobny targ o kilka rubli obnaża kulisy wielkiej transakcji."
+        },
+        {
+          "nazwa": "teatr i pozory",
+          "waznosc": 0.5,
+          "cytat": "żeby nie to, że pana dobrodzieja nikt nie zna w Warszawie, to ja bym panu za ten interes nie dał nawet dziesięć rubli",
+          "wyjasnienie": "Licytacja okazuje się grą z udziałem podstawionych aktorów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 250,
+      "do_akapitu": 256,
+      "tytul": "Sprzeczne modlitwy o jeden dom",
+      "streszczenie": "Szukając spokoju, Rzecki wchodzi do kościoła Kapucynów, gdzie widzi płaczącą w modlitwie baronową Krzeszowską i modlącego się z zadartą głową Łęckiego. Ironicznie zastanawia się, jak Bóg pogodzi ich sprzeczne prośby.",
+      "miejsce": "kościół Kapucynów",
+      "powod_podzialu": "Rzecki wychodzi z cukierni i wchodzi do kościoła Kapucynów.",
+      "konflikt": 0.2,
+      "waznosc": 0.25,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.1,
+          "emocje": "ironiczny i znużony",
+          "cytat": "Jestem pewny, iż modli się o to, ażeby dom Łęckiego poszedł za sześćdziesiąt tysięcy rubli",
+          "wyjasnienie": "Rzecki z ironią komentuje modlitwy obu stron licytacji."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.4,
+          "nastroj": -0.6,
+          "emocje": "żarliwa i zrozpaczona",
+          "cytat": "kornie zgięta ku ziemi; bije się w piersi i co chwilę podnosi chustkę do oczu",
+          "wyjasnienie": "Baronowa modli się o korzystny dla siebie wynik licytacji."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.4,
+          "nastroj": 0.2,
+          "emocje": "dumny i pełen nadziei",
+          "cytat": "energicznie wyprostowany, pomimo siwych włosów, i szepczący modlitwę z zadartą głową",
+          "wyjasnienie": "Łęcki prosi Boga o wysoką cenę za dom."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest obserwatorem, którego ironiczny komentarz nadaje scenie sens.",
+      "motywy": [
+        {
+          "nazwa": "religijność i interes",
+          "waznosc": 0.6,
+          "cytat": "zastanawiając się, w jaki też sposób dobry Bóg zadowolni sprzeczne żądania pani baronowej Krzeszowskiej i pana Tomasza Łęckiego",
+          "wyjasnienie": "Modlitwa staje się narzędziem walki o pieniądze."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.4,
+          "cytat": "Jestem pewny, że ten prosi Boga, ażeby jego dom poszedł za sto dwadzieścia tysięcy rubli",
+          "wyjasnienie": "Dla Łęckiego cena domu jest sprawą ratowania pozycji."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 257,
+      "do_akapitu": 271,
+      "tytul": "Przez tłum na licytację",
+      "streszczenie": "Rzecki, dręczony myślą o porzuconym sklepie, krąży wokół sądu, aż na sygnał licytacji rzuca się za tłumem Żydów. Okazały jegomość toruje sobie drogę pięściami, a stary subiekt omal nie zostaje zgnieciony w drzwiach, po czym przechodzi przez puste, słoneczne sale.",
+      "miejsce": "ulica przed sądem i korytarze sądu",
+      "powod_podzialu": "Rzecki opuszcza kościół i spaceruje po ulicy w pobliżu sądu.",
+      "konflikt": 0.35,
+      "waznosc": 0.2,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "zawstydzony, przytłoczony i zdumiony",
+          "cytat": "Nie wiedziałem, że tak trudno dostać się na licytację!",
+          "wyjasnienie": "Rzecki z trudem przedziera się przez tłum na salę licytacyjną."
+        },
+        {
+          "nazwa": "okazały jegomość",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "butny i pośpieszny",
+          "cytat": "Na bok, parchy, kiedy ja idę na licytację!",
+          "wyjasnienie": "Podstawiony licytant brutalnie toruje sobie drogę, udając zamożnego nabywcę."
+        },
+        {
+          "nazwa": "tłum Żydów",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "niecierpliwy i podziwiający",
+          "cytat": "Jakie on musi mieć pieniądze! — mruczy jeden z nich do swego sąsiada.",
+          "wyjasnienie": "Tłum licytantów rzuca się do drzwi i ulega pozorom okazałego jegomościa."
+        },
+        {
+          "nazwa": "woźny",
+          "waznosc": 0.1,
+          "nastroj": -0.3,
+          "emocje": "zirytowany",
+          "cytat": "Cóż to, panowie są bydło czy co?",
+          "wyjasnienie": "Woźny upomina tłoczących się licytantów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena prowadzona jest z perspektywy Rzeckiego, który po wahaniach w końcu dociera na licytację.",
+      "motywy": [
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.5,
+          "cytat": "Gniotą go, popychają, szarpią za odzież. Ktoś chwyta go za nogi, ktoś sięga do kieszeni, ktoś uderza go między łopatki.",
+          "wyjasnienie": "Przepychanka w drzwiach sądu ukazana jest z humorem."
+        },
+        {
+          "nazwa": "sumienie i obowiązek",
+          "waznosc": 0.4,
+          "cytat": "Nie wolałbyś to, stary łobuzie, pilnować sklepu?",
+          "wyjasnienie": "Rzecki nadal czuje, że zdradza swoje kupieckie powinności."
+        },
+        {
+          "nazwa": "teatr i pozory",
+          "waznosc": 0.3,
+          "cytat": "Jakie on musi mieć pieniądze! — mruczy jeden z nich do swego sąsiada.",
+          "wyjasnienie": "Tłum bierze podstawionego licytanta za bogacza."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 272,
+      "do_akapitu": 389,
+      "tytul": "Licytacja przesądza los kamienicy",
+      "streszczenie": "W sali licytacyjnej baronowa Krzeszowska i Łęcki próbują przez pokątnych doradców wpłynąć na cenę kamienicy, a Rzecki słyszy Żydów przepowiadających, że Łęccy zgubią Wokulskiego. Stary Szlangbaum z podstawionymi licytantami kupuje dom za dziewięćdziesiąt tysięcy rubli; baronowa wychodzi w spazmach, Łęcki oskarża adwokata. Rzecki próbuje wmówić sobie, że Wokulski nie ma z tym nic wspólnego.",
+      "miejsce": "sala licytacyjna w sądzie",
+      "powod_podzialu": "Rzecki wchodzi do głównej sali, gdzie odbywa się licytacja.",
+      "konflikt": 0.75,
+      "waznosc": 0.75,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.55,
+          "nastroj": -0.5,
+          "emocje": "przerażony, czujny i wypierający",
+          "cytat": "Więc już nawet przy licytacjach mówią o Wokulskim i o niej",
+          "wyjasnienie": "Rzecki obserwuje licytację i z przerażeniem słyszy plotki o Wokulskim i Izabeli."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.7,
+          "nastroj": -0.7,
+          "emocje": "zawiedziony, oburzony i bezradny",
+          "cytat": "Straciłem przez Żydów i adwokatów ze trzydzieści tysięcy rubli",
+          "wyjasnienie": "Łęcki traci kamienicę poniżej oczekiwań i obwinia za to innych."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.55,
+          "nastroj": -0.9,
+          "emocje": "histeryczna, zrozpaczona i mściwa",
+          "cytat": "Widzisz przed sobą kobietę skrzywdzoną i osamotnioną, której mienie, honor i spokój",
+          "wyjasnienie": "Baronowa przegrywa walkę o kamienicę i opuszcza salę w spazmach."
+        },
+        {
+          "nazwa": "stary Szlangbaum",
+          "waznosc": 0.65,
+          "nastroj": 0.3,
+          "emocje": "opanowany i przebiegły",
+          "cytat": "Dla jednego niewart, dla drugiego wart; ja zawsze robię tylko dobre interesa",
+          "wyjasnienie": "Szlangbaum kieruje licytacją i kupuje dom za dziewięćdziesiąt tysięcy rubli."
+        },
+        {
+          "nazwa": "zakrystian w szafirowych okularach",
+          "waznosc": 0.35,
+          "nastroj": 0.2,
+          "emocje": "służalczy i chciwy",
+          "cytat": "Słowo honoru, za ten dom śmiało można dać sto trzydzieści tysięcy",
+          "wyjasnienie": "Pokątny doradca wyłudza od Łęckiego pieniądze, obiecując podbić cenę."
+        },
+        {
+          "nazwa": "jegomość z miną łajdaka",
+          "waznosc": 0.3,
+          "nastroj": 0.1,
+          "emocje": "cyniczny i wyrachowany",
+          "cytat": "Co mi tam honor — mówi jegomość z łajdacką fizjognomią. — Da pani dziesięć rubli zadatku?",
+          "wyjasnienie": "Drugi naciągacz bierze zadatek od baronowej, by obniżyć cenę domu."
+        },
+        {
+          "nazwa": "Cynader",
+          "waznosc": 0.3,
+          "nastroj": 0.0,
+          "emocje": "chłodny i trzeźwy",
+          "cytat": "Ale ona jest głupia i Łęcki jest głupi, i oni wszyscy są głupi. I oni zgubią tego Wokulskiego, a on im nie da rady",
+          "wyjasnienie": "Lichwiarz przepowiada, że Łęccy doprowadzą Wokulskiego do zguby."
+        },
+        {
+          "nazwa": "Żyd z faworytami",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "niespokojny i rachujący",
+          "cytat": "Pan zna jego córkę, tę pannę Izabelę, panie Cynader?",
+          "wyjasnienie": "Wierzyciel Łęckiego rozważa szanse odzyskania pieniędzy i wspomina Izabelę."
+        },
+        {
+          "nazwa": "adwokat Łęckiego",
+          "waznosc": 0.25,
+          "nastroj": -0.3,
+          "emocje": "znudzony i podrażniony",
+          "cytat": "Po spłaceniu hipotecznych długów zyskuje pan trzydzieści tysięcy rubli",
+          "wyjasnienie": "Adwokat odpiera zarzuty Łęckiego, wskazując na realny wynik licytacji."
+        },
+        {
+          "nazwa": "adwokat baronowej",
+          "waznosc": 0.15,
+          "nastroj": -0.2,
+          "emocje": "pośpieszny i obojętny",
+          "cytat": "Prędzej, panie, prędzej, bo dalibóg! nie ma czasu",
+          "wyjasnienie": "Adwokat licytuje dla baronowej tylko na początku i odchodzi."
+        },
+        {
+          "nazwa": "okazały jegomość",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "pewny siebie",
+          "cytat": "",
+          "wyjasnienie": "Podstawiony licytant podbija cenę na znak Szlangbauma."
+        },
+        {
+          "nazwa": "mizerny Żydek",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "blady i posłuszny",
+          "cytat": "Osiemdziesiąt osiem i sto rubli — mówi mizerny Żydek.",
+          "wyjasnienie": "Drugi podstawiony licytant działa według wskazówek Szlangbauma."
+        },
+        {
+          "nazwa": "komornik",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "urzędowy i rzeczowy",
+          "cytat": "powtarza komornik i uderza małym młotkiem o zielone sukno",
+          "wyjasnienie": "Komornik prowadzi licytację i przybija sprzedaż."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.05,
+          "nastroj": 0.0,
+          "emocje": "usłużny",
+          "cytat": "",
+          "wyjasnienie": "Maruszewicz wyprowadza z sali płaczącą baronową."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Łęcki ponosi w tej scenie realną klęskę majątkową, która wiąże jego los z Wokulskim, ukrytym nabywcą domu.",
+      "motywy": [
+        {
+          "nazwa": "upadek arystokracji",
+          "waznosc": 0.7,
+          "cytat": "Pan Łęcki patrzy na niego szklanymi oczyma, ale jeszcze nie może zorientować się w sytuacji.",
+          "wyjasnienie": "Łęcki traci dom i nie rozumie mechanizmów, które o tym zdecydowały."
+        },
+        {
+          "nazwa": "chciwość i targ",
+          "waznosc": 0.6,
+          "cytat": "Niech będzie dziewięćdziesiąt — kończy stary Szlangbaum uderzając ręką w stół.",
+          "wyjasnienie": "Licytacja to gra pośredników, naciągaczy i podstawionych licytantów."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.5,
+          "cytat": "I z tą panną Izabelą farsa, plotki",
+          "wyjasnienie": "Rzecki chce wierzyć, że krążące pogłoski o Wokulskim i Izabeli to tylko plotki."
+        }
+      ]
+    }
+  ]
+}

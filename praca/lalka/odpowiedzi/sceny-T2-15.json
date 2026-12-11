@@ -1,0 +1,474 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 20,
+      "tytul": "Bonapartystyczne złudzenia gasnącego subiekta",
+      "streszczenie": "Rzecki snuje w pamiętniku fantastyczne kombinacje polityczne, w których Bismarck pomoże młodemu Napoleonowi zostać cesarzem Francji. Potem wyznaje, że podupada na zdrowiu, czuje się niepotrzebny w sklepie przejmowanym przez Szlangbauma i tęskni za podróżą na Węgry.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.15,
+      "waznosc": 0.35,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "rozmarzony, zmęczony i przygnębiony",
+          "cytat": "ale jak sobie człowiek pomyśli, że niedługo już nic nie będzie znaczył w sklepie, do niczego nie będzie miał już prawa",
+          "wyjasnienie": "Narrator pamiętnika przeplata polityczne marzenia z poczuciem własnego zmierzchu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią i narratorem, którego nastroje wypełniają scenę.",
+      "motywy": [
+        {
+          "nazwa": "polityka i wojna",
+          "waznosc": 0.6,
+          "cytat": "Bo chociaż dzisiaj nikt o nim nie myśli, ja przecie jestem pewny, że w tym rozgardiaszu on główną odegra rolę.",
+          "wyjasnienie": "Rzecki wciąż wierzy w odrodzenie bonapartyzmu jako w ratunek dla świata."
+        },
+        {
+          "nazwa": "starość i śmierć",
+          "waznosc": 0.6,
+          "cytat": "Chodzić wiele nie mogę, apetyt straciłem, nawet nie bardzo chce mi się pisać.",
+          "wyjasnienie": "Pierwsze objawy choroby zapowiadają koniec Rzeckiego."
+        },
+        {
+          "nazwa": "romantyzm i przeszłość",
+          "waznosc": 0.5,
+          "cytat": "A tak mi czasami tęskno, ażeby jeszcze choć raz przed śmiercią spojrzeć na Węgry",
+          "wyjasnienie": "Stary żołnierz tęskni za młodością i polami bitew."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 21,
+      "do_akapitu": 62,
+      "tytul": "Nowy pryncypał, nowe uprzedzenia",
+      "streszczenie": "Rzecki notuje, jak w mieście narasta wrogość do Żydów: wymyśla mu się w piwiarni, Szuman i Klejn zapowiadają antyżydowskie awantury. W sklepie Szlangbaum wyrzuca pracowników, żąda czołobitności i obraża się, gdy Lisiecki mówi mu, że nie ma tego, za co ludzie szli za Wokulskim w ogień.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Pamiętnik przechodzi od rozmyślań do wydarzeń w sklepie i w mieście, związanych z rządami Szlangbauma.",
+      "konflikt": 0.6,
+      "waznosc": 0.45,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": -0.5,
+          "emocje": "zgorszony, rozczarowany i odsunięty",
+          "cytat": "Za cóż ja się, u diabła, biłem z Austriakami?",
+          "wyjasnienie": "Rzecki z bólem obserwuje upadek ideałów i własne odsunięcie ze sklepu."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.75,
+          "nastroj": -0.2,
+          "emocje": "arogancki, urażony i władczy",
+          "cytat": "Naturalnie. Przecie jedzą mój chleb, mają u mnie zarobki! ja im płacę pensję",
+          "wyjasnienie": "Nowy właściciel sklepu rządzi twardą ręką i domaga się uległości."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.45,
+          "nastroj": -0.4,
+          "emocje": "oburzony i dumny",
+          "cytat": "Nie, panie. Bo on ma to, czego pan nie masz i mieć nie będziesz — rzekł Lisiecki bijąc się w piersi.",
+          "wyjasnienie": "Lisiecki staje w obronie zwolnionych i przeciwstawia Szlangbaumowi Wokulskiego."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "rozgoryczony i sarkastyczny",
+          "cytat": "Chwaliłem, bo to genialna rasa, ale podłe charaktery.",
+          "wyjasnienie": "Doktor, sam pochodzenia żydowskiego, zrażony do Szlangbaumów przepowiada konflikt."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "zawzięty i tajemniczy",
+          "cytat": "My wiemy, do czego oni są zdolni, gdyby mieli siłę.",
+          "wyjasnienie": "Klejn zapowiada rychłe zamieszki, czym niepokoi Rzeckiego."
+        },
+        {
+          "nazwa": "Zięba",
+          "waznosc": 0.15,
+          "nastroj": 0.1,
+          "emocje": "przymilny i gorliwy",
+          "cytat": "nie można drwić z wyznania, bo wyznanie to święta rzecz!",
+          "wyjasnienie": "Jedyny subiekt, który zostaje, schlebia nowemu pryncypałowi."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Szlangbaum jako nowy pan sklepu wywołuje wszystkie konflikty opisane w scenie.",
+      "motywy": [
+        {
+          "nazwa": "antysemityzm",
+          "waznosc": 0.85,
+          "cytat": "Ile razy wstąpię na piwo, zawsze ktoś napada mnie i wymyśla, że Stach sprzedał sklep Żydom.",
+          "wyjasnienie": "Sprzedaż sklepu Szlangbaumowi rozbudza w Warszawie niechęć do Żydów."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Pod tym względem byliby już dziś pierwszymi na świecie, gdyby ludzka wartość zasadzała się tylko na pieniądzach.",
+          "wyjasnienie": "Rzecki przeciwstawia wartość pieniądza wartości człowieka."
+        },
+        {
+          "nazwa": "przyjaźń i lojalność",
+          "waznosc": 0.45,
+          "cytat": "Jemu nie kłaniali się tak nisko, ale w każdym ruchu, w każdym spojrzeniu było widać, że by za nim poszli w ogień",
+          "wyjasnienie": "Oddanie ludzi dla Wokulskiego kontrastuje z uległością wymuszaną przez Szlangbauma."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 63,
+      "do_akapitu": 72,
+      "tytul": "Podróż, która nie może się zacząć",
+      "streszczenie": "Rzecki postanawia jechać na Węgry, a Wirski błyskawicznie załatwia mu paszport i pakuje kufer, co rozzłoszczony subiekt każe rozpakować. Martwi się słabnącym zdrowiem oraz Klejnem, który zaniedbuje sklep i obraca się w podejrzanym towarzystwie.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Pamiętnik przenosi się ze sklepu do mieszkania Rzeckiego, gdzie przygotowuje się do wyjazdu.",
+      "konflikt": 0.25,
+      "waznosc": 0.3,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "rozdrażniony, niezdecydowany i chory",
+          "cytat": "Czego oni, u diabła, chcą mnie się pozbyć?",
+          "wyjasnienie": "Rzecki pragnie wyjechać, ale nie potrafi się oderwać od dotychczasowego życia."
+        },
+        {
+          "nazwa": "Wirski",
+          "waznosc": 0.4,
+          "nastroj": 0.4,
+          "emocje": "zaradny i nadgorliwy",
+          "cytat": "Znowu wmieszał się Wirski, jednego dnia kupił mi podróżny kufer, drugiego dnia spakował mi rzeczy i mówi",
+          "wyjasnienie": "Rządca przyspiesza przygotowania do podróży Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki zmaga się z własną chorobą i niezdolnością do zmiany życia.",
+      "motywy": [
+        {
+          "nazwa": "starość i śmierć",
+          "waznosc": 0.6,
+          "cytat": "Wciąż brak mi apetytu, chudnę, źle sypiam, choć przez cały dzień jestem senny",
+          "wyjasnienie": "Objawy choroby Rzeckiego narastają."
+        },
+        {
+          "nazwa": "samotność i tęsknota",
+          "waznosc": 0.5,
+          "cytat": "Przez dwadzieścia lat nie widzieć ani zboża, ani lasu",
+          "wyjasnienie": "Rzecki tęskni za światem poza Warszawą, którego od lat nie widział."
+        },
+        {
+          "nazwa": "nowe idee społeczne",
+          "waznosc": 0.3,
+          "cytat": "Spóźnia się do sklepu, znosi jakieś książeczki, chodzi na sesje nie wiadomo z kim?",
+          "wyjasnienie": "Klejn wciąga się w działalność radykalnej młodzieży."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 73,
+      "do_akapitu": 105,
+      "tytul": "Sprawiedliwość w kamienicy Krzeszowskich",
+      "streszczenie": "Rzecki zapisuje historię Klejna: wracający baron Krzeszowski, za radą Maruszewicza, wynajmuje pokój bez sprawdzania lokatorów i wprowadzają się do niego wyrzuceni wcześniej studenci. Odtąd prześladują oni Maruszewicza grochem i krzykami o jego damach, a baronowa musi spokornieć.",
+      "miejsce": "kamienica baronowej Krzeszowskiej",
+      "powod_podzialu": "Rzecki przechodzi do opowieści o wydarzeniach w kamienicy baronowej Krzeszowskiej.",
+      "konflikt": 0.45,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "baron Krzeszowski",
+          "waznosc": 0.6,
+          "nastroj": 0.3,
+          "emocje": "beztroski, wyrachowany i obojętny",
+          "cytat": "Wszystko jedno — odpowiada baron. — Żonie mojej nie dokuczają, więc byle płacili",
+          "wyjasnienie": "Zadłużony baron dla pieniędzy wynajmuje pokój studentom wbrew żonie."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.6,
+          "nastroj": -0.6,
+          "emocje": "wściekły i skompromitowany",
+          "cytat": "Ale mnie dokuczają! — wybuchnął Maruszewicz. — Jeżeli okno otworzę, jeden z nich strzela do mnie grochem przez świstułę, co wcale nie jest przyjemne.",
+          "wyjasnienie": "Intrygant pada ofiarą własnej rady i studenckich psot."
+        },
+        {
+          "nazwa": "młody elegant",
+          "waznosc": 0.35,
+          "nastroj": 0.4,
+          "emocje": "uprzejmy i przebiegły",
+          "cytat": "Daję panu słowo — rzekł — że nigdy nie zrobimy przykrości pańskiej żonie, która może niesłusznie uprzedziła się",
+          "wyjasnienie": "Student w przebraniu wynajmuje pokój od niczego niepodejrzewającego barona."
+        },
+        {
+          "nazwa": "studenci",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "psotni i bezczelni",
+          "cytat": "a nie wiecie, jaka to pani poszła do pana Maruszewicza?",
+          "wyjasnienie": "Maleski, Patkiewicz i ich towarzysz wracają do kamienicy i dokuczają Maruszewiczowi."
+        },
+        {
+          "nazwa": "baronowa Krzeszowska",
+          "waznosc": 0.15,
+          "nastroj": -0.4,
+          "emocje": "zalękniona i upokorzona",
+          "cytat": "I baronowa spokorniała, bo z jednej strony boi się męża, a z drugiej studentów.",
+          "wyjasnienie": "Baronowa traci władzę nad kamienicą po powrocie męża."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.15,
+          "nastroj": 0.4,
+          "emocje": "zadowolony i skryty",
+          "cytat": "Nikt nawet nie uważał, że wieczorami sesjonują z Klejnem.",
+          "wyjasnienie": "Klejn zyskuje upragnionych sąsiadów i spotyka się z nimi wieczorami."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.1,
+          "nastroj": 0.6,
+          "emocje": "rozbawiony i usatysfakcjonowany",
+          "cytat": "O, jest sprawiedliwość na świecie!",
+          "wyjasnienie": "Narrator komentuje opowieść Klejna jako dowód sprawiedliwości."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Baron i Maruszewicz są równorzędnymi bohaterami anegdoty, w której intryga obraca się przeciw jej autorom.",
+      "motywy": [
+        {
+          "nazwa": "kara i sprawiedliwość",
+          "waznosc": 0.7,
+          "cytat": "Takim sposobem baronowa za swoją złość i mściwość, a Maruszewicz za intrygi, z jednej i tej samej ręki ponoszą karę",
+          "wyjasnienie": "Rzecki widzi w losie baronowej i Maruszewicza zasłużoną karę."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.5,
+          "cytat": "jego spodnie nie pasowały do kamizelki, kamizelka do surduta, a krawat do wszystkiego",
+          "wyjasnienie": "Anegdota o studentach ma charakter komediowy."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.35,
+          "cytat": "A ponieważ baron ciągle potrzebuje pieniędzy, więc mocno korcił go i ów pusty pokój",
+          "wyjasnienie": "Zadłużony arystokrata kieruje się wyłącznie potrzebą gotówki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 106,
+      "do_akapitu": 123,
+      "tytul": "Intrygant szuka winnego",
+      "streszczenie": "Maruszewicz przychodzi do sklepu ze skargą na Klejna, który miał sprowadzić studentów do kamienicy; Szlangbaum odsyła go do Rzeckiego. Rzecki broni Klejna, a ten lekceważy ostrzeżenie, co budzi w starym subiekcie obawę o młodych radykałów.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja wraca do sklepu, do którego przychodzi Maruszewicz ze skargą.",
+      "konflikt": 0.45,
+      "waznosc": 0.25,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.7,
+          "nastroj": -0.6,
+          "emocje": "bezczelny, rozżalony i groźny",
+          "cytat": "Ale ja z tego powodu nie chcę cierpieć!",
+          "wyjasnienie": "Maruszewicz próbuje obarczyć Klejna winą za zachowanie studentów i grozi procesem."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.2,
+          "emocje": "ironiczny i zatroskany",
+          "cytat": "Pan Klejn cały dzień siedzi w sklepie, więc nie może odpowiadać za swoich sąsiadów.",
+          "wyjasnienie": "Rzecki odpiera zarzuty Maruszewicza, ale ostrzega Klejna."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "obojętny i pogardliwy",
+          "cytat": "Ja może powiesiłbym takiego nicponia, ale mu w okna grochu nie rzucam i nie nazywam go szulerem.",
+          "wyjasnienie": "Klejn lekceważy skargi Maruszewicza."
+        },
+        {
+          "nazwa": "Szlangbaum",
+          "waznosc": 0.25,
+          "nastroj": 0.0,
+          "emocje": "zdziwiony i chłodny",
+          "cytat": "Pan Klejn już nie będzie u mnie służył od lipca — odparł Szlangbaum.",
+          "wyjasnienie": "Szlangbaum zbywa Maruszewicza i ujawnia, że zwalnia Klejna."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Maruszewicz swoją skargą wywołuje całe zajście.",
+      "motywy": [
+        {
+          "nazwa": "nowe idee społeczne",
+          "waznosc": 0.5,
+          "cytat": "Strach, co to za dzieciaki: chcieliby świat przebudować, a jednocześnie robią tak płaskie figle.",
+          "wyjasnienie": "Rzecki z niepokojem patrzy na radykalną młodzież."
+        },
+        {
+          "nazwa": "zawiść i intryga",
+          "waznosc": 0.45,
+          "cytat": "Ten Maruszewicz, dalibóg, jest bezwstydny!",
+          "wyjasnienie": "Maruszewicz pozostaje bezwstydnym intrygantem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 124,
+      "do_akapitu": 135,
+      "tytul": "Złamany Wokulski po Skierniewicach",
+      "streszczenie": "Wokulski, który wyjechał z Łęckimi do Krakowa, wraca następnego dnia zrujnowany, odmawia wyjazdu do Moskwy i zamyka się w domu. Szuman ustala, że w nocy zniknął w Skierniewicach i wrócił nad ranem powalany ziemią, i podejrzewa zerwanie z Izabelą oraz próbę samobójczą.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Pamiętnik przechodzi do niespodziewanego powrotu Wokulskiego i odwiedzin Rzeckiego u niego.",
+      "konflikt": 0.7,
+      "waznosc": 0.9,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.85,
+          "nastroj": -0.9,
+          "emocje": "złamany, rozdrażniony i odrętwiały",
+          "cytat": "Pal diabli interesa! — mruknął i machnął ręką.",
+          "wyjasnienie": "Wokulski po zerwaniu z Izabelą zamyka się w rozpaczy i odrzuca interesy."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.6,
+          "nastroj": -0.6,
+          "emocje": "przerażony, współczujący i zdezorientowany",
+          "cytat": "Okropność, co się zrobiło z tym człowiekiem przez jedną dobę!",
+          "wyjasnienie": "Rzecki z niepokojem obserwuje przyjaciela i nie dopuszcza do siebie myśli o zerwaniu."
+        },
+        {
+          "nazwa": "Szuman",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "dociekliwy i przenikliwy",
+          "cytat": "Szumanowi to jednak nie wystarczyło; a że jest trochę wścibski, więc zaczął śledztwo na własną rękę",
+          "wyjasnienie": "Doktor odtwarza nocne wydarzenia w Skierniewicach i odgaduje ich przyczynę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Załamanie Wokulskiego po zerwaniu z Izabelą jest kluczowym zwrotem fabuły.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.9,
+          "cytat": "Doktór twierdzi, że Stach musiał zerwać z panną Łęcką i może nawet próbował jakiej niedorzeczności",
+          "wyjasnienie": "Miłość do Izabeli kończy się klęską i rozpaczą Wokulskiego."
+        },
+        {
+          "nazwa": "rozpacz i upadek",
+          "waznosc": 0.75,
+          "cytat": "wrócił dopiero nad ranem powalany ziemią i jakby pijany",
+          "wyjasnienie": "Tajemnicza noc w Skierniewicach sugeruje próbę samobójczą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 136,
+      "do_akapitu": 154,
+      "tytul": "Rywal w swataniu Stawskiej",
+      "streszczenie": "U Rzeckiego mieszka Mraczewski, który odwiedzał panią Stawską i twierdzi, że Wokulski zerwał z Izabelą. Mraczewski zwierza się z gorącej miłości do Stawskiej, a Rzecki, przekonany, że to jedyna kobieta dla Wokulskiego, obawia się, że młodzieniec zawróci jej w głowie.",
+      "miejsce": "pokój Rzeckiego",
+      "powod_podzialu": "Pamiętnik przenosi się do mieszkania Rzeckiego, w którym zatrzymał się Mraczewski.",
+      "konflikt": 0.35,
+      "waznosc": 0.4,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.75,
+          "nastroj": 0.3,
+          "emocje": "zakochany, egzaltowany i lekkomyślny",
+          "cytat": "Gdyby nie ten nieszczęsny jej mąż, już bym się jej oświadczył.",
+          "wyjasnienie": "Mraczewski wyznaje miłość do Stawskiej i lekceważąco ocenia Wokulskiego."
+        },
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 0.7,
+          "nastroj": 0.0,
+          "emocje": "zatroskany, zazdrosny o przyjaciela",
+          "cytat": "Jeżeli jest ład na świecie (o czym niekiedy wątpię), to Wokulski powinien by się ożenić ze Stawską.",
+          "wyjasnienie": "Rzecki nadal marzy o połączeniu Wokulskiego ze Stawską."
+        },
+        {
+          "nazwa": "Helena Stawska",
+          "waznosc": 0.2,
+          "nastroj": -0.3,
+          "emocje": "zatroskana i czuła",
+          "cytat": "a czy już nigdy nie wydobędzie się ze swej rozpaczy?",
+          "wyjasnienie": "Podczas wcześniejszej wizyty Stawska z troską wypytywała Rzeckiego o Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wyznania Mraczewskiego wprowadzają zagrożenie dla planów Rzeckiego wobec Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "swatanie i plany małżeńskie",
+          "waznosc": 0.7,
+          "cytat": "A Wokulski może tego żałować, bo, na mój honor oficerski, była to jedyna kobieta dla niego.",
+          "wyjasnienie": "Rzecki nie rezygnuje z planu ożenienia Wokulskiego ze Stawską."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "Tymczasem ona po pierwszych słowach odpycha mnie, a gdym upadł przed nią na kolana i przysiągłem, że ją kocham",
+          "wyjasnienie": "Stawska odrzuca zaloty Mraczewskiego, bo jej serce należy do kogo innego."
+        },
+        {
+          "nazwa": "plotka i opinia publiczna",
+          "waznosc": 0.4,
+          "cytat": "Wystawał do panny Izabeli jak wyżeł do kaczki, bo mu się zdawało, że wejdzie w stosunki z arystokracją i że panna ma posag.",
+          "wyjasnienie": "Mraczewski powtarza krzywdzącą opinię o motywach Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 155,
+      "do_akapitu": 159,
+      "tytul": "Ucieczka z pociągu do sklepu",
+      "streszczenie": "Rzecki wsiada w końcu do pociągu do Krakowa, ale po trzecim dzwonku wyskakuje z wagonu, bo nie potrafi rozstać się z Warszawą i sklepem. Jego bagaż dojeżdża aż do Piotrkowa.",
+      "miejsce": "Dworzec Warszawsko-Wiedeński",
+      "powod_podzialu": "Rzecki udaje się na dworzec, by wreszcie wyjechać.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "rozdarty, przywiązany i autoironiczny",
+          "cytat": "Nie mogę ani na chwilę rozstać się z Warszawą i ze sklepem",
+          "wyjasnienie": "Rzecki rezygnuje z podróży w ostatniej chwili, bo nie umie żyć poza sklepem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią, a jego niedoszły wyjazd pokazuje, że cały jego świat to sklep.",
+      "motywy": [
+        {
+          "nazwa": "handel i kupiectwo",
+          "waznosc": 0.6,
+          "cytat": "Żyć bym bez nich nie potrafił",
+          "wyjasnienie": "Sklep jest dla Rzeckiego sensem życia, od którego nie umie się oderwać."
+        },
+        {
+          "nazwa": "komizm i groteska",
+          "waznosc": 0.4,
+          "cytat": "Kupiłem bilet do Krakowa, na Dworcu Warszawsko-Wiedeńskim siadłem do wagonu i kiedy już było po trzecim dzwonku, wyskoczyłem",
+          "wyjasnienie": "Tragikomiczna ucieczka z pociągu ukazuje bezradność starego subiekta."
+        }
+      ]
+    }
+  ]
+}

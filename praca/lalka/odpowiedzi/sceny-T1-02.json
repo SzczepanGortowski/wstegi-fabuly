@@ -1,0 +1,280 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 7,
+      "tytul": "Grobowa izdebka starego subiekta",
+      "streszczenie": "Narrator opisuje niezmienny od ćwierć wieku pokoik Rzeckiego przy sklepie, podobny bardziej do grobu niż do mieszkania. Rzecki budzi się o szóstej, myje się z energią starego rumaka i w pośpiechu szykuje do pracy, a jego pudel Ir skrobie do drzwi.",
+      "miejsce": "pokoik Rzeckiego przy sklepie",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.05,
+      "waznosc": 0.45,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "rześki, pedantyczny i samotny",
+          "cytat": "rżąc i parskając jak wiekowy rumak szlachetnej krwi, któremu przypomniał się wyścig",
+          "wyjasnienie": "Stary subiekt przedstawiony przez swój niezmienny pokój i poranny rytuał, który pokazuje jego pedanterię i samotność."
+        },
+        {
+          "nazwa": "Ir",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "senny i przywiązany",
+          "cytat": "jego stary pudel Ir z wybitym okiem i mocno otrząsnąwszy się, zapewne z resztek snu, skrobał do drzwi",
+          "wyjasnienie": "Stary pies jest jedynym stałym towarzyszem Rzeckiego i podkreśla jego osamotnienie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Cała scena służy charakterystyce Rzeckiego przez jego mieszkanie i niezmienne zwyczaje.",
+      "motywy": [
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.7,
+          "cytat": "zdawał się być podobniejszym do grobu aniżeli do mieszkania",
+          "wyjasnienie": "Ciemny, ciasny pokój przypominający grób oddaje samotne, zamknięte życie starego kawalera."
+        },
+        {
+          "nazwa": "przemijanie i niezmienność",
+          "waznosc": 0.6,
+          "cytat": "Równie jak pokój, nie zmieniły się od ćwierć wieku zwyczaje pana Ignacego.",
+          "wyjasnienie": "Wszystko wokół się zmienia, a Rzecki trwa w tych samych rzeczach i nawykach jak w zatrzymanym czasie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 8,
+      "do_akapitu": 62,
+      "tytul": "Sklep jako mały świat",
+      "streszczenie": "Rzecki otwiera sklep, robi przegląd towarów i spiera się z subiektami: z Klejnem o politykę i bonapartyzm, z Lisieckim o siwiznę, z wiecznie spóźnionym Mraczewskim o obowiązki. Mraczewski brawurowo sprzedaje kalosze z literkami, po czym dostaje urlop, a Rzecki potajemnie notuje szczegóły z życia współpracowników.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Rzecki przechodzi z pokoiku przez tylne drzwi do sklepu, gdzie toczy się dalsza akcja.",
+      "konflikt": 0.35,
+      "waznosc": 0.55,
+      "nastroj": 0.25,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "zrzędliwy, sumienny i dumny",
+          "cytat": "Wierz mi, panie Klejn, bonapartyzm to potęga!…",
+          "wyjasnienie": "Stary subiekt rządzi sklepem pod nieobecność pryncypała, pilnuje porządku i broni swoich bonapartystowskich przekonań."
+        },
+        {
+          "nazwa": "Klejn",
+          "waznosc": 0.4,
+          "nastroj": -0.2,
+          "emocje": "mizerny, cichy i zbuntowany",
+          "cytat": "Socjalizm… — szepnął mizerny subiekt kryjąc się za porcelanę.",
+          "wyjasnienie": "Punktualny subiekt nieśmiało przeciwstawia bonapartyzmowi Rzeckiego idee socjalistyczne."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.55,
+          "nastroj": -0.2,
+          "emocje": "cierpki i złośliwy",
+          "cytat": "Cóż pan myślisz, że mi na całą dobę wystarczy widok waszych galanterii i pańskiej siwizny?",
+          "wyjasnienie": "Brodaty subiekt docina Rzeckiemu i kolegom, ale z godnością obsługuje klientów."
+        },
+        {
+          "nazwa": "Mraczewski",
+          "waznosc": 0.65,
+          "nastroj": 0.5,
+          "emocje": "lekkomyślny, wylewny i czarujący",
+          "cytat": "Letkiewicz jestem, gałgan jestem, no — podły jestem, ale cóż zrobię, kiedy matka mi zachorowała i musiałem szukać doktora.",
+          "wyjasnienie": "Spóźniony elegant tłumaczy się wymyślnymi historiami, a potem popisuje się zręcznością w sprzedaży kaloszy."
+        },
+        {
+          "nazwa": "Paweł",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "usłużny i gorliwy",
+          "cytat": "Wbiegł Paweł ze ścierką i rzucił się do nóg przybyłemu.",
+          "wyjasnienie": "Służący sklepowy otwiera sklep i wykonuje polecenia subiektów przy obsłudze klientów."
+        },
+        {
+          "nazwa": "gość kupujący kalosze",
+          "waznosc": 0.25,
+          "nastroj": -0.1,
+          "emocje": "oszołomiony i bezradny",
+          "cytat": "Ależ, panie, ależ przepraszam!… — tłomaczył się odurzony gość.",
+          "wyjasnienie": "Klient zostaje zagadany przez Mraczewskiego i kupuje kalosze, zanim zdąży się zastanowić."
+        },
+        {
+          "nazwa": "kobieta w salopie",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "rzeczowa i obojętna",
+          "cytat": "kobieta ubrana w salopę i chustkę na głowie, żądająca mosiężnej spluwaczki",
+          "wyjasnienie": "Pierwsza klientka dnia, której wejście przerywa spór Rzeckiego z Lisieckim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki kieruje sklepem, wchodzi w spory z każdym subiektem i to jego oczami oglądamy codzienne życie firmy.",
+      "motywy": [
+        {
+          "nazwa": "handel i praca kupiecka",
+          "waznosc": 0.7,
+          "cytat": "Nim gość oprzytomniał, ubrano go w kalosze, wydano resztę i wśród niskich ukłonów odprowadzono do drzwi.",
+          "wyjasnienie": "Scena pokazuje codzienną praktykę sklepu, sztukę sprzedaży i hierarchię wśród subiektów."
+        },
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.55,
+          "cytat": "Zresztą — westchnął pan Ignacy — co nas obchodzi wojna, w której nie przyjmie udziału Bonaparte.",
+          "wyjasnienie": "Rzecki mierzy wydarzenia światowe wiarą w Napoleonidów, co zderza się z nowymi ideami młodszych."
+        },
+        {
+          "nazwa": "starość i przemijanie",
+          "waznosc": 0.4,
+          "cytat": "No, mój panie, wolę być trochę szpakowatym aniżeli łysym — oburzył się pan Ignacy.",
+          "wyjasnienie": "Docinki subiektów o siwiźnie i staroświeckości Rzeckiego przypominają, że należy on do minionej epoki."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 63,
+      "do_akapitu": 67,
+      "tytul": "Bezsenność strażnika sklepu",
+      "streszczenie": "Rzecki je obiad w pokoiku, a wieczorem po zamknięciu sklepu sam robi rachunki i planuje następny dzień. Każde zaniedbanie przypłaca bezsennością i czarnymi myślami, a udany dzień kończy lekturą o Napoleonie i grą na gitarze, po czym śnią mu się bitwy na węgierskich równinach.",
+      "miejsce": "pokoik Rzeckiego przy sklepie",
+      "powod_podzialu": "Akcja przenosi się ze sklepowej sali do pokoiku Rzeckiego, gdzie je obiad i spędza wieczory oraz noce.",
+      "konflikt": 0.2,
+      "waznosc": 0.35,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "niespokojny, sumienny i nostalgiczny",
+          "cytat": "„Nic nie będzie! Giniemy bez ratunku” — wzdychał przewracając się na twardej pościeli.",
+          "wyjasnienie": "Stary subiekt samotnie dźwiga odpowiedzialność za sklep i ucieka w marzenia o wojnach napoleońskich."
+        },
+        {
+          "nazwa": "Lisiecki",
+          "waznosc": 0.15,
+          "nastroj": 0.0,
+          "emocje": "zaufany i rzeczowy",
+          "cytat": "zdawszy kasę Lisieckiemu, któremu pomimo ciągłych sporów ufał najbardziej",
+          "wyjasnienie": "Subiekt przejmuje kasę na czas obiadu Rzeckiego, co pokazuje zaufanie mimo kłótni."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena opisuje wyłącznie samotny rytm dnia i nocy Rzeckiego oraz jego lęki i marzenia.",
+      "motywy": [
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.6,
+          "cytat": "O ósmej wieczór zamykano sklep; subiekci rozchodzili się i zostawał tylko Rzecki.",
+          "wyjasnienie": "Po pracy Rzecki zostaje sam ze sklepem i swoimi myślami."
+        },
+        {
+          "nazwa": "lęk przed klęską",
+          "waznosc": 0.5,
+          "cytat": "Każdą zaniedbaną sprawę opłacał długą bezsennością i smętnymi marzeniami na temat ruiny sklepu",
+          "wyjasnienie": "Drobne zaniedbania urastają w jego wyobraźni do katastrofy sklepu i upadku jego nadziei."
+        },
+        {
+          "nazwa": "polityka i bonapartyzm",
+          "waznosc": 0.45,
+          "cytat": "wydobywał spod łóżka gitarę i grał na niej Marsza Rakoczego przyśpiewując wątpliwej wartości tenorem",
+          "wyjasnienie": "Wspomnienia węgierskiej wojny i kult Napoleona są jedyną odskocznią od codzienności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 68,
+      "do_akapitu": 75,
+      "tytul": "Świat nakręcanych lalek",
+      "streszczenie": "W niedziele Rzecki układa w pustym sklepie wystawy okienne i czasem bawi się mechanicznymi zabawkami. Patrząc na nakręcane figurki, mówi, że wszystko jest głupstwem, a ludzie biorą go za dziwaka i starego kawalera.",
+      "miejsce": "pusty sklep w niedzielę",
+      "powod_podzialu": "Akcja wraca z pokoiku do sklepu, gdzie Rzecki w niedziele urządza wystawy okienne.",
+      "konflikt": 0.2,
+      "waznosc": 0.6,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "dziecinnie rozbawiony, potem rozgoryczony",
+          "cytat": "Wykręcą się sprężyny i pójdziecie na powrót do szafy. Głupstwo, wszystko głupstwo!…",
+          "wyjasnienie": "Stary subiekt w zabawie mechanicznymi lalkami widzi obraz ludzkiego życia i popada w zwątpienie."
+        },
+        {
+          "nazwa": "Ir",
+          "waznosc": 0.1,
+          "nastroj": 0.0,
+          "emocje": "wierny i obojętny",
+          "cytat": "rozdrażniony chodził po pustym sklepie, a za nim jego brudny pies",
+          "wyjasnienie": "Pies towarzyszy Rzeckiemu w samotnych wędrówkach po pustym sklepie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną działającą postacią, a jego monolog nad zabawkami wprowadza kluczową dla powieści metaforę lalek.",
+      "motywy": [
+        {
+          "nazwa": "lalka i marionetka",
+          "waznosc": 0.85,
+          "cytat": "gdy cały ten świat lalek, przy drgającym świetle gazu, nabrał jakiegoś fantastycznego życia",
+          "wyjasnienie": "Nakręcane figurki są obrazem ludzi poruszanych mechanizmem, którego nie rozumieją, co zapowiada tytułową metaforę powieści."
+        },
+        {
+          "nazwa": "sens życia",
+          "waznosc": 0.7,
+          "cytat": "głupstwo całe życie, którego początku nie pamiętamy, a końca nie znamy",
+          "wyjasnienie": "Rzecki wątpi w sens handlu, polityki i całego życia i pyta, gdzie jest prawda."
+        },
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.4,
+          "cytat": "Ponieważ tego rodzaju zdania wypowiadał niekiedy głośno i publicznie, więc uważano go za bzika",
+          "wyjasnienie": "Otoczenie nie rozumie Rzeckiego i spycha go do roli dziwaka."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 76,
+      "do_akapitu": 79,
+      "tytul": "Tęsknota zamkniętego w klatce",
+      "streszczenie": "Rzecki rzadko wychodzi na ulice, bo jego staroświecki strój i nieśmiałość budzą uwagę, więc woli leżeć i patrzeć w zakratowane okno. Marzy o podróży na wieś lub za granicę po powrocie Wokulskiego, a z braku rozmówcy potajemnie pisze pamiętnik.",
+      "miejsce": "ulice Warszawy i pokoik Rzeckiego",
+      "powod_podzialu": "Narrator wyprowadza Rzeckiego ze sklepu na ulice miasta, gdzie mieszkają jego koledzy.",
+      "konflikt": 0.15,
+      "waznosc": 0.6,
+      "nastroj": -0.25,
+      "postacie": [
+        {
+          "nazwa": "Ignacy Rzecki",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "nieśmiały, tęskniący i samotny",
+          "cytat": "Choć raz przed śmiercią, ale na kilka miesięcy — mówił kolegom, którzy nie wiadomo dlaczego uśmiechali się z tych projektów.",
+          "wyjasnienie": "Odcięty od ludzi i natury subiekt marzy o wyjeździe i zaczyna pisać pamiętnik."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Rzecki jest jedyną postacią sceny, a jego decyzja o pisaniu pamiętnika uzasadnia późniejsze rozdziały z jego narracją.",
+      "motywy": [
+        {
+          "nazwa": "samotność",
+          "waznosc": 0.8,
+          "cytat": "Dobrowolnie odcięty od natury i ludzi, utopiony w wartkim, ale ciasnym wirze sklepowych interesów",
+          "wyjasnienie": "Rzecki sam zamknął się w świecie sklepu i nie ma z kim dzielić myśli."
+        },
+        {
+          "nazwa": "tęsknota za naturą",
+          "waznosc": 0.5,
+          "cytat": "Coraz częściej spotykał we snach zielone pola i ciemne bory, po których błąkałby się, przypominając sobie młode czasy.",
+          "wyjasnienie": "Zielone pola i bory symbolizują utraconą młodość i wolność, której brakuje mu w zakratowanym pokoju."
+        },
+        {
+          "nazwa": "pamiętnik i pamięć",
+          "waznosc": 0.6,
+          "cytat": "więc rozmawiał sam z sobą i — w największym sekrecie pisywał pamiętnik",
+          "wyjasnienie": "Pamiętnik staje się jedynym rozmówcą Rzeckiego i zapowiada jego narrację w powieści."
+        }
+      ]
+    }
+  ]
+}

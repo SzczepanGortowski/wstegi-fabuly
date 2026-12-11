@@ -1,0 +1,668 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 70,
+      "tytul": "Geist odgaduje desperata",
+      "streszczenie": "W salonie przyjęć zjawia się stary chemik Geist, który odgaduje, że Wokulski myślał o samobójstwie w balonie, i proponuje mu współpracę nad nowymi aliażami. Wokulski bierze go za maniaka, ale daje mu pieniądze i umawia się na pokaz w swoim numerze, a Jumart nazywa Geista wariatem i dawnym wielkim chemikiem.",
+      "miejsce": "salon przyjęć w Grand Hotelu",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.8,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "profesor Geist",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "przenikliwy, ironiczny i porywczy",
+          "cytat": "Nie jesteś pan kupcem, tylko desperatem — odparł Geist. — Kupcy nie myślą o skakaniu z balonu",
+          "wyjasnienie": "Zubożały genialny chemik przenika tajemnicę Wokulskiego i szuka w nim majętnego wspólnika."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zaskoczony, nieufny i poruszony",
+          "cytat": "Cóż mnie to obchodzi — rzekł głucho Wokulski — jestem kupcem.",
+          "wyjasnienie": "Broni się przed przenikliwością Geista, ale ulega jego dziwnej sile przyciągania."
+        },
+        {
+          "nazwa": "Jumart",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "sceptyczny i drwiący",
+          "cytat": "Wariat to on jest — odparł — ale jeszcze za moich studenckich czasów był wielkim chemikiem.",
+          "wyjasnienie": "Przedstawia opinię paryskiego otoczenia o Geiście jako szaleńcu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Geist wkracza do powieści jako nowa droga życiowa dla Wokulskiego i od razu odkrywa jego najskrytszą myśl.",
+      "motywy": [
+        {
+          "nazwa": "nauka i wynalazek",
+          "waznosc": 0.8,
+          "cytat": "Porobiłem wielkie odkrycia w chemii, stworzyłem nową naukę, wynalazłem nieznane materiały przemysłowe, o których ledwie śmiano marzyć przede mną.",
+          "wyjasnienie": "Geist uosabia wielką, odrzuconą przez akademików naukę."
+        },
+        {
+          "nazwa": "myśl o samobójstwie",
+          "waznosc": 0.7,
+          "cytat": "O zabiciu się myśli wariat, łajdak albo człowiek dużej wartości, któremu za ciasno na świecie.",
+          "wyjasnienie": "Skrywana myśl o śmierci zostaje nazwana i staje się podstawą zaufania Geista."
+        },
+        {
+          "nazwa": "jednostka a społeczeństwo",
+          "waznosc": 0.5,
+          "cytat": "I dopiero wśród całej tej menażerii bydląt albo potworów gdzieniegdzie odnajduję prawdziwego człowieka, istotę z rozumem, sercem i energią.",
+          "wyjasnienie": "Geist dzieli ludzkość na nieliczne prawdziwe jednostki i tłum zwierzęcych typów."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 71,
+      "do_akapitu": 152,
+      "tytul": "Metale, które przeczą naturze",
+      "streszczenie": "W numerze Wokulskiego Geist wypytuje go o kobietę, która pcha go do samobójstwa, a potem pokazuje próbki metalu cięższego od platyny, przezroczystego i lżejszego od puchu. Zdradza, że szuka metalu lżejszego od powietrza, który chce oddać tylko prawdziwym ludziom, i zaprasza Wokulskiego do laboratorium.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Wokulski przechodzi do swojego numeru na trzecim piętrze, gdzie odbywa się druga wizyta Geista.",
+      "konflikt": 0.4,
+      "waznosc": 0.9,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "profesor Geist",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "podejrzliwy, gorączkowy i natchniony",
+          "cytat": "Ja — ciągnął dalej Geist — nie chcę powtarzać tego błędu i jeżeli znajdę ostatecznie metal lżejszy od powietrza, oddam go tylko prawdziwym ludziom.",
+          "wyjasnienie": "Odsłania swoje wynalazki i utopijny plan oddania przełomowego metalu wybranym ludziom."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "zdumiony, rozdarty i podekscytowany",
+          "cytat": "Gdyby w rzeczach tych nie tkwiło jakieś niepojęte oszustwo — rzekł głośno — już miałbym ideę, dla której warto się skazać na całe lata niewoli.",
+          "wyjasnienie": "Waha się między niedowierzaniem a nadzieją, że odkrycie Geista nada jego życiu nowy cel."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest w centrum sceny, bo to w nim pokaz Geista budzi dawne marzenia o lataniu i nadzieję na nowe życie.",
+      "motywy": [
+        {
+          "nazwa": "nauka i wynalazek",
+          "waznosc": 0.9,
+          "cytat": "Znaleziono by metal lżejszy od powietrza — spokojnie odparł Geist.",
+          "wyjasnienie": "Metal lżejszy od powietrza staje się symbolem wielkiego, przełomowego celu."
+        },
+        {
+          "nazwa": "rzeczywistość a złudzenie",
+          "waznosc": 0.7,
+          "cytat": "Więc znowu oglądał je, kręcił głową, wierzył i wątpił na przemian.",
+          "wyjasnienie": "Wokulski nie wie, czy ma przed sobą cud nauki, czy mistyfikację."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.5,
+          "cytat": "Jest kobieta! — rzekł Geist. — To źle. O niej nigdy nie można wiedzieć, co robi i dokąd zaprowadzi",
+          "wyjasnienie": "Geist rozpoznaje w nieszczęśliwej miłości źródło rozpaczy Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 153,
+      "do_akapitu": 165,
+      "tytul": "Jumart sieje zwątpienie",
+      "streszczenie": "Przytłoczony odkryciem Wokulski szuka Jumarta w sali przyjęć i ostrożnie pyta go o możliwość istnienia lekkiego metalu. Jumart z ironią porównuje Geista do magnetyzera Palmieriego i proponuje wspólne obejrzenie jego pokazu, a Wokulski czuje się oszukany.",
+      "miejsce": "sala przyjęć na pierwszym piętrze Grand Hotelu",
+      "powod_podzialu": "Wokulski zbiega na pierwsze piętro do paradnej sali przyjęć.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Jumart",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "ironiczny i pobłażliwy",
+          "cytat": "Cóż bym miał powiedzieć, dobry Boże, nad to, że profesor Palmieri jeszcze większe cuda pokazuje za pięć franków od osoby",
+          "wyjasnienie": "Swoim sceptycyzmem podważa wiarę Wokulskiego w odkrycia Geista."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.3,
+          "emocje": "zmieszany i zawstydzony",
+          "cytat": "No, mówieniem nikt nikogo chyba nie przekona, tylko faktami — odparł Wokulski.",
+          "wyjasnienie": "Szuka potwierdzenia u Jumarta, a otrzymuje powód do podejrzeń wobec Geista."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa w tej scenie gwałtowny zwrot od nadziei do wstydu, że dał się oszukać.",
+      "motywy": [
+        {
+          "nazwa": "rzeczywistość a złudzenie",
+          "waznosc": 0.8,
+          "cytat": "Więc ten wielki myśliciel, Geist, jest kuglarzem, a ja głupcem, który płaci trzysta franków za widowisko warte pięć franków",
+          "wyjasnienie": "Odkrycie, które przed chwilą dawało nadzieję, okazuje się dla bohatera możliwym kuglarstwem."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 166,
+      "do_akapitu": 179,
+      "tytul": "Łopatka zamiast ukochanej",
+      "streszczenie": "Na pokazie Palmieriego Wokulski przekonuje się, że magnetyzm nie jest kuglarstwem: uśpione media wąchają korek jak różę i uginają się pod chustką. Najbardziej wstrząsa nim młodzieniec, który kocha łopatkę od węgli jak kobietę i rozpacza po jej rzekomej śmierci, więc Wokulski ucieka z sali.",
+      "miejsce": "salon pokazów Palmieriego w Grand Hotelu",
+      "powod_podzialu": "Wokulski i Jumart wchodzą na drugie piętro do salonu, w którym Palmieri daje przedstawienie.",
+      "konflikt": 0.5,
+      "waznosc": 0.7,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.6,
+          "emocje": "przerażony, upokorzony i rozdrażniony",
+          "cytat": "Już rozumiem — pomyślał — tajemnicę Geista. On mnie zamagnetyzował",
+          "wyjasnienie": "W pokazie magnetyzera widzi obraz własnego zaślepienia miłością i podejrzewa Geista o oszustwo."
+        },
+        {
+          "nazwa": "Palmieri",
+          "waznosc": 0.7,
+          "nastroj": 0.4,
+          "emocje": "pewny siebie i władczy",
+          "cytat": "Co pan robisz? — zawołał Palmieri do medium — wszakże to asafetyda",
+          "wyjasnienie": "Magnetyzer pokazuje, jak łatwo wmówić człowiekowi nieistniejące rzeczy."
+        },
+        {
+          "nazwa": "zamagnetyzowany młodzieniec",
+          "waznosc": 0.5,
+          "nastroj": -0.5,
+          "emocje": "zakochany, potem zrozpaczony",
+          "cytat": "Zamagnetyzowany ściskał i całował łopatkę, klękał przed nią i robił najczulsze miny.",
+          "wyjasnienie": "Jego miłość do łopatki staje się dla Wokulskiego lustrem własnej namiętności."
+        },
+        {
+          "nazwa": "Jumart",
+          "waznosc": 0.2,
+          "nastroj": 0.3,
+          "emocje": "obeznany i spokojny",
+          "cytat": "To są media — szepnął Jumart. — Na nich Palmieri pokazuje swoje sztuki.",
+          "wyjasnienie": "Wprowadza Wokulskiego na pokaz i objaśnia mu jego przebieg."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest ważna przez to, co pokaz znaczy dla Wokulskiego, który rozpoznaje w nim swoją miłość.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.9,
+          "cytat": "wmówił w swoje medium, że jest to młoda i piękna kobieta, którą trzeba kochać",
+          "wyjasnienie": "Groteskowy eksperyment sugeruje, że namiętność może być wmówionym przywidzeniem."
+        },
+        {
+          "nazwa": "rzeczywistość a złudzenie",
+          "waznosc": 0.7,
+          "cytat": "Polegały one na wmawianiu w medium rzeczy nie istniejących.",
+          "wyjasnienie": "Granica między tym, co realne, a tym, co wmówione, zaczyna się dla bohatera zacierać."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 180,
+      "do_akapitu": 182,
+      "tytul": "Wszystko jest kłamstwem",
+      "streszczenie": "Uciekłszy z pokazu, Wokulski wpada do kawiarni i wypija półtorej karafki koniaku. Dochodzi do wniosku, że wszystko jest złudzeniem, a jedyną rzeczywistością jest śmierć, i myśli, że Paryż stanie się jego grobem.",
+      "miejsce": "kawiarnia w Paryżu",
+      "powod_podzialu": "Wokulski wybiega z hotelu na ulicę i wpada do kawiarni.",
+      "konflikt": 0.6,
+      "waznosc": 0.5,
+      "nastroj": -0.9,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.9,
+          "emocje": "zrozpaczony, rozgoryczony i pijany",
+          "cytat": "Jeżeli Geist jest ordynarnym oszustem i jeżeli można kochać się w łopatce do węgli, jak ja w niej, to cóż mi jeszcze pozostaje?",
+          "wyjasnienie": "Traci wiarę zarówno w naukę Geista, jak i we własną miłość, i pogrąża się w myślach o śmierci."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, która pokazuje dno jego rozpaczy.",
+      "motywy": [
+        {
+          "nazwa": "myśl o samobójstwie",
+          "waznosc": 0.9,
+          "cytat": "Jedyną rzeczywistością, która nie zawodzi i nie kłamie, jest chyba — śmierć",
+          "wyjasnienie": "Rozczarowanie złudzeniami prowadzi bohatera do myśli o śmierci jako jedynej pewności."
+        },
+        {
+          "nazwa": "apatia i rozpacz",
+          "waznosc": 0.7,
+          "cytat": "Tym razem wypił półtorej karafki, a pijąc myślał, że ten Paryż, w którym znalazł najwięcej mądrości, największe złudzenia i ostateczne rozczarowania, stanie się chyba jego grobem.",
+          "wyjasnienie": "Alkohol i rozczarowanie pogłębiają czarny nastrój Wokulskiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 183,
+      "do_akapitu": 184,
+      "tytul": "Poranne pytanie o oczarowanie",
+      "streszczenie": "Wokulski wraca do hotelu pijany i zasypia w ubraniu. Rano myśli, że Geist oszukał go magnetyzmem, i zastanawia się, kto zamagnetyzował go wtedy, gdy oszalał dla Izabeli.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Wokulski wraca z kawiarni do hotelu i budzi się rano w swoim pokoju.",
+      "konflikt": 0.3,
+      "waznosc": 0.3,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "skacowany, podejrzliwy i zamyślony",
+          "cytat": "Nie ma kwestii, że Geist za pomocą magnetyzmu oszukał mnie co do owych metali.",
+          "wyjasnienie": "Przenosi doświadczenie z pokazu na własną miłość i zaczyna ją podejrzewać o sztuczność."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena zapisuje zwrot jego myśli ku podejrzeniu, że miłość jest wmówiona.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.8,
+          "cytat": "kto magnetyzował mnie wówczas, kiedy oszalałem dla tej kobiety?",
+          "wyjasnienie": "Bohater zaczyna traktować swoją namiętność jak hipnotyczne przywidzenie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 185,
+      "do_akapitu": 199,
+      "tytul": "Próba uśpienia bohatera",
+      "streszczenie": "Wokulski płaci Palmieriemu za konsultację i prosi, by go uśpił, ale magnetyzer stwierdza, że nie jest on medium. Wokulski wnioskuje, że Geist nie mógł go oczarować, więc jego metale istnieją, choć Izabela mogła go zaczarować.",
+      "miejsce": "salon Palmieriego w Grand Hotelu",
+      "powod_podzialu": "Wokulski schodzi na drugie piętro do magnetyzera Palmieriego.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Palmieri",
+          "waznosc": 0.6,
+          "nastroj": -0.1,
+          "emocje": "interesowny i urażony",
+          "cytat": "Nie ma lepszego magnetyzera ode mnie — zawołał. — Zresztą i ja pana uśpię, ale na to trzeba kilkumiesięcznej pracy",
+          "wyjasnienie": "Bezskutecznie próbuje uśpić Wokulskiego, mimowolnie dostarczając mu dowodu prawdziwości odkryć Geista."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "dociekliwy, potem podniecony",
+          "cytat": "Więc proszę mnie uśpić i powtórzyć na mnie sztukę z chustką.",
+          "wyjasnienie": "Prowadzi doświadczenie na sobie, by rozstrzygnąć, czy Geist go oszukał."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski prowadzi scenę jak eksperymentator i wychodzi z niej z odzyskaną wiarą w Geista.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.7,
+          "cytat": "Jeszcze nie wątpił, że panna Izabela mogła oczarować go; miała przecież dosyć czasu.",
+          "wyjasnienie": "Bohater wciąż tłumaczy swoją miłość jak skutek długotrwałego zaczarowania."
+        },
+        {
+          "nazwa": "Zachód a zacofanie kraju",
+          "waznosc": 0.5,
+          "cytat": "Oto miasto — myślał — w którym więcej przeżyłem w ciągu jednej godziny aniżeli w Warszawie przez całe życie",
+          "wyjasnienie": "Paryż jawi się jako miejsce intensywnego życia i odkryć, niedostępnych w Warszawie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 200,
+      "do_akapitu": 219,
+      "tytul": "Rubaszna przestroga Suzina",
+      "streszczenie": "Przy pożegnalnym śniadaniu Suzin, który zarobił krocie na zakupie statków, wykłada filozofię milionów i strofuje Wokulskiego za włóczęgę, balon, czarowników i obrażenie baronowej. Przypowieścią o cudownej wodzie daje mu do zrozumienia, że kobieta, za którą szaleje, może drwić z jego czci, co Wokulski przyjmuje jak operację rozpalonym żelazem.",
+      "miejsce": "apartament Suzina w Grand Hotelu",
+      "powod_podzialu": "Akcja przenosi się do paradnego numeru Suzina, gdzie przyjaciele jedzą pożegnalne śniadanie.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Suzin",
+          "waznosc": 0.9,
+          "nastroj": 0.4,
+          "emocje": "zadowolony, troskliwy i dosadny",
+          "cytat": "Rubel, Stanisławie Piotrowiczu, jest jak zapracowana szkapa: kilka lat musisz czekać, zanim urodzi ci nowego rubla; ale milion jest mnożny jak świnia: co rok daje kilkoro.",
+          "wyjasnienie": "Z kupiecką mądrością i przyjacielską szczerością próbuje otrzeźwić zakochanego Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.5,
+          "emocje": "zraniony, czujny i upokorzony",
+          "cytat": "Czyś słyszał co o niej? — głucho spytał Wokulski.",
+          "wyjasnienie": "Słucha przestróg przyjaciela i odczuwa je jako bolesne obnażenie swojej sytuacji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Suzin prowadzi rozmowę i jego przypowieść po raz pierwszy wprost uderza w złudzenia Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.7,
+          "cytat": "To nie szczęście, Stanisławie Piotrowiczu, to miliony. Nożykiem tniesz wiklinę, a toporem dęby.",
+          "wyjasnienie": "Suzin pokazuje logikę wielkiego kapitału, który sam się mnoży."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "Tylko ty, Stanisławie Piotrowiczu, nie wchodź między czeredę, a jeżeliś wszedł, podnieś głowę.",
+          "wyjasnienie": "Przyjaciel radzi Wokulskiemu, by nie był jednym z wielu upokorzonych wielbicieli."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.5,
+          "cytat": "Pół miliona rubli kapitału to przecie nie plewy; z takiego kupca nie powinni naśmiewać się ludzie.",
+          "wyjasnienie": "Suzin przypomina, że majątek powinien dawać kupcowi godność wobec arystokracji."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 220,
+      "do_akapitu": 226,
+      "tytul": "Pierwsze ziarno pogardy",
+      "streszczenie": "W swoim pokoju Wokulski spokojnie przegląda w pamięci adoratorów Izabeli i czuje pierwsze ziarno pogardy. Czyta list Rzeckiego z prośbą o odnalezienie zaginionego Ludwika Stawskiego i postanawia zlecić poszukiwania baronowej.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Wokulski wraca od Suzina do swojego pokoju.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "trzeźwiejący, gorzki i ironiczny",
+          "cytat": "pomyślał czując, że już wpadło mu w serce pierwsze ziarno pogardy",
+          "wyjasnienie": "Zaczyna wychodzić z zaślepienia i kieruje uwagę ku Geistowi oraz prośbie Rzeckiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią obecną w scenie, w której jego uczucie po raz pierwszy przechodzi w pogardę.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.7,
+          "cytat": "zdawało mu się, że znalazł jakąś nitkę, która może wyprowadzić go z labiryntu",
+          "wyjasnienie": "Trzeźwa ocena adoratorów Izabeli daje bohaterowi nadzieję na wyzwolenie z obsesji."
+        },
+        {
+          "nazwa": "dobroczynność i pomoc",
+          "waznosc": 0.5,
+          "cytat": "Do śmierci zobowiążesz mnie — mówił Rzecki — jeżeli coś obmyślisz dla ostatecznego wyjaśnienia: czy Ludwik Stawski żyje, czy umarł?",
+          "wyjasnienie": "Prośba Rzeckiego wprowadza wątek Stawskiej i gotowość Wokulskiego do pomocy innym."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 227,
+      "do_akapitu": 243,
+      "tytul": "Mickiewicz i zlecenie u baronowej",
+      "streszczenie": "W sieni domu baronowej Wokulski kupuje u antykwariusza tom Mickiewicza, który przywołuje mu młodość. Potem płaci baronowej cztery tysiące franków za odszukanie Stawskiego, spełniając zarazem radę Suzina i prośbę Rzeckiego.",
+      "miejsce": "dom baronowej w Saint-Germain",
+      "powod_podzialu": "Wokulski jedzie w okolice Saint-Germain do domu, w którym mieszka baronowa.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.3,
+          "emocje": "wzruszony, potem rzeczowy",
+          "cytat": "Tak dalece nie wątpię, że zostawię u Rotszylda kwit jeszcze na dwa tysiące franków, płatnych po otrzymaniu wiadomości o tym człowieku.",
+          "wyjasnienie": "Hojnie finansuje poszukiwania Stawskiego, a przy okazji odnajduje pamiątkę młodości."
+        },
+        {
+          "nazwa": "baronowa",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "wyniosła, ugodowa i interesowna",
+          "cytat": "Spodoba się panu jeszcze bardziej z okien mego salonu. Przyjmuję co wieczór.",
+          "wyjasnienie": "Przyjmuje zlecenie za wysoką opłatą i wciąga Wokulskiego do swojego salonu."
+        },
+        {
+          "nazwa": "szwajcar",
+          "waznosc": 0.1,
+          "nastroj": 0.5,
+          "emocje": "uprzejmy i usłużny",
+          "cytat": "Szwajcar, któremu frank podbił serce dla Wokulskiego, zaprowadził go aż do drzwi apartamentów baronowej z uśmiechem życząc przyjemnej zabawy.",
+          "wyjasnienie": "Prowadzi Wokulskiego do mieszkania baronowej."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski spina w tej scenie dwa wątki: wspomnienie młodości z Mickiewiczem i pomoc dla Stawskiej.",
+      "motywy": [
+        {
+          "nazwa": "młodość i wspomnienia",
+          "waznosc": 0.6,
+          "cytat": "Na widok wytartych okładek i spłowiałego papieru cała młodość stanęła mu przed oczyma.",
+          "wyjasnienie": "Tom Mickiewicza przywołuje młodzieńcze ideały Wokulskiego."
+        },
+        {
+          "nazwa": "pieniądz i interes",
+          "waznosc": 0.5,
+          "cytat": "Pożegnali się oboje bardzo zadowoleni: baronowa z pieniędzy swojego klienta, Wokulski, że jednym zamachem spełnił radę Suzina i prośbę Rzeckiego.",
+          "wyjasnienie": "Pomoc bliźniemu realizuje się przez paryską transakcję."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 244,
+      "do_akapitu": 253,
+      "tytul": "Między rozumem a sercem",
+      "streszczenie": "Osamotniony po wyjeździe Suzina Wokulski znów zwiedza Paryż, pije i przegrywa w karty u baronowej, nie znajdując radości. Widzi przed sobą dwie gwiazdy, Geista i Izabelę, i czuje, że zbliża się decydująca walka rozumu z sercem.",
+      "miejsce": "ulice i salony Paryża",
+      "powod_podzialu": "Narrator przechodzi do opisu kolejnych dni samotnego włóczenia się po Paryżu.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "wyczerpany, gorzki i rozdarty",
+          "cytat": "Cóż to za okrutna dola nie być do niczego przywiązanym, niczego nie pragnąć, a tak wiele rozumieć",
+          "wyjasnienie": "Przeżywa pustkę i rozdarcie między pracą naukową a namiętnością."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem wewnętrznej walki Wokulskiego, jedynego bohatera tego fragmentu.",
+      "motywy": [
+        {
+          "nazwa": "rozum a serce",
+          "waznosc": 0.9,
+          "cytat": "Rozum ciągnął go do Geista, serce do Warszawy.",
+          "wyjasnienie": "Dwie drogi życia bohatera zostają nazwane wprost."
+        },
+        {
+          "nazwa": "apatia i rozpacz",
+          "waznosc": 0.6,
+          "cytat": "Taki sposób przepędzania czasu wyczerpywał go znakomicie, ale nie dawał ani kropli radości.",
+          "wyjasnienie": "Rozrywki tylko pogłębiają pustkę Wokulskiego."
+        },
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.6,
+          "cytat": "Ale miłość, ten motyl, którego jedno skrzydło nazywa się niepewnością, a drugie oszustwem",
+          "wyjasnienie": "Miłość jawi się bohaterowi jako najzdradliwsza z furii szarpiących ludzkie serca."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 254,
+      "do_akapitu": 261,
+      "tytul": "Czy kobieta może magnetyzować",
+      "streszczenie": "Wokulski znów płaci Palmieriemu za rozmowę i upewnia się, że nie można go zamagnetyzować od razu. Magnetyzer twierdzi jednak, że władzę może przejąć każda rzecz, także kobieta, a zamagnetyzowany przywiązuje się do niej jak medium do łopatki.",
+      "miejsce": "salon Palmieriego w Grand Hotelu",
+      "powod_podzialu": "Wokulski idzie ponownie do magnetyzera Palmieriego.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Palmieri",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "pewny siebie i niecierpliwy",
+          "cytat": "Nie tylko kobieta, ale nawet drzewo, klamka, woda, no, słowem, wszystko, czemu magnetyzer nada władzę.",
+          "wyjasnienie": "Utwierdza Wokulskiego w podejrzeniu, że jego miłość może być skutkiem magnetyzmu."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "dociekliwy i zaniepokojony",
+          "cytat": "I wtedy do owej kobiety przywiązałbym się tak jak pańskie medium do łopatki od węgli?",
+          "wyjasnienie": "Próbuje naukowo wyjaśnić swoje uczucie do Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski zadaje pytania, które dotyczą sedna jego cierpienia, i to jego niepokój napędza scenę.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.8,
+          "cytat": "A kobieta, panie Palmieri, może zamagnetyzować człowieka?",
+          "wyjasnienie": "Bohater szuka w magnetyzmie wytłumaczenia swojej namiętności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 262,
+      "do_akapitu": 268,
+      "tytul": "Wątpliwości na paryskim bruku",
+      "streszczenie": "Włócząc się po ulicach, Wokulski uznaje swoją miłość do Izabeli za nienaturalną i podejrzewa, że rzadkie spotkania uczyniły ją ideałem. Niepokoi go też milczenie Geista, ale wstydzi się podejrzeń.",
+      "miejsce": "ulice Paryża",
+      "powod_podzialu": "Wokulski opuszcza Palmieriego i włóczy się po ulicach miasta.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.2,
+          "emocje": "trzeźwiejący, niepewny i zawstydzony",
+          "cytat": "Bah! — mruknął — rzadkie spotkania właśnie nadają jej charakter ideału. Kto wie, czy zupełnie nie rozczarowałbym się poznawszy ją dokładniej?",
+          "wyjasnienie": "Analizuje swoją miłość i coraz bardziej ją od siebie dystansuje."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena pokazuje postęp jego trzeźwienia z miłości.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako złudzenie",
+          "waznosc": 0.8,
+          "cytat": "Albo jak można szaleć za kobietą, którą widzi się raz na kilka miesięcy, i tylko po to, ażeby przekonać się, że ona nie dba o nas?",
+          "wyjasnienie": "Bohater uznaje swoje uczucie za sprzeczne z naturą zwykłej miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 269,
+      "do_akapitu": 319,
+      "tytul": "Laboratorium ubogiego proroka",
+      "streszczenie": "Wokulski jedzie do Geista pod Charenton i znajduje go w zrujnowanym domu z ogromnym kotłem pod ciśnieniem sześciuset atmosfer. Po kilku godzinach prób przekonuje się, że metale są prawdziwe, Geist tłumaczy mu zasadę klatkowej budowy cząstek, daje skrawek lekkiego metalu na amulet i odsyła, by najpierw skończył rachunki ze światem.",
+      "miejsce": "dom i laboratorium Geista pod Charenton",
+      "powod_podzialu": "Wokulski jedzie fiakrem za wały miasta, do domu Geista w okolicach Charenton.",
+      "konflikt": 0.3,
+      "waznosc": 0.9,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "profesor Geist",
+          "waznosc": 0.9,
+          "nastroj": 0.5,
+          "emocje": "zadowolony, drwiący i stanowczy",
+          "cytat": "W naturze nie ma grobów ani śmierci; są różne formy bytu, z których jedne pozwalają nam być chemikami, inne tylko preparatami chemicznymi.",
+          "wyjasnienie": "Pokazuje Wokulskiemu dowody swoich odkryć i wskazuje mu pracę jako alternatywę dla śmierci."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "oszołomiony, przekonany i niezdecydowany",
+          "cytat": "Kiedy widzę okazy, wierzę — odparł Wokulski — kiedy pana słucham, rozumiem. Ale gdy wyjdę stąd",
+          "wyjasnienie": "Własnymi próbami potwierdza prawdziwość metali, lecz nie potrafi jeszcze zdecydować o swoim losie."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Geist i Wokulski są równie ważni, ale to wybór Wokulskiego waży się w tej scenie, więc jest on jej osią.",
+      "motywy": [
+        {
+          "nazwa": "nauka i wynalazek",
+          "waznosc": 0.9,
+          "cytat": "Wyobraź więc sobie, że udało mi się zamiast pełnych cząstek budować klatkowate cząstki ciał, a zrozumiesz tajemnicę wynalazku.",
+          "wyjasnienie": "Wynalazek Geista okazuje się prawdziwy i racjonalnie wytłumaczalny."
+        },
+        {
+          "nazwa": "poświęcenie dla ludzkości",
+          "waznosc": 0.6,
+          "cytat": "Geist wydał mu się w tej chwili jak Mojżesz, który do obiecanej ziemi prowadzi jeszcze nie urodzone pokolenia.",
+          "wyjasnienie": "Nędza uczonego, który mógłby mieć miliony, ukazuje jego ofiarę dla przyszłości."
+        },
+        {
+          "nazwa": "rozum a serce",
+          "waznosc": 0.6,
+          "cytat": "Przyjdziesz tu, kiedy ci już nic nie zostanie z dawnych złudzeń",
+          "wyjasnienie": "Geist rozumie, że Wokulski musi najpierw rozstać się z namiętnością."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 320,
+      "do_akapitu": 382,
+      "tytul": "Jeden list przekreśla wybór",
+      "streszczenie": "W hotelu Wokulski ciska tomem Mickiewicza, oskarżając romantyczną poezję i arystokrację o zatrucie jego życia, i postanawia zostać w Paryżu przy pracy z Geistem. Zaczyna pisać list do Rzeckiego i Geista, lecz list prezesowej donoszący o rumieńcu Izabeli sprawia, że natychmiast każe podać rachunek i powóz na dworzec.",
+      "miejsce": "pokój Wokulskiego w Grand Hotelu",
+      "powod_podzialu": "Wokulski wraca z Charenton do miasta i do swojego pokoju w hotelu.",
+      "konflikt": 0.8,
+      "waznosc": 1.0,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "rozdarty, zbuntowany, potem rozgorączkowany",
+          "cytat": "Zostaję! — szepnął. — Bóg ani ludzie nie przebaczyliby mi zaniedbania podobnej sprawy.",
+          "wyjasnienie": "Podejmuje decyzję o pozostaniu w Paryżu, którą jeden list od razu obala."
+        },
+        {
+          "nazwa": "garson",
+          "waznosc": 0.2,
+          "nastroj": 0.0,
+          "emocje": "usłużny i zdziwiony",
+          "cytat": "Czy zaraz? — zdziwił się garson.",
+          "wyjasnienie": "Przynosi list z Warszawy i z zaskoczeniem przyjmuje polecenie natychmiastowego wyjazdu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa w tej scenie kulminację wahania między nauką a miłością i wybiera powrót do Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "rozum a serce",
+          "waznosc": 1.0,
+          "cytat": "Oto dwie drogi: jedna wiedzie do nieobliczonych reform ludzkości, druga do podobania się, a nawet, przypuśćmy, do zdobycia kobiety.",
+          "wyjasnienie": "Bohater stoi przed wyborem między pracą dla ludzkości a namiętnością i ostatecznie wygrywa serce."
+        },
+        {
+          "nazwa": "romantyczna wizja miłości",
+          "waznosc": 0.7,
+          "cytat": "Bo któż to miłość przedstawiał mi jako świętą tajemnicę? Kto nauczył mnie gardzić codziennymi kobietami, a szukać niepochwytnego ideału?",
+          "wyjasnienie": "Wokulski obwinia poezję Mickiewicza o swój idealistyczny stosunek do miłości."
+        },
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.8,
+          "cytat": "żałuj, że nie widzisz rumieńca na twarzy Beli, która w tej chwili jest u mnie i spiekła raczka usłyszawszy, że piszę do ciebie",
+          "wyjasnienie": "Cień nadziei na wzajemność Izabeli wystarcza, by bohater porzucił wszystkie postanowienia."
+        }
+      ]
+    }
+  ]
+}

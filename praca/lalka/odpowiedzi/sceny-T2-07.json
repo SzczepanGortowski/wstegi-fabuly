@@ -1,0 +1,1346 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 33,
+      "tytul": "Balon odciąga groźnego rywala",
+      "streszczenie": "W drodze na rydze Wokulski zazdrości Ochockiemu bliskości panny Izabeli i wpada w posępny nastrój, przekonany, że przegrywa z młodszym rywalem. Gdy panna Felicja wyciąga od niego, że leciał balonem w Paryżu, Ochocki zapomina o Izabeli i zasypuje go pytaniami.",
+      "miejsce": "brek w drodze do lasu",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "zazdrosny, posępny, zrezygnowany",
+          "cytat": "pełen głębokiego smutku w duszy, wyobrażał sobie chwilę, w której już zupełnie straci nadzieję i ustąpi miejsca przy pannie Izabeli Ochockiemu",
+          "wyjasnienie": "Wokulski widzi w Ochockim szczęśliwszego rywala, a potem nieświadomie odciąga go od Izabeli opowieścią o balonie."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "rozpalony, ciekawy, natarczywy",
+          "cytat": "Patrząc na niego trudno było wątpić, że w tej chwili zapomniał o pannie Izabeli.",
+          "wyjasnienie": "Ochocki porzuca kozioł i towarzystwo kuzynki, bo pasja wynalazcy okazuje się silniejsza."
+        },
+        {
+          "nazwa": "Felicja",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "zachwycona i naiwna",
+          "cytat": "Pan Wokulski pewnie jeździł — rzekła tonem głębokiego przekonania panna Felicja.",
+          "wyjasnienie": "Panna Felicja, zapatrzona w Wokulskiego, wywołuje rozmowę o balonach."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "kpiący i swobodny",
+          "cytat": "Niestety! nie jeździłem żadnym — westchnął Starski — ale w tej chwili wyobrażam sobie, że jadę bardzo lichym.",
+          "wyjasnienie": "Starski umizga się do Wąsowskiej i drwi z powożenia Ochockiego."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "ożywiona i karcąca",
+          "cytat": "Ależ, Felu, o co ty niedługo zaczniesz posądzać pana Wokulskiego! — zgromiła ją pani Wąsowska.",
+          "wyjasnienie": "Wąsowska przyjmuje zaloty Starskiego i strofuje egzaltowaną Felicję."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zajęta rozmową z kuzynem",
+          "cytat": "",
+          "wyjasnienie": "Izabela siedzi obok Ochockiego, co budzi zazdrość Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest prowadzona z perspektywy zazdrosnego Wokulskiego, a jego opowieść o balonie zmienia układ sił.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.7,
+          "cytat": "był już bowiem pewny, że Ochocki kocha się w pannie Izabeli i że z takim współkonkurentem prawie nie ma walki",
+          "wyjasnienie": "Wokulski błędnie uznaje Ochockiego za rywala w uczuciach Izabeli."
+        },
+        {
+          "nazwa": "nauka i wynalazki",
+          "waznosc": 0.6,
+          "cytat": "Człowiek myśli, że sam pojedzie w górę; nagle widzi, że nie on jedzie, ale ziemia szybko zapada mu się pod nogami.",
+          "wyjasnienie": "Lot balonem rozpala w Ochockim namiętność badacza silniejszą niż uczucie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 34,
+      "do_akapitu": 71,
+      "tytul": "Spór o naturę i przywileje",
+      "streszczenie": "W lesie rozgoryczony Ochocki odchodzi sam, a Izabela daje Wokulskiemu do zrozumienia, że za genialnego kuzyna by nie wyszła. Na spacerze opowiada mu o lesie jako dekoracji, a Wokulski przeciwstawia jej przekonaniu, że natura i ludzie mają służyć uprzywilejowanym, swoją wiarę w siłę i pracę.",
+      "miejsce": "droga leśna między dębami a sosnami",
+      "powod_podzialu": "Towarzystwo dojeżdża do lasu i rozchodzi się na grzyby.",
+      "konflikt": 0.5,
+      "waznosc": 0.6,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.9,
+          "nastroj": 0.2,
+          "emocje": "kokieteryjna, poetyczna, rozdrażniona",
+          "cytat": "No, jeżeli do tego prowadzi geniusz, dziękuję za genialnego męża!",
+          "wyjasnienie": "Izabela oczarowuje Wokulskiego wizją lasu i broni arystokratycznego porządku świata."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.85,
+          "nastroj": 0.5,
+          "emocje": "uszczęśliwiony, przekorny, stanowczy",
+          "cytat": "Siła i praca są jedynymi przywilejami na tym świecie.",
+          "wyjasnienie": "Wokulski cieszy się z braku rywala i wykłada Izabeli swoje pozytywistyczne przekonania."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.4,
+          "nastroj": -0.6,
+          "emocje": "zły, zniechęcony, rozgoryczony",
+          "cytat": "Straciłem dwa miesiące na rybach, grzybach, bawieniu dam i tym podobnych głupstwach",
+          "wyjasnienie": "Ochocki odrzuca towarzystwo dam, bo dręczy go zmarnowany dla nauki czas."
+        },
+        {
+          "nazwa": "Felicja",
+          "waznosc": 0.3,
+          "nastroj": -0.2,
+          "emocje": "przymilna, potem urażona",
+          "cytat": "Powiem to babci i poproszę, ażeby żadnemu z panów nie pozwoliła jeść rydzów, a przynajmniej nie te, które ja zbieram.",
+          "wyjasnienie": "Felicja próbuje zwrócić uwagę Wokulskiego i odchodzi obrażona."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "rozkazująca i nerwowo wesoła",
+          "cytat": "A teraz każda dama ze swoim kawalerem w inną stronę! — zakomenderowała pani Wąsowska.",
+          "wyjasnienie": "Wąsowska dzieli towarzystwo na pary, zostawiając Izabelę z Wokulskim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela prowadzi rozmowę i ujawnia w niej zarówno kokieterię, jak i swoje klasowe przekonania.",
+      "motywy": [
+        {
+          "nazwa": "praca a przywileje urodzenia",
+          "waznosc": 0.8,
+          "cytat": "Siła i praca, pani, nie tytuł i nie urodzenie",
+          "wyjasnienie": "Wokulski przeciwstawia arystokratycznej hierarchii etos pracy."
+        },
+        {
+          "nazwa": "natura i człowiek",
+          "waznosc": 0.6,
+          "cytat": "Przestaje być dekoracją, a zaczyna być czymś, czego nie rozumiem i czego się boję.",
+          "wyjasnienie": "Izabela widzi naturę jako tło dla ludzi, a sama przyroda ją przeraża."
+        },
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.5,
+          "cytat": "Każdy wyraz panny Izabeli padał Wokulskiemu na serce jak kropla słodyczy.",
+          "wyjasnienie": "Wokulski chłonie każde słowo Izabeli jako dowód jej przychylności."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 72,
+      "do_akapitu": 100,
+      "tytul": "Pierwsze wyznanie na polanie",
+      "streszczenie": "Na polance Wąsowska i Starski zostawiają ich samych, a Izabela wspomina zeszłoroczną majówkę; Wokulski wyznaje, że od lat o niej myśli, i pyta wprost, czy wolno mu się o nią starać. Zmieszana Izabela odpowiada, że każdy ma prawo myśleć, i sugeruje, że kupcem można przestać być.",
+      "miejsce": "polanka w lesie",
+      "powod_podzialu": "Izabela i Wokulski wchodzą na polankę zamkniętą wzgórzami.",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.95,
+          "nastroj": 0.3,
+          "emocje": "wzruszony, śmiały, dumny",
+          "cytat": "Ale wiem przynajmniej, że już mam ludzkie prawa i że pani będzie od tej pory sądzić moje czyny, nie tytuły, których nie posiadam.",
+          "wyjasnienie": "Wokulski po raz pierwszy otwarcie wyznaje Izabeli swoje uczucia i żąda równego traktowania."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.85,
+          "nastroj": -0.1,
+          "emocje": "zakłopotana, wystraszona, ostrożna",
+          "cytat": "No, kupcem można być i można nie być, to zależy od pana",
+          "wyjasnienie": "Izabela unika jednoznacznej odpowiedzi, ale stawia warunek porzucenia kupiectwa."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "żartobliwa i prowokująca",
+          "cytat": "Czy nie chcesz, Belu — wołała — wziąć sobie tego kawalera?",
+          "wyjasnienie": "Wąsowska przechodzi przez polankę ze Starskim i zostawia parę samą."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.2,
+          "nastroj": 0.5,
+          "emocje": "swobodny i zalotny",
+          "cytat": "Panna Izabela jest całkiem zadowolona ze swego towarzysza, a ja z mojej towarzyszki",
+          "wyjasnienie": "Starski odmawia zamiany partnerek i oddala się z Wąsowską."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski dokonuje w tej scenie przełomowego wyznania, które zmienia jego relację z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "miłość a różnice stanowe",
+          "waznosc": 0.9,
+          "cytat": "Znam opinię klasy, wśród której wychowała się pani, o takich ludziach jak ja i wiem, że to, co mówię w tej chwili, nazwać można zuchwalstwem.",
+          "wyjasnienie": "Wokulski świadomie przekracza granicę stanową, prosząc arystokratkę o prawo do uczucia."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "Czas ogromnie wydłuża się, kiedy o kimś myślimy ciągle, na jawie i we śnie",
+          "wyjasnienie": "Wokulski wyznaje, że od lat żyje myślą o Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 101,
+      "do_akapitu": 107,
+      "tytul": "Sen szczęścia na stawie",
+      "streszczenie": "Przez kilka dni Wokulski i Izabela, pozostawieni sami sobie przez zajęte towarzystwo, spacerują po parku i pływają łódką po stawie wśród łabędzi. Wokulski żyje w mistycznym odurzeniu, gotów umrzeć na jej rozkaz.",
+      "miejsce": "park i staw w Zasławku",
+      "powod_podzialu": "Akcja przenosi się do parku i na staw w Zasławku, gdzie upływają następne dni.",
+      "konflikt": 0.0,
+      "waznosc": 0.5,
+      "nastroj": 0.9,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.9,
+          "emocje": "odurzony, spokojny, bezgranicznie oddany",
+          "cytat": "gdyby kazała mu rzucić się w wodę i umrzeć, umarłby błogosławiąc ją",
+          "wyjasnienie": "Wokulski przeżywa najszczęśliwsze dni, całkowicie pochłonięty miłością."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "spokojna i ciekawa",
+          "cytat": "On wiosłował, ona od czasu do czasu rzucała okruchy ciastek łabędziom, które cicho sunęły za nimi.",
+          "wyjasnienie": "Izabela spędza z Wokulskim czas, pytając go o zjawiska natury."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia wewnętrzny stan Wokulskiego, który przeżywa szczyt miłosnego szczęścia.",
+      "motywy": [
+        {
+          "nazwa": "złudzenie szczęścia",
+          "waznosc": 0.9,
+          "cytat": "Zdawało mu się, że już nie chodzi, lecz pływa w oceanie mistycznego odurzenia, że już nie myśli, nie czuje, nie pragnie, tylko kocha.",
+          "wyjasnienie": "Szczęście Wokulskiego opiera się na jego własnym uczuciu, nie na wzajemności."
+        },
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.6,
+          "cytat": "zdawało mu się, że całą naturę od ziemi do nieba ogarnia w jednym uścisku i składa jej pod nogi",
+          "wyjasnienie": "Wokulski składa Izabeli w ofierze całą swoją wiedzę o świecie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 108,
+      "do_akapitu": 124,
+      "tytul": "Delikatne przebudzenie przez prezesową",
+      "streszczenie": "Prezesowa łagodnie budzi Wokulskiego z miłosnego odurzenia, przypominając mu o cukrowni i o grobie stryja w Zasławiu. Radzi wycieczkę do ruin i każe wyryć na kamieniu wiersz Mickiewicza, by przechodnie myśleli o kresie wszystkiego, nawet miłości.",
+      "miejsce": "pokój prezesowej w Zasławku",
+      "powod_podzialu": "Prezesowa wzywa Wokulskiego do siebie.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "troskliwa, mądra, melancholijna",
+          "cytat": "Ale ja mówię, że mniejsza, dlaczego jest szczęśliwy, byle nim był",
+          "wyjasnienie": "Prezesowa ostrożnie przestrzega Wokulskiego, kierując jego myśli ku przemijaniu."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "rozmarzony, potem rozstrojony",
+          "cytat": "Za rok takich nudów oddałbym życie.",
+          "wyjasnienie": "Wokulski zostaje wytrącony z odurzenia i odczuwa niepokój."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Prezesowa prowadzi rozmowę i zasiewa w Wokulskim pierwszy niepokój.",
+      "motywy": [
+        {
+          "nazwa": "przemijanie i śmierć",
+          "waznosc": 0.7,
+          "cytat": "może zamyślą się nad ostatecznym kresem wszystkiego na tym świecie, nawet miłości",
+          "wyjasnienie": "Napis na kamieniu ma przypominać o kruchości wszystkiego, także miłości."
+        },
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.5,
+          "cytat": "Ale o stryju zupełnie już zapomniałeś.",
+          "wyjasnienie": "Prezesowa przywołuje pamięć o stryju i jego niespełnionej miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 125,
+      "do_akapitu": 129,
+      "tytul": "Cień podejrzenia wobec Starskiego",
+      "streszczenie": "W drodze do Zasławia Wokulski siedzi z dala od Izabeli i wydaje mu się, że Starski wymienił z nią porozumiewawcze spojrzenie. Odpędza podejrzenia, wstydząc się zazdrości.",
+      "miejsce": "brek w drodze do Zasławia",
+      "powod_podzialu": "Nazajutrz towarzystwo wyrusza brekiem do Zasławia.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "podejrzliwy, zawstydzony, smutny",
+          "cytat": "I nie zniżę się do zazdrości, która bądź jak bądź jest podłym uczuciem, a najczęściej gruntuje się na pozorach",
+          "wyjasnienie": "Wokulski tłumi pierwsze podejrzenia wobec Izabeli i Starskiego."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "zagadkowy i pewny siebie",
+          "cytat": "Zdawało mu się, że Starski w jakiś dziwny sposób spojrzał na pannę Izabelę i że ją oblał rumieniec.",
+          "wyjasnienie": "Starski siedzi obok Izabeli i wymienia z nią dwuznaczne spojrzenie."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "zarumieniona i milcząca",
+          "cytat": "tylko było mu trochę przykro, że Starski siedzi obok panny Izabeli",
+          "wyjasnienie": "Izabela siedzi przy Starskim, co niepokoi Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena oddaje wewnętrzną walkę Wokulskiego z rodzącą się zazdrością.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.8,
+          "cytat": "Ach, głupstwo — mówił do siebie — po cóż miałaby mnie oszukiwać!",
+          "wyjasnienie": "Wokulski przekonuje sam siebie, że podejrzenia są bezpodstawne."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 130,
+      "do_akapitu": 136,
+      "tytul": "Zapowiedź wspólnej wyprawy do ruin",
+      "streszczenie": "Towarzystwo przyjeżdża do podupadłego Zasławia, gdzie Starski obejmuje komendę i kieruje wszystkich na piknik pod dębami. Wokulski woli iść pieszo, a Izabela zapowiada, że pójdzie z nim do ruin obejrzeć kamień prezesowej.",
+      "miejsce": "rynek w Zasławiu",
+      "powod_podzialu": "Brek zatrzymuje się na rynku w Zasławiu.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "zajęty i powściągliwy",
+          "cytat": "Nie wiem, jak długo zabawię, i wolę iść piechotą.",
+          "wyjasnienie": "Wokulski idzie załatwić sprawę nagrobka stryja."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "zaciekawiona i przychylna",
+          "cytat": "Proszę mi dać znać, jak pan tam będzie.",
+          "wyjasnienie": "Izabela sama szuka okazji do spaceru z Wokulskim do ruin."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "pewny siebie i władczy",
+          "cytat": "Więc my — rzekł — jedziemy brekiem do tych dębów i tam zjemy, co Bóg dał, a kucharze przygotowali.",
+          "wyjasnienie": "Starski przejmuje kierowanie wycieczką."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski i Izabela umawiają się na wspólne odwiedziny ruin, co przygotowuje kluczową scenę rozdziału.",
+      "motywy": [
+        {
+          "nazwa": "upadek prowincji",
+          "waznosc": 0.5,
+          "cytat": "Zasław, niegdyś miasteczko, dziś licha osada, stoi w nizinie otoczonej mokrymi łąkami.",
+          "wyjasnienie": "Opis Zasławia ukazuje nędzę i rozkład prowincjonalnego miasteczka."
+        },
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.4,
+          "cytat": "Na jednym stały ruiny zamku, składające się z dwu wież sześciokątnych",
+          "wyjasnienie": "Ruiny zamku są miejscem pamięci o miłości stryja i prezesowej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 137,
+      "do_akapitu": 140,
+      "tytul": "Sprawa nagrobka u proboszcza",
+      "streszczenie": "Na plebanii proboszcz, który znał kapitana Wokulskiego, zgadza się na napis na zamkowym kamieniu i posyła po Węgiełka, zręcznego miejscowego rzemieślnika. Węgiełek zjawia się wystrojony, licząc na zarobek.",
+      "miejsce": "plebania w Zasławiu",
+      "powod_podzialu": "Wokulski wstępuje na plebanię, by załatwić sprawę napisu.",
+      "konflikt": 0.0,
+      "waznosc": 0.2,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "proboszcz",
+          "waznosc": 0.6,
+          "nastroj": 0.5,
+          "emocje": "życzliwy i pomocny",
+          "cytat": "Jest tu — rzekł — niejaki Węgiełek, sprytny hultaj, trochę kowal, trochę stolarz, więc może on potrafi wyrzeźbić na kamieniu, co potrzeba.",
+          "wyjasnienie": "Proboszcz ułatwia sprawę pamiątki po kapitanie, którego znał osobiście."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.3,
+          "emocje": "rzeczowy i niecierpliwy",
+          "cytat": "Ponieważ Wokulskiemu było pilno, więc pożegnał proboszcza i poszedł z Węgiełkiem w stronę ruin.",
+          "wyjasnienie": "Wokulski szybko załatwia formalności, spiesząc się do Izabeli."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "wesoły i przedsiębiorczy",
+          "cytat": "ubrał się w szaraczkowy surdut z krótkim stanem i połami do ziemi i obficie wytarł sobie włosy słoniną",
+          "wyjasnienie": "Młody rzemieślnik zjawia się, licząc na zarobek."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Proboszcz rozstrzyga sprawę napisu i wprowadza do akcji Węgiełka.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.5,
+          "cytat": "Dowiedziawszy się zaś, że chodzi o pamiątkę po nieboszczyku kapitanie Wokulskim, którego znał osobiście, proboszcz obiecał zająć się ułatwieniem tej sprawy.",
+          "wyjasnienie": "Pamięć o stryju Wokulskiego wciąż żyje w miasteczku."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 141,
+      "do_akapitu": 165,
+      "tytul": "Węgiełek budzi w nim filantropa",
+      "streszczenie": "W drodze do ruin Wokulski rozmawia z rezolutnym Węgiełkiem, który malował szyldy i stracił warsztat w pożarze. Ujęty chłopakiem obiecuje zabrać go do Warszawy i myśli, że jego roczny dochód mógłby uszczęśliwić stu kilkudziesięciu takich ludzi.",
+      "miejsce": "droga z Zasławia do ruin zamku",
+      "powod_podzialu": "Wokulski z Węgiełkiem wychodzą za rogatkę osady w stronę ruin.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "rozbawiony, życzliwy, zamyślony",
+          "cytat": "Słuchaj, Węgiełek — rzekł nagle — podobasz mi się.",
+          "wyjasnienie": "Wokulski postanawia pomóc Węgiełkowi i rozważa moc swoich pieniędzy."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "rezolutny, gadatliwy, zaskoczony",
+          "cytat": "Z taką, co chodzi w chustce, to ja się nie ożenię, a kapeluszowa mnie by nie chciała.",
+          "wyjasnienie": "Węgiełek opowiada o swoim życiu i stracie warsztatu, zjednując sobie Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję o pomocy chłopakowi i zastanawia się nad wartością pieniądza.",
+      "motywy": [
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.7,
+          "cytat": "za swój jednoroczny dochód mógłby uszczęśliwić stu kilkudziesięciu takich jak ten oto",
+          "wyjasnienie": "Wokulski uświadamia sobie, ilu ludziom mógłby pomóc."
+        },
+        {
+          "nazwa": "potęga pieniądza",
+          "waznosc": 0.6,
+          "cytat": "Pieniądz naprawdę jest wielką potęgą, tylko trzeba go umieć użyć",
+          "wyjasnienie": "Wokulski widzi w majątku narzędzie zmiany ludzkiego losu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 166,
+      "do_akapitu": 184,
+      "tytul": "Wybór między ludźmi a kobietą",
+      "streszczenie": "Pod górą zamkową Izabela schodzi od pikniku, odtrącając pomoc Starskiego, co zawstydza Wokulskiego za jego podejrzenia; w duchu wybiera ją zamiast tysięcy potrzebujących. Wspinając się łożyskiem potoku, słyszą od Węgiełka, że brunatne plamy na kamieniach to krew.",
+      "miejsce": "zbocze góry zamkowej",
+      "powod_podzialu": "Wokulski i Węgiełek dochodzą pod górę zamkową, gdzie z sąsiedniego wzgórza woła ich towarzystwo.",
+      "konflikt": 0.3,
+      "waznosc": 0.5,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.5,
+          "emocje": "zawstydzony, uradowany, zdecydowany",
+          "cytat": "Podły jestem z moimi posądzeniami!",
+          "wyjasnienie": "Wokulski porzuca podejrzenia i dokonuje wewnętrznego wyboru na rzecz Izabeli."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "swobodna, wdzięczna, zaciekawiona",
+          "cytat": "O, dziękuję, sama zejdę — odpowiedziała panna Izabela cofając się.",
+          "wyjasnienie": "Izabela odtrąca Starskiego i idzie do ruin z Wokulskim."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "usłużny i tajemniczy",
+          "cytat": "O nie — wtrącił Węgiełek — to nie ruda, to krew",
+          "wyjasnienie": "Węgiełek prowadzi parę na szczyt i zapowiada legendę."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "usłużny i odprawiony",
+          "cytat": "",
+          "wyjasnienie": "Starski chce sprowadzić Izabelę, ale ta mu odmawia."
+        },
+        {
+          "nazwa": "Felicja",
+          "waznosc": 0.1,
+          "nastroj": 0.4,
+          "emocje": "wesoła i przywołująca",
+          "cytat": "Panie Wokulski, my tu jesteśmy!",
+          "wyjasnienie": "Felicja przywołuje Wokulskiego do pikniku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa tu moment wyboru między służbą ludziom a miłością.",
+      "motywy": [
+        {
+          "nazwa": "miłość a altruizm",
+          "waznosc": 0.8,
+          "cytat": "jakiś tajemniczy głos każe mu robić wybór między tysiącami takich jak Węgiełek, którzy potrzebują pomocy, i jedną kobietą, która schodziła tam z góry",
+          "wyjasnienie": "Wokulski wybiera Izabelę kosztem możliwej pracy dla wielu ludzi."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 185,
+      "do_akapitu": 192,
+      "tytul": "Ruiny jako scena legendy",
+      "streszczenie": "Na szczycie, osłonięci murem od reszty towarzystwa, Wokulski pokazuje Izabeli kamień prezesowej. Izabela siada na nim i prosi Węgiełka o historię krwi na kamieniach.",
+      "miejsce": "dziedziniec ruin zamku w Zasławiu",
+      "powod_podzialu": "Wędrowcy stają na szczycie wzgórza przy zamkowym dziedzińcu.",
+      "konflikt": 0.0,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "zaciekawiona i romantyczna",
+          "cytat": "Opowiedzcie ją — nalegała panna Izabela. — Między ruinami bardzo lubię słuchać legend.",
+          "wyjasnienie": "Izabela inicjuje opowieść Węgiełka."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "skupiony i milczący",
+          "cytat": "Oto jest kamień — rzekł Wokulski.",
+          "wyjasnienie": "Wokulski pokazuje Izabeli kamień związany z miłością stryja."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.5,
+          "nastroj": 0.4,
+          "emocje": "pewny siebie i chętny",
+          "cytat": "To dawna historia — odparł Węgiełek — jeszcze mi ją dziaduś opowiadał",
+          "wyjasnienie": "Węgiełek przygotowuje się do opowiedzenia legendy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela, siadając na kamieniu i prosząc o legendę, nadaje kierunek całej scenie w ruinach.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.5,
+          "cytat": "Pod jedną z wież stał oparty o jej ścianę olbrzymi granit.",
+          "wyjasnienie": "Kamień prezesowej i stryja staje się tłem nowej historii miłosnej."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 193,
+      "do_akapitu": 212,
+      "tytul": "Śpiąca królewna jako przestroga",
+      "streszczenie": "Węgiełek opowiada legendę o pannie uśpionej złotą szpilką w podziemiach zamku i o kowalu, który odważył się zejść do niej po skarby i miłość. Gdy panna krzyknęła z bólu, kowal się zląkł, potwory go pokąsały, a królewna została na wieki na pół rozbudzona.",
+      "miejsce": "potok i podziemia pod zamkiem (legenda)",
+      "powod_podzialu": "Węgiełek zaczyna legendę, której akcja toczy się w potoku i podziemiach pod zamkiem.",
+      "konflikt": 0.7,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "kowal z Zasławia",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "zauroczony, odważny, w końcu przestraszony",
+          "cytat": "Zaraz bym wlazł do nich, choćby przez najciaśniejszą dziurę, naładowałbym kieszenie i już nie potrzebowałbym dymać miechem.",
+          "wyjasnienie": "Kowal, zakochany w śpiącej pannie, przegrywa w chwili, gdy ulega strachowi."
+        },
+        {
+          "nazwa": "zaklęta panna",
+          "waznosc": 0.6,
+          "nastroj": -0.7,
+          "emocje": "cierpiąca i płacząca",
+          "cytat": "Czego mi ból robisz, człowieku!",
+          "wyjasnienie": "Uśpiona panna swoim krzykiem odbiera kowalowi odwagę."
+        },
+        {
+          "nazwa": "baba zielarka",
+          "waznosc": 0.3,
+          "nastroj": 0.2,
+          "emocje": "przebiegła i doświadczona",
+          "cytat": "Cała sztuka w tym, żebyś się nie zląkł; złe nie ima się nie bojącego człowieka.",
+          "wyjasnienie": "Zielarka daje kowalowi radę, od której zależy powodzenie wyprawy."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.4,
+          "nastroj": 0.3,
+          "emocje": "przejęty i swobodny",
+          "cytat": "sprawiedliwie mówię i nic nie kłamę",
+          "wyjasnienie": "Węgiełek opowiada legendę zasłyszaną od dziadka."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Losy kowala są alegorią sytuacji Wokulskiego, który próbuje obudzić arystokratyczną królewnę.",
+      "motywy": [
+        {
+          "nazwa": "odwaga i lęk",
+          "waznosc": 0.8,
+          "cytat": "Zatrząsł się i ręce mu opadły. Strachom tego tylko było trzeba.",
+          "wyjasnienie": "Chwila zwątpienia przekreśla cały trud bohatera legendy."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "Gdzie nie spojrzał, widział ino potok jak szybę, a za nią pannę, której łzy płynęły.",
+          "wyjasnienie": "Opętanie kowala obrazem panny odbija obsesję Wokulskiego."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.4,
+          "cytat": "choćby mu się i jak spodobała panna, a jeszcze lepiej jej majętności",
+          "wyjasnienie": "W legendzie miłość do panny splata się z pragnieniem jej bogactw."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 213,
+      "do_akapitu": 229,
+      "tytul": "Obudzisz się, moja królewno",
+      "streszczenie": "Po legendzie Wokulski daje Węgiełkowi tekst napisu, a gdy chłopak odchodzi, Izabela czyta półgłosem wiersz o wiecznej obecności przy ukochanej i wzrusza się do łez. Wokulski chwyta ją za rękę, nazywając swoją królewną, a ona odpowiada niepewnym „może”, zanim przerywa im wołanie Starskiego.",
+      "miejsce": "dziedziniec ruin zamku w Zasławiu",
+      "powod_podzialu": "Legenda się kończy i akcja wraca do słuchaczy na zamkowym dziedzińcu.",
+      "konflikt": 0.3,
+      "waznosc": 0.8,
+      "nastroj": 0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": 0.7,
+          "emocje": "wzruszony, porwany, czuły",
+          "cytat": "Obudzisz się, ty, moja królewno",
+          "wyjasnienie": "Wokulski utożsamia się z kowalem z legendy i wyznaje Izabeli uczucie."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.85,
+          "nastroj": 0.2,
+          "emocje": "wzruszona, blada, niepewna",
+          "cytat": "Usta jej drżały, oczy zaszły łzami.",
+          "wyjasnienie": "Izabela, poruszona legendą i wierszem, pozwala Wokulskiemu na gest czułości."
+        },
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "rzeczowy i ochoczy",
+          "cytat": "Za trzy dni, panie, będzie gotowe",
+          "wyjasnienie": "Węgiełek przyjmuje zlecenie i zostawia parę samą."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.15,
+          "nastroj": 0.4,
+          "emocje": "beztroski i niecierpliwy",
+          "cytat": "a chodźcie już, państwo, bo obiad wystygnie",
+          "wyjasnienie": "Wołanie Starskiego przerywa intymną chwilę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski dokonuje kolejnego kroku w zalotach, odnosząc legendę do siebie i Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.7,
+          "cytat": "Na każdym miejscu i o każdej dobie, gdziem z tobą płakał, gdziem z tobą się bawił",
+          "wyjasnienie": "Wiersz dawnej miłości stryja wzrusza Izabelę i staje się słowami Wokulskiego."
+        },
+        {
+          "nazwa": "nadzieja na wzajemność",
+          "waznosc": 0.7,
+          "cytat": "Wtem dotknął sukni panny Izabeli i już nie wiedząc, co robi, schwycił ją za rękę.",
+          "wyjasnienie": "Gest Wokulskiego i odpowiedź Izabeli dają mu nadzieję."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 230,
+      "do_akapitu": 234,
+      "tytul": "Spokój zbudowany na słówku",
+      "streszczenie": "Izabela schodzi pod rękę ze Starskim, zachwycając się legendą, ale Wokulskiego nie razi już jej kokieteria. Na pikniku pod dębami jest wesoły i rozmowny, choć potem nie pamięta, o czym mówiono.",
+      "miejsce": "wzgórze z dębami pod Zasławiem",
+      "powod_podzialu": "Izabela i Wokulski schodzą z ruin do towarzystwa na sąsiednim wzgórzu.",
+      "konflikt": 0.1,
+      "waznosc": 0.3,
+      "nastroj": 0.6,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.8,
+          "nastroj": 0.8,
+          "emocje": "spokojny, wesoły, rozmarzony",
+          "cytat": "Wzruszenie, którego był świadkiem, i jedno nic nie znaczące jej słówko rozproszyło wszystkie jego obawy.",
+          "wyjasnienie": "Wokulski żyje nadzieją, nie zważając na zachowanie Izabeli wobec Starskiego."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.5,
+          "nastroj": 0.5,
+          "emocje": "ożywiona i kokieteryjna",
+          "cytat": "Doprawdy, nigdy nie myślałam, że w tym kraju mogą istnieć podobne legendy i że mogą je w tak zajmujący sposób opowiadać ludzie prości",
+          "wyjasnienie": "Izabela szybko wraca do salonowego tonu i flirtu ze Starskim."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.4,
+          "nastroj": 0.5,
+          "emocje": "rozbawiony i zaborczy",
+          "cytat": "Cóżeście państwo tak długo robili? — pytał ze śmiechem Starski",
+          "wyjasnienie": "Starski przejmuje Izabelę i prowadzi ją pod rękę."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak złudna nadzieja Wokulskiego zagłusza jego czujność.",
+      "motywy": [
+        {
+          "nazwa": "złudzenie szczęścia",
+          "waznosc": 0.7,
+          "cytat": "Pamiętał, że wszedł na górę pod dęby, że coś jadł z wielkim apetytem, że był wesoły, rozmowny i nawet umizgał się do panny Felicji.",
+          "wyjasnienie": "Wokulski przeżywa chwilę beztroski opartą na jednym słowie Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 235,
+      "do_akapitu": 246,
+      "tytul": "Błysk zapałki, przebłysk prawdy",
+      "streszczenie": "W drodze powrotnej baron żartuje, że Wokulski zawróci głowy paniom; gdy Ochocki zapala zapałkę, Wokulskiemu przed oczami miga coś podejrzanego przy Starskim. Wąsowska nerwowo odwraca uwagę, a Wokulski nadludzkim wysiłkiem przekonuje sam siebie, że to przywidzenie.",
+      "miejsce": "brek w drodze powrotnej do Zasławka",
+      "powod_podzialu": "Towarzystwo wsiada do breku i wraca o zmroku.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.3,
+          "emocje": "wstrząśnięty, wypierający, wymuszenie wesoły",
+          "cytat": "Wokulskiemu zimny pot wystąpił na czoło; ale wzruszył ramionami",
+          "wyjasnienie": "Wokulski dostrzega oznakę zdrady, ale odpycha ją od siebie."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.3,
+          "nastroj": 0.5,
+          "emocje": "życzliwy i żartobliwy",
+          "cytat": "Jeżeli jeszcze jeden dzień będziesz pan w takim humorze jak dzisiaj, pozawracasz głowy wszystkim paniom.",
+          "wyjasnienie": "Baron, zajęty narzeczoną, komplementuje humor Wokulskiego."
+        },
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "rozluźniony i nieświadomy",
+          "cytat": "Nagle, chcąc zapalić papierosa, potarł zapałkę i oświetlił cały brek, najlepiej zaś Starskiego.",
+          "wyjasnienie": "Ochocki przypadkowo oświetla to, co miało pozostać ukryte."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "zmieszana i przytomna",
+          "cytat": "Cóż to za oryginalny sposób siedzenia, panie Ochocki!",
+          "wyjasnienie": "Wąsowska pospiesznie odwraca uwagę towarzystwa od tego, co zobaczyła."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.3,
+          "nastroj": 0.3,
+          "emocje": "przyłapany i milczący",
+          "cytat": "",
+          "wyjasnienie": "Starski zostaje oświetlony w chwili dwuznacznej poufałości."
+        }
+      ],
+      "najwazniejsza_dlaczego": "To Wokulski widzi niepokojący szczegół i toczy walkę z własnymi podejrzeniami.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.8,
+          "cytat": "W tej chwili Wokulski gwałtownie cofnął się; coś mignęło mu przed oczyma.",
+          "wyjasnienie": "Przelotny obraz budzi w Wokulskim podejrzenie romansu Izabeli ze Starskim."
+        },
+        {
+          "nazwa": "samooszukiwanie się",
+          "waznosc": 0.7,
+          "cytat": "I nadludzkim wysiłkiem woli odegnał w końcu przywidzenia.",
+          "wyjasnienie": "Wokulski woli uznać prawdę za przywidzenie, niż stracić nadzieję."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 247,
+      "do_akapitu": 254,
+      "tytul": "Złe przeczucia przy śniadaniu",
+      "streszczenie": "Rano Wokulski widzi pokojówkę Izabeli niosącą suknie i kufer, a przy śniadaniu wydaje mu się, że wszyscy zachowują się wobec niego dziwnie. Uspokaja się dopiero, gdy Izabela proponuje spacer, a on jako jedyny się zgłasza.",
+      "miejsce": "dwór prezesowej w Zasławku",
+      "powod_podzialu": "Nazajutrz rano Wokulski wychodzi na dziedziniec dworu w Zasławku.",
+      "konflikt": 0.3,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "zaniepokojony, podejrzliwy, potem ożywiony",
+          "cytat": "Uczepiła go się myśl, że panna Izabela może wyjechać.",
+          "wyjasnienie": "Wokulski wyczuwa nadchodzący wyjazd Izabeli i próbuje to stłumić."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.4,
+          "nastroj": 0.1,
+          "emocje": "spokojna i zdecydowana",
+          "cytat": "Ma kto z państwa ochotę iść ze mną? — spytała.",
+          "wyjasnienie": "Izabela proponuje spacer, by na osobności powiedzieć o wyjeździe."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.2,
+          "nastroj": 0.1,
+          "emocje": "czuła i porozumiewawcza",
+          "cytat": "zdawało mu się, że prezesowa przywitała go czulej niż zwykle",
+          "wyjasnienie": "Prezesowa wie o wyjeździe i okazuje Wokulskiemu współczucie."
+        },
+        {
+          "nazwa": "Felicja",
+          "waznosc": 0.2,
+          "nastroj": -0.2,
+          "emocje": "wpatrzona i pełna wyrzutu",
+          "cytat": "panna Felicja wpatruje się w niego uporczywie i jakby z wyrzutem",
+          "wyjasnienie": "Felicja obserwuje Wokulskiego z niemym wyrzutem."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena oddaje rosnący niepokój Wokulskiego przed utratą bliskości z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "rozstanie i tęsknota",
+          "waznosc": 0.6,
+          "cytat": "Dziś niedziela, więc chyba nie wyjedzie",
+          "wyjasnienie": "Wokulski broni się przed myślą o wyjeździe Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 255,
+      "do_akapitu": 282,
+      "tytul": "Wyznanie wobec nieuchronnego wyjazdu",
+      "streszczenie": "W parku Izabela oznajmia, że jeszcze dziś wyjeżdża, co wywołuje w Wokulskim przemienne fale spokoju i rozpaczy. Wokulski wyznaje jej miłość mierzoną cierpieniem, mówi o losie, który go do niej prowadził, i o porzuconym dla niej wynalazku; Izabela milczy, a on postanawia czekać cierpliwie na jej znak.",
+      "miejsce": "aleja parku w Zasławku",
+      "powod_podzialu": "Wokulski i Izabela wychodzą sami do parku.",
+      "konflikt": 0.6,
+      "waznosc": 0.9,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.95,
+          "nastroj": -0.1,
+          "emocje": "zrozpaczony, żarliwy, pokorny",
+          "cytat": "Bo jeżeli miłość mierzy się wielkością cierpień, takiej jak moja może jeszcze nie było na świecie.",
+          "wyjasnienie": "Wokulski składa Izabeli pełne wyznanie i stawia na nią całe swoje życie."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.8,
+          "nastroj": -0.1,
+          "emocje": "zmieszana, wzruszona, wymijająca",
+          "cytat": "Może czas to zrobi — szepnęła.",
+          "wyjasnienie": "Izabela nie odrzuca Wokulskiego, ale też niczego mu nie obiecuje."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski wypowiada najpełniejsze wyznanie miłości i decyduje się czekać na Izabelę.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.9,
+          "cytat": "wolę szczęście z panią od największej sławy bez pani; bo sława to liczman, za który własne szczęście poświęcamy dla innych",
+          "wyjasnienie": "Wokulski podporządkowuje miłości swoje ambicje i przyszłość."
+        },
+        {
+          "nazwa": "nauka i wynalazki",
+          "waznosc": 0.6,
+          "cytat": "Jedna prowadzi do wielkiego wynalazku, który może zmieni dzieje świata, druga do pani.",
+          "wyjasnienie": "Wokulski wyznaje, że porzucił drogę naukową dla Izabeli."
+        },
+        {
+          "nazwa": "los i przeznaczenie",
+          "waznosc": 0.5,
+          "cytat": "zdaje mi się, że jeszcze przed urodzeniem naznaczone mi było zejść się z panią",
+          "wyjasnienie": "Wokulski widzi w swojej miłości wyrok losu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 283,
+      "do_akapitu": 294,
+      "tytul": "Pożegnanie z dwuznacznym akcentem",
+      "streszczenie": "Po powrocie do pałacu Izabela jest wesoła, a Wokulski spokojny myślą o spotkaniu za miesiąc. Na ganku Izabela prosi Wąsowską, by przestała dręczyć Starskiego, żegna Wokulskiego znaczącym „do widzenia” i odjeżdża, a Wąsowska bacznie mu się przygląda.",
+      "miejsce": "ganek pałacu w Zasławku",
+      "powod_podzialu": "Wokulski i Izabela wracają z parku do pałacu, skąd Izabela odjeżdża.",
+      "konflikt": 0.3,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.7,
+          "nastroj": 0.3,
+          "emocje": "wesoła, wymowna, troskliwa",
+          "cytat": "Mogłabyś też, Kaziu, już nie dręczyć tego biedaka",
+          "wyjasnienie": "Izabela odjeżdża, wstawiając się przy tym za Starskim."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "spokojny i pełen nadziei",
+          "cytat": "powiedział sobie, że zobaczy ją za miesiąc, i to mu obecnie wystarczało",
+          "wyjasnienie": "Wokulski żegna Izabelę w przekonaniu, że ma nadzieję."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.5,
+          "nastroj": 0.0,
+          "emocje": "czujna i powściągliwa",
+          "cytat": "Pani Wąsowska spod spuszczonych brwi przypatrywała się Wokulskiemu.",
+          "wyjasnienie": "Wąsowska obserwuje Wokulskiego, wiedząc więcej, niż mówi."
+        },
+        {
+          "nazwa": "Kazimierz Starski",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "obojętny i uprzejmy",
+          "cytat": "O, bardzo ładny — odparł Starski.",
+          "wyjasnienie": "Starski stoi wśród żegnających i zdawkowo odpowiada Wokulskiemu."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Izabela odjeżdża, a jej słowa na ganku zdradzają troskę o Starskiego.",
+      "motywy": [
+        {
+          "nazwa": "rozstanie i tęsknota",
+          "waznosc": 0.7,
+          "cytat": "nareszcie został po nim tylko tuman żółtego kurzu",
+          "wyjasnienie": "Odjazd powozu zamyka czas bliskości Wokulskiego z Izabelą."
+        },
+        {
+          "nazwa": "nadzieja na wzajemność",
+          "waznosc": 0.5,
+          "cytat": "Do widzenia! — szepnęła z akcentem w głosie.",
+          "wyjasnienie": "Wokulski odczytuje pożegnanie Izabeli jako obietnicę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 295,
+      "do_akapitu": 298,
+      "tytul": "Pustka po odjeździe ukochanej",
+      "streszczenie": "Pozostawiony sam Wokulski nie może pojąć, że Izabela wyjechała; jego pokój wydaje mu się pusty. Nad stawem, gdy łabędź podpływa do łódki, ogarnia go bezdenny smutek.",
+      "miejsce": "staw w parku w Zasławku",
+      "powod_podzialu": "Towarzystwo się rozchodzi, a Wokulski sam błąka się po dworze i idzie nad staw.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "osamotniony, zrozpaczony, oszołomiony",
+          "cytat": "schwycił Wokulskiego taki smutek, taki niezmierny, niezgruntowany smutek, jak gdyby już miał rozstać się z życiem",
+          "wyjasnienie": "Wokulski przeżywa rozstanie jako utratę sensu życia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią sceny, która ukazuje jego zależność od obecności Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "rozstanie i tęsknota",
+          "waznosc": 0.9,
+          "cytat": "nie mógł zrozumieć, że wyjechała, że jest już o milę od Zasławka i że każda sekunda oddala ją od niego",
+          "wyjasnienie": "Odjazd Izabeli pozostawia w Wokulskim pustkę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 299,
+      "do_akapitu": 315,
+      "tytul": "Ostrzeżenie ukryte w plotce",
+      "streszczenie": "Wieczorem towarzystwo jest skwaszone, a zirytowana prezesowa mówi Wokulskiemu o głupiutkich pannach szukających bogatego męża i przystojnego kochanka oraz o Ewelinie, lalce zwodzącej barona ze Starskim. Wokulski odczytuje to jako przestrogę przed Izabelą, wraca myślą do sceny w breku i postanawia wrócić do pracy u Geista.",
+      "miejsce": "pokój prezesowej w Zasławku",
+      "powod_podzialu": "Po obiedzie prezesowa wzywa Wokulskiego do siebie.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.8,
+          "nastroj": -0.4,
+          "emocje": "zirytowana, gorzka, przenikliwa",
+          "cytat": "Im się zdaje, że jak złapie która bogatego męża, a poza nim przystojnego kochanka, to już wypełni sobie życie",
+          "wyjasnienie": "Prezesowa pod pozorem plotki o Ewelinie ostrzega Wokulskiego przed podobnymi kobietami."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.75,
+          "nastroj": -0.6,
+          "emocje": "przerażony, gniewny, dumny",
+          "cytat": "Wolno jej romansować, z kim chce, ale nie wolno oszukiwać człowieka, którego jedynym występkiem jest, że ją kocha",
+          "wyjasnienie": "Wokulski odnosi słowa prezesowej do Izabeli i rozważa wyjazd."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Prezesowa wypowiada ostrzeżenie, które burzy spokój Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "kobieta jako lalka",
+          "waznosc": 0.8,
+          "cytat": "Ewelina dziś jest tylko zepsute dziecko i lalka",
+          "wyjasnienie": "Prezesowa nazywa młode arystokratki lalkami, co odsyła do tytułu powieści."
+        },
+        {
+          "nazwa": "małżeństwo jako transakcja",
+          "waznosc": 0.6,
+          "cytat": "Wybierze starego bogacza albo śmiałego hultaja, w ich towarzystwie zmarnuje życie",
+          "wyjasnienie": "Prezesowa opisuje los panien, które wybierają majątek albo pustego uwodziciela."
+        },
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.6,
+          "cytat": "Starski bodajże umizga się nie tylko do panny Eweliny.",
+          "wyjasnienie": "Podejrzenia Wokulskiego wobec Starskiego powracają ze zdwojoną siłą."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 316,
+      "do_akapitu": 332,
+      "tytul": "Gorzka filozofia zdradzanych",
+      "streszczenie": "Roztrzęsiony baron przychodzi do Wokulskiego i ostrożnie pyta, jak chronić kobietę przed intrygantami; Wokulski w gniewie wykłada mu, że kobieta idzie za swoim gatunkiem, a ratunkiem będzie kiedyś tylko szczerość i wolny wybór. Po bezsennej nocy odzyskuje równowagę i postanawia czekać na uczucie Izabeli, a w razie porażki wrócić do Geista.",
+      "miejsce": "pokój Wokulskiego w Zasławku",
+      "powod_podzialu": "Wieczorem do pokoju Wokulskiego przychodzi baron.",
+      "konflikt": 0.6,
+      "waznosc": 0.6,
+      "nastroj": -0.5,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.4,
+          "emocje": "wściekły, gorzki, potem opanowany",
+          "cytat": "Jaka walka jest możliwą z prawem natury, według którego suka, choćby najlepszej rasy, nie pójdzie za lwem, ale za psem?",
+          "wyjasnienie": "Wokulski wylewa przed baronem własną gorycz, a potem racjonalizuje sytuację."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.6,
+          "nastroj": -0.7,
+          "emocje": "roztrzęsiony, zazdrosny, upokorzony",
+          "cytat": "ale czasami myślę, że kobiety to nas niekiedy zwodzą",
+          "wyjasnienie": "Baron, zdradzany przez narzeczoną, szuka u Wokulskiego rady i otuchy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski w odpowiedzi baronowi formułuje własne przekonania o kobietach i miłości.",
+      "motywy": [
+        {
+          "nazwa": "wolny wybór w miłości",
+          "waznosc": 0.7,
+          "cytat": "Dziś żadnej, a kiedyś będzie jedna: szczerość w ludzkich stosunkach i wolny wybór.",
+          "wyjasnienie": "Wokulski widzi źródło fałszu w miłości w społecznym przymusie udawania."
+        },
+        {
+          "nazwa": "zdrada w miłości",
+          "waznosc": 0.6,
+          "cytat": "niekiedy pozwalają bałamucić się zręcznym intrygantom",
+          "wyjasnienie": "Baron i Wokulski przeżywają podobne podejrzenia wobec ukochanych."
+        },
+        {
+          "nazwa": "nauka i wynalazki",
+          "waznosc": 0.3,
+          "cytat": "Jeżeli nie — wrócę do Geista.",
+          "wyjasnienie": "Nauka pozostaje dla Wokulskiego drogą ucieczki na wypadek klęski w miłości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 333,
+      "do_akapitu": 361,
+      "tytul": "Trubadur zdemaskowany przez Wąsowską",
+      "streszczenie": "Wokulski jedzie konno do lasu, na polankę rozmowy z Izabelą, gdzie gniew ustępuje żalowi i rozważaniom o zależności od jednej kobiety. Odnajduje go tam Wąsowska, kpi z jego trubadurskiej miłości, zapewnia, że sama się o niego nie stara, i przestrzega przed rozczarowaniem, radząc nie działać w uniesieniu.",
+      "miejsce": "polanka w lesie",
+      "powod_podzialu": "Nazajutrz Wokulski wyjeżdża konno i wraca do lasu, w którym rozmawiał z Izabelą.",
+      "konflikt": 0.6,
+      "waznosc": 0.7,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "tęskniący, chłodny, wstrząśnięty",
+          "cytat": "Co za głupstwo — myślał — robić się zależnym od jednej ludzkiej istoty!",
+          "wyjasnienie": "Wokulski rozpamiętuje miłość, a słowa Wąsowskiej wytrącają go z równowagi."
+        },
+        {
+          "nazwa": "Kazimiera Wąsowska",
+          "waznosc": 0.85,
+          "nastroj": 0.1,
+          "emocje": "kpiąca, dumna, życzliwa",
+          "cytat": "wyrzuć pan z siebie średniowiecznego trubadura, bo już mamy wiek dziewiętnasty, w którym kobiety są inne, niż pan je sobie wyobraża",
+          "wyjasnienie": "Wąsowska drwi z romantyzmu Wokulskiego, ale w gruncie rzeczy ostrzega go przed Izabelą."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski przeżywa tu kryzys uczuć, a scena prowadzona jest z jego perspektywy.",
+      "motywy": [
+        {
+          "nazwa": "idealizacja ukochanej",
+          "waznosc": 0.7,
+          "cytat": "Ma duszę poetyczną czy może tak się tylko przedstawia",
+          "wyjasnienie": "Wokulski zaczyna wątpić w wyidealizowany obraz Izabeli."
+        },
+        {
+          "nazwa": "kobiety i kokieteria",
+          "waznosc": 0.7,
+          "cytat": "Ładne, miłe, lubią was wszystkich prowadzić za nos, a kochają się tylko o tyle, o ile robi im to przyjemność.",
+          "wyjasnienie": "Wąsowska przeciwstawia romantycznym wyobrażeniom Wokulskiego trzeźwy obraz kobiet swojej sfery."
+        },
+        {
+          "nazwa": "rozstanie i tęsknota",
+          "waznosc": 0.5,
+          "cytat": "Wszystko jest, jak było; tylko jej nie ma",
+          "wyjasnienie": "Polanka bez Izabeli przypomina Wokulskiemu o stracie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 362,
+      "do_akapitu": 366,
+      "tytul": "Decyzja o ucieczce z Zasławka",
+      "streszczenie": "Po powrocie Wokulski oznajmia prezesowej, że jutro wyjeżdża, i odradza jej budowę cukrowni. Prezesowa przyjmuje to ze zrozumieniem i zaprasza go do siebie w Warszawie.",
+      "miejsce": "pokój prezesowej w Zasławku",
+      "powod_podzialu": "Po powrocie z lasu Wokulski idzie do prezesowej.",
+      "konflikt": 0.2,
+      "waznosc": 0.4,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.7,
+          "nastroj": -0.4,
+          "emocje": "zdecydowany i przygnębiony",
+          "cytat": "Jutro jadę — rzekł. — A cukrowni niech pani nie stawia.",
+          "wyjasnienie": "Wokulski postanawia opuścić Zasławek po rozmowie z Wąsowską."
+        },
+        {
+          "nazwa": "prezesowa Zasławska",
+          "waznosc": 0.6,
+          "nastroj": 0.1,
+          "emocje": "wyrozumiała i serdeczna",
+          "cytat": "A w Warszawie zachodźże do mnie. Wrócę jednocześnie z hrabiną i z Łęckimi",
+          "wyjasnienie": "Prezesowa akceptuje wyjazd i podtrzymuje opiekę nad Wokulskim."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski podejmuje decyzję o wyjeździe, która zamyka pobyt w Zasławku.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.4,
+          "cytat": "Obejrzę kamień, zresztą mam tam jeszcze interes.",
+          "wyjasnienie": "Przed wyjazdem Wokulski chce dopełnić sprawy pamiątki po stryju."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 367,
+      "do_akapitu": 377,
+      "tytul": "Ochocki pozyskany dla nauki",
+      "streszczenie": "Ochocki żali się, że kobiety, nawet najmądrzejsze, nie rozumieją jego idei, i zarzeka się, że nigdy się nie ożeni. Wokulski zaprasza go do siebie w Warszawie, zapowiadając wiadomość o wynalazku lepszym od balonów.",
+      "miejsce": "pokój Wokulskiego w Zasławku",
+      "powod_podzialu": "Wieczorem do pokoju Wokulskiego wpada Ochocki.",
+      "konflikt": 0.2,
+      "waznosc": 0.5,
+      "nastroj": 0.2,
+      "postacie": [
+        {
+          "nazwa": "Ochocki",
+          "waznosc": 0.8,
+          "nastroj": 0.1,
+          "emocje": "zniecierpliwiony, zgryźliwy, zapalony",
+          "cytat": "Ale od czasu jak przekonałem się, że wielkie damy nie różnią się od pokojówek, wolę pokojówki.",
+          "wyjasnienie": "Ochocki wyraża pogardę dla kobiet niezdolnych zrozumieć jego naukowe pasje."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.6,
+          "nastroj": 0.2,
+          "emocje": "rozbawiony i tajemniczy",
+          "cytat": "Kiedy pan wróci do Warszawy, niech pan do mnie wstąpi.",
+          "wyjasnienie": "Wokulski widzi w Ochockim możliwego następcę w pracy nad wynalazkiem Geista."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ochocki wypowiada w tej scenie swój program życia poświęconego nauce zamiast kobietom.",
+      "motywy": [
+        {
+          "nazwa": "nauka i wynalazki",
+          "waznosc": 0.8,
+          "cytat": "Mówiłem o zniknięciu granic, o braterstwie ludów, o olbrzymich postępach cywilizacji",
+          "wyjasnienie": "Ochocki wierzy, że wynalazki zmienią świat."
+        },
+        {
+          "nazwa": "nauka a miłość",
+          "waznosc": 0.6,
+          "cytat": "Diabli mi po żonie, która by się szastała po moich laboratoriach w sukni z długim ogonem",
+          "wyjasnienie": "Ochocki odrzuca małżeństwo jako przeszkodę w pracy naukowej, odwrotnie niż Wokulski."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 378,
+      "do_akapitu": 382,
+      "tytul": "Napis wyryty, nadzieja zachwiana",
+      "streszczenie": "Następnego dnia Wokulski żegna dom prezesowej, w Zasławiu odwiedza proboszcza i każe Węgiełkowi szykować się do Warszawy, a potem idzie do ruin. Czytając wyryty już wiersz, wątpi, czy Izabela będzie przy nim, i pragnie, by ziemia go pochłonęła.",
+      "miejsce": "ruiny zamku w Zasławiu",
+      "powod_podzialu": "Wokulski opuszcza Zasławek i jedzie do Zasławia, do ruin zamku.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": -0.8,
+      "postacie": [
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.8,
+          "emocje": "zwątpiały, zrozpaczony, przybity",
+          "cytat": "W tej chwili miał jedno tylko pragnienie: ażeby ziemia rozstąpiła się pod nim i pochłonęła go razem z tymi ruinami, z tym kamieniem i z tym napisem",
+          "wyjasnienie": "Wokulski konfrontuje słowa wiersza z możliwością utraty Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a jego rozpacz przy kamieniu domyka wątek miłości stryja.",
+      "motywy": [
+        {
+          "nazwa": "pamięć i wspomnienia",
+          "waznosc": 0.7,
+          "cytat": "Zawsze i wszędzie będę ja przy tobie",
+          "wyjasnienie": "Słowa z grobowego kamienia stryja nabierają dla Wokulskiego osobistego znaczenia."
+        },
+        {
+          "nazwa": "przemijanie i śmierć",
+          "waznosc": 0.7,
+          "cytat": "Na myśl o tym opanowała go rozpacz.",
+          "wyjasnienie": "Zwątpienie w miłość budzi w Wokulskim pragnienie zniknięcia."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 383,
+      "do_akapitu": 388,
+      "tytul": "Węgiełek rusza w nowe życie",
+      "streszczenie": "W miasteczku przy powozie czeka już Węgiełek z zieloną skrzynką; Wokulski zabiera go do Warszawy, a stara matka chłopaka żegna ich znakiem krzyża.",
+      "miejsce": "Zasław, przy powozie Wokulskiego",
+      "powod_podzialu": "Wokulski wraca z ruin do miasteczka, gdzie czeka powóz.",
+      "konflikt": 0.0,
+      "waznosc": 0.3,
+      "nastroj": 0.4,
+      "postacie": [
+        {
+          "nazwa": "Węgiełek",
+          "waznosc": 0.7,
+          "nastroj": 0.5,
+          "emocje": "ufny, wzruszony, gotowy",
+          "cytat": "Kiedy Bóg da, panie — odparł Węgiełek.",
+          "wyjasnienie": "Węgiełek opuszcza rodzinne miasteczko, zdając się na Wokulskiego."
+        },
+        {
+          "nazwa": "Stanisław Wokulski",
+          "waznosc": 0.5,
+          "nastroj": -0.2,
+          "emocje": "zmęczony i zamyślony",
+          "cytat": "A czy wiesz, kiedy tu wrócisz? — zapytał go Wokulski.",
+          "wyjasnienie": "Wokulski dotrzymuje obietnicy i zabiera Węgiełka do Warszawy."
+        },
+        {
+          "nazwa": "matka Węgiełka",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "pobożna i żegnająca",
+          "cytat": "Z daleka stara kobieta przeżegnała ich na drogę.",
+          "wyjasnienie": "Matka błogosławi syna na drogę do nowego życia."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Dla Węgiełka wyjazd oznacza początek nowego życia dzięki pomocy Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "filantropia i nędza",
+          "waznosc": 0.6,
+          "cytat": "przy powozie stał Węgiełek z zieloną skrzynką",
+          "wyjasnienie": "Wokulski realizuje obietnicę pomocy ubogiemu rzemieślnikowi."
+        }
+      ]
+    }
+  ]
+}

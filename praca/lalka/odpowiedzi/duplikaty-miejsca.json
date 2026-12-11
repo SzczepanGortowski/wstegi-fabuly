@@ -1,0 +1,404 @@
+{
+  "grupy": [
+    {
+      "nazwa": "sklep Wokulskiego (później Szlangbauma)",
+      "warianty": [
+        "sklep Wokulskiego",
+        "nowy sklep Wokulskiego",
+        "sklep galanteryjny Wokulskiego",
+        "pusty sklep w niedzielę",
+        "gabinet z kasą w sklepie",
+        "gabinet za sklepem Wokulskiego",
+        "sklep Szlangbauma",
+        "sklep Szlangbauma nocą"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie Rzeckiego",
+      "warianty": [
+        "mieszkanie Rzeckiego",
+        "pokój Rzeckiego",
+        "pokój Rzeckiego przy sklepie",
+        "pokoik Rzeckiego przy sklepie",
+        "stary pokój i nowe mieszkanie Rzeckiego",
+        "ulice Warszawy i pokoik Rzeckiego",
+        "brama domu Rzeckiego",
+        "sień domu Rzeckiego",
+        "ulica i brama domu Rzeckiego"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie Wokulskiego",
+      "warianty": [
+        "mieszkanie Wokulskiego",
+        "mieszkanie Wokulskiego w Warszawie",
+        "gabinet Wokulskiego",
+        "brama domu Wokulskiego"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie Łęckich",
+      "warianty": [
+        "salon Łęckich",
+        "mieszkanie Łęckich",
+        "mieszkanie Łęckich w Alejach Ujazdowskich",
+        "salony Łęckich",
+        "gabinet panny Izabeli",
+        "pokój Izabeli",
+        "pokój panny Izabeli",
+        "buduar Izabeli",
+        "sypialnia pana Tomasza",
+        "gabinet pana Tomasza",
+        "jadalnia Łęckich",
+        "pokój jadalny Łęckich",
+        "przedpokój mieszkania Łęckich",
+        "przedpokój Łęckich"
+      ]
+    },
+    {
+      "nazwa": "kamienica w Alejach Jerozolimskich",
+      "warianty": [
+        "kamienica Łęckich",
+        "kamienica baronowej Krzeszowskiej",
+        "podwórze kamienicy w Alejach Jerozolimskich",
+        "podwórze kamienicy",
+        "schody i podwórze kamienicy",
+        "klatka schodowa kamienicy",
+        "dziedziniec kamienicy baronowej",
+        "mieszkanie baronowej Krzeszowskiej",
+        "salon baronowej",
+        "salon baronowej Krzeszowskiej",
+        "pokój studentów na trzecim piętrze",
+        "mieszkanie rządcy Wirskiego",
+        "komórka stróża"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie i sklep pani Stawskiej",
+      "warianty": [
+        "mieszkanie pani Stawskiej",
+        "mieszkanie pani Stawskiej w oficynie",
+        "mieszkanie Stawskich",
+        "nowe mieszkanie pani Stawskiej",
+        "mieszkanie pani Misiewiczowej",
+        "sklep Milerowej",
+        "sklep pani Milerowej"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie doktora Szumana",
+      "warianty": [
+        "mieszkanie Szumana",
+        "mieszkanie doktora Szumana"
+      ]
+    },
+    {
+      "nazwa": "mieszkanie barona Krzeszowskiego",
+      "warianty": [
+        "mieszkanie barona Krzeszowskiego",
+        "przedpokój mieszkania barona Krzeszowskiego",
+        "klub i mieszkanie barona Krzeszowskiego"
+      ]
+    },
+    {
+      "nazwa": "salony arystokracji i przyjęcia",
+      "warianty": [
+        "salony wielkiego świata",
+        "salony warszawskie",
+        "środowiska warszawskie wypytywane przez księcia",
+        "salon hrabiny",
+        "salon hrabiny Karolowej",
+        "salony hrabiny",
+        "pierwszy salon hrabiny",
+        "sala z bufetem u hrabiny",
+        "przedsionek i schody pałacu hrabiny",
+        "pokój z fortepianem i schody",
+        "pokój prezesowej na piętrze",
+        "salon prezesowej",
+        "pałac księcia",
+        "salon Rzeżuchowskich",
+        "salon pani Wąsowskiej",
+        "gabinet pani Wąsowskiej",
+        "gabinet hrabiego-Anglika",
+        "sala balowa",
+        "majątek hrabiny",
+        "przyjęcie urodzinowe u Szlangbauma"
+      ]
+    },
+    {
+      "nazwa": "ulice Warszawy",
+      "warianty": [
+        "ulice Warszawy",
+        "ulica Warszawy",
+        "Warszawa",
+        "Warszawa w czerwcu",
+        "Krakowskie Przedmieście",
+        "Krakowskie Przedmieście i ulica Miodowa",
+        "Aleja Jerozolimska",
+        "Aleje",
+        "Aleje Jerozolimskie",
+        "Aleje Jerozolimskie i okolice Wisły",
+        "Aleje Ujazdowskie i Nowy Świat",
+        "Aleje Ujazdowskie przed pałacem hrabiny",
+        "plac Ujazdowski z zabawami ludowymi",
+        "ulica przed domem Wokulskiego",
+        "ulica w pobliżu mieszkania Wokulskiego",
+        "ulica przed domem Łęckich",
+        "ulica przed pałacem księcia",
+        "ulica przed sklepem",
+        "ulica, droga hrabiego do domu",
+        "ulice w drodze do Łazienek"
+      ]
+    },
+    {
+      "nazwa": "Powiśle i brzeg Wisły",
+      "warianty": [
+        "ulica Oboźna",
+        "ulica Karowa",
+        "ulica Radna",
+        "uliczki nadrzecznej dzielnicy",
+        "brzeg Wisły przy śmietnisku"
+      ]
+    },
+    {
+      "nazwa": "przejażdżki powozem po Warszawie",
+      "warianty": [
+        "powóz Wokulskiego",
+        "powóz na Krakowskim Przedmieściu",
+        "powóz w Alejach",
+        "powóz w drodze do domu",
+        "powóz pani Wąsowskiej",
+        "kareta pani Wąsowskiej"
+      ]
+    },
+    {
+      "nazwa": "Łazienki i Ogród Botaniczny",
+      "warianty": [
+        "Łazienki",
+        "Łazienki, nad sadzawką",
+        "Łazienki i Ogród Botaniczny",
+        "park łazienkowski",
+        "park łazienkowski nocą",
+        "aleje Łazienek",
+        "aleja w Łazienkach ku Pomarańczarni",
+        "ścieżka ku Pomarańczarni",
+        "sadzawka w Łazienkach",
+        "sadzawka w Łazienkach i szosa przy powozie",
+        "Ogród Botaniczny, wzgórze przy Okrąglaku"
+      ]
+    },
+    {
+      "nazwa": "kościoły Warszawy",
+      "warianty": [
+        "konfesjonał w bocznej nawie kościoła",
+        "stolik kwestarski hrabiny w kościele",
+        "kruchta kościoła i ulica",
+        "ulica naprzeciw kościoła",
+        "kościół Kapucynów"
+      ]
+    },
+    {
+      "nazwa": "sąd, kancelarie i biura",
+      "warianty": [
+        "kancelaria adwokata",
+        "gabinet adwokata",
+        "kancelaria rejenta",
+        "przed gmachem sądu na Miodowej",
+        "ulica przed sądem i korytarze sądu",
+        "sale i schody w gmachu sądu",
+        "sala licytacyjna w sądzie",
+        "sala sądu pokoju",
+        "schody i brama sądu",
+        "kantor Szlangbauma na Elektoralnej",
+        "sala obrad spółki"
+      ]
+    },
+    {
+      "nazwa": "wyścigi konne i pojedynek",
+      "warianty": [
+        "rajtszula Millera",
+        "stajnia maneżu Millera",
+        "tor wyścigowy na Polach Mokotowskich",
+        "powóz hrabiny przy torze wyścigowym",
+        "plac wyścigowy",
+        "lasek bielański nad Wisłą"
+      ]
+    },
+    {
+      "nazwa": "restauracje, teatr i inne lokale",
+      "warianty": [
+        "jadłodajnia na Krakowskim Przedmieściu",
+        "handelek (restauracja)",
+        "restauracja z muzyką",
+        "restauracyjka",
+        "piwiarnia",
+        "cukiernia na rogu Kapitulnej i Miodowej",
+        "sala Hotelu Europejskiego",
+        "hotel Molinariego",
+        "Resursa Kupiecka",
+        "teatr",
+        "teatr podczas przedstawienia Makbeta",
+        "magazyn szkieł i skład apteczny"
+      ]
+    },
+    {
+      "nazwa": "pociągi i dworce",
+      "warianty": [
+        "wagon kolejowy",
+        "przedział wagonu kolejowego",
+        "wagon salonowy pociągu do Krakowa",
+        "Dworzec Warszawsko-Wiedeński",
+        "stacja kolejowa",
+        "stacja kolejowa w Skierniewicach",
+        "tor kolejowy pod Skierniewicami"
+      ]
+    },
+    {
+      "nazwa": "Grand Hotel w Paryżu",
+      "warianty": [
+        "Grand Hotel",
+        "pokój Wokulskiego w Grand Hotelu",
+        "apartament Suzina w Grand Hotelu",
+        "salon Palmieriego w Grand Hotelu",
+        "salon pokazów Palmieriego w Grand Hotelu",
+        "sala jadalna Grand Hotelu",
+        "sala przyjęć na pierwszym piętrze Grand Hotelu",
+        "salon przyjęć na pierwszym piętrze Grand Hotelu",
+        "salon przyjęć w Grand Hotelu"
+      ]
+    },
+    {
+      "nazwa": "Paryż: ulice, kawiarnie i domy",
+      "warianty": [
+        "ulice Paryża",
+        "bulwary Paryża",
+        "ulice i salony Paryża",
+        "zabytki i dzielnice Paryża",
+        "punkty widokowe Paryża (Panteon i Trocadero)",
+        "plac Zgody i Pola Elizejskie",
+        "dorożka na ulicach Paryża",
+        "powóz Suzina na ulicach Paryża",
+        "dworzec kolejowy w Paryżu",
+        "kawiarnia w Paryżu",
+        "kawiarnia narożna w Paryżu",
+        "werenda kawiarni w Paryżu",
+        "teatr Variétés",
+        "dom baronowej w Saint-Germain",
+        "dom i laboratorium Geista pod Charenton"
+      ]
+    },
+    {
+      "nazwa": "dwór prezesowej w Zasławku",
+      "warianty": [
+        "Zasławek",
+        "dwór prezesowej w Zasławku",
+        "ganek pałacu w Zasławku",
+        "podjazd przed pałacem w Zasławku",
+        "salon pałacu w Zasławku",
+        "jadalnia pałacu w Zasławku",
+        "jadalnia w pałacu prezesowej",
+        "pokój prezesowej w Zasławku",
+        "pokój Wokulskiego w Zasławku",
+        "pokój Wokulskiego w oficynie",
+        "pokój gościnny w oficynie",
+        "pokój panny Izabeli w Zasławku",
+        "dziedziniec przy kuchni dworskiej",
+        "folwark prezesowej"
+      ]
+    },
+    {
+      "nazwa": "park i okolice Zasławka",
+      "warianty": [
+        "park w Zasławku",
+        "park nocą",
+        "aleja parku w Zasławku",
+        "boczna aleja parku w Zasławku",
+        "altana w parku",
+        "park i sadzawka w Zasławku",
+        "park i staw w Zasławku",
+        "staw w parku w Zasławku",
+        "pola i łąki wokół Zasławka",
+        "polanka w lesie",
+        "droga leśna między dębami a sosnami",
+        "wzgórze z dębami pod Zasławiem",
+        "powóz barona na drodze ze stacji",
+        "brek na drodze do Zasławka",
+        "brek w drodze do Zasławia",
+        "brek w drodze do lasu",
+        "brek w drodze powrotnej do Zasławka"
+      ]
+    },
+    {
+      "nazwa": "Zasław i ruiny zamku",
+      "warianty": [
+        "rynek w Zasławiu",
+        "plebania w Zasławiu",
+        "Zasław, przy powozie Wokulskiego",
+        "droga z Zasławia do ruin zamku",
+        "zbocze góry zamkowej",
+        "ruiny zamku w Zasławiu",
+        "dziedziniec ruin zamku w Zasławiu",
+        "potok i podziemia pod zamkiem (legenda)"
+      ]
+    },
+    {
+      "nazwa": "wspomnienia: dom i sklep Minclów",
+      "warianty": [
+        "mieszkanie ojca na Starym Mieście",
+        "sklep Mincla na Podwalu",
+        "izba w sklepie Mincla na Podwalu",
+        "dom Minclów (mieszkanie Franca i pokój Grossmutter)",
+        "sklep Jana Mincla na Krakowskim Przedmieściu",
+        "sklep na Krakowskim Przedmieściu",
+        "sklep Mincla",
+        "mieszkanie Minclów",
+        "mieszkanie Małgorzaty Mincel",
+        "sklep i mieszkanie Minclów"
+      ]
+    },
+    {
+      "nazwa": "wspomnienia: wojna na Węgrzech i tułaczka",
+      "warianty": [
+        "mieszkanie wuja Raczka w Warszawie",
+        "fura na drodze z Warszawy na Węgry",
+        "gościniec i wzgórza w drodze na pole bitwy",
+        "wieś węgierska przed bitwą",
+        "pole bitwy na węgierskiej równinie",
+        "twierdza Komorn",
+        "bezdroża w drodze do Turcji",
+        "fura w drodze nad Sawę",
+        "chata nad Sawą",
+        "obczyzna (Włochy, Francja, Niemcy, Anglia)",
+        "Zamość",
+        "żydowska fura w drodze z Zamościa do Warszawy"
+      ]
+    },
+    {
+      "nazwa": "wspomnienia: młodość Wokulskiego",
+      "warianty": [
+        "jadalnia u Hopfera",
+        "piwnica u Hopfera",
+        "piwnica Machalskiego",
+        "pokój na zebraniach młodzieży",
+        "sklep z restauracją i Syberia",
+        "dworzec Kolei Wiedeńskiej"
+      ]
+    },
+    {
+      "nazwa": "wspomnienia: przeszłość Izabeli i pani Meliton",
+      "warianty": [
+        "fabryka żelazna we Francji",
+        "ogród aklimatyzacyjny za granicą",
+        "Francja, u hrabiego-kuzyna",
+        "domy chlebodawców i szpital"
+      ]
+    },
+    {
+      "nazwa": "wspomnienia Rzeckiego o pani Stawskiej",
+      "warianty": [
+        "mieszkanie Stawskich (wspomnienie)",
+        "sklep Wokulskiego i brama domu Stawskiej (wspomnienie)"
+      ]
+    }
+  ]
+}

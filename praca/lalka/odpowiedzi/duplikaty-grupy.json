@@ -1,0 +1,13 @@
+{
+  "grupy": [
+    {"nazwa": "arystokracja i salony", "warianty": ["arystokracja i salony"]},
+    {"nazwa": "wspomnienia: wojna i młodość", "warianty": ["wspomnienia: wojna i młodość"]},
+    {"nazwa": "kupcy, subiekci i mieszczanie", "warianty": ["kupcy, subiekci i mieszczanie"]},
+    {"nazwa": "służba i domownicy", "warianty": ["służba i domownicy"]},
+    {"nazwa": "kamienica i proces o lalkę", "warianty": ["kamienica i proces o lalkę"]},
+    {"nazwa": "prawnicy, pośrednicy i fachowcy", "warianty": ["prawnicy, pośrednicy i fachowcy"]},
+    {"nazwa": "lud i ubodzy", "warianty": ["lud i ubodzy"]},
+    {"nazwa": "uczeni i ludzie Paryża", "warianty": ["uczeni i ludzie Paryża"]},
+    {"nazwa": "główni bohaterowie", "warianty": ["główni bohaterowie"]}
+  ]
+}

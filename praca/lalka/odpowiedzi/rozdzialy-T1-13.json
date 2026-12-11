@@ -1,0 +1,166 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T1-13",
+      "streszczenie": "Klacz Wokulskiego wygrywa wyścig, a on składa nagrodę na ręce Izabeli, lecz gdy baron Krzeszowski obraża ją przy powozie, wyzywa go na pojedynek, który kończy się groteskowo raną barona od własnego pistoletu. Następnie Wokulski demaskuje Maruszewicza, świadomie daje mu się okpić, odrzuca przestrogi mecenasa i Rzeckiego, a zaproszenie Łęckiego na obiad przepełnia go szczęściem. Rozdział jest pierwszym publicznym triumfem Wokulskiego w świecie arystokracji i ukazuje, jak miłość prowadzi go do coraz bardziej ryzykownych kroków.",
+      "waznosc": 0.75,
+      "konflikt": 0.65,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki zostaje sekundantem przyjaciela, przynosi pistolety i bezradnie namawia go do ugody, a potem zmartwiony relacjonuje plotki o jego szaleństwie, lecz Wokulski nie zamierza się wycofać."
+        },
+        {
+          "postac_a": "Miller",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rozochocony Miller żartuje z sportowej gorączki Wokulskiego, który o świcie odwiedza klacz, i podsyca jego nadzieję na wygraną."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Yung",
+          "opis": "Wokulski obiecuje flegmatycznemu dżokejowi premię za zwycięstwo, a ten traktuje kupca protekcjonalnie i chłodno, wygrywając dla niego wyścig."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "baron Krzeszowski",
+          "opis": "Impertynencki baron obraża Izabelę, za co Wokulski wyzywa go na pojedynek i rani go w szczękę, po czym przeciwnicy podają sobie ręce, a baron obiecuje przeprosić."
+        },
+        {
+          "postac_a": "Michał Szuman",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Szuman wyśmiewa pojedynki, ale domyśliwszy się, że chodzi o kobietę, z lojalności zgadza się zostać sekundantem Wokulskiego i z pogardą towarzyszy mu w lasku bielańskim."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Rzecki i Szuman razem pełnią rolę sekundantów, przy czym honorowy dawny oficer odrzuca ugodę, a sceptyczny doktor przeklina arystokratyczne przesądy."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "egiptolog",
+          "opis": "Rzecki jako sekundant Wokulskiego pertraktuje z drugiej strony, przy której stoi roztargniony egiptolog, zdumiony jego sztywną honorowością, a potem zaciekawiony przebiegiem pojedynku."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "hrabia Liciński",
+          "opis": "Hrabia Liciński jako sekundant barona proponuje przeprosiny, lecz Rzecki odrzuca ugodę i narzuca ostre warunki pojedynku, czym zdumiewa flegmatycznego Anglika."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-14",
+      "streszczenie": "Rozdział pokazuje te same wydarzenia oczami Izabeli: od nienawiści do kupca wspierającego jej dom, przez urazę i zazdrość, po uznanie, że nie jest on byle kim, gdy nie sprzedaje klaczy i staje w jej obronie na wyścigach. Po pojedynku i przeprosinach barona Izabela zaczyna marzyć o Wokulskim jako o wiernym, idealnie kochającym słudze i prosi ojca, by zaprosił go na obiad. Rozdział odsłania mechanizm jej uczuć i przygotowuje pierwsze zbliżenie bohaterów.",
+      "waznosc": 0.8,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Pan Tomasz informuje córkę o spółce, kamienicy i pojedynku, a gdy chwali Wokulskiego jako dżentelmena, Izabela prosi go, by zaprosił kupca na obiad."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "hrabina Karolowa",
+          "opis": "Izabela zakłada się z chłodną i sceptyczną ciotką o szafirową bransoletę, że baron nie odzyska klaczy, i wygrywa, gdy Wokulski jej nie sprzedaje."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Życzliwa prezesowa figlarnie zapowiada Izabeli, że zatrzyma Wokulskiego na spacerze, a na wyścigach zalękniona towarzyszy jej przy skandalu z baronem."
+        },
+        {
+          "postac_a": "hrabina Karolowa",
+          "postac_b": "prezesowa Zasławska",
+          "opis": "Hrabina i prezesowa wspólnie radzą nad pogodzeniem Krzeszowskich, przy czym chłodna obojętność pierwszej kontrastuje z ugodową troską drugiej."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "panna Florentyna",
+          "opis": "Dyskretna Florentyna donosi Izabeli, że klacz barona kupił Wokulski, a w noc przed pojedynkiem spokojnie podtrzymuje przekonania kuzynki."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna jako domowniczka przysłuchuje się nadziejom i nowinom pana Tomasza, nie wchodząc z nim w żaden spór."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Julian Ochocki",
+          "opis": "Ochocki z uznaniem wyraża się przy Izabeli o Wokulskim, czym podsyca jej oburzenie i ciekawość wobec kupca."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "pani Meliton",
+          "opis": "Plotkarska pani Meliton przynosi Izabeli wiadomość o kupnie klaczy barona przez Wokulskiego, budząc jej zazdrość i zaciekawienie."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-15",
+      "streszczenie": "Po zaproszeniu na obiad do Łęckich Wokulski toczy wewnętrzny spór między namiętnością a rozsądkiem, który podsuwa mu myśl, że Izabela może go nie kochać, i doprowadza go do rozpaczy. Załatwia kupno kamienicy przez Szlangbauma, uznaje, że chwila szczęścia jest więcej warta niż sława, a fryzjer Fitulski komicznie parodiuje jego sprawy sercowe. Rozdział przybliża psychologię bohatera rozdartego między romantykiem a pozytywistą tuż przed przełomowym obiadem.",
+      "waznosc": 0.55,
+      "konflikt": 0.5,
+      "relacje": [
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski widzi z balkonu zamyślonego Ochockiego, który go nie zauważa, i bierze jego przejście za dobrą wróżbę, choć wciąż czuje w nim rywala."
+        },
+        {
+          "postac_a": "Fitulski",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Gadatliwy fryzjer goli Wokulskiego, plecie o polityce, pojedynkach i kobietach, a nawet proponuje mu baletniczki, co pomaga napiętemu klientowi zaśmiać się z własnej dziecinności."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T1-16",
+      "streszczenie": "Izabela, rozmarzona o aktorze Rossim, myśli o Wokulskim jak o możliwym powierniku, a pan Tomasz powierza mu pieniądze ze sprzedaży kamienicy, nie wiedząc, że to sam Wokulski za nią zapłaci. Na obiedzie Wokulski celowo je rybę nożem i broni wygody ponad konwenansem, zyskując zaciekawienie Izabeli, a sam na sam prosi ją tylko o prawo służenia jej zawsze i wychodzi uszczęśliwiony. Rozdział jest pierwszym prawdziwym zbliżeniem bohaterów i ustala nierówny układ pana i sługi w ich relacji.",
+      "waznosc": 0.85,
+      "konflikt": 0.35,
+      "relacje": [
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Pan Tomasz ceremonialnie przyjmuje Wokulskiego jako wspólnika i powierza mu pieniądze z kamienicy, a ten obiecuje mu hojny procent, w duchu wiedząc, że sam płaci za dom."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela z wyrachowaną uprzejmością zabiega o względy gościa, dziękuje mu za sprawę z baronem i przyjmuje jego prośbę o prawo służenia jej, a on wychodzi odurzony szczęściem."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Izabela zręcznie wykorzystuje fortel ojca z rzekomym listem od hrabiny, by zostać z Wokulskim sam na sam, a pan Tomasz po drzemce serdecznie żegna gościa."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Mikołaj służbowo i obojętnie obsługuje Wokulskiego przy obiedzie, podając mu potrawy, które gość celowo je wbrew etykiecie."
+        },
+        {
+          "postac_a": "Mikołaj",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Na polecenie pana Tomasza Mikołaj przynosi rzekomy list od hrabiny, umożliwiając swemu panu wymówkę do drzemki."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna sztywno towarzyszy kuzynce przy przyjęciu gościa, a gdy jej obrona form zostaje ośmieszona, Izabela staje po stronie Wokulskiego."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "panna Florentyna",
+          "opis": "Florentyna broni zasad etykiety, gdy Wokulski je rybę nożem, a on odpowiada śmiałą tezą o wygodzie ponad konwenansem, czym ją zawstydza."
+        },
+        {
+          "postac_a": "Tomasz Łęcki",
+          "postac_b": "panna Florentyna",
+          "opis": "Pan Tomasz taktownie łagodzi spór przy stole, nie biorąc w obronę zgorszonej i upokorzonej Florentyny."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "sceny": [
+    {
+      "od_akapitu": 1,
+      "do_akapitu": 12,
+      "tytul": "Szkoła życia pani Meliton",
+      "streszczenie": "Narrator opowiada historię pani Meliton, której wszystkie powszechne prawdy o życiu okazały się złudzeniem: nie wyszła za mąż z miłości, pijący mąż ją bił, a pies ją pokąsał. Zmądrzała i zaczęła zarabiać na swataniu i ułatwianiu schadzek, a po powrocie Wokulskiego z Bułgarii za opłatą dostarcza mu informacji o Łęckich.",
+      "miejsce": "domy chlebodawców i szpital",
+      "powod_podzialu": "początek rozdziału",
+      "konflikt": 0.25,
+      "waznosc": 0.45,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "pani Meliton",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "rozczarowana, cyniczna i praktyczna",
+          "cytat": "Ksiądz — mówiła osobom zaufanym — ma dochody ze ślubów, ja z zaręczyn.",
+          "wyjasnienie": "Była nauczycielka po serii rozczarowań staje się płatną swatką i informatorką Wokulskiego."
+        },
+        {
+          "nazwa": "Meliton",
+          "waznosc": 0.2,
+          "nastroj": -0.4,
+          "emocje": "pijany i brutalny",
+          "cytat": "Nowożeniec jednak po ślubie więcej pił aniżeli przed ślubem, a małżonkę, dźwigającą go moralnie, czasami okładał kijem.",
+          "wyjasnienie": "Pijący mąż jest jednym z rozczarowań, które ukształtowały panią Meliton."
+        },
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.35,
+          "nastroj": 0.1,
+          "emocje": "zakochany i hojny",
+          "cytat": "I stanął milczący układ: Wokulski płacił hojnie, a pani Meliton udzielała mu wszelkich informacji o rodzinie Łęckich",
+          "wyjasnienie": "Wokulski kupuje usługi pani Meliton, by zbliżyć się do Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest w całości portretem pani Meliton i wyjaśnia, dlaczego staje się pośredniczką Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "rozczarowanie i utrata złudzeń",
+          "waznosc": 0.65,
+          "cytat": "Jakoż oddała serce młodemu i szlachetnemu hrabiemu, lecz nie pozyskała jego ręki.",
+          "wyjasnienie": "Życie pani Meliton obala kolejne romansowe i obiegowe prawdy."
+        },
+        {
+          "nazwa": "miłość jako towar",
+          "waznosc": 0.6,
+          "cytat": "Że zaś każdy i za wszystko musiał jej płacić, więc miała trochę pieniędzy i z nich żyła.",
+          "wyjasnienie": "Pani Meliton zarabia na cudzych uczuciach i zaręczynach."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 13,
+      "do_akapitu": 31,
+      "tytul": "Podarte weksle i przestroga",
+      "streszczenie": "Pani Meliton odwiedza Wokulskiego, by pogratulować mu wykupienia weksli Łęckiego, a on na jej oczach drze je na strzępy. Swatka ostrzega go, że kobiet nie zdobywa się ofiarami, lecz siłą, i radzi wcześnie się rozczarować.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Pani Meliton odwiedza Wokulskiego w jego prywatnym mieszkaniu.",
+      "konflikt": 0.35,
+      "waznosc": 0.65,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.1,
+          "emocje": "wielkoduszny, ufny i uparty",
+          "cytat": "jeżeli panna Izabela jest taką, jak mi się wydaje, to może mnie kiedyś oceni",
+          "wyjasnienie": "Wokulski bezinteresownie niszczy weksle Łęckiego i wierzy, że Izabela doceni jego postawę."
+        },
+        {
+          "nazwa": "pani Meliton",
+          "waznosc": 0.8,
+          "nastroj": -0.2,
+          "emocje": "szydercza, trzeźwa i współczująca",
+          "cytat": "Bo wierz mi, łatwiej wyrzucić tysiące rubli z kieszeni aniżeli jedno przywiązanie z serca.",
+          "wyjasnienie": "Doświadczona swatka przestrzega Wokulskiego przed naiwnością wobec kobiet."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Gest zniszczenia weksli i odpowiedź na przestrogę pokazują charakter miłości Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "ofiara z miłości",
+          "waznosc": 0.75,
+          "cytat": "Sama jestem kobietą i wiem, że kobiet nie zdobywa się ofiarami, tylko siłą.",
+          "wyjasnienie": "Pani Meliton podważa sens ofiarnej miłości Wokulskiego."
+        },
+        {
+          "nazwa": "pieniądz i pozycja społeczna",
+          "waznosc": 0.6,
+          "cytat": "Wokulski ujął paczkę w obie ręce i rozdarł ją.",
+          "wyjasnienie": "Wokulski rezygnuje z władzy, jaką dają mu weksle nad Łęckim."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 32,
+      "do_akapitu": 33,
+      "tytul": "Spisek przeciw pannie Izabeli",
+      "streszczenie": "Pani Meliton coraz częściej bywa w sklepie, co niepokoi Rzeckiego podejrzewającego spisek. Za drobny upominek przekazuje mu, kiedy hrabina z siostrzenicą wybierają się do Łazienek.",
+      "miejsce": "sklep Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do sklepu, do którego pani Meliton wpada z wiadomościami.",
+      "konflikt": 0.2,
+      "waznosc": 0.3,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "pani Meliton",
+          "waznosc": 1.0,
+          "nastroj": 0.2,
+          "emocje": "przebiegła i interesowna",
+          "cytat": "zrealizowawszy sobie wynagrodzenie w formie kilku- lub kilkunastorublowego drobiazgu, mówiła Rzeckiemu dzień i godzinę",
+          "wyjasnienie": "Swatka sprzedaje Wokulskiemu informacje o spacerach Izabeli."
+        },
+        {
+          "nazwa": "Rzecki",
+          "waznosc": 0.4,
+          "nastroj": -0.3,
+          "emocje": "podejrzliwy i zmartwiony",
+          "cytat": "ku zmartwieniu Rzeckiego, który podejrzewał spisek",
+          "wyjasnienie": "Stary subiekt z niepokojem obserwuje wizyty pani Meliton."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Pani Meliton jest pośredniczką, od której zależą spotkania Wokulskiego z Izabelą.",
+      "motywy": [
+        {
+          "nazwa": "intryga i manipulacja",
+          "waznosc": 0.55,
+          "cytat": "Był spisek, ale przeciw pannie Izabeli",
+          "wyjasnienie": "Wokulski za pośrednictwem swatki potajemnie śledzi Izabelę."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 34,
+      "do_akapitu": 38,
+      "tytul": "Gorączka oczekiwania",
+      "streszczenie": "Na wieść o jutrzejszym spacerze pań Wokulski traci spokój, spędza noc w dzikich marzeniach i rano boi się spojrzeć w okno. Już w południe każe zaprzęgać i jedzie do Łazienek, a konie wydają mu się za wolne.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Akcja przenosi się do mieszkania Wokulskiego, gdzie spędza on noc w oczekiwaniu na spacer.",
+      "konflikt": 0.4,
+      "waznosc": 0.4,
+      "nastroj": -0.4,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.4,
+          "emocje": "rozgorączkowany, niespokojny i zdesperowany",
+          "cytat": "Obojętniał dla interesów, był rozdrażniony; zdawało mu się, że czas stoi w miejscu i że owe jutro nie nadejdzie nigdy.",
+          "wyjasnienie": "Wokulski całkowicie podporządkowuje się oczekiwaniu na widok Izabeli."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest jedyną postacią, a scena pokazuje jego chorobliwe zakochanie.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.8,
+          "cytat": "w jego ramach mógł był pomieścić całe swoje życie, zatrute dziś okropną goryczą",
+          "wyjasnienie": "Oczekiwanie na spotkanie z Izabelą zatruwa całe życie Wokulskiego."
+        },
+        {
+          "nazwa": "nadzieja i oczekiwanie",
+          "waznosc": 0.5,
+          "cytat": "bał się spojrzeć w okno, ażeby nie zobaczyć zachmurzonego nieba",
+          "wyjasnienie": "Drobne przeszkody urastają w wyobraźni Wokulskiego do katastrofy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 39,
+      "do_akapitu": 56,
+      "tytul": "Ukłon, który nic nie zmienia",
+      "streszczenie": "W Łazienkach Wokulski czeka nad sadzawką, kłania się przechodzącym Izabeli i hrabinie i odchodzi, by się nie zdradzić, a woda kusi go myślą o śmierci. Hrabina uważa go za znudzonego dorobkiewicza, Izabela nazywa go zabawnym i nieprzyjemnym, a on długo śledzi z daleka cudze szare suknie.",
+      "miejsce": "Łazienki, nad sadzawką",
+      "powod_podzialu": "Wokulski przyjeżdża do Łazienek i biegnie nad sadzawkę.",
+      "konflikt": 0.45,
+      "waznosc": 0.6,
+      "nastroj": -0.55,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.6,
+          "emocje": "onieśmielony, rozpaczliwy i ośmieszony",
+          "cytat": "Czy godzi się w nędzne ludzkie serce wlać bezmiar tęsknoty, a nie dać nawet tej pociechy, że śmierć jest nicością?",
+          "wyjasnienie": "Wokulski przeżywa krótkie spotkanie jak dramat i myśli o samobójstwie."
+        },
+        {
+          "nazwa": "Izabela Łęcka",
+          "waznosc": 0.5,
+          "nastroj": 0.1,
+          "emocje": "obojętna i lekceważąca",
+          "cytat": "Znudzoną? — powtórzyła panna Izabela. — Mnie on wydaje się przede wszystkim zabawnym.",
+          "wyjasnienie": "Izabela nie dostrzega uczuć Wokulskiego i ocenia go z wyższością."
+        },
+        {
+          "nazwa": "hrabina",
+          "waznosc": 0.35,
+          "nastroj": 0.0,
+          "emocje": "moralizująca i protekcjonalna",
+          "cytat": "Coraz bardziej przekonywam się, Belu, że pieniądze nie dają szczęścia.",
+          "wyjasnienie": "Ciotka Izabeli widzi w Wokulskim nudzącego się dorobkiewicza."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje przepaść między przeżyciami Wokulskiego a obojętnością Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "miłość nieodwzajemniona",
+          "waznosc": 0.85,
+          "cytat": "Dopiero później spostrzegł, że przypatruje się aż dwom szarym sukniom, a trzeciej niebieskiej, że żadna z nich — nie należy do panny Izabeli.",
+          "wyjasnienie": "Wokulski adoruje Izabelę z daleka, a ona nie odwzajemnia jego uczuć."
+        },
+        {
+          "nazwa": "śmierć i samobójstwo",
+          "waznosc": 0.6,
+          "cytat": "I czuje w tej chwili, że połyskująca woda sadzawki ciągnie go z nieprzepartą siłą.",
+          "wyjasnienie": "Zawód miłosny budzi w Wokulskim pokusę samobójstwa."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 57,
+      "do_akapitu": 64,
+      "tytul": "Życzliwe „ha” prezesowej",
+      "streszczenie": "Wokulski przypomina sobie wizyty u życzliwej mu prezesowej, podczas których zdradził wzruszenie na dźwięk imienia Izabeli. Staruszka odgadła jego uczucie, a teraz wybiera się z Izabelą do Łazienek, co Wokulski odczytuje jako szansę zbliżenia.",
+      "miejsce": "salon prezesowej",
+      "powod_podzialu": "Wspomnienie przenosi akcję do domu prezesowej, którą Wokulski odwiedzał po Wielkanocy.",
+      "konflikt": 0.15,
+      "waznosc": 0.55,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "zmieszany i pełen nadziei",
+          "cytat": "W każdym razie był pewny, że w prezesowej nie ma nieprzyjaciółki.",
+          "wyjasnienie": "Wokulski zdradza się ze swoim uczuciem i zyskuje w prezesowej sojuszniczkę."
+        },
+        {
+          "nazwa": "prezesowa",
+          "waznosc": 0.6,
+          "nastroj": 0.3,
+          "emocje": "przenikliwa i życzliwa",
+          "cytat": "Czy mi się tylko wydaje, czyli też panna Łęcka nie jest ci obojętną?",
+          "wyjasnienie": "Staruszka odgaduje uczucie Wokulskiego i być może postanawia mu pomóc."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena dotyczy uczuć i nadziei Wokulskiego, które prezesowa tylko odsłania.",
+      "motywy": [
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.6,
+          "cytat": "wplątało się imię panny Izabeli tak nagle, że Wokulski nie mógł ukryć wzruszenia; twarz mu się zmieniła, głos stłumił się",
+          "wyjasnienie": "Samo imię Izabeli wytrąca Wokulskiego z równowagi."
+        },
+        {
+          "nazwa": "nadzieja i oczekiwanie",
+          "waznosc": 0.55,
+          "cytat": "Drobny ten wypadek mógł mieć pierwszorzędne znaczenie.",
+          "wyjasnienie": "Wspólny spacer prezesowej z Izabelą daje Wokulskiemu nadzieję na zbliżenie."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 65,
+      "do_akapitu": 71,
+      "tytul": "Rozum przeciw fantazji",
+      "streszczenie": "Wokulski nie może się doczekać jutrzejszego spaceru, nie je obiadu i błąka się po ulicach, przekonując sam siebie, że Izabela jest tylko zwyczajną piękną panną. Wieczorem wychodzi z teatru po pierwszym akcie i dalej wałęsa się po mieście z przeczuciem, że jutro zbliży się do niej.",
+      "miejsce": "ulice Warszawy",
+      "powod_podzialu": "Akcja wraca ze wspomnienia do teraźniejszości, a Wokulski wybiega na ulicę i błąka się po mieście.",
+      "konflikt": 0.35,
+      "waznosc": 0.35,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "niespokojny, rozdarty i pełen nadziei",
+          "cytat": "Zresztą panna Izabela jest sobie piękna panna, przypuśćmy, że nawet niezwykle piękna, ale tylko panna, nie nadprzyrodzone zjawisko.",
+          "wyjasnienie": "Wokulski próbuje rozsądkiem ostudzić swoje uczucie, ale bez skutku."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena przedstawia wyłącznie wewnętrzne zmagania Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "rozum i uczucie",
+          "waznosc": 0.65,
+          "cytat": "fantazja rwała się naprzód, ale trzeźwy rozum hamował ją",
+          "wyjasnienie": "Wokulski walczy między rozsądkiem a namiętnością."
+        },
+        {
+          "nazwa": "nadzieja i oczekiwanie",
+          "waznosc": 0.6,
+          "cytat": "prześladowała go myśl jutrzejszego spaceru i niejasne przeczucie, że jutro zbliży się do panny Izabeli",
+          "wyjasnienie": "Wokulski żyje tylko myślą o jutrzejszym spotkaniu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 72,
+      "do_akapitu": 86,
+      "tytul": "Spółka zamiast spaceru",
+      "streszczenie": "Gdy Wokulski ma już wyjeżdżać do Łazienek, zjawia się książę i zabiera go na zebranie w sprawie spółki. Wokulski jest zdruzgotany, ale godzi się, uznając, że spacer jest dla niego, a spółka dla Izabeli.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Następnego dnia akcja przenosi się do mieszkania Wokulskiego, gdzie czeka on na powóz.",
+      "konflikt": 0.55,
+      "waznosc": 0.6,
+      "nastroj": -0.3,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.5,
+          "emocje": "zawiedziony, zdruzgotany i zdeterminowany",
+          "cytat": "Spacer — to dla mnie, spółka — dla niej.",
+          "wyjasnienie": "Wokulski poświęca upragnione spotkanie dla interesu, który ma go zbliżyć do Izabeli."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.6,
+          "nastroj": 0.7,
+          "emocje": "uprzejmy, zadowolony i nieświadomy",
+          "cytat": "Ale nic z tego. Aresztuję pana i zabieram do siebie. Będę nawet tak niegrzeczny, że zakwateruję się do pańskiego powozu",
+          "wyjasnienie": "Książę w dobrej wierze krzyżuje plany Wokulskiego, zabierając go na sesję."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski musi wybrać między osobistym pragnieniem a strategią zdobycia Izabeli.",
+      "motywy": [
+        {
+          "nazwa": "miłość a interes",
+          "waznosc": 0.7,
+          "cytat": "Przez głowę mu nawet nie przeszło, że dla Wokulskiego może być ważniejszym spacer do Łazienek aniżeli wszyscy książęta i spółki.",
+          "wyjasnienie": "Interesy z arystokracją są dla Wokulskiego tylko środkiem do zdobycia Izabeli."
+        },
+        {
+          "nazwa": "rozczarowanie i utrata złudzeń",
+          "waznosc": 0.45,
+          "cytat": "Wokulski doznał takiego wrażenia jak człowiek, który spadł z wysokości i uderzył piersiami o ziemię.",
+          "wyjasnienie": "Utrata szansy na spotkanie spada na Wokulskiego jak cios."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 87,
+      "do_akapitu": 92,
+      "tytul": "Wściekłość wzięta za wdzięczność",
+      "streszczenie": "W powozie Wokulski ma ochotę wyrzucić księcia na ulicę, a książę bierze jego wzburzenie za radość z zaproszenia. Narrator przedstawia księcia jako patriotę i arystokratę przekonanego o nadludzkim pochodzeniu klas wybranych.",
+      "miejsce": "powóz Wokulskiego",
+      "powod_podzialu": "Wokulski i książę wyjeżdżają powozem z mieszkania.",
+      "konflikt": 0.4,
+      "waznosc": 0.35,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.8,
+          "nastroj": -0.5,
+          "emocje": "wściekły i opanowany",
+          "cytat": "Pod wpływem tego aforyzmu chciał porwać księcia za kołnierz i wyrzucić go na ulicę.",
+          "wyjasnienie": "Wokulski tłumi gniew na księcia, który pozbawił go spotkania z Izabelą."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 1.0,
+          "nastroj": 0.6,
+          "emocje": "zadowolony z siebie i protekcjonalny",
+          "cytat": "Nie spodziewałem się, że zrobię aż taką przyjemność temu poczciwemu Wokulskiemu.",
+          "wyjasnienie": "Książę błędnie odczytuje uczucia Wokulskiego i zostaje scharakteryzowany jako typowy arystokrata."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena służy przede wszystkim charakterystyce księcia i jego arystokratycznego światopoglądu.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i wielki świat",
+          "waznosc": 0.65,
+          "cytat": "Był arystokratą od włosów do nagniotków, duszą, sercem, krwią.",
+          "wyjasnienie": "Książę uosabia arystokratyczną wiarę w wyższość klas wybranych."
+        },
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.5,
+          "cytat": "a widząc, że Wokulski to czerwienieje, to blednie, myślał",
+          "wyjasnienie": "Książę widzi w gniewie Wokulskiego wdzięczność, co pokazuje jego oderwanie od rzeczywistości."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 93,
+      "do_akapitu": 98,
+      "tytul": "Spór o boskość rodów",
+      "streszczenie": "We Francji przyjaciel księcia, demokratycznie usposobiony hrabia, drwi z wiary w nadziemskie pochodzenie arystokracji i nazywa wielkie rody kulisami i kostiumami. Książę z oburzeniem ucieka i u siebie wpatruje się w wyobrażone postacie bohaterskich przodków.",
+      "miejsce": "Francja, u hrabiego-kuzyna",
+      "powod_podzialu": "Narrator przywołuje dawne rozmowy księcia z kuzynem hrabią we Francji.",
+      "konflikt": 0.5,
+      "waznosc": 0.3,
+      "nastroj": -0.1,
+      "postacie": [
+        {
+          "nazwa": "książę",
+          "waznosc": 1.0,
+          "nastroj": -0.3,
+          "emocje": "urażony, oburzony i marzycielski",
+          "cytat": "Z szyderstwem, kuzynie, nie ma rozprawy! — wybuchał książę i uciekał.",
+          "wyjasnienie": "Książę broni mitu arystokracji i nie znosi szyderstwa z przodków."
+        },
+        {
+          "nazwa": "hrabia, kuzyn księcia",
+          "waznosc": 0.6,
+          "nastroj": 0.4,
+          "emocje": "drwiący i rozbawiony",
+          "cytat": "To tylko kulisy i kostiumy, które z jednego Wojtka robią księcia, a z innego parobka.",
+          "wyjasnienie": "Francuski hrabia ośmiesza wiarę w szczególną wartość wielkich rodów."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje, jak głęboko książę wierzy w wyższość swojej klasy.",
+      "motywy": [
+        {
+          "nazwa": "arystokracja i wielki świat",
+          "waznosc": 0.7,
+          "cytat": "Jedzą, piją, grają w karty, umizgają się do kobiet, zaciągają długi — jak reszta śmiertelników",
+          "wyjasnienie": "Hrabia sprowadza arystokratów do zwykłych ludzi z ich słabościami."
+        },
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.55,
+          "cytat": "Malarze nadawali obrazom wyraz, o jakim nie śniło się żadnemu z oryginałów",
+          "wyjasnienie": "Majestat przodków okazuje się wytworem malarzy i heraldyków."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 99,
+      "do_akapitu": 107,
+      "tytul": "Patriotyzm bez czynów",
+      "streszczenie": "Książę uważa się za Prometeusza ludu, zwołuje sesje i ciągle ubolewa nad nieszczęśliwym krajem, ale nigdy nie zrobił nic użytecznego. W czerwcu do Warszawy zjeżdża ziemiaństwo, co książę wykorzystuje, by zbliżyć Wokulskiego z ziemianami.",
+      "miejsce": "Warszawa w czerwcu",
+      "powod_podzialu": "Opowieść wraca z Francji do Warszawy, gdzie książę zwołuje sesje i gdzie w czerwcu zjeżdża się ziemiaństwo.",
+      "konflikt": 0.15,
+      "waznosc": 0.3,
+      "nastroj": 0.1,
+      "postacie": [
+        {
+          "nazwa": "książę",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "patetyczny, wzruszony i bezczynny",
+          "cytat": "Bo, panowie, myślmy najpierw o tym, ażeby podźwignąć nasz nieszczęśliwy kraj…",
+          "wyjasnienie": "Książę ogranicza swoje obywatelstwo do patriotycznych frazesów i zwoływania sesji."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Fragment jest satyrycznym portretem księcia i przygotowuje sesję w jego pałacu.",
+      "motywy": [
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.75,
+          "cytat": "Czuł i myślał, pragnął i cierpiał — za miliony. Tylko — nic nigdy nie zrobił użytecznego.",
+          "wyjasnienie": "Patriotyczne cierpienie księcia nie przekłada się na żadne realne działania."
+        },
+        {
+          "nazwa": "ziemiaństwo",
+          "waznosc": 0.35,
+          "cytat": "a owi męczą się przez kilkudniową podróż sami nie wiedząc po co",
+          "wyjasnienie": "Narrator z ironią opisuje zjazd ziemian do stolicy."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 108,
+      "do_akapitu": 241,
+      "tytul": "Kupiec wśród magnatów",
+      "streszczenie": "W pałacu księcia Wokulski przedstawia arystokratom, szlachcie i kupcom projekt spółki do handlu z Rosją, zbija zarzuty kupców i zdobywa deklaracje dużych wkładów od hrabiów, barona i marszałka. Po sesji Maruszewicz prosi go o posadę, Łęcki przedstawia mu kuzyna Juliana Ochockiego, a adwokat księcia zdradza, że ludzie nowi powinni wykorzystać bezwolną arystokrację.",
+      "miejsce": "pałac księcia",
+      "powod_podzialu": "Akcja przenosi się do pałacu księcia, gdzie odbywa się sesja w sprawie spółki.",
+      "konflikt": 0.5,
+      "waznosc": 0.8,
+      "nastroj": 0.35,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "rzeczowy, pewny siebie i zdystansowany",
+          "cytat": "Ze sposobu prowadzenia moich interesów nie zdaję sprawy przed nikim — ciągnął dalej Wokulski.",
+          "wyjasnienie": "Wokulski jako fachowiec przekonuje arystokrację do spółki i zyskuje wejście do jej świata."
+        },
+        {
+          "nazwa": "książę",
+          "waznosc": 0.7,
+          "nastroj": 0.8,
+          "emocje": "wzruszony, zakłopotany i patetyczny",
+          "cytat": "Naszego nieszczęśliwego kraju — dokończył książę prawie ze łzami w oczach.",
+          "wyjasnienie": "Gospodarz sesji przewodzi jej frazesami o nieszczęśliwym kraju."
+        },
+        {
+          "nazwa": "hrabia zgarbiony",
+          "waznosc": 0.45,
+          "nastroj": 0.5,
+          "emocje": "zapalony i rzeczowy",
+          "cytat": "Choćby dlatego — odparł hrabia gorąco — ażeby nie mówiono, że nic nie robimy, tylko obcinamy kupony",
+          "wyjasnienie": "Hrabia jako pierwszy przystępuje do spółki i zaprasza wspólników do siebie."
+        },
+        {
+          "nazwa": "marszałek",
+          "waznosc": 0.4,
+          "nastroj": 0.6,
+          "emocje": "hałaśliwy, rubaszny i rozrzutny",
+          "cytat": "Szczeć na głowie jeży mu się jak dzikowi, pierś — upadam do nóg, oko bystre",
+          "wyjasnienie": "Otyły marszałek ocenia Wokulskiego jak myśliwskiego psa i rzuca pieniędzmi bez zrozumienia sprawy."
+        },
+        {
+          "nazwa": "hrabia-Anglik",
+          "waznosc": 0.25,
+          "nastroj": 0.2,
+          "emocje": "sztywny i lakoniczny",
+          "cytat": "odezwał się jakby z piwnicy drugi hrabia, który siedział sztywnie na krześle, nosił bujne faworyty i porcelanowymi oczyma patrzył tylko przed siebie",
+          "wyjasnienie": "Arystokrata pozujący na Anglika przytakuje i przystępuje do spółki."
+        },
+        {
+          "nazwa": "baron",
+          "waznosc": 0.15,
+          "nastroj": 0.3,
+          "emocje": "przymilny i niezdarny",
+          "cytat": "dodał baron z fizjognomią Mefistofelesa",
+          "wyjasnienie": "Baron chwali wygląd Wokulskiego i deklaruje udział w spółce."
+        },
+        {
+          "nazwa": "adwokat księcia",
+          "waznosc": 0.45,
+          "nastroj": 0.4,
+          "emocje": "kwiecisty, służalczy i wyrachowany",
+          "cytat": "Choroba woli, panie: cała klasa jest nią dotknięta",
+          "wyjasnienie": "Prawa ręka księcia prowadzi sesję, a prywatnie zdradza pogardę dla bezwolnej arystokracji."
+        },
+        {
+          "nazwa": "kupcy i przemysłowcy",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "nieufni i wrogo nastawieni",
+          "cytat": "Kupcy i przemysłowcy poczęli szeptać między sobą w sposób mało życzliwy dla Wokulskiego.",
+          "wyjasnienie": "Grupa kupiecka atakuje projekt Wokulskiego jako zagrożenie dla miejscowego przemysłu."
+        },
+        {
+          "nazwa": "szlachta nienawidząca magnatów",
+          "waznosc": 0.2,
+          "nastroj": 0.2,
+          "emocje": "zawistna i hałaśliwa",
+          "cytat": "Grupa szlachty gardzącej magnatami dała mu brawo.",
+          "wyjasnienie": "Szlachta domaga się zajęcia jej własnymi interesami zbożowymi i gorzelniczymi."
+        },
+        {
+          "nazwa": "Tomasz Łęcki",
+          "waznosc": 0.3,
+          "nastroj": 0.4,
+          "emocje": "przychylny i roztargniony",
+          "cytat": "Pozwolisz, panie Wokulski — odezwał się Łęcki — że przedstawię ci pana Juliana Ochockiego.",
+          "wyjasnienie": "Ojciec Izabeli wspiera spółkę i zapoznaje Wokulskiego z Ochockim."
+        },
+        {
+          "nazwa": "Maruszewicz",
+          "waznosc": 0.25,
+          "nastroj": 0.2,
+          "emocje": "przymilny i niepewny",
+          "cytat": "Jestem niemajętny, mam dobre instynkta i chciałbym znaleźć zajęcie.",
+          "wyjasnienie": "Zniszczony młodzieniec bez fachu prosi Wokulskiego o dobrze płatną posadę."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 0.25,
+          "nastroj": 0.4,
+          "emocje": "serdeczny i zaciekawiony",
+          "cytat": "Dawno już chciałem poznać się z panem i porozmawiać — rzekł Ochocki ściskając go za rękę.",
+          "wyjasnienie": "Kuzyn Izabeli poznaje Wokulskiego i proponuje mu wspólny spacer."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Wokulski jest autorem projektu spółki i jego wystąpienie decyduje o przebiegu sesji.",
+      "motywy": [
+        {
+          "nazwa": "pozór i rzeczywistość",
+          "waznosc": 0.7,
+          "cytat": "Książę zaczął ściskać swoich gości nie panując już nad wzruszeniem; pomagał mu adwokat, wszystkich całował, a sam bez ceremonii płakał.",
+          "wyjasnienie": "Patriotyczne uniesienia sesji kontrastują z jej prawdziwą treścią, czyli zyskiem."
+        },
+        {
+          "nazwa": "podziały społeczne",
+          "waznosc": 0.6,
+          "cytat": "mruknął ktoś w kącie zajętym przez szlachtę, która nienawidziła magnatów",
+          "wyjasnienie": "Sesja ujawnia wzajemną niechęć magnatów, szlachty i kupców."
+        },
+        {
+          "nazwa": "handel i praca kupiecka",
+          "waznosc": 0.6,
+          "cytat": "Ja zaś ofiaruję panom sposobność użycia ich bezpośredniego i powiększenia własnych dochodów.",
+          "wyjasnienie": "Wokulski przedstawia arystokracji trzeźwą wizję zysku z handlu."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 242,
+      "do_akapitu": 259,
+      "tytul": "Rywal okazuje się wynalazcą",
+      "streszczenie": "Wokulski, podejrzewając, że Ochocki chce go odstraszyć od Izabeli, idzie z nim w stronę Łazienek. Ochocki zachwyca się kuzynką, ale wyznaje, że nie umiałby żyć w jej salonie, i okazuje się znanym wynalazcą, który rozpacza, że wciąż nic wielkiego nie zrobił.",
+      "miejsce": "ulice w drodze do Łazienek",
+      "powod_podzialu": "Wokulski wychodzi z pałacu księcia na ulicę, gdzie dogania go Ochocki.",
+      "konflikt": 0.4,
+      "waznosc": 0.6,
+      "nastroj": 0.0,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.2,
+          "emocje": "podejrzliwy, zirytowany i zdumiony",
+          "cytat": "Jeżeli ona go kocha, nie potrzebuje tracić nawet słów; sam się usunę",
+          "wyjasnienie": "Wokulski widzi w Ochockim rywala i z napięciem bada jego stosunek do Izabeli."
+        },
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 1.0,
+          "nastroj": -0.1,
+          "emocje": "szczery, marzycielski i zdesperowany",
+          "cytat": "Kiedy rozmawiam z nią, zdaje mi się, że potrafiłaby mi zapełnić całe życie.",
+          "wyjasnienie": "Młody wynalazca otwarcie mówi o swoim podziwie dla Izabeli i niezadowoleniu z własnej pracy."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ochocki odsłania w tej scenie swoją osobowość i stosunek do Izabeli, co decyduje o reakcjach Wokulskiego.",
+      "motywy": [
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.65,
+          "cytat": "Naturalnie, że idzie mu o pannę Izabelę",
+          "wyjasnienie": "Wokulski od razu podejrzewa w Ochockim rywala."
+        },
+        {
+          "nazwa": "nauka i wiedza",
+          "waznosc": 0.6,
+          "cytat": "Zajmuję się wszystkim; czytam i pracuję od rana do nocy, ale — nie robię nic.",
+          "wyjasnienie": "Ochocki żyje nauką, ale cierpi, że nie osiągnął niczego wielkiego."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 260,
+      "do_akapitu": 310,
+      "tytul": "Idea silniejsza niż kobieta",
+      "streszczenie": "Na wzgórzu w Ogrodzie Botanicznym Ochocki opowiada, jak porzucił Izabelę na ławce dla myśli o machinie latającej, wypytuje Wokulskiego, kiedy stygnie zapał do nauki i do kobiet, i wyznaje, że jego jedyną żoną będzie sława. Wokulski, rozdarty między podziwem a nienawiścią, zostaje sam w zatłoczonym ogrodzie i czuje, że brakuje mu miejsca na świecie.",
+      "miejsce": "Ogród Botaniczny, wzgórze przy Okrąglaku",
+      "powod_podzialu": "Wokulski i Ochocki wchodzą do Ogrodu Botanicznego i siadają na wzgórzu.",
+      "konflikt": 0.55,
+      "waznosc": 0.8,
+      "nastroj": -0.2,
+      "postacie": [
+        {
+          "nazwa": "Julian Ochocki",
+          "waznosc": 1.0,
+          "nastroj": 0.4,
+          "emocje": "egzaltowany, szczery i owładnięty ideą",
+          "cytat": "Sława, jakiej nie dosięgnął jeszcze żaden człowiek — odparł Ochocki. — To moja żona, to moja kobieta",
+          "wyjasnienie": "Ochocki przedstawia swoją ideę machiny latającej jako ważniejszą od miłości i małżeństwa."
+        },
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 0.9,
+          "nastroj": -0.5,
+          "emocje": "zazdrosny, wstrząśnięty i pełen podziwu",
+          "cytat": "Wokulski przypatrywał mu się z uczuciem, w którym podziw mieszał się z nienawiścią.",
+          "wyjasnienie": "Wokulski przeżywa rozmowę jako przesłuchanie przez rywala i jest nią głęboko wstrząśnięty."
+        },
+        {
+          "nazwa": "spacerowicze",
+          "waznosc": 0.1,
+          "nastroj": 0.5,
+          "emocje": "weseli i hałaśliwi",
+          "cytat": "Zastępowano Wokulskiemu drogę, deptano po piętach, potrącano łokciami; rozmawiano i śmiano się ze wszystkich stron.",
+          "wyjasnienie": "Wesoły tłum w ogrodzie potęguje samotność Wokulskiego."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Ochocki prowadzi rozmowę i jego wyznania wstrząsają Wokulskim.",
+      "motywy": [
+        {
+          "nazwa": "nauka a miłość",
+          "waznosc": 0.75,
+          "cytat": "Ożeniłbym się z nią, gdybym miał pewność, że już nic w nauce nie zrobię",
+          "wyjasnienie": "Dla Ochockiego nauka jest ważniejsza niż Izabela, odwrotnie niż dla Wokulskiego."
+        },
+        {
+          "nazwa": "marzenie o lataniu",
+          "waznosc": 0.6,
+          "cytat": "Czy więc nie sądzisz pan, że nadeszła pora nam samym wyzwolić się z oków ciężkości?",
+          "wyjasnienie": "Idea machiny latającej symbolizuje wielkie naukowe aspiracje i przyszłość ludzkości."
+        },
+        {
+          "nazwa": "zazdrość",
+          "waznosc": 0.65,
+          "cytat": "Panna Izabela już kocha się w Ochockim, a jeżeli się nie kocha, to tylko z winy jego dziwactw",
+          "wyjasnienie": "Opowieść o wieczorze z Izabelą budzi w Wokulskim bolesną zazdrość."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 311,
+      "do_akapitu": 345,
+      "tytul": "Bilans życia w ciemnościach",
+      "streszczenie": "W ciemnym parku łazienkowskim Wokulski myśli o samobójstwie i porównuje się z Ochockim, uznając go za godniejszego Izabeli, choć sam jest człowiekiem czynu. Gdy zaczepiają go rabusie, wyzywa ich, by go zabili, a oni uciekają, po czym zbłąkany pierwszy raz w życiu czuje lęk przed nocą.",
+      "miejsce": "park łazienkowski nocą",
+      "powod_podzialu": "Wokulski przechodzi z Ogrodu Botanicznego do spokojniejszych Łazienek.",
+      "konflikt": 0.7,
+      "waznosc": 0.75,
+      "nastroj": -0.75,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": -0.75,
+          "emocje": "zrozpaczony, rozgoryczony i nieprzytomny",
+          "cytat": "Głupcy! — zawołał Wokulski idąc naprzód — mam złoty zegarek i kilkaset rubli gotówką",
+          "wyjasnienie": "Wokulski w rozpaczy szuka śmierci i robi bolesny rachunek sumienia wobec rywala."
+        },
+        {
+          "nazwa": "rabusie w parku",
+          "waznosc": 0.3,
+          "nastroj": -0.3,
+          "emocje": "groźni, potem przestraszeni",
+          "cytat": "Kiedy grzecznie pytają, to grzecznie trzeba odpowiadać — rzekł człowiek i podszedł bliżej.",
+          "wyjasnienie": "Obdarci napastnicy cofają się przed człowiekiem, który sam prosi o śmierć."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena jest zapisem kryzysu psychicznego Wokulskiego i jego myśli samobójczych.",
+      "motywy": [
+        {
+          "nazwa": "śmierć i samobójstwo",
+          "waznosc": 0.8,
+          "cytat": "Na nieszczęście — westchnął — dziś nie wolno zabijać innych, tylko siebie można; byle od razu i dobrze.",
+          "wyjasnienie": "Myśl o samobójstwie przynosi Wokulskiemu dziwne uspokojenie."
+        },
+        {
+          "nazwa": "los i przeznaczenie",
+          "waznosc": 0.65,
+          "cytat": "Dwom ludziom dano prawie te same aspiracje, tylko jeden urodził się o osiemnaście lat wcześniej, drugi później; jeden w nędzy, drugi w dostatku",
+          "wyjasnienie": "Wokulski widzi w Ochockim siebie, któremu los oszczędził przeszkód."
+        },
+        {
+          "nazwa": "miłość jako obsesja",
+          "waznosc": 0.7,
+          "cytat": "Gdyby na świecie zniknęła jedna kobieta, a w tobie pamięć o niej, czymże byś został?",
+          "wyjasnienie": "Wokulski rozumie, że całe jego działanie zależy od miłości do Izabeli."
+        }
+      ]
+    },
+    {
+      "od_akapitu": 346,
+      "do_akapitu": 350,
+      "tytul": "Powrót do świata świateł",
+      "streszczenie": "Wokulski wraca dorożką do domu i wśród świateł miasta odzyskuje wesołość, bagatelizując myśli o samobójstwie i ciesząc się wejściem między arystokrację. Służący wręcza mu list od pani Meliton, która była u niego dwa razy.",
+      "miejsce": "mieszkanie Wokulskiego",
+      "powod_podzialu": "Wokulski wychodzi z Łazienek i wraca dorożką do swojego mieszkania.",
+      "konflikt": 0.1,
+      "waznosc": 0.4,
+      "nastroj": 0.3,
+      "postacie": [
+        {
+          "nazwa": "Wokulski",
+          "waznosc": 1.0,
+          "nastroj": 0.3,
+          "emocje": "uspokojony i ożywiony",
+          "cytat": "Na widok świateł i ulicznego ruchu odzyskał wesołość; nawet uśmiechał się i szeptał",
+          "wyjasnienie": "Wokulski otrząsa się z nocnego kryzysu i wraca do swoich planów."
+        },
+        {
+          "nazwa": "służący Wokulskiego",
+          "waznosc": 0.25,
+          "nastroj": 0.0,
+          "emocje": "wierny i rzeczowy",
+          "cytat": "Ta pani była tu dziś dwa raży — rzekł wierny sługa.",
+          "wyjasnienie": "Służący przekazuje list od pani Meliton, zapowiadając nowe wiadomości."
+        }
+      ],
+      "najwazniejsza_dlaczego": "Scena pokazuje nagłą zmianę nastroju Wokulskiego po nocnym kryzysie.",
+      "motywy": [
+        {
+          "nazwa": "awans społeczny",
+          "waznosc": 0.55,
+          "cytat": "Dostałem się przecież między arystokrację, a co będzie dalej — zobaczymy",
+          "wyjasnienie": "Wejście do świata arystokracji przywraca Wokulskiemu nadzieję."
+        },
+        {
+          "nazwa": "intryga i manipulacja",
+          "waznosc": 0.4,
+          "cytat": "służący oddał mu list pisany na jego własnym papierze przez panią Meliton",
+          "wyjasnienie": "List swatki zapowiada dalsze zabiegi o Izabelę."
+        }
+      ]
+    }
+  ]
+}

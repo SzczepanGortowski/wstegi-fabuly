@@ -1,0 +1,196 @@
+{
+  "rozdzialy": [
+    {
+      "rozdzial": "T2-09",
+      "streszczenie": "Rzecki relacjonuje, jak baronowa Krzeszowska, która kupiła kamienicę, wabi Helunię lalkami po zmarłej córce, a potem oskarża panią Stawską o kradzież lalki i doprowadza do jej zatrzymania i skandalu. Wokulski staje w obronie Stawskiej, daje jej posadę w sklepie Milerowej i w sądzie dowodzi, że lalka pochodzi z jego sklepu, co kończy się uniewinnieniem i upokorzeniem baronowej. Rozdział nadaje sens tytułowi powieści, ukazuje szlachetność Wokulskiego wobec skrzywdzonych i zbliża go do Stawskiej.",
+      "waznosc": 0.8,
+      "konflikt": 0.7,
+      "relacje": [
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Zakochany Rzecki czuwa nad Stawską, opiekuje się nią podczas skandalu i procesu i wprowadza ją do sklepu Milerowej, choć w przypływie zazdrości z okrutną przyjemnością rani ją wieścią, że Wokulski chce się żenić z panną Łęcką."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Rozżalona i lamentująca Misiewiczowa zwierza się Rzeckiemu ze swoich zmartwień i lęków, a on cierpliwie znosi jej panikę przed procesem i dżumą, towarzysząc obu paniom w najgorszych chwilach."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Matka i córka wspólnie przeżywają oszczerstwo, rozpacz i proces, przy czym Misiewiczowa lamentuje i wpada w panikę, a blada pani Helena znosi upokorzenie w milczeniu i z godnością."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki z oburzeniem staje po stronie Wokulskiego, gdy książę namawia go do ustępstw wobec baronowej, a potem przynosi mu wieść o oszczerstwie, którą Stach podejmuje z energią, wzbudzając w przyjacielu uwielbienie."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Helunia Stawska",
+          "opis": "Kochająca matka marzy o kupnie dla córki lalki takiej jak Mimi, a jej macierzyńska troska o radość dziecka staje się mimowolnie pretekstem do oszczerstwa baronowej."
+        },
+        {
+          "postac_a": "Helunia Stawska",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Szczebiotliwa Helunia zdradza Rzeckiemu, że baronowa wypytywała ją o Wokulskiego i nazwała go rozpsotnikiem, a czuły Rzecki obiecuje jej lalkę ze sklepu."
+        },
+        {
+          "postac_a": "Helunia Stawska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Babka troskliwie i rozsądnie czuwa nad wnuczką, której wizyty u baronowej budzą jej niepokój, a w dniu procesu modli się o ocalenie rodziny, w tym przestraszonej dziewczynki."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski okazuje Stawskiej życzliwość przy zakupie lalki, a po oszczerstwie z tkliwością całuje jej rękę, daje posadę i broni jej w sądzie, za co upokorzona kobieta odpowiada wzruszeniem i głęboką wdzięcznością."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-10",
+      "streszczenie": "Rzecki niepokoi się plotkami o sprzedaży sklepu Szlangbaumowi i antyżydowskimi nastrojami, a od Szumana dowiaduje się, że Wokulski choruje z miłości do Izabeli i z upokorzenia oczekiwaniem na zaproszenie na bal u księcia. Gdy zaproszenie przychodzi, Wokulski je drze i spędza wieczór u pani Stawskiej, lecz nocą Rzecki znajduje go w śnieżycy pod oknami pałacu, w którym trwa bal, i postanawia za wszelką cenę ożenić go ze Stawską, zawierając w tym celu przymierze z jej matką. Rozdział pokazuje upadek dawnego porządku sklepu i dramatyczną zależność bohatera od Izabeli widzianą oczami wiernego przyjaciela.",
+      "waznosc": 0.7,
+      "konflikt": 0.45,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki ostrzega Wokulskiego przed ośmieszeniem, zręcznie odwodzi go od balu i prowadzi do pani Stawskiej, a gdy znajduje go nocą pod oknami pałacu, wstrząśnięty postanawia ratować przyjaciela małżeństwem ze Stawską, Wokulski zaś odpłaca mu zaufaniem, wyznając sprzedaż sklepu."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Michał Szuman",
+          "opis": "Szuman zdradza Rzeckiemu zapis dwudziestu tysięcy rubli i przenikliwie diagnozuje zgubną miłość Wokulskiego, ale sceptycznie wyśmiewa jego plan ożenienia przyjaciela ze Stawską, przez co urażony Rzecki od niego wychodzi."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "służący Wokulskiego",
+          "opis": "Przejęty służący przynosi zaproszenie od księcia podczas rozmowy Rzeckiego z Wokulskim, a potem zdumiony obserwuje, jak podstęp starego subiekta odwodzi pana od balu."
+        },
+        {
+          "postac_a": "Stanisław Wokulski",
+          "postac_b": "służący Wokulskiego",
+          "opis": "Służący pospiesznie doręcza Wokulskiemu zaproszenie i szykuje mu frak, a gdy pan wychodzi do Stawskiej, zuchwale przypomina mu, że o obecność na balu prosił pan Łęcki."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Rzecki zwierza się Misiewiczowej, że Wokulski jest nieszczęśliwy i powinien poślubić jej córkę, a wzruszona staruszka wyznaje, że to jej marzenie, i oboje zawierają sekretne przymierze swatów."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Wirski",
+          "opis": "Rubaszny Wirski, który z łańcucha plotek zna już sekret Rzeckiego, zabawia go opowieściami o studenckiej zemście na baronowej i jej skrusze, a łatwowierny optymizm rządcy podsyca nadzieje starego subiekta."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Szlangbaum z zadartą głową zapewnia Rzeckiego o przyjaźni bez względu na to, co nastąpi, a stary subiekt podejrzliwie wyczuwa w tym zapowiedź przejęcia sklepu i nieuczciwych zamiarów."
+        },
+        {
+          "postac_a": "Henryk Szlangbaum",
+          "postac_b": "Zięba",
+          "opis": "Zięba nagle zaczyna się płaszczyć przed Szlangbaumem, wyczuwając w nim przyszłego pana sklepu, czym zdradza zmianę układu sił wśród subiektów."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-11",
+      "streszczenie": "Izabela odkrywa, że hołdy salonów zawdzięcza Wokulskiemu, od którego zależą jej wielbiciele, i za radą księcia postanawia wyjść za niego z rozsądku, planując zachować dawnych adoratorów, mimo przestrogi umierającej prezesowej. Wokulski, raniony jej kokieterią, szuka ukojenia u pani Stawskiej, która zakochuje się w nim i buntuje przeciw plotkom czyniącym z niej jego kochankę, podczas gdy Szlangbaum przejmuje sklep. Rozdział zestawia dwie kobiety, damę i kobietę, oraz pokazuje, jak wyrachowanie Izabeli i bezinteresowne uczucie Stawskiej splatają się wokół bohatera.",
+      "waznosc": 0.75,
+      "konflikt": 0.5,
+      "relacje": [
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Misiewiczowa namawia córkę do uczucia dla Wokulskiego, a gdy zapłakana przynosi plotkę, że miasto uważa Stawską za jego kochankę, pani Helena po raz pierwszy buntuje się jak lwica i wyznaje matce, że ten człowiek zabrał jej duszę."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Rzecki i Misiewiczowa wspólnie przekonują Stawską, że tylko ona może ocalić Wokulskiego, a gdy plotki wybuchają, przybita staruszka szczerze wyznaje mu, że córka nie jest kochanką Wokulskiego tylko dlatego, że on tego nie żądał."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Tomasz Łęcki",
+          "opis": "Ojciec i córka cieszą się odzyskanym blaskiem salonu, każde przypisując hołdy sobie, a Łęcki radzi się księcia w sprawie Wokulskiego i traktuje go już jak członka rodziny, torując drogę małżeństwu Izabeli."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela uznaje Wokulskiego za tyrana, od którego zależą jej triumfy, i postanawia go poślubić z rozsądku, dając mu nadzieję i zaraz raniąc kokieterią wobec salonowców, a zaślepiony Wokulski usprawiedliwia ją i oskarża siebie."
+        },
+        {
+          "postac_a": "Julian Ochocki",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "W powozie Ochocki żali się Wąsowskiej na kokieterię Izabeli i spiera się z nią o emancypację, a drwiąca Wąsowska wygrywa, dostając zapowiedziane pocałunki w obie ręce i zabierając go na obiad."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski szuka ukojenia w wieczorach u Stawskiej, porównując ją do świętej, lecz myśli o innej, a ona, z wdzięczności i podziwu zakochana, myśli o nim bez przerwy i gotowa jest dla niego wzgardzić światem."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Rzecki przebiegle i troskliwie swata Stawską z Wokulskim, umacniając jej uczucie, a jej wybuch miłości do Wokulskiego łamie skrycie zakochanego starego subiekta."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "pani z de Ginsów Upadalska",
+          "opis": "Głośna, uszczypliwa uwaga Upadalskiej o pannach „w tym wieku” rani Izabelę i uświadamia jej, że salonowe triumfy może zawdzięczać Wokulskiemu, a nie własnemu urokowi."
+        }
+      ]
+    },
+    {
+      "rozdzial": "T2-12",
+      "streszczenie": "Zauroczenie Izabeli skrzypkiem Molinarim i scena na raucie u Rzeżuchowskich rzucają Wokulskiego w apatię, w której szuka spokoju w wieczorach u zakochanej w nim pani Stawskiej i finansuje jej sklep. Pani Wąsowska, sama skrycie w nim zakochana, sugeruje, że kokieteria Izabeli była odwetem za plotki o Stawskiej, więc skruszony Wokulski wraca do Izabeli, oddaje jej medalion z blaszką cudownego metalu i zostaje przyjęty jako narzeczony, a wieść o żyjącym mężu Stawskiej przekreśla nadzieje swatów. Rozdział przynosi zaręczyny, czyli pozorny szczyt powodzenia bohatera, okupiony rezygnacją z nauki i krzywdą Stawskiej, a tytułowe otwieranie oczu pozostaje niepełne.",
+      "waznosc": 0.95,
+      "konflikt": 0.55,
+      "relacje": [
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Rzecki troskliwie wyciąga apatycznego Wokulskiego do pani Stawskiej i podsuwa mu myśl o jej sklepie, a gdy Stach rozpromieniony ogłasza zaręczyny z Izabelą i beztrosko zapomina o Stawskiej, stary subiekt blednie, milknie i sam z własnych oszczędności pomaga porzuconej kobiecie."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Izabela rani Wokulskiego chłodem po sporze o Molinariego i zauroczeniem skrzypkiem na raucie, lecz gdy skruszony wraca z przeprosinami, łaskawie przebacza i przyjmuje medalion z cudownym metalem, biorąc go „do niewoli” jako narzeczonego."
+        },
+        {
+          "postac_a": "Izabela Łęcka",
+          "postac_b": "Kazimiera Wąsowska",
+          "opis": "Izabela chwali się Wąsowskiej przyjęciem oświadczyn idealnego, bogatego i niezazdrosnego męża, a zamyślona i smutna Wąsowska sceptycznie zauważa, że narzeczeni zupełnie się nie znają."
+        },
+        {
+          "postac_a": "Kazimiera Wąsowska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wąsowska, skrycie zakochana w Wokulskim, dostrzega jego nieszczęśliwą miłość, wyrzuca mu zazdrość i sugeruje, że kokieteria Izabeli była odwetem za plotki o Stawskiej, a on, nie widząc jej uczucia, pod wpływem tych słów biegnie z powrotem do Izabeli."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Ignacy Rzecki",
+          "opis": "Rzecki z radością przynosi Stawskiej zapowiedzi wizyt Wokulskiego i wieść o funduszach na sklep, a gdy zaręczyny Stacha przekreślają nadzieje, w milczeniu pożycza chorej kobiecie własne oszczędności."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "Stanisław Wokulski",
+          "opis": "Wokulski co wieczór bywa u Stawskiej i mówi przypowieściami, które ona bierze za znaki nadziei, gotowa zrobić dla niego wszystko, lecz po zaręczynach z Izabelą odwiedza ją już tylko uprzejmie i nieświadomie, a ona ze łzami życzy mu szczęścia."
+        },
+        {
+          "postac_a": "Helena Stawska",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Misiewiczowa raduje się wizytami Wokulskiego i ma nadzieję na małżeństwo córki, lecz przeraża się, gdy zakochana Stawska oświadcza, że zrobi wszystko, czego zechce Wokulski."
+        },
+        {
+          "postac_a": "Ignacy Rzecki",
+          "postac_b": "pani Misiewiczowa",
+          "opis": "Rzecki uradowany zapowiada Misiewiczowej, że Wokulski zerwał z Łęckimi i przyjdzie wieczorem, a potem przekonuje zakłopotaną staruszkę do przyjęcia funduszy na sklep, wspólnie podtrzymując swatowski spisek."
+        }
+      ]
+    }
+  ]
+}
