@@ -1,0 +1,190 @@
+{
+  "_opis": "Słownik dla wersji angielskiej wykresu (?lang=en). Tłumaczy krótkie słowniki danych; streszczenia, emocje, wyjaśnienia i cytaty zostają po polsku. Tłumaczenie: Claude (Claude Code), 2026-12-11.",
+  "tytul": "The Doll",
+  "meta": {
+    "pochodzenie": "answers prepared by Claude Code agents (Claude Opus 5.5) in file mode",
+    "licencja": "Text in the public domain; Wolne Lektury edition under the Free Art License 1.3"
+  },
+  "tomy": { "Tom I": "Volume I", "Tom II": "Volume II" },
+  "rozdzialy": {
+    "T1-01": "How the firm of J. Mincel and S. Wokulski looks through the glass of bottles",
+    "T1-02": "The old shop assistant in charge",
+    "T1-03": "The old shop assistant's diary",
+    "T1-04": "The return",
+    "T1-05": "A gentleman's democratization and a society lady's dreams",
+    "T1-06": "How new people appear above old horizons",
+    "T1-07": "The dove goes out to meet the serpent",
+    "T1-08": "Meditations",
+    "T1-09": "Footbridges where people from different worlds meet",
+    "T1-10": "The old shop assistant's diary",
+    "T1-11": "Old dreams and new acquaintances",
+    "T1-12": "Errands on other people's business",
+    "T1-13": "Aristocratic amusements",
+    "T1-14": "Maidenly dreams",
+    "T1-15": "How passion tears at the human soul, and how reason does",
+    "T1-16": "\"She\", \"he\" and the others",
+    "T1-17": "Various seeds and illusions begin to sprout",
+    "T1-18": "The old shop assistant's surprises, delusions and observations",
+    "T1-19": "The first warning",
+    "T1-20": "The old shop assistant's diary",
+    "T2-01": "The old shop assistant's diary",
+    "T2-02": "Gray days and bloody hours",
+    "T2-03": "The apparition",
+    "T2-04": "A man lucky in love",
+    "T2-05": "Country pastimes",
+    "T2-06": "Under one roof",
+    "T2-07": "Forests, ruins and spells",
+    "T2-08": "The old shop assistant's diary",
+    "T2-09": "The old shop assistant's diary",
+    "T2-10": "The old shop assistant's diary",
+    "T2-11": "Ladies and women",
+    "T2-12": "How eyes begin to open",
+    "T2-13": "A reconciled couple",
+    "T2-14": "Tempus fugit, aeternitas manet",
+    "T2-15": "The old shop assistant's diary",
+    "T2-16": "A soul in lethargy",
+    "T2-17": "The old shop assistant's diary",
+    "T2-18": "…?…"
+  },
+  "miejsca": {
+    "restauracje, teatr i inne lokale": "restaurants, theater and other venues",
+    "sklep Wokulskiego (później Szlangbauma)": "Wokulski's shop (later Szlangbaum's)",
+    "mieszkanie Rzeckiego": "Rzecki's flat",
+    "wspomnienia: dom i sklep Minclów": "memories: the Mincels' house and shop",
+    "mieszkanie Łęckich": "the Łęckis' flat",
+    "salony arystokracji i przyjęcia": "aristocratic salons and receptions",
+    "wspomnienia: przeszłość Izabeli i pani Meliton": "memories: Izabela's and Mrs. Meliton's past",
+    "przejażdżki powozem po Warszawie": "carriage rides around Warsaw",
+    "ulice Warszawy": "streets of Warsaw",
+    "Powiśle i brzeg Wisły": "Powiśle and the Vistula bank",
+    "wspomnienia: młodość Wokulskiego": "memories: Wokulski's youth",
+    "mieszkanie Wokulskiego": "Wokulski's flat",
+    "mieszkanie doktora Szumana": "Dr. Szuman's flat",
+    "kościoły Warszawy": "Warsaw churches",
+    "wspomnienia: wojna na Węgrzech i tułaczka": "memories: war in Hungary and wandering",
+    "Łazienki i Ogród Botaniczny": "Łazienki Park and the Botanical Garden",
+    "kamienica w Alejach Jerozolimskich": "tenement house on Jerozolimskie Avenue",
+    "sąd, kancelarie i biura": "court, law offices and bureaus",
+    "wyścigi konne i pojedynek": "horse races and the duel",
+    "mieszkanie barona Krzeszowskiego": "Baron Krzeszowski's flat",
+    "mieszkanie i sklep pani Stawskiej": "Mrs. Stawska's flat and shop",
+    "pociągi i dworce": "trains and stations",
+    "Paryż: ulice, kawiarnie i domy": "Paris: streets, cafés and houses",
+    "Grand Hotel w Paryżu": "Grand Hotel in Paris",
+    "park i okolice Zasławka": "Zasławek park and surroundings",
+    "dwór prezesowej w Zasławku": "Mrs. Zasławska's manor in Zasławek",
+    "Zasław i ruiny zamku": "Zasław and the castle ruins",
+    "wspomnienia Rzeckiego o pani Stawskiej": "Rzecki's memories of Mrs. Stawska",
+    "inne miejsca": "other places"
+  },
+  "grupy": {
+    "główni bohaterowie": "main characters",
+    "arystokracja i salony": "aristocracy and salons",
+    "uczeni i ludzie Paryża": "scholars and people of Paris",
+    "kamienica i proces o lalkę": "the tenement house and the doll trial",
+    "kupcy, subiekci i mieszczanie": "merchants, shop assistants and townspeople",
+    "służba i domownicy": "servants and household",
+    "lud i ubodzy": "common people and the poor",
+    "wspomnienia: wojna i młodość": "memories: war and youth",
+    "prawnicy, pośrednicy i fachowcy": "lawyers, brokers and specialists",
+    "postacie epizodyczne": "minor characters"
+  },
+  "motywy": {
+    "pieniądz i pozycja społeczna": "money and social position",
+    "miłość nieodwzajemniona": "unrequited love",
+    "arystokracja a mieszczaństwo": "aristocracy versus the middle class",
+    "małżeństwo z rozsądku": "marriage of convenience",
+    "filantropia i nędza": "philanthropy and poverty",
+    "miłość jako obsesja": "love as obsession",
+    "handel i kupiectwo": "trade and commerce",
+    "idealizacja i romantyczne złudzenia": "idealization and romantic illusions",
+    "plotka i opinia publiczna": "gossip and public opinion",
+    "polityka i bonapartyzm": "politics and Bonapartism",
+    "złudzenia i rozczarowanie": "illusion and disappointment",
+    "pozory i maski społeczne": "appearances and social masks",
+    "upadek arystokracji": "decline of the aristocracy",
+    "zazdrość i zdrada": "jealousy and betrayal",
+    "przyjaźń i lojalność": "friendship and loyalty",
+    "intryga i zemsta": "intrigue and revenge",
+    "pamięć i wspomnienia": "memory and remembrance",
+    "nauka i wynalazki": "science and inventions",
+    "swaty i swatanie": "matchmaking",
+    "los i przeczucia": "fate and premonitions",
+    "apatia i rozpacz": "apathy and despair",
+    "honor i zraniona duma": "honor and wounded pride",
+    "przemijanie i starość": "passing time and old age",
+    "flirt i kokieteria": "flirting and coquetry",
+    "samotność": "loneliness",
+    "moralność i wiara": "morality and faith",
+    "miłość i poświęcenie": "love and sacrifice",
+    "komizm i groteska": "comedy and the grotesque",
+    "romantyzm a pozytywizm": "romanticism versus positivism",
+    "kwestia żydowska": "the Jewish question",
+    "Zachód a zacofanie kraju": "the West versus the country's backwardness",
+    "śmierć i samobójstwo": "death and suicide",
+    "jednostka a społeczeństwo": "the individual and society",
+    "wieś i natura": "countryside and nature",
+    "tajemnica Wokulskiego": "Wokulski's secret",
+    "patriotyzm i ojczyzna": "patriotism and homeland",
+    "lalka jako symbol": "the doll as a symbol",
+    "los kobiety": "a woman's lot"
+  },
+  "granice": {
+    "zmiana miejsca": "change of place",
+    "zmiana postaci": "change of characters",
+    "zmiana czasu": "change of time",
+    "przesunięcie uwagi": "shift of focus",
+    "działanie postaci": "character's action"
+  },
+  "cechy": {
+    "romantyczny idealizm": {
+      "nazwa": "romantic idealism",
+      "opis": "How far the character in this scene follows dreams, feelings and ideals rather than calculation: idealizes people, makes sacrifices, acts against their own interest."
+    },
+    "pozytywistyczny praktycyzm": {
+      "nazwa": "positivist pragmatism",
+      "opis": "How far the character in this scene acts in a practical, calculating way: counts, plans, works, judges people and things by results."
+    }
+  },
+  "kategorie": {
+    "pozycja społeczna": {
+      "nazwa": "social position",
+      "wartosci": {
+        "lud i służba": "common people and servants",
+        "drobnomieszczaństwo": "petty bourgeoisie",
+        "kupiectwo i inteligencja": "merchants and intelligentsia",
+        "zubożała szlachta": "impoverished nobility",
+        "arystokracja": "aristocracy"
+      }
+    },
+    "stosunek do Wokulskiego": {
+      "nazwa": "attitude to Wokulski",
+      "wartosci": {
+        "sam Wokulski": "Wokulski himself",
+        "zakochany lub zauroczony": "in love or infatuated",
+        "życzliwy": "friendly",
+        "interesowny lub wyniosły": "self-interested or haughty",
+        "niechętny lub wrogi": "hostile",
+        "obojętny lub bez związku": "indifferent or unrelated"
+      }
+    }
+  },
+  "pytania": {
+    "Kiedy Wokulski pierwszy raz rozmawia z Izabelą Łęcką?": {
+      "pytanie": "When does Wokulski first talk to Izabela Łęcka?",
+      "odpowiedz": "The summaries show their first conversation on Holy Wednesday, when Izabela comes to his shop in the countess's carriage, flirts with Mraczewski and then asks Wokulski about the silver he bought. He coldly replies that he will sell it back at the purchase price plus interest, and the chapter summary calls the scene the characters' first direct clash. Before that, Wokulski only watches Izabela: at the theater (T1-08-S05) and in her moment of daydreaming (T1-05-S05), but the summaries describe no conversation."
+    },
+    "Gdzie Wokulski próbuje odebrać sobie życie?": {
+      "pytanie": "Where does Wokulski try to take his own life?",
+      "odpowiedz": "Wokulski tries to take his life on the railway tracks near Skierniewice: after overhearing Izabela's conversation with Starski in the saloon car, he walks along the line toward Warsaw at night and lies down on the rails. At the last moment the track keeper Wysocki saves him, and Wokulski, after weeping on the ground, asks him to keep silent. Earlier, in Łazienki Park, he only thinks about suicide (T1-11-S15), and Szuman takes the explosion in the Zasław ruins (T2-18-S09) for suicide, but the summaries do not settle it."
+    },
+    "Kiedy Wokulski przestaje wierzyć w Izabelę?": {
+      "pytanie": "When does Wokulski stop believing in Izabela?",
+      "odpowiedz": "Wokulski finally loses faith in Izabela in the saloon car of the train to Kraków, when he hears her English conversation with Starski: he bores her, she has lost his metal plate from Geist, and in the window he sees Starski put his arm around her. Right after, at the Skierniewice station, he settles accounts with his illusion of her and decides to forget her (T2-14-S04). He still pushes away earlier signs: the first seed of contempt in Paris (T2-03-S09) and the flash of a match in the brake (T2-07-S15)."
+    },
+    "Jak umiera Ignacy Rzecki?": {
+      "pytanie": "How does Ignacy Rzecki die?",
+      "odpowiedz": "Rzecki, who has a heart condition, spends a sleepless night in the shop, writes letters about the new shop in the morning, feels pain in his chest, lies down on the chaise longue and dies. In his fading consciousness he sees a panorama of his life. At noon his servant Kazimierz and Szlangbaum find him dead, and Szuman later calls him the last romantic (T2-18-S15)."
+    }
+  }
+}

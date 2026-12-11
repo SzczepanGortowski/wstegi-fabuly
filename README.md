@@ -13,6 +13,7 @@ sceny i miary oceny.
 
 ```
 ksiazki/lalka.toml        konfiguracja książki: źródła, liczba rozdziałów, model, wymiary, pytania
+ksiazki/lalka.en.json     słownik wersji angielskiej wykresu (tytuły rozdziałów, miejsca, grupy, motywy, kategorie, pytania)
 src/wstegi/
   tekst.py                krok 1: pobranie z Wolnych Lektur, podział na rozdziały i akapity
   sceny.py                krok 2: zapytanie o sceny, korekta granic scen
@@ -34,6 +35,7 @@ praca/lalka/
 wizualizacja/
   index.html, wstegi.js, wstegi.css   wykres (SVG, bez bibliotek)
   dane/lalka.json         dane wykresu (wynik kroku 4)
+  dane/lalka.en.json      kopia słownika EN (krok 4), wczytywana przy ?lang=en
   dane/lalka/T*.json      tekst rozdziałów do zakładki „Tekst rozdziału” (tworzy krok 4, poza repo)
 tests/                    testy jednostkowe (pytest)
 ```
@@ -119,6 +121,9 @@ sprawdzonych w tekście**, więc w opisach postaci nie ma zmyślonych cytatów.
   odległymi miejscami nie chudną. Pod każdą wstęgą pierścień w kolorze tła.
 - **Ważność w rozdziale = średnia ważność ze scen ważona ich długością** (nieobecność = 0).
   Maksimum ze scen dawało remisy: główne postacie mają 1,0 prawie w każdym rozdziale.
+- **Wersja angielska wykresu (`?lang=en`).** Interfejs przez `T(pl, en)` w `wstegi.js`, krótkie
+  słowniki danych z `ksiazki/lalka.en.json` (tłumaczenie: Claude, 2026-12-11). Tytuły scen,
+  streszczenia, emocje i cytaty zostają po polsku: to wynik modelu, a cytaty muszą być dosłowne.
 - **Oś miejsc dobiera liczbę wierszy sama** (do 16): kandydaci wg liczby scen w powieści,
   najrzadsze trafiają do „inne miejsca”, aż wstęga ma co najmniej 5 px.
 - **Tekstu powieści nie ma w repo.** Krok 1 pobiera go z Wolnych Lektur, krok 4 kopiuje
@@ -140,6 +145,8 @@ sprawdzonych w tekście**, więc w opisach postaci nie ma zmyślonych cytatów.
   w obu 100% dosłownych (po zmianie porównania na niewrażliwe na wielkość liter).
 - Znane błędy danych: „Szlangbaum” przypisany synowi także tam, gdzie chodzi o ojca
   (mapowanie nazw jest globalne); pod „Leon” dwie różne osoby.
+- 2026-12-11: wersja angielska wykresu; wykres i oba wpisy (PL/EN) opublikowane na gortowski.pl
+  (wpisy `wstegi-fabuly-jak-zrobic` i `lalka-wstegi-fabuly`).
 - Do zrobienia: przebieg przez API i porównanie wyników obu trybów; mapowanie nazw
   z kontekstem rozdziału; widok kilku książek naraz.
 

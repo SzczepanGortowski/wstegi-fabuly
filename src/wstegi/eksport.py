@@ -129,7 +129,18 @@ def zapisz(k, rozdzialy, sceny: list[dict], stresz_r: dict, opisy_p: dict, opisy
             encoding="utf-8")
     (k.katalog_pracy / "statystyki.json").write_text(
         json.dumps(statystyki, ensure_ascii=False, indent=1), encoding="utf-8")
+    slownik_en(k)
     return wynik
+
+
+def slownik_en(k) -> None:
+    """Słownik wersji angielskiej (ksiazki/<id>.en.json) obok danych wykresu, jeśli istnieje."""
+    import shutil
+    from .konfiguracja import KORZEN
+
+    zrodlo = KORZEN / "ksiazki" / f"{k.id}.en.json"
+    if zrodlo.exists():
+        shutil.copy2(zrodlo, k.plik_wynikowy.with_name(f"{k.id}.en.json"))
 
 
 def _pochodzenie(k) -> str:
@@ -155,6 +166,10 @@ def na_strone(k, cel: str, kanoniczny: str | None = None) -> int:
         n += 1
     shutil.copy2(k.plik_wynikowy, docel / "dane" / k.plik_wynikowy.name)
     n += 1
+    slownik = k.plik_wynikowy.with_name(f"{k.id}.en.json")
+    if slownik.exists():
+        shutil.copy2(slownik, docel / "dane" / slownik.name)
+        n += 1
     for p in sorted(k.katalog_tekstu.glob("*.json")):
         shutil.copy2(p, docel / "dane" / k.id / p.name)
         n += 1

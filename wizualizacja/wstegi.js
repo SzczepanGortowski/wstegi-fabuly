@@ -39,7 +39,13 @@ const h = (tag, attrs = {}, ...dzieci) => {
   for (const d of dzieci) if (d != null) e.append(d instanceof Node ? d : document.createTextNode(String(d)));
   return e;
 };
-const fmt = (x, n = 2) => (x == null ? '–' : Number(x).toFixed(n).replace('.', ','));
+// ---------- język: ?lang=en tłumaczy interfejs i słowniki danych (dane/<książka>.en.json) ----------
+const EN = new URLSearchParams(location.search).get('lang') === 'en';
+const T = (pl, en) => (EN ? en : pl);
+const cud = (s) => (EN ? `“${s}”` : `„${s}”`);
+const lscen = (n) => (EN ? `${n} ${n === 1 ? 'scene' : 'scenes'}` : `${n} scen`);
+let EPIZOD = 'postacie epizodyczne';
+const fmt = (x, n = 2) => (x == null ? '–' : EN ? Number(x).toFixed(n) : Number(x).toFixed(n).replace('.', ','));
 const znak = (x) => (x > 0 ? '+' : x < 0 ? '−' : '') + fmt(Math.abs(x));
 const motyw = () => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
 
@@ -90,7 +96,7 @@ function przygotuj() {
   for (const s of D.sceny) SCENA.set(s.id, s);
   for (const r of D.rozdzialy) {
     ROZDZIAL.set(r.id, r);
-    r.pamietnik = /Pamiętnik/.test(r.tytul);
+    r.pamietnik = r.pamietnik ?? /Pamiętnik/.test(r.tytul);
     const m = new Map();
     const dlRozdzialu = r.sceny.reduce((a, sid) => a + SCENA.get(sid).do - SCENA.get(sid).od + 1, 0);
     for (const sid of r.sceny) {
@@ -145,8 +151,8 @@ function kolumny() {
 
 // ---------- kolory wstęg ----------
 function kolorGrupy(g) {
-  if (g === 'postacie epizodyczne') return SZARY[motyw()];
-  const i = D.grupy.filter((x) => x !== 'postacie epizodyczne').indexOf(g);
+  if (g === EPIZOD) return SZARY[motyw()];
+  const i = D.grupy.filter((x) => x !== EPIZOD).indexOf(g);
   return i >= 0 && i < PALETA.light.length ? PALETA[motyw()][i] : SZARY[motyw()];
 }
 function kolorModelu(p) {
@@ -239,7 +245,7 @@ function uklad(kol, widoczne, wysokosc) {
       }
     });
     for (let i = 0; i < wierszy; i++) {
-      const nazwa = i < glowne.length ? D.miejsca[glowne[i]].nazwa : 'inne miejsca';
+      const nazwa = i < glowne.length ? D.miejsca[glowne[i]].nazwa : T('inne miejsca', 'other places');
       os.etykiety.push({ y: gora[i] + (stos[i] * slot + odstep) / 2, tekst: nazwa, miejsce: i < glowne.length ? glowne[i] : null });
       if (i > 0) os.linie.push(gora[i] - 1);
     }
@@ -262,7 +268,7 @@ function uklad(kol, widoczne, wysokosc) {
     kol.forEach((k, ki) => {
       for (const [p, pt] of k.punkty) if (wid.has(p)) pozycje[ki].set(p, { y: GORA + 6 + (1 - (pt.n + 1) / 2) * (H - 12), t: grubosc(pt.w, 9) });
     });
-    os.etykiety.push({ y: GORA + 6, tekst: 'pozytywny (+1)' }, { y: GORA + H / 2, tekst: 'neutralny (0)' }, { y: GORA + H - 6, tekst: 'negatywny (−1)' });
+    os.etykiety.push({ y: GORA + 6, tekst: T('pozytywny (+1)', 'positive (+1)') }, { y: GORA + H / 2, tekst: T('neutralny (0)', 'neutral (0)') }, { y: GORA + H - 6, tekst: T('negatywny (−1)', 'negative (−1)') });
     os.linie.push(GORA + H / 2);
   } else {
     // ranking: ważność albo cecha
@@ -277,9 +283,9 @@ function uklad(kol, widoczne, wysokosc) {
         .sort((a, b) => wartosc(b[1]) - wartosc(a[1]) || a[0] - b[0]);
       obecne.forEach(([p, pt], i) => pozycje[ki].set(p, { y: GORA + (i + 0.5) * slot, t: grubosc(pt.w, slot - 3), wartosc: wartosc(pt) }));
     });
-    const nazwa = cecha == null ? 'ważność' : D.cechy[cecha].nazwa;
-    os.etykiety.push({ y: GORA + slot / 2, tekst: `1. najwyżej: ${nazwa}` });
-    if (maks > 2) os.etykiety.push({ y: GORA + (maks - 0.5) * slot, tekst: `${maks}. najniżej` });
+    const nazwa = cecha == null ? T('ważność', 'importance') : D.cechy[cecha].nazwa;
+    os.etykiety.push({ y: GORA + slot / 2, tekst: T(`1. najwyżej: ${nazwa}`, `1. highest: ${nazwa}`) });
+    if (maks > 2) os.etykiety.push({ y: GORA + (maks - 0.5) * slot, tekst: T(`${maks}. najniżej`, `${maks}. lowest`) });
   }
   return { pozycje, os, wys };
 }
@@ -333,7 +339,7 @@ function rysuj() {
   const gk = el('g');
   KOL.forEach((k, i) => {
     const g = el('g', { class: 'kolumna' + (S.panel && S.panel.klucz === k.klucz ? ' aktywna' : ''), tabindex: 0, role: 'button',
-      'aria-label': k.typ === 'rozdzial' ? `${k.obj.tomNazwa}, rozdział ${k.obj.rzym}: ${k.obj.tytul}` : `Scena ${k.obj.nr}: ${k.obj.tytul}` });
+      'aria-label': k.typ === 'rozdzial' ? `${k.obj.tomNazwa}, ${T('rozdział', 'chapter')} ${k.obj.rzym}: ${k.obj.tytul}` : `${T('Scena', 'Scene')} ${k.obj.nr}: ${k.obj.tytul}` });
     g.append(el('rect', { class: 'tlo-kolumny', x: X[i] - SZER[i] / 2, y: 0, width: SZER[i], height: GORA + UKL.wys }));
     g.addEventListener('pointerenter', (ev) => dymekKolumny(k, ev));
     g.addEventListener('pointermove', przesunDymek);
@@ -468,9 +474,9 @@ function rysujOs(wysPlot) {
   }
   const yP = GORA + UKL.wys + 6;
   os.append(el('text', { class: 'etykieta-osi', x: OS_SZER - 8, y: yP + 9, 'text-anchor': 'end' },
-    S.widok === 'rozdzialy' ? 'nastrój rozdziału' : 'nastrój sceny'));
+    S.widok === 'rozdzialy' ? T('nastrój rozdziału', 'chapter mood') : T('nastrój sceny', 'scene mood')));
   os.append(el('text', { class: 'etykieta-osi', x: OS_SZER - 8, y: yP + 24, 'text-anchor': 'end' },
-    S.widok === 'rozdzialy' ? 'rozdział' : 'scena'));
+    S.widok === 'rozdzialy' ? T('rozdział', 'chapter') : T('scena', 'scene')));
 }
 
 function odswiezWyroznienie() {
@@ -504,12 +510,12 @@ function dymekKolumny(k, ev) {
   const o = k.obj;
   const w = [];
   if (k.typ === 'rozdzial') {
-    w.push(h('div', { class: 'glowny' }, `${o.tomNazwa}, rozdział ${o.rzym}: „${o.tytul}”`));
+    w.push(h('div', { class: 'glowny' }, `${o.tomNazwa}, ${T('rozdział', 'chapter')} ${o.rzym}: ${cud(o.tytul)}`));
     w.push(h('div', {}, o.streszczenie));
-    w.push(h('div', { class: 'maly' }, `nastrój ${znak(o.nastroj)} · konflikt ${fmt(o.konflikt)} · ważność ${fmt(o.waznosc)} · ${o.sceny.length} scen`));
-    w.push(h('div', { class: 'maly' }, 'Kliknij, żeby zobaczyć szczegóły i sieć postaci.'));
+    w.push(h('div', { class: 'maly' }, `${T('nastrój', 'mood')} ${znak(o.nastroj)} · ${T('konflikt', 'conflict')} ${fmt(o.konflikt)} · ${T('ważność', 'importance')} ${fmt(o.waznosc)} · ${lscen(o.sceny.length)}`));
+    w.push(h('div', { class: 'maly' }, T('Kliknij, żeby zobaczyć szczegóły i sieć postaci.', 'Click to see details and the character network.')));
   } else {
-    w.push(h('div', { class: 'glowny' }, `Scena ${o.nr}: „${o.tytul}”`));
+    w.push(h('div', { class: 'glowny' }, `${T('Scena', 'Scene')} ${o.nr}: ${cud(o.tytul)}`));
     w.push(h('div', { class: 'maly' }, D.miejsca[o.miejsce].nazwa));
     w.push(h('div', {}, o.streszczenie));
     for (const e of o.postacie.slice(0, 5)) {
@@ -521,7 +527,7 @@ function dymekKolumny(k, ev) {
 
 function dymekPostaci(p, ev, bezKolumny = false) {
   const P = D.postacie[p];
-  const w = [h('div', { class: 'glowny' }, P.nazwa), h('div', { class: 'maly' }, `${P.grupa} · ${P.sceny} scen w ${P.rozdzialy} rozdziałach`)];
+  const w = [h('div', { class: 'glowny' }, P.nazwa), h('div', { class: 'maly' }, `${P.grupa} · ${T(`${P.sceny} scen w ${P.rozdzialy} rozdziałach`, `${P.sceny} scenes in ${P.rozdzialy} chapters`)}`)];
   let ki = -1;
   if (!bezKolumny) {
     const sx = $('plotno').getBoundingClientRect().left;
@@ -531,15 +537,15 @@ function dymekPostaci(p, ev, bezKolumny = false) {
   }
   if (ki >= 0) {
     const k = KOL[ki], pt = k.punkty.get(p);
-    w.push(h('div', { class: 'maly' }, k.typ === 'rozdzial' ? `Rozdział ${k.obj.rzym}: „${k.obj.tytul}”` : `Scena ${k.obj.nr}: „${k.obj.tytul}”`));
-    w.push(linia(kolorPunktu(p, pt), `${k.typ === 'rozdzial' ? 'ważność w rozdziale' : 'ważność'} ${fmt(pt.w)} · nastrój ${znak(pt.n)} · ${D.miejsca[pt.m].nazwa}`));
+    w.push(h('div', { class: 'maly' }, k.typ === 'rozdzial' ? `${T('Rozdział', 'Chapter')} ${k.obj.rzym}: ${cud(k.obj.tytul)}` : `${T('Scena', 'Scene')} ${k.obj.nr}: ${cud(k.obj.tytul)}`));
+    w.push(linia(kolorPunktu(p, pt), `${k.typ === 'rozdzial' ? T('ważność w rozdziale', 'importance in chapter') : T('ważność', 'importance')} ${fmt(pt.w)} · ${T('nastrój', 'mood')} ${znak(pt.n)} · ${D.miejsca[pt.m].nazwa}`));
     const poz = UKL.pozycje[ki].get(p);
     if (poz && poz.wartosc != null && S.osY.startsWith('cecha:')) w.push(h('div', {}, `${D.cechy[+S.osY.split(':')[1]].nazwa}: ${fmt(poz.wartosc)}`));
     w.push(h('div', {}, pt.e));
-    w.push(pt.c ? h('div', { class: 'cytat' }, `„${pt.c}”`) : h('div', { class: 'zastepstwo' }, pt.x));
+    w.push(pt.c ? h('div', { class: 'cytat' }, cud(pt.c)) : h('div', { class: 'zastepstwo' }, pt.x));
   } else {
     w.push(h('div', {}, P.opis));
-    if (P.cytat) w.push(h('div', { class: 'cytat' }, `„${P.cytat}”`));
+    if (P.cytat) w.push(h('div', { class: 'cytat' }, cud(P.cytat)));
   }
   const dlaczego = powodKoloru(p);
   if (dlaczego) w.push(h('div', { class: 'maly' }, dlaczego));
@@ -547,23 +553,23 @@ function dymekPostaci(p, ev, bezKolumny = false) {
 }
 
 function powodKoloru(p) {
-  if (S.kolor === 'model' && D.postacie[p].kolorDlaczego) return `Kolor od modelu: ${D.postacie[p].kolorDlaczego}`;
+  if (S.kolor === 'model' && D.postacie[p].kolorDlaczego) return `${T('Kolor od modelu', 'Color chosen by the model')}: ${D.postacie[p].kolorDlaczego}`;
   const kat = kategoria();
-  if (kat) { const a = kat.przypisania[p]; return a ? `${kat.nazwa}: ${a.w}. ${a.d}` : `${kat.nazwa}: brak oceny`; }
+  if (kat) { const a = kat.przypisania[p]; return a ? `${kat.nazwa}: ${a.w}. ${a.d}` : `${kat.nazwa}: ${T('brak oceny', 'not rated')}`; }
   return null;
 }
 
 function dymekMiejsca(m, ev) {
   const M = D.miejsca[m];
-  const w = [h('div', { class: 'glowny' }, M.nazwa), h('div', { class: 'maly' }, `${M.sceny} scen`), h('div', {}, M.opis)];
-  if (M.cytat) w.push(h('div', { class: 'cytat' }, `„${M.cytat}”`));
-  if (M.warianty.length) w.push(h('div', { class: 'maly' }, 'Też jako: ' + M.warianty.slice(0, 6).join(', ') + (M.warianty.length > 6 ? '…' : '')));
+  const w = [h('div', { class: 'glowny' }, M.nazwa), h('div', { class: 'maly' }, lscen(M.sceny)), h('div', {}, M.opis)];
+  if (M.cytat) w.push(h('div', { class: 'cytat' }, cud(M.cytat)));
+  if (M.warianty.length) w.push(h('div', { class: 'maly' }, T('Też jako: ', 'Also called: ') + M.warianty.slice(0, 6).join(', ') + (M.warianty.length > 6 ? '…' : '')));
   pokazDymek(w, ev);
 }
 
 // ---------- legendy ----------
 function przyciskPostaci(p, kolor) {
-  const b = h('button', { type: 'button', 'aria-pressed': S.przypiete.has(p) ? 'true' : 'false', title: 'Wyróżnij wstęgę' },
+  const b = h('button', { type: 'button', 'aria-pressed': S.przypiete.has(p) ? 'true' : 'false', title: T('Wyróżnij wstęgę', 'Highlight ribbon') },
     kolor ? Object.assign(h('span', { class: 'znak' }), { style: `background:${kolor}` }) : null, D.postacie[p].nazwa);
   b.addEventListener('click', () => { S.przypiete.has(p) ? S.przypiete.delete(p) : S.przypiete.add(p); rysujLegendy(); odswiezWyroznienie(); });
   b.addEventListener('pointerenter', () => { S.najechana = p; odswiezWyroznienie(); });
@@ -578,9 +584,9 @@ function skalaCss(f, n = 11) {
 function rysujLegendy() {
   const L = $('legendy');
   L.replaceChildren();
-  const kolorLeg = h('ul', { class: 'legenda' }, h('li', { class: 'tytul-legendy' }, 'Kolor:'));
+  const kolorLeg = h('ul', { class: 'legenda' }, h('li', { class: 'tytul-legendy' }, T('Kolor:', 'Color:')));
   if (S.kolor === 'postac') {
-    kolorLeg.append(h('li', {}, 'siedem najczęstszych postaci ma własne barwy (jak w liście poniżej), pozostałe są szare'));
+    kolorLeg.append(h('li', {}, T('siedem najczęstszych postaci ma własne barwy (jak w liście poniżej), pozostałe są szare', 'the seven most frequent characters have their own colors (see the list below); the rest are gray')));
   } else if (S.kolor === 'grupa') {
     const grupy = [...new Set(WIDOCZNE.map((p) => D.postacie[p].grupa))].sort((a, b) => D.grupy.indexOf(a) - D.grupy.indexOf(b));
     const szare = [];
@@ -590,23 +596,23 @@ function rysujLegendy() {
     }
     if (szare.length) kolorLeg.append(h('li', {}, Object.assign(h('span', { class: 'znak' }), { style: `background:${SZARY[motyw()]}` }), ' ' + szare.join(', ')));
   } else if (S.kolor === 'model') {
-    kolorLeg.append(h('li', {}, 'każdej postaci kolor wybrał model; najedź na wstęgę, żeby zobaczyć dlaczego (kolory niesprawdzone pod kątem daltonizmu)'));
+    kolorLeg.append(h('li', {}, T('każdej postaci kolor wybrał model; najedź na wstęgę, żeby zobaczyć dlaczego (kolory niesprawdzone pod kątem daltonizmu)', 'the model chose a color for each character; hover over a ribbon to see why (colors not checked for color blindness)')));
   } else if (S.kolor === 'waznosc') {
-    kolorLeg.append(h('li', {}, 'ważność (w rozdziale albo w scenie): 0', Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss(sekwencyjna)}` }), '1'));
+    kolorLeg.append(h('li', {}, T('ważność (w rozdziale albo w scenie): 0', 'importance (in chapter or scene): 0'), Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss(sekwencyjna)}` }), '1'));
   } else if (S.kolor === 'nastroj') {
-    kolorLeg.append(h('li', {}, 'nastrój postaci: −1', Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss((t) => rozbiezna(t * 2 - 1))}` }), '+1'));
+    kolorLeg.append(h('li', {}, T('nastrój postaci: −1', 'character mood: −1'), Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss((t) => rozbiezna(t * 2 - 1))}` }), '+1'));
   } else {
     const kat = kategoria();
     kolorLeg.append(h('li', { class: 'tytul-legendy' }, kat.nazwa + ':'));
     for (const v of kat.wartosci) kolorLeg.append(h('li', {}, Object.assign(h('span', { class: 'znak' }), { style: `background:${kolorKategorii(kat, v)}` }), ' ' + v));
   }
-  const postacie = h('ul', { class: 'legenda' }, h('li', { class: 'tytul-legendy' }, 'Postacie:'));
+  const postacie = h('ul', { class: 'legenda' }, h('li', { class: 'tytul-legendy' }, T('Postacie:', 'Characters:')));
   for (const p of WIDOCZNE) postacie.append(przyciskPostaci(p, kolorPostaci(p)));
   const pasek = h('ul', { class: 'legenda' },
-    h('li', { class: 'tytul-legendy' }, 'Pasek pod osią:'),
-    h('li', {}, `nastrój ${znak(-ZAKRES_PASKA)}`, Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss((t) => rozbiezna(t * 2 - 1))}` }), znak(ZAKRES_PASKA)),
-    S.widok === 'rozdzialy' ? h('li', {}, '· kropka pod numerem: rozdział „Pamiętnik starego subiekta”') : null,
-    h('li', {}, '· grubość wstęgi: ważność postaci'));
+    h('li', { class: 'tytul-legendy' }, T('Pasek pod osią:', 'Band below the axis:')),
+    h('li', {}, `${T('nastrój', 'mood')} ${znak(-ZAKRES_PASKA)}`, Object.assign(h('span', { class: 'skala' }), { style: `background:${skalaCss((t) => rozbiezna(t * 2 - 1))}` }), znak(ZAKRES_PASKA)),
+    S.widok === 'rozdzialy' ? h('li', {}, T('· kropka pod numerem: rozdział „Pamiętnik starego subiekta”', '· dot under the number: a chapter of the old shop assistant’s diary')) : null,
+    h('li', {}, T('· grubość wstęgi: ważność postaci', '· ribbon width: character importance')));
   L.append(kolorLeg, postacie, pasek);
 }
 
@@ -655,20 +661,20 @@ function otworzRozdzial(id) {
   otworzPanel(id, (t) => {
     const idx = D.rozdzialy.indexOf(r);
     const nav = h('div', { class: 'nawigacja' },
-      h('button', { type: 'button', onclick: () => otworzRozdzial(D.rozdzialy[idx - 1].id), ...(idx === 0 ? { disabled: '' } : {}) }, '← poprzedni'),
-      h('button', { type: 'button', onclick: () => { pokazSceny(id); if (innerWidth < 900) zamknijPanel(); } }, 'Sceny na wykresie'),
-      h('button', { type: 'button', onclick: () => otworzRozdzial(D.rozdzialy[idx + 1].id), ...(idx === D.rozdzialy.length - 1 ? { disabled: '' } : {}) }, 'następny →'));
-    t.append(nav, h('div', { class: 'meta' }, `${r.tomNazwa}, rozdział ${r.rzym} · ${r.akapity} akapitów · ${r.sceny.length} scen`),
+      h('button', { type: 'button', onclick: () => otworzRozdzial(D.rozdzialy[idx - 1].id), ...(idx === 0 ? { disabled: '' } : {}) }, T('← poprzedni', '← previous')),
+      h('button', { type: 'button', onclick: () => { pokazSceny(id); if (innerWidth < 900) zamknijPanel(); } }, T('Sceny na wykresie', 'Scenes on the chart')),
+      h('button', { type: 'button', onclick: () => otworzRozdzial(D.rozdzialy[idx + 1].id), ...(idx === D.rozdzialy.length - 1 ? { disabled: '' } : {}) }, T('następny →', 'next →')));
+    t.append(nav, h('div', { class: 'meta' }, `${r.tomNazwa}, ${T('rozdział', 'chapter')} ${r.rzym} · ${r.akapity} ${T('akapitów', 'paragraphs')} · ${lscen(r.sceny.length)}`),
       h('h2', {}, r.tytul), h('p', {}, r.streszczenie),
-      h('div', { class: 'oceny' }, ...miernik('ważność', r.waznosc), ...miernik('konflikt', r.konflikt), ...miernik('nastrój', r.nastroj, true)));
-    t.append(h('h3', {}, 'Sieć postaci w rozdziale'), siecPostaci(r));
-    t.append(h('h3', {}, 'Miejsca'), wykresMiejsc(r));
+      h('div', { class: 'oceny' }, ...miernik(T('ważność', 'importance'), r.waznosc), ...miernik(T('konflikt', 'conflict'), r.konflikt), ...miernik(T('nastrój', 'mood'), r.nastroj, true)));
+    t.append(h('h3', {}, T('Sieć postaci w rozdziale', 'Character network in the chapter')), siecPostaci(r));
+    t.append(h('h3', {}, T('Miejsca', 'Places')), wykresMiejsc(r));
     const lista = h('div', { class: 'sceny-lista' });
     for (const sid of r.sceny) {
       const s = SCENA.get(sid);
       lista.append(h('button', { type: 'button', onclick: () => { pokazSceny(id); otworzScene(sid); } }, `${s.nr}. ${s.tytul} — ${D.miejsca[s.miejsce].nazwa}`));
     }
-    t.append(h('h3', {}, 'Sceny'), lista);
+    t.append(h('h3', {}, T('Sceny', 'Scenes')), lista);
   }, id);
 }
 
@@ -677,27 +683,27 @@ function otworzScene(sid, odpowiedz) {
   const r = ROZDZIAL.get(s.r);
   otworzPanel(sid, (t) => {
     const nav = h('div', { class: 'nawigacja' },
-      h('button', { type: 'button', onclick: () => otworzRozdzial(r.id) }, `← rozdział ${r.rzym}`));
+      h('button', { type: 'button', onclick: () => otworzRozdzial(r.id) }, `← ${T('rozdział', 'chapter')} ${r.rzym}`));
     t.append(nav);
-    if (odpowiedz) t.append(h('div', { class: 'uwaga odpowiedz-modelu' }, h('b', {}, `Pytanie: ${odpowiedz.pytanie}`), h('br'), odpowiedz.odpowiedz));
-    t.append(h('div', { class: 'meta' }, `Rozdział ${r.rzym}, scena ${s.nr} · akapity ${s.od}–${s.do} · ${D.miejsca[s.miejsce].nazwa}`),
+    if (odpowiedz) t.append(h('div', { class: 'uwaga odpowiedz-modelu' }, h('b', {}, `${T('Pytanie', 'Question')}: ${odpowiedz.pytanie}`), h('br'), odpowiedz.odpowiedz));
+    t.append(h('div', { class: 'meta' }, `${T('Rozdział', 'Chapter')} ${r.rzym}, ${T('scena', 'scene')} ${s.nr} · ${T('akapity', 'paragraphs')} ${s.od}–${s.do} · ${D.miejsca[s.miejsce].nazwa}`),
       h('h2', {}, s.tytul), h('p', {}, s.streszczenie),
-      h('div', { class: 'oceny' }, ...miernik('ważność', s.waznosc), ...miernik('konflikt', s.konflikt), ...miernik('nastrój', s.nastroj, true)));
-    if (s.nr > 1) t.append(h('p', { class: 'meta' }, `Dlaczego tu nowa scena${s.granica ? ` (${s.granica})` : ''}: ${s.powod}`));
-    t.append(h('h3', {}, 'Postacie według ważności'));
+      h('div', { class: 'oceny' }, ...miernik(T('ważność', 'importance'), s.waznosc), ...miernik(T('konflikt', 'conflict'), s.konflikt), ...miernik(T('nastrój', 'mood'), s.nastroj, true)));
+    if (s.nr > 1) t.append(h('p', { class: 'meta' }, `${T('Dlaczego tu nowa scena', 'Why a new scene starts here')}${s.granica ? ` (${s.granica})` : ''}: ${s.powod}`));
+    t.append(h('h3', {}, T('Postacie według ważności', 'Characters by importance')));
     const ul = h('ul', { class: 'lista' });
     s.postacie.forEach((e, i) => {
-      const li = h('li', {}, h('span', { class: 'nazwa' }, D.postacie[e.p].nazwa), h('span', { class: 'meta' }, ` · ważność ${fmt(e.w)} · nastrój ${znak(e.n)}`),
-        h('div', {}, e.e), e.c ? h('div', { class: 'cytat' }, `„${e.c}”`) : h('div', { class: 'zastepstwo' }, e.x));
+      const li = h('li', {}, h('span', { class: 'nazwa' }, D.postacie[e.p].nazwa), h('span', { class: 'meta' }, ` · ${T('ważność', 'importance')} ${fmt(e.w)} · ${T('nastrój', 'mood')} ${znak(e.n)}`),
+        h('div', {}, e.e), e.c ? h('div', { class: 'cytat' }, cud(e.c)) : h('div', { class: 'zastepstwo' }, e.x));
       li.style.borderLeftColor = kolorPunktu(e.p, e);
-      if (i === 0 && s.glownaDlaczego) li.append(h('div', { class: 'meta' }, `Najważniejsza, bo: ${s.glownaDlaczego}`));
+      if (i === 0 && s.glownaDlaczego) li.append(h('div', { class: 'meta' }, `${T('Najważniejsza, bo', 'Most important because')}: ${s.glownaDlaczego}`));
       ul.append(li);
     });
-    t.append(ul, h('h3', {}, 'Motywy'));
+    t.append(ul, h('h3', {}, T('Motywy', 'Themes')));
     const um = h('ul', { class: 'lista' });
     for (const m of s.motywy) {
       um.append(h('li', {}, h('span', { class: 'nazwa' }, D.motywy[m.m].nazwa), h('span', { class: 'meta' }, ` · ${fmt(m.w)}`),
-        m.c ? h('div', { class: 'cytat' }, `„${m.c}”`) : h('div', { class: 'zastepstwo' }, m.x)));
+        m.c ? h('div', { class: 'cytat' }, cud(m.c)) : h('div', { class: 'zastepstwo' }, m.x)));
     }
     t.append(um);
   }, r.id);
@@ -706,19 +712,19 @@ function otworzScene(sid, odpowiedz) {
 function otworzPostac(p) {
   const P = D.postacie[p];
   otworzPanel('p' + p, (t) => {
-    t.append(h('div', { class: 'meta' }, `${P.grupa} · ${P.sceny} scen w ${P.rozdzialy} rozdziałach`), h('h2', {}, P.nazwa), h('p', {}, P.opis));
-    if (P.cytat) t.append(h('p', { class: 'cytat' }, `„${P.cytat}”`));
+    t.append(h('div', { class: 'meta' }, `${P.grupa} · ${T(`${P.sceny} scen w ${P.rozdzialy} rozdziałach`, `${P.sceny} scenes in ${P.rozdzialy} chapters`)}`), h('h2', {}, P.nazwa), h('p', {}, P.opis));
+    if (P.cytat) t.append(h('p', { class: 'cytat' }, cud(P.cytat)));
     const dl = powodKoloru(p);
     if (dl) t.append(h('p', { class: 'meta' }, dl));
-    if (P.warianty.length) t.append(h('p', { class: 'meta' }, 'Model nazywał tę postać także: ' + P.warianty.join(', ')));
-    t.append(h('h3', {}, 'Rozdziały'));
+    if (P.warianty.length) t.append(h('p', { class: 'meta' }, T('Model nazywał tę postać także: ', 'The model also called this character: ') + P.warianty.join(', ')));
+    t.append(h('h3', {}, T('Rozdziały', 'Chapters')));
     const lista = h('div', { class: 'sceny-lista' });
     for (const r of D.rozdzialy) {
       const a = AGG.get(r.id).get(p);
       if (a) lista.append(h('button', { type: 'button', onclick: () => otworzRozdzial(r.id) }, `${r.rzym}. ${r.tytul} — ${a.naj.e.e}`));
     }
     t.append(lista);
-    const b = h('button', { type: 'button', onclick: () => { S.przypiete.add(p); rysujLegendy(); odswiezWyroznienie(); } }, 'Wyróżnij wstęgę');
+    const b = h('button', { type: 'button', onclick: () => { S.przypiete.add(p); rysujLegendy(); odswiezWyroznienie(); } }, T('Wyróżnij wstęgę', 'Highlight ribbon'));
     t.append(h('p', {}, b));
   }, null);
 }
@@ -736,7 +742,7 @@ function siecPostaci(r) {
   const wezly = [...licz.keys()].sort((a, b) => licz.get(b) - licz.get(a) || a - b).slice(0, 14)
     .sort((a, b) => D.grupy.indexOf(D.postacie[a].grupa) - D.grupy.indexOf(D.postacie[b].grupa) || a - b);
   const W = 400, H = 280, cx = W / 2, cy = H / 2, R = Math.min(W, H) / 2 - 48;
-  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': 'Sieć postaci w rozdziale' });
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': T('Sieć postaci w rozdziale', 'Character network in the chapter') });
   const poz = new Map();
   wezly.forEach((p, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / wezly.length; poz.set(p, [cx + R * Math.cos(a), cy + R * Math.sin(a), a]); });
   const relacje = new Map(r.relacje.map((x) => [Math.min(x.a, x.b) + '-' + Math.max(x.a, x.b), x.opis]));
@@ -749,8 +755,8 @@ function siecPostaci(r) {
     const cel = el('line', { x1, y1, x2, y2, stroke: 'transparent', 'stroke-width': 12 });
     cel.addEventListener('pointerenter', (ev) => {
       linia.setAttribute('stroke', 'var(--akcent)');
-      pokazDymek([h('div', { class: 'glowny' }, `${D.postacie[a].nazwa} i ${D.postacie[b].nazwa}`),
-        h('div', { class: 'maly' }, `razem w ${n} ${n === 1 ? 'scenie' : 'scenach'}`), relacje.has(k) ? h('div', {}, relacje.get(k)) : null], ev);
+      pokazDymek([h('div', { class: 'glowny' }, `${D.postacie[a].nazwa} ${T('i', 'and')} ${D.postacie[b].nazwa}`),
+        h('div', { class: 'maly' }, T(`razem w ${n} ${n === 1 ? 'scenie' : 'scenach'}`, `together in ${lscen(n)}`)), relacje.has(k) ? h('div', {}, relacje.get(k)) : null], ev);
     });
     cel.addEventListener('pointermove', przesunDymek);
     cel.addEventListener('pointerleave', () => { linia.setAttribute('stroke', 'var(--os)'); ukryjDymek(); });
@@ -766,14 +772,14 @@ function siecPostaci(r) {
     const pokaz = (ev) => {
       const sc = r.sceny.map((sid) => SCENA.get(sid)).filter((s) => s.postacie.some((e) => e.p === p));
       const e = sc.map((s) => s.postacie.find((x) => x.p === p)).sort((x, y) => y.w - x.w)[0];
-      pokazDymek([h('div', { class: 'glowny' }, D.postacie[p].nazwa), h('div', { class: 'maly' }, `${licz.get(p)} scen w rozdziale`), h('div', {}, e.x)], ev);
+      pokazDymek([h('div', { class: 'glowny' }, D.postacie[p].nazwa), h('div', { class: 'maly' }, T(`${licz.get(p)} scen w rozdziale`, `${lscen(licz.get(p))} in the chapter`)), h('div', {}, e.x)], ev);
     };
     c.addEventListener('pointerenter', pokaz);
     c.addEventListener('pointermove', przesunDymek);
     c.addEventListener('pointerleave', ukryjDymek);
     svg.append(c, t);
   }
-  const opis = h('p', { class: 'meta' }, 'Węzeł: postać (wielkość = liczba scen). Krawędź: wspólne sceny (grubość = ich liczba). Najedź na krawędź, żeby przeczytać, co łączy postacie.');
+  const opis = h('p', { class: 'meta' }, T('Węzeł: postać (wielkość = liczba scen). Krawędź: wspólne sceny (grubość = ich liczba). Najedź na krawędź, żeby przeczytać, co łączy postacie.', 'Node: character (size = number of scenes). Edge: shared scenes (width = their number). Hover over an edge to read what connects the characters.'));
   return h('div', {}, svg, opis);
 }
 
@@ -783,7 +789,7 @@ function wykresMiejsc(r) {
   const wiersze = [...m.entries()].sort((a, b) => b[1] - a[1]);
   const maks = wiersze[0][1];
   const W = 400, wiersz = 22, et = 170;
-  const svg = el('svg', { viewBox: `0 0 ${W} ${wiersze.length * wiersz + 4}`, width: '100%', role: 'img', 'aria-label': 'Akapity rozdziału według miejsca' });
+  const svg = el('svg', { viewBox: `0 0 ${W} ${wiersze.length * wiersz + 4}`, width: '100%', role: 'img', 'aria-label': T('Akapity rozdziału według miejsca', 'Chapter paragraphs by place') });
   wiersze.forEach(([mi, n], i) => {
     const y = i * wiersz + 4;
     const nazwa = D.miejsca[mi].nazwa;
@@ -792,12 +798,12 @@ function wykresMiejsc(r) {
     svg.append(el('rect', { x: et, y: y + 3, width: w, height: 12, rx: 3, fill: PALETA[motyw()][0] }));
     svg.append(el('text', { x: et + w + 4, y: y + 13 }, String(n)));
   });
-  return h('div', {}, svg, h('p', { class: 'meta' }, 'Długość słupka: liczba akapitów rozdziału w danym miejscu.'));
+  return h('div', {}, svg, h('p', { class: 'meta' }, T('Długość słupka: liczba akapitów rozdziału w danym miejscu.', 'Bar length: number of chapter paragraphs set in the place.')));
 }
 
 const TEKSTY = new Map();
 async function budujTekst(t, id) {
-  t.append(h('p', { class: 'meta' }, 'Wczytuję tekst…'));
+  t.append(h('p', { class: 'meta' }, T('Wczytuję tekst…', 'Loading text…')));
   try {
     if (!TEKSTY.has(id)) {
       const odp = await fetch(`dane/${KSIAZKA}/${id}.json`);
@@ -805,7 +811,7 @@ async function budujTekst(t, id) {
       TEKSTY.set(id, await odp.json());
     }
   } catch (e) {
-    t.replaceChildren(h('p', {}, 'Nie udało się wczytać tekstu rozdziału.'));
+    t.replaceChildren(h('p', {}, T('Nie udało się wczytać tekstu rozdziału.', 'Could not load the chapter text.')));
     return;
   }
   if (!S.panel || S.panel.zakladka !== 'tekst') return;
@@ -814,12 +820,12 @@ async function budujTekst(t, id) {
   const box = h('div', { class: 'tekst-rozdzialu' });
   for (const sid of r.sceny) {
     const s = SCENA.get(sid);
-    const nagl = h('div', { class: 'scena-nagl' }, h('strong', {}, `Scena ${s.nr}: ${s.tytul}`), `${D.miejsca[s.miejsce].nazwa}. `,
-      s.nr > 1 ? h('span', { class: 'meta' }, `Model zaczął tu nową scenę, bo: ${s.powod}`) : null);
+    const nagl = h('div', { class: 'scena-nagl' }, h('strong', {}, `${T('Scena', 'Scene')} ${s.nr}: ${s.tytul}`), `${D.miejsca[s.miejsce].nazwa}. `,
+      s.nr > 1 ? h('span', { class: 'meta' }, `${T('Model zaczął tu nową scenę, bo', 'The model started a new scene here because')}: ${s.powod}`) : null);
     box.append(nagl);
     for (let i = s.od; i <= s.do; i++) box.append(h('p', {}, h('span', { class: 'nr' }, i), akapity[i - 1]));
   }
-  t.replaceChildren(h('div', { class: 'meta' }, `${r.tomNazwa}, rozdział ${r.rzym}: „${r.tytul}” · tekst: ${D.meta.zrodlo}`), box);
+  t.replaceChildren(h('div', { class: 'meta' }, `${r.tomNazwa}, ${T('rozdział', 'chapter')} ${r.rzym}: ${cud(r.tytul)} · ${T('tekst', 'Polish text')}: ${D.meta.zrodlo}`), box);
 }
 
 // ---------- tabela (widok bez koloru) ----------
@@ -828,9 +834,9 @@ function rysujTabele() {
   box.replaceChildren();
   const tab = h('table');
   if (S.widok === 'rozdzialy') {
-    tab.append(h('caption', {}, `Postacie na wykresie (${WIDOCZNE.length}) — dane z potoku LLM`));
-    tab.append(h('thead', {}, h('tr', {}, h('th', {}, 'Postać'), h('th', {}, 'Grupa'), h('th', { class: 'liczba' }, 'Scen'),
-      h('th', { class: 'liczba' }, 'Rozdziałów'), h('th', {}, 'Pierwszy rozdział'), h('th', {}, 'Opis'))));
+    tab.append(h('caption', {}, T(`Postacie na wykresie (${WIDOCZNE.length}) — dane z potoku LLM`, `Characters on the chart (${WIDOCZNE.length}): data from the LLM pipeline`)));
+    tab.append(h('thead', {}, h('tr', {}, h('th', {}, T('Postać', 'Character')), h('th', {}, T('Grupa', 'Group')), h('th', { class: 'liczba' }, T('Scen', 'Scenes')),
+      h('th', { class: 'liczba' }, T('Rozdziałów', 'Chapters')), h('th', {}, T('Pierwszy rozdział', 'First chapter')), h('th', {}, T('Opis', 'Description')))));
     const tb = h('tbody');
     for (const p of WIDOCZNE) {
       const P = D.postacie[p];
@@ -841,9 +847,9 @@ function rysujTabele() {
     tab.append(tb);
   } else {
     const r = ROZDZIAL.get(S.rozdzial);
-    tab.append(h('caption', {}, `Sceny rozdziału ${r.rzym}: „${r.tytul}”`));
-    tab.append(h('thead', {}, h('tr', {}, h('th', { class: 'liczba' }, 'Nr'), h('th', {}, 'Scena'), h('th', {}, 'Miejsce'),
-      h('th', { class: 'liczba' }, 'Nastrój'), h('th', { class: 'liczba' }, 'Konflikt'), h('th', {}, 'Postacie (od najważniejszej)'))));
+    tab.append(h('caption', {}, `${T('Sceny rozdziału', 'Scenes of chapter')} ${r.rzym}: ${cud(r.tytul)}`));
+    tab.append(h('thead', {}, h('tr', {}, h('th', { class: 'liczba' }, T('Nr', 'No.')), h('th', {}, T('Scena', 'Scene')), h('th', {}, T('Miejsce', 'Place')),
+      h('th', { class: 'liczba' }, T('Nastrój', 'Mood')), h('th', { class: 'liczba' }, T('Konflikt', 'Conflict')), h('th', {}, T('Postacie (od najważniejszej)', 'Characters (most important first)')))));
     const tb = h('tbody');
     for (const sid of r.sceny) {
       const s = SCENA.get(sid);
@@ -859,9 +865,12 @@ function rysujTabele() {
 function opisDlaCzytnika() {
   const n = D.rozdzialy.length;
   $('opis-wykresu').textContent = S.widok === 'rozdzialy'
-    ? `Wykres wstęg fabuły: ${WIDOCZNE.length} najczęstszych postaci w ${n} rozdziałach. Oś pozioma: rozdziały. ` +
-      `Oś pionowa: ${$('os-y').selectedOptions[0].textContent}. Ten sam zestaw danych pokazuje przycisk Tabela.`
-    : `Wykres wstęg fabuły: sceny rozdziału ${ROZDZIAL.get(S.rozdzial).rzym}. Szczegóły w przycisku Tabela.`;
+    ? T(`Wykres wstęg fabuły: ${WIDOCZNE.length} najczęstszych postaci w ${n} rozdziałach. Oś pozioma: rozdziały. ` +
+      `Oś pionowa: ${$('os-y').selectedOptions[0].textContent}. Ten sam zestaw danych pokazuje przycisk Tabela.`,
+      `Story ribbon chart: the ${WIDOCZNE.length} most frequent characters in ${n} chapters. Horizontal axis: chapters. ` +
+      `Vertical axis: ${$('os-y').selectedOptions[0].textContent}. The Table button shows the same data.`)
+    : T(`Wykres wstęg fabuły: sceny rozdziału ${ROZDZIAL.get(S.rozdzial).rzym}. Szczegóły w przycisku Tabela.`,
+      `Story ribbon chart: scenes of chapter ${ROZDZIAL.get(S.rozdzial).rzym}. Details under the Table button.`);
 }
 
 // ---------- sterowanie ----------
@@ -877,12 +886,12 @@ function pokazSceny(id) {
 
 function wypelnijSterowanie() {
   const osY = $('os-y');
-  const opcje = [['miejsca', 'miejsca akcji'], ['postacie', 'postacie (tory)'], ['waznosc', 'ranking ważności'], ['nastroj', 'nastrój postaci']];
+  const opcje = [['miejsca', T('miejsca akcji', 'places')], ['postacie', T('postacie (tory)', 'characters (lanes)')], ['waznosc', T('ranking ważności', 'importance ranking')], ['nastroj', T('nastrój postaci', 'character mood')]];
   D.cechy.forEach((c, i) => opcje.push([`cecha:${i}`, `ranking: ${c.nazwa}`]));
   for (const [v, t] of opcje) osY.append(h('option', { value: v }, t));
   const kol = $('kolor');
-  const ok = [['postac', 'postać (7 najczęstszych)'], ['grupa', 'grupa postaci'], ['model', 'kolor od modelu'], ['waznosc', 'ważność w scenie'], ['nastroj', 'nastrój postaci']];
-  D.kategorie.forEach((c, i) => ok.push([`kategoria:${i}`, `kategoria: ${c.nazwa}`]));
+  const ok = [['postac', T('postać (7 najczęstszych)', 'character (7 most frequent)')], ['grupa', T('grupa postaci', 'character group')], ['model', T('kolor od modelu', 'color chosen by the model')], ['waznosc', T('ważność w scenie', 'importance')], ['nastroj', T('nastrój postaci', 'character mood')]];
+  D.kategorie.forEach((c, i) => ok.push([`kategoria:${i}`, `${T('kategoria', 'category')}: ${c.nazwa}`]));
   for (const [v, t] of ok) kol.append(h('option', { value: v }, t));
   const wr = $('wybor-rozdzialu');
   for (const r of D.rozdzialy) wr.append(h('option', { value: r.id }, `${r.tom === D.rozdzialy[0].tom ? 'I' : 'II'}.${r.rzym} ${r.tytul}`));
@@ -930,22 +939,59 @@ function obserwujMotyw() {
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => ustaw(e.matches ? 'dark' : 'light'));
 }
 
+/** Wersja angielska: słowniki z dane/<książka>.en.json podmieniają nazwy w danych, napisy w HTML z data-en. */
+async function przetlumacz() {
+  document.documentElement.lang = 'en';
+  document.querySelectorAll('[data-en]').forEach((e) => { e.textContent = e.dataset.en; });
+  document.querySelectorAll('[data-en-aria]').forEach((e) => e.setAttribute('aria-label', e.dataset.enAria));
+  let S2;
+  try {
+    const odp = await fetch(`dane/${KSIAZKA}.en.json`);
+    if (!odp.ok) return;
+    S2 = await odp.json();
+  } catch (e) { return; }
+  const m = (slownik, x) => (slownik && slownik[x]) || x;
+  if (S2.tytul) { D.meta.tytul = S2.tytul; document.title = `Story ribbons: “${S2.tytul}”`; }
+  Object.assign(D.meta, S2.meta || {});
+  for (const r of D.rozdzialy) {
+    r.pamietnik = /Pamiętnik/.test(r.tytul);
+    r.tytul = m(S2.rozdzialy, r.id) === r.id ? r.tytul : S2.rozdzialy[r.id];
+    r.tomNazwa = m(S2.tomy, r.tomNazwa);
+  }
+  for (const x of D.miejsca) x.nazwa = m(S2.miejsca, x.nazwa);
+  for (const p of D.postacie) p.grupa = m(S2.grupy, p.grupa);
+  D.grupy = D.grupy.map((g) => m(S2.grupy, g));
+  EPIZOD = m(S2.grupy, EPIZOD);
+  for (const t of D.motywy) t.nazwa = m(S2.motywy, t.nazwa);
+  for (const s of D.sceny) if (s.granica) s.granica = m(S2.granice, s.granica);
+  for (const c of D.cechy) { const e = S2.cechy && S2.cechy[c.nazwa]; if (e) { c.nazwa = e.nazwa; c.opis = e.opis; } }
+  for (const k of D.kategorie) {
+    const e = S2.kategorie && S2.kategorie[k.nazwa];
+    if (!e) continue;
+    k.nazwa = e.nazwa;
+    k.wartosci = k.wartosci.map((v) => m(e.wartosci, v));
+    for (const a of Object.values(k.przypisania)) a.w = m(e.wartosci, a.w);
+  }
+  for (const q of D.pytania || []) { const e = S2.pytania && S2.pytania[q.pytanie]; if (e) { q.pytanie = e.pytanie; q.odpowiedz = e.odpowiedz; } }
+}
+
 async function start() {
   try {
     const odp = await fetch(`dane/${KSIAZKA}.json`);
     if (!odp.ok) throw new Error(odp.status);
     D = await odp.json();
   } catch (e) {
-    $('podtytul').textContent = 'Nie udało się wczytać danych wykresu.';
+    $('podtytul').textContent = T('Nie udało się wczytać danych wykresu.', 'Could not load the chart data.');
     return;
   }
+  if (EN) await przetlumacz();
   przygotuj();
-  $('tytul').textContent = `Wstęgi fabuły: „${D.meta.tytul}”`;
-  $('podtytul').textContent = `${D.meta.autor}, ${D.meta.rok} · ${D.rozdzialy.length} rozdziałów, ${D.sceny.length} scen, ${D.postacie.length} postaci`;
+  $('tytul').textContent = `${T('Wstęgi fabuły', 'Story ribbons')}: ${cud(D.meta.tytul)}`;
+  $('podtytul').textContent = `${D.meta.autor}, ${D.meta.rok} · ${T(`${D.rozdzialy.length} rozdziałów, ${D.sceny.length} scen, ${D.postacie.length} postaci`, `${D.rozdzialy.length} chapters, ${D.sceny.length} scenes, ${D.postacie.length} characters`)}`;
   const zr = $('zrodlo');
-  zr.append(`Dane: ${D.meta.model}, potok wstegi-fabuly${D.meta.pochodzenie ? ' (' + D.meta.pochodzenie + ')' : ''}. Tekst: `,
+  zr.append(`${T('Dane', 'Data')}: ${D.meta.model}, ${T('potok wstegi-fabuly', 'wstegi-fabuly pipeline')}${D.meta.pochodzenie ? ' (' + D.meta.pochodzenie + ')' : ''}. ${T('Tekst', 'Text')}: `,
     h('a', { href: D.meta.zrodlo_url, target: '_blank', rel: 'noopener' }, D.meta.zrodlo),
-    '. Oceny, streszczenia i podział na sceny są interpretacją modelu, nie faktami o powieści.');
+    T('. Oceny, streszczenia i podział na sceny są interpretacją modelu, nie faktami o powieści.', '. Ratings, summaries and the scene split are the model’s interpretation, not facts about the novel. Scene titles, summaries, emotions and quotes are in Polish, like the novel.'));
   wypelnijSterowanie();
   obserwujMotyw();
   rysuj();

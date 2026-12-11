@@ -26,23 +26,23 @@
     <p id="podtytul" class="podtytul"></p>
   </header>
 
-  <div class="sterowanie" role="group" aria-label="Ustawienia wykresu">
-    <label>Widok
+  <div class="sterowanie" role="group" aria-label="Ustawienia wykresu" data-en-aria="Chart settings">
+    <label><span data-en="View">Widok</span>
       <select id="widok">
-        <option value="rozdzialy">Rozdziały</option>
-        <option value="sceny">Sceny rozdziału</option>
+        <option value="rozdzialy" data-en="Chapters">Rozdziały</option>
+        <option value="sceny" data-en="Scenes of a chapter">Sceny rozdziału</option>
       </select>
     </label>
-    <label id="wybor-rozdzialu-et" hidden>Rozdział
+    <label id="wybor-rozdzialu-et" hidden><span data-en="Chapter">Rozdział</span>
       <select id="wybor-rozdzialu"></select>
     </label>
-    <label>Oś pionowa
+    <label><span data-en="Vertical axis">Oś pionowa</span>
       <select id="os-y"></select>
     </label>
-    <label>Kolor wstęg
+    <label><span data-en="Ribbon color">Kolor wstęg</span>
       <select id="kolor"></select>
     </label>
-    <label>Postacie
+    <label><span data-en="Characters">Postacie</span>
       <select id="ile">
         <option value="8">8</option>
         <option value="12" selected>12</option>
@@ -50,12 +50,12 @@
         <option value="30">30</option>
       </select>
     </label>
-    <label class="przelacznik"><input type="checkbox" id="dlugosc"> szerokość wg długości</label>
-    <button type="button" id="tabela-przycisk" aria-pressed="false">Tabela</button>
+    <label class="przelacznik"><input type="checkbox" id="dlugosc"> <span data-en="width by length">szerokość wg długości</span></label>
+    <button type="button" id="tabela-przycisk" aria-pressed="false" data-en="Table">Tabela</button>
   </div>
 
   <div class="scena-wykresu">
-    <div class="przewijak" id="przewijak" tabindex="0" aria-label="Wykres wstęg fabuły, przewijany w poziomie">
+    <div class="przewijak" id="przewijak" tabindex="0" aria-label="Wykres wstęg fabuły, przewijany w poziomie" data-en-aria="Story ribbon chart, scrolls horizontally">
       <div class="os" id="os-kontener"><svg id="os" aria-hidden="true"></svg></div>
       <div class="plotno-kontener"><svg id="plotno" role="img" aria-labelledby="opis-wykresu"></svg></div>
     </div>
@@ -63,10 +63,10 @@
     <aside class="panel" id="panel" hidden aria-live="polite">
       <div class="panel-gora">
         <div class="zakladki" role="tablist">
-          <button type="button" role="tab" id="z-opis" aria-selected="true">Opis</button>
-          <button type="button" role="tab" id="z-tekst" aria-selected="false">Tekst rozdziału</button>
+          <button type="button" role="tab" id="z-opis" aria-selected="true" data-en="Details">Opis</button>
+          <button type="button" role="tab" id="z-tekst" aria-selected="false" data-en="Chapter text">Tekst rozdziału</button>
         </div>
-        <button type="button" class="zamknij" id="panel-zamknij" aria-label="Zamknij panel">×</button>
+        <button type="button" class="zamknij" id="panel-zamknij" aria-label="Zamknij panel" data-en-aria="Close panel">×</button>
       </div>
       <div class="panel-tresc" id="panel-tresc"></div>
     </aside>
@@ -74,8 +74,8 @@
 
   <div class="dol">
     <div class="legendy" id="legendy"></div>
-    <label class="pytania">Zapytaj model
-      <select id="pytania"><option value="">przykładowe pytania…</option></select>
+    <label class="pytania"><span data-en="Ask the model">Zapytaj model</span>
+      <select id="pytania"><option value="" data-en="sample questions…">przykładowe pytania…</option></select>
     </label>
   </div>
   <p class="zrodlo" id="zrodlo"></p>
